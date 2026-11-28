@@ -20556,6 +20556,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "현대건설, AI·디지털 기술로 만든 ‘스마트건설 챌린지’ 기술 경쟁력 입증 - 시사캐스트",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrcl9laEp4SVFsSUV5TEhVV1h5cFlYRU5EV2U0OUhNUDdjN0VBZ3ZmLVhfeUd0LUxpckpJNlZsUDlEVFliVGdpckRZQWVaSzNLWHdIVkFWTUhXWjhVSEFyV09CQUFmNXJS?oc=5",
+    "description": "(시사캐스트, SISACAST=황최현주 기자) 현대건설은 올해도 7회를 맞은 ‘스마트건설 챌린지’를 통해 단지·주택, BIM(건설정보모델링), 철도 등 3개 분야 혁신상을 수상했다고 27일 밝혔다. 행사는 지난 25일 개최됐으며, 현대건설은 2021년 로보틱스 기술과 BIM 활용 소프트웨어 기술로 수상한 이래 6년간 총 15회의 수상 실적을 기록했다.올해로 7회를 맞은 ‘스마트건설 챌린지’는 스마트건설 기술의 보급과 확산을 위해 국토교통부가 주최하는 건설 기술 경연으로, ▲단지·주택 ▲BIM ▲철도 ▲도로 ▲안전관리 등 총 5개 분",
+    "published_at": "2026-11-28T08:21:32+09:00",
+    "cluster_id": "a524",
+    "publisher": "시사캐스트",
+    "title_clean": "현대건설, AI·디지털 기술로 만든 ‘스마트건설 챌린지’ 기술 경쟁력 입증",
+    "summary": "현대건설이 '스마트건설 챌린지'에서 단지·주택, BIM, 철도 분야 혁신상을 수상하며 AI·디지털 건설 기술의 경쟁력을 입증했다. 2021년 이후 6년간 총 15회 수상 실적을 기록하며 스마트건설 기술 분야의 선두 위치를 확인했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-11-29T05:47:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32249,22 +32265,6 @@
     "summary": "철강업계가 데이터센터 수요 증가를 신성장 기회로 보고 있으나, 데이터센터의 막대한 전력 소비로 인한 전력 공급 제약이 새로운 과제로 대두되고 있다. 건설경기 부진 속에서 데이터센터는 주요 고객이지만 제한된 전력 자원을 놓고 경쟁해야 하는 상황이다.",
     "sentiment": "neutral",
     "collected_at": "2026-11-25T08:37:04+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "김영훈 장관, 반도체팹 건설업계와 간담회 - news1.kr",
-    "link": "https://www.news1.kr/photos/8231197",
-    "description": "삼성물산과 SK에코플랜트 등 관계 기업이 반도체팹 건설에 필요한 인력 규모와 인력 확보 방안, 애로사항 등을 공유했다. 김 장관은 인력 양성 및 지원 방안을 논의하고 건설현장 안전관리를 당부했다. 2026.11.25/뉴스1",
-    "published_at": "2026-11-25T08:17:00+09:00",
-    "cluster_id": "7ef1",
-    "publisher": "news1.kr",
-    "title_clean": "김영훈 장관, 반도체팹 건설업계와 간담회",
-    "summary": "김영훈 장관이 삼성물산, SK에코플랜트 등 반도체팹 건설업체와 간담회를 개최하여 인력 규모, 인력 확보 방안 및 애로사항을 논의했다. 장관은 인력 양성 지원 방안 마련과 건설현장 안전관리를 강조했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-25T08:27:05+09:00",
     "importance": 2
   }
 ]
