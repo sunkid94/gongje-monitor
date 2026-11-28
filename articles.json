@@ -20559,6 +20559,22 @@
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
+    "title": "안전모가 막지 못하는 추락—광명 소하동 사망 사고가 현장에 던지는 질문 - 한국공공정책신문",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5Hck1obVhZVC1TZGdKSGhwYzRINm5zdmJwNXhDYldLa09adHc0TE41X0JqTEhQWFliQmN4UlZ3NVhxUms?oc=5",
+    "description": "광명 공사장 사망이 남긴 현장 관리의 빈틈 2026년 11월 28일 광명시 소하동의 한 아파트 공사 현장에서 60대 노동자가 추락해 숨졌다. OBC 더원방송 보도에 따르면 사망자는 안전모를 착용하고 있었지만 목숨을 잃었다. 이 사건의 핵심은 보호구 착용 여부 하나가 아니다. 건설·인테리어·보수 현장에서 사람을 부르는 사업주라면, 작업자가 현장에 도착하기 전",
+    "published_at": "2026-11-29T05:26:03+09:00",
+    "cluster_id": "022c",
+    "publisher": "한국공공정책신문",
+    "title_clean": "안전모가 막지 못하는 추락—광명 소하동 사망 사고가 현장에 던지는 질문",
+    "summary": "광명시 소하동 아파트 공사장에서 안전모를 착용한 60대 노동자가 추락해 사망했다. 사건은 보호구 착용만이 아닌 현장 관리 체계의 근본적인 문제를 드러내며, 건설업계의 안전관리 개선 필요성을 제기한다.",
+    "sentiment": "negative",
+    "collected_at": "2026-11-29T05:32:57+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "조선열 관악노동지청장, 지역내 ‘건설현장 소장 협의체’와 간담회 진행 - G밸리타임스",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISjJwWnQxMU9Fci1uWjVsV0g2ZVhDMmgxMThqOFBONUJibUdhWGlWT1lQTEdtSXZjX19NSkFxV1VZcHJYMk5ZZV9QeDBMeU9pYVBmNHFqRkxNVVZaR0VTV3RSZmpJM0hMa0VuaUhB?oc=5",
     "description": "고용노동부 서울관악지청이 11월 27일 지역내 공사금액 700억원 이상 대형 건설현장 22개소의 현장소장이 참여하는 ‘건설현장 소장 협의체’ 간담회를 개최하였다고",
@@ -32250,21 +32266,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-25T08:27:05+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "중흥건설 \"수수료 없는 자금보충약정은 PF 관행…소급 제재 부당\" - weekly.hankooki.com",
-    "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7195523",
-    "description": "이어 \"건설경기가 침체된 상황에서 업계 전반에 혼란이 초래될까 우려된다\"고 덧붙였다. 업계에서는 건설사들이 법적 위험을 의식해 계열 시행사에 대한 신용보강을 줄이면 자체 신용도가 낮은 시행사의 자금 조달...",
-    "published_at": "2026-11-25T08:10:00+09:00",
-    "cluster_id": "3d14",
-    "publisher": "weekly.hankooki.com",
-    "title_clean": "중흥건설 \"수수료 없는 자금보충약정은 PF 관행…소급 제재 부당\"",
-    "summary": "중흥건설이 수수료 없는 자금보충약정에 대한 소급 제재가 부당하다고 주장하며, 이것이 PF 업계의 관행이라고 설명했습니다. 건설경기 침체 속에서 규제 강화로 인한 업계 혼란과 신용도 낮은 시행사의 자금 조달 악화를 우려하고 있습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-25T08:16:39+09:00",
-    "importance": 4
   }
 ]
