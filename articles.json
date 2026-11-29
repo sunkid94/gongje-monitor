@@ -20403,6 +20403,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "현대건설, 스마트건설 챌린지 3개 분야 수상…AI·디지털 기술 성과 - sportsseoul.com",
+    "link": "https://www.sportsseoul.com/news/read/1652959?ref=naver",
+    "description": "현대건설이 인공지능(AI)과 디지털 기술을 활용한 건설 현장 품질관리와 설계 자동화, 철도 통합 관리 기술로 ‘2026 스마트건설 챌린지’에서 3개 분야 혁신상을 수상했다. 현대건설은 지난 25일 열린 ‘2026 스마트건설...",
+    "published_at": "2026-11-29T13:47:00+09:00",
+    "cluster_id": "a025",
+    "publisher": "sportsseoul.com",
+    "title_clean": "현대건설, 스마트건설 챌린지 3개 분야 수상…AI·디지털 기술 성과",
+    "summary": "현대건설이 AI와 디지털 기술을 활용한 건설 현장 품질관리, 설계 자동화, 철도 통합 관리 기술로 '2026 스마트건설 챌린지'에서 3개 분야 혁신상을 수상했다. 이는 건설업계의 디지털 혁신과 기술 고도화를 선도하는 성과로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-11-29T13:58:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32241,21 +32257,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-25T10:43:33+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "영산이앤씨 등 5개 건설사, 공사대금 상습체불 명단에 올라 - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026112510205023252",
-    "description": "앞서 국토부는 상습체불건설사업자 명단 공개에 대한 근거를 마련하고자 지난해 말 건설산업기본법 시행령을 개정했다. 이어 이달 20일 관련 심의위원회를 열고 공개 대상을 확정했다.명단에 오른 5개 건설사 중...",
-    "published_at": "2026-11-25T10:22:00+09:00",
-    "cluster_id": "c6b9",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "영산이앤씨 등 5개 건설사, 공사대금 상습체불 명단에 올라",
-    "summary": "국토부가 건설산업기본법 시행령 개정을 통해 상습체불 건설사 5곳을 공개했다. 이는 공사대금 체불 관행을 적발·공시함으로써 건설업계의 투명성 강화 및 하도급업체 보호를 목표로 한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-25T10:33:24+09:00",
-    "importance": 4
   }
 ]
