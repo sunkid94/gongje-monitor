@@ -4318,6 +4318,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비 - kyongbuk.co.kr",
+    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516",
+    "description": "한수원은 최일경 부사장이 두산에너빌리티, 한국전력기술 경영진과 지난 24일부터 나흘간 체코 현지를 방문해 사업 현황을 점검했다고 29일 밝혔다. 최 부사장은 25일 두코바니 현장에서 발주사 EDU II 경영진과 시공 계획...",
+    "published_at": "2026-11-29T19:22:00+09:00",
+    "cluster_id": "af77",
+    "publisher": "kyongbuk.co.kr",
+    "title_clean": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비",
+    "summary": "한수원이 두산에너빌리티, 한국전력기술과 함께 체코 두코바니 원전 건설소를 개소하고 2029년 착공을 준비 중이다. 한수원 부사장이 현지를 방문해 발주사 EDU II와 시공 계획을 협의하며 사업을 진행 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-11-29T19:28:13+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -20300,22 +20316,6 @@
     "sentiment": "negative",
     "collected_at": "2026-11-23T12:30:51+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "삼성重, 현장·경영 겸비 리더십 구축···이왕근 부사장 신임 대표로 ... - enewstoday.co.kr",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2495709",
-    "description": "삼성중공업이 이왕근 삼성중공업 부사장을 대표이사 사장으로 승진 내정했다고 23일 밝혔다. 이왕근 내정자는 서울대 조선해양공학 석사 출신으로, 지난 1996년 삼성중공업에 입사한 이래 해양설계담당과 해양사업담당...",
-    "published_at": "2026-11-23T12:22:00+09:00",
-    "cluster_id": "c46f",
-    "publisher": "enewstoday.co.kr",
-    "title_clean": "삼성重, 현장·경영 겸비 리더십 구축···이왕근 부사장 신임 대표로 ...",
-    "summary": "삼성중공업이 이왕근 부사장을 신임 대표이사 사장으로 승진 내정했다. 조선해양공학 전공으로 현장 경험이 풍부한 리더십 구축을 통해 조직 안정성을 강화하려는 인사조치다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-23T12:30:51+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설경기",
