@@ -20301,6 +20301,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[인물] 동국제강 장선익, 사장까지 20년…대전환기 4세 경영 전면에 - ferrotimes.com",
+    "link": "http://www.ferrotimes.com/news/articleView.html?idxno=51748",
+    "description": "특히 동국제강의 주력인 철근과 형강 등 봉형강 사업은 국내 건설경기 장기 침체와 공급과잉이라는 구조적 문제에 직면해 있다. 후판 사업 역시 중국산 철강재와의 경쟁, 슬래브 조달가격 및 환율 변동 등에 따른 수익성...",
+    "published_at": "2026-11-30T07:52:00+09:00",
+    "cluster_id": "0bc4",
+    "publisher": "ferrotimes.com",
+    "title_clean": "[인물] 동국제강 장선익, 사장까지 20년…대전환기 4세 경영 전면에",
+    "summary": "동국제강의 4세 경영진 장선익 사장이 경영 전면에 나서며 세대 교체를 추진하고 있다. 다만 철근·형강 등 주력 사업이 국내 건설경기 침체와 공급과잉, 후판 사업이 중국산 경쟁과 환율 변동 등 구조적 어려움에 직면해 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-11-30T07:58:54+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32235,21 +32251,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-25T14:35:32+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "스마트건설 엑스포 둘러보는 홍지선 장관과 하정우 부위원장 - news1.kr",
-    "link": "https://www.news1.kr/photos/8232133",
-    "description": "홍지선 국토교통부 장관(가운데)과 하정우 국가인공지능전략위원회 상근 부위원장(오른쪽)이 25일 경기 고양시 킨텍스 제1전시장에서 열린 '2026 스마트건설·안전·AI 엑스포'에서 전시장을 둘러보고 있다.올해로...",
-    "published_at": "2026-11-25T14:16:00+09:00",
-    "cluster_id": "a310",
-    "publisher": "news1.kr",
-    "title_clean": "스마트건설 엑스포 둘러보는 홍지선 장관과 하정우 부위원장",
-    "summary": "홍지선 국토교통부 장관과 하정우 국가인공지능전략위원회 상근 부위원장이 경기 고양시에서 개최된 '2026 스마트건설·안전·AI 엑스포'를 방문해 전시장을 둘러봤다. 정부 고위급 관계자들의 방문을 통해 스마트건설과 AI 기술의 중요성을 강조하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-25T14:35:32+09:00",
-    "importance": 3
   }
 ]
