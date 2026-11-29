@@ -4301,23 +4301,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "음위니 잔지바르 대통령 방한 기념 탄자니아-한국 비즈니스 네트워킹 만... - gukjenews.com",
-    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3738088",
-    "description": "이번 행사는 성신RST(성신알에스티, Sungshin Rolling Stock Technology), 전문건설공제조합(Korea Finance for Construction), 해외건설협회(International Contractors Association of Korea, ICAK), 동아프리카 건설협력 포럼(East African Conference Forum)...",
-    "published_at": "2026-10-30T21:22:00+09:00",
-    "cluster_id": "5be9",
-    "publisher": "gukjenews.com",
-    "title_clean": "음위니 잔지바르 대통령 방한 기념 탄자니아-한국 비즈니스 네트워킹 만...",
-    "summary": "주한 탄자니아 대사관이 음위니 잔지바르 대통령 방한을 계기로 10월 30일 더 그랜드 롯데 서울에서 탄자니아-한국 비즈니스 네트워킹 만찬을 개최했다. 행사에는 전문건설공제조합을 포함한 한국의 주요 경제계 및 기관 인사들이 참석해 무역, 투자, 건설 등 다양한 분야의 경제 협력 방안을 논의했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-10-30T21:30:02+09:00",
-    "event_label": "전문건설공제조합 음위니 잔지바르 대통령 방한 기념 탄자니아-한국 비즈니스 네트워킹 만찬 참석",
-    "importance": 5
-  },
-  {
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
@@ -20315,6 +20298,22 @@
     "summary": "현대산업개발이 부산 동래구 수안1구역 재개발사업 시공사로 선정되어 3,763억원 규모의 공사를 확보했다. 925가구 규모의 아파트 단지가 지하 3층~지상 36층, 5개 동으로 건설될 예정이다.",
     "sentiment": "positive",
     "collected_at": "2026-11-23T12:40:30+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설 PF",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "동부건설 책준 우려에도 부천 상동 주거개발 2800억 본PF 확보 - 딜북뉴스",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSURDRHVzbVRvYmxCSlBkVDRld1U1STJfeWFtMjVEdWNiNkk0d2NQaFNVUmpObENfNnJhLWNXMlYyWFNhNVRXVGtpZ2o3My1mMnlvZ0hiRHF5TF9aUllyWkR1ZWpYSVRPMlRLdUkxUGJfLWZyU290enZCNmprV29JcG81MW1PNk5WNGpqVmd2ZUF0ZjVWdU80TWJxTlpzZG9mMHA1Sl9zVUNpcFFM?oc=5",
+    "description": "서울 강남구 동부건설 본사 사옥경기 부천시 상동 588-4번지(옛 길병원 부지) 공동주택 개발사업이 2800억원 규모의 본PF 조달을 마무리했다. 시공사인 동부건설의 책임준공 이행 능력을 둘러싼 우려가 제기됐으나 금융주관사인 한국투자증권이 900억원을 인수하면서 조달이 성사됐다. 29일 투자은행(IB) 업계에 따르면 제이에이치피에프브이는 대주단과 2800억원 한도의 대출약정을 체결하고 지난 27일 최초 인출을 실행했다. 대출은 최초",
+    "published_at": "2026-11-29T06:29:36+00:00",
+    "cluster_id": "60ad",
+    "publisher": "딜북뉴스",
+    "title_clean": "동부건설 책준 우려에도 부천 상동 주거개발 2800억 본PF 확보",
+    "summary": "동부건설의 책임준공 우려에도 불구하고 부천 상동 주거개발 사업이 2800억원 규모의 본PF 조달을 완료했다. 한국투자증권이 900억원을 인수하면서 금융 조달이 성사되었으며, 제이에이치피에프브이가 대출약정을 체결하고 최초 인출을 실행했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-11-29T21:38:32+09:00",
     "importance": 2
   },
   {
