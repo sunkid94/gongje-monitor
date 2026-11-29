@@ -20301,6 +20301,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "국토부, 2026년 우수건설기술인 126명 선정 - 전기신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qN0NZeDFROFYtUEtrbzVLSzZPZkNvUEFWX1duWDVJTUs0cEZJRDVzZ1IwNTlSNEpzTFFFYzdpd0cxWFJJWVAweHp2UVY3RHdVN1ZPRlNUcW5DM0o1UkVSak96b1FwLUlmb1owQdIBcEFVX3lxTE91QnUxUkd6V0tBeV81YzU5U1JkdUpuMDVwcS14WURIQWdiM2tieXpPdmQwR2RfRUpNUldMY1dFWVVJeHV6ODRaSVpUUF9FSXNKQVV3amllMFVPYTlSR1RqOHZqTWYtb3VMdnozd01rdGk?oc=5",
+    "description": "건설현장의 안전과 품질을 높이기 위해 국가가 인증하는 우수건설기술인 126명이 선정됐다.국토교통부는 국가인증감리제에 따라 ‘2026년 우수건설기술인’으로 건축시설 분야 90명, 도로 및 교통시설 분야 36명을 선정했다고 29일 밝혔다. 지난해 건축시설 분야에서 75명을 처음 선정한 데 이어, 올해는 국민 생활과 밀접한 도로·교통시설 분야까지 대상 범위를 넓혔다.국가인증감리제는 2023년 4월 인천 검단 아파트 지하주차장 붕괴사고 이후 감리의 전문성을 강화하기 위해 도입됐다. 현장 경험과 기술력, 소양 등을 갖춘 감리인을 국가가 인증",
+    "published_at": "2026-11-29T23:18:50+09:00",
+    "cluster_id": "709f",
+    "publisher": "전기신문",
+    "title_clean": "국토부, 2026년 우수건설기술인 126명 선정",
+    "summary": "국토교통부가 2026년 우수건설기술인 126명을 선정했으며, 건축시설 90명, 도로·교통시설 36명으로 구성됐다. 2023년 인천 검단 아파트 붕괴사고 이후 도입된 국가인증감리제를 통해 감리의 전문성을 강화하고 건설현장의 안전과 품질을 높이기 위한 조치다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-11-29T23:28:44+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 PF",
     "category": "시장·경기",
     "is_company": false,
@@ -32233,22 +32249,6 @@
     "title_clean": "LH, 스마트건설 엑스포서 AI 안전관제·미래주거 기술 선보인다",
     "summary": "LH가 2026 스마트건설·안전·AI EXPO에 공동주관기관으로 참여하여 AI와 로봇을 활용한 스마트건설 기술과 미래주거 기술을 선보인다. 이는 건설업계의 디지털 혁신과 기술 고도화를 추진하는 긍정적 신호로 평가된다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-25T10:53:58+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "LH, '2026 스마트건설 엑스포' 참가 - businesskorea.co.kr",
-    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282128",
-    "description": "한국토지주택공사(LH)는 25일부터 27일까지 사흘간 일산 킨텍스 제1전시장에서 열리는 '2026 스마트건설·안전·AI EXPO'에 참가한다고 밝혔다. 국토교통부가 주최하고 LH 등 7개 공공기관이 공동 주관하는 이번 행사는...",
-    "published_at": "2026-11-25T10:46:00+09:00",
-    "cluster_id": "63de",
-    "publisher": "businesskorea.co.kr",
-    "title_clean": "LH, '2026 스마트건설 엑스포' 참가",
-    "summary": "LH가 국토교통부 주최, 7개 공공기관 공동 주관의 '2026 스마트건설·안전·AI EXPO'에 참가한다. 행사는 25~27일 일산 킨텍스에서 개최되며 스마트건설 기술 및 혁신 솔루션 전시가 이루어질 예정이다.",
-    "sentiment": "neutral",
     "collected_at": "2026-11-25T10:53:58+09:00",
     "importance": 2
   }
