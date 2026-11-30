@@ -20389,6 +20389,22 @@
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
+    "title": "호반건설, 안산 주공4단지 재건축정비사업 수주 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uWU04SVFOLTZCTGdKNVk5U0NsZnZBSE04c1hTb2pNWEU5elQ1SmcwOFFwTjlQdnY5QnFULXhXQ3lVQnVDaS05NGpackJEN243eXpjNlZoSzg4Y251SnpoVGdIZWY?oc=5",
+    "description": "매일일보 = 홍주석 기자 | 호반건설이 안산 주공4단지 재건축정비사업을 수주했다. 이로써 호반건설은 올해 도시정비사업 누적 수주액 1조5249억원을 기록했다.30",
+    "published_at": "2026-11-30T13:12:38+09:00",
+    "cluster_id": "b595",
+    "publisher": "매일일보",
+    "title_clean": "호반건설, 안산 주공4단지 재건축정비사업 수주",
+    "summary": "호반건설이 안산 주공4단지 재건축정비사업을 수주하며 올해 도시정비사업 누적 수주액이 1조5249억원에 도달했다. 대형 재건축 프로젝트 수주로 건설사의 수주 실적이 증가하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-11-30T13:29:45+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "부울경, 10월 생산 반등… 소비는 급감 - viva100.com",
     "link": "https://www.viva100.com/article/20261130500685",
     "description": "반면 소비는 세 지역 모두 감소폭이 커졌고 투자 지표인 건설수주는 부산과 경남이 큰 폭으로 늘었지만 울산은 줄었다. 부산 광공업 생산은 전자·통신(-29.4%), 섬유제품(-27.1%) 등이 줄었으나 기계장비(45.8...",
@@ -32240,21 +32256,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-26T06:44:50+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "“반도체 팹 건설은 속도전”…정부ㆍ건설업계, 숙련인력 확보 맞손 - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611250941091060494",
-    "description": "간담회에는 김영훈 고용노동부 장관, 홍경의 고용노동부 산업안전보건정책실장, 최태호 고용노동부 노동시장정책관, 김석기 국토교통부 건설정책국장, 최영재 삼성물산 건설부문 사장, 지형근 삼성물산 건설부문 부사장...",
-    "published_at": "2026-11-26T06:22:00+09:00",
-    "cluster_id": "11dc",
-    "publisher": "대한경제",
-    "title_clean": "“반도체 팹 건설은 속도전”…정부ㆍ건설업계, 숙련인력 확보 맞손",
-    "summary": "정부와 건설업계가 반도체 팹 건설 프로젝트 추진을 위해 숙련인력 확보 방안을 논의했다. 대규모 건설 프로젝트 수주에 필요한 인력 양성과 지원 방안을 협력하기로 했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T06:32:59+09:00",
-    "importance": 2
   }
 ]
