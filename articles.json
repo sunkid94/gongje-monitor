@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "복기왕 의원, 건설공제조합 '장기 독점·셀프 감독' 구조 손본다 - daily.hankooki.com",
+    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430617",
+    "description": "사진=복기왕 의원실 제공 더불어민주당 복기왕 의원(충남 아산시갑·국회 국토교통위원회 간사)이 건설공제조합의 폐쇄적인 지배구조를 개선하고 운영 투명성을 강화하기 위한 건설산업기본법 일부개정법률안을...",
+    "published_at": "2026-12-01T08:28:00+09:00",
+    "cluster_id": "a976",
+    "publisher": "daily.hankooki.com",
+    "title_clean": "복기왕 의원, 건설공제조합 '장기 독점·셀프 감독' 구조 손본다",
+    "summary": "복기왕 의원이 건설공제조합의 폐쇄적 지배구조를 개선하기 위한 건설산업기본법 개정안을 발의했다. 대의원 임기 제한, 운영위원회 축소, 독립 감독위원회 신설 등을 통해 투명성과 감시 기능을 강화하려는 내용이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-01T08:39:07+09:00",
+    "event_label": "건설공제조합 지배구조 개선 법안 발의",
+    "importance": 7
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5166,6 +5183,38 @@
     "collected_at": "2026-11-01T14:08:35+09:00",
     "event_label": "대한기계설비건설협회 2026년 기계설비 기술세미나 개최",
     "importance": 5
+  },
+  {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[증시키워드] 5400억 따낸 두산에너빌·재무통 대표 세운 현대차…삼성... - etoday.co.kr",
+    "link": "https://www.etoday.co.kr/news/view/2655003",
+    "description": "이투데이=신혜주 기자 | 이날 정규장 개장을 앞두고 대형 수주와 대표이사 교체, 자사주 전량 소각 등 굵직한 재료를 내놓은 두산에너빌리티와 현대차, 삼성중공업에 투자자들의 시선이 쏠리고 있다. 1일...",
+    "published_at": "2026-12-01T08:22:00+09:00",
+    "cluster_id": "c4d9",
+    "publisher": "etoday.co.kr",
+    "title_clean": "[증시키워드] 5400억 따낸 두산에너빌·재무통 대표 세운 현대차…삼성...",
+    "summary": "두산에너빌리티가 5400억 규모 대형 수주를 따내고 현대차는 재무 전문가를 대표이사로 선임하는 등 주요 기업들이 굵직한 재료를 발표했다. 건설·기계설비 업계의 대형 수주 증가는 긍정적 신호로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-01T08:39:07+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "12월 1일 개장 전 주요 공시 - seoulfn.com",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=644404",
+    "description": "두산에너빌리티는 한국남부발전과 5418억1818만원 규모의 고양창릉복합 발전소 일괄 설치조건부 구매 계약을 맺었다고 공시했다. 최근 매출액 대비 3.17% 규모로, 착공일은 2027년 1월 2일, 상업운전 예정일은...",
+    "published_at": "2026-12-01T07:00:00+09:00",
+    "cluster_id": "40fd",
+    "publisher": "seoulfn.com",
+    "title_clean": "12월 1일 개장 전 주요 공시",
+    "summary": "두산에너빌리티가 한국남부발전과 5418억 원 규모의 고양창릉복합 발전소 일괄 설치 구매 계약을 체결했다. 2027년 1월 착공, 상업운전 예정으로 중대형 프로젝트 수주로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-01T08:39:07+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21136,38 +21185,6 @@
     "importance": 3
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "김구연 경남도의회 경제환경위원장, 에너지 전환 조례 제정에 이어 현장... - newsgn.com",
-    "link": "https://www.newsgn.com/news/articleView.html?idxno=587751",
-    "description": "이날 간담회에는 한국남부발전, 두산에너빌리티, 경상남도, 하동군 관계자들이 참석해 하동 LNG복합발전소 건설사업의 추진현황을 공유하고 사업 추진 과정에서 발생하는 애로사항과 관계기관 간 협력 방안을 논의했다....",
-    "published_at": "2026-11-24T17:50:00+09:00",
-    "cluster_id": "e549",
-    "publisher": "newsgn.com",
-    "title_clean": "김구연 경남도의회 경제환경위원장, 에너지 전환 조례 제정에 이어 현장...",
-    "summary": "경남도의회 경제환경위원장이 하동 LNG복합발전소 건설사업 추진 현황을 점검하고 한국남부발전, 두산에너빌리티 등 관계기관과 협력 방안을 논의했다. 에너지 전환 정책과 연계하여 대규모 발전소 건설사업 진행 중.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-24T18:01:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "남부터미널역 앞 ‘서초롯데캐슬 아트팰리스’ 146가구 내달 일반분양 - 한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1eWo3ZTNVODFSTzBjSlVTMHBDUVVnMjgzS3I2VzFacjhDdnN0MTM4ZkZGWXBWellxUkpYeVMtVUdYQXlWMTNPRDFINHREVlhXSmhLQTBuTzBzZw?oc=5",
-    "description": "남부터미널역 앞 ‘서초롯데캐슬 아트팰리스’ 146가구 내달 일반분양, 다음달 14일 일반청약 접수 지난 9월 준공&hellip;계약 후 바로 입주 민간임대 418가구는 리츠가 운영",
-    "published_at": "2026-11-24T17:42:14+09:00",
-    "cluster_id": "f322",
-    "publisher": "한국경제",
-    "title_clean": "남부터미널역 앞 ‘서초롯데캐슬 아트팰리스’ 146가구 내달 일반분양",
-    "summary": "남부터미널역 앞 '서초롯데캐슬 아트팰리스'에서 146가구를 내달 14일 일반청약 접수로 분양한다. 지난 9월 준공되어 계약 후 즉시 입주 가능하며, 별도의 민간임대 418가구는 리츠가 운영할 예정이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-24T17:52:07+09:00",
-    "importance": 2
-  },
-  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32285,22 +32302,6 @@
     "summary": "건설산업정보원 주최로 25~27일 일산 킨텍스에서 개최되는 '2026 스마트건설 안전·AI 엑스포'는 국내 건설산업의 기술 발전 현황과 미래 방향을 보여주는 행사다. 258개 업체가 참가해 스마트건설, 안전, AI 등의 최신 기술과 솔루션을 선보인다.",
     "sentiment": "positive",
     "collected_at": "2026-11-26T18:18:36+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[위클리오늘] 부산진구 소식 (11.26) - weeklytoday.com",
-    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803668",
-    "description": "김영욱 부산진구청장은 \"건설경기 위기 극복을 위해 현장에서 발로 뛰며 적극적인 지원책을 펼친 노력이 값진 결실로 이어졌다\"며 \"앞으로도 지역업체의 수주 기회를 넓히고 투명하고 건전한 건설 문화를 정착시키는 데...",
-    "published_at": "2026-11-26T17:46:00+09:00",
-    "cluster_id": "2836",
-    "publisher": "weeklytoday.com",
-    "title_clean": "[위클리오늘] 부산진구 소식 (11.26)",
-    "summary": "부산진구청장이 건설경기 위기 극복을 위해 추진한 지역업체 지원책이 성과를 거두었다고 발표했습니다. 향후 지역업체의 수주 기회 확대와 건전한 건설 문화 정착에 주력할 계획입니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T18:02:56+09:00",
     "importance": 2
   }
 ]
