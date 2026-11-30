@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "충북교육청, 대한기계설비건설협회 충청북도회로부터 장학금 500만원 기탁받아 - 메가충청뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKejJUYlBJY2hRMU9ZNzNUeWQwdFh6bWg4U0NDVjBZeTA3Y0hQdURMQWFpV0V6dURKRlhJdU5YR0Q1bm5rbjQzRkVkMERsenVHYTFKVEhMekU2cjNwd1ViXzViZE9MVXU1bVF4QQ?oc=5",
+    "description": "[메가충청뉴스] 충청북도교육청은 1일 오전, 교육감실에서 대한기계설비건설협회 충청북도회로부터 도내 특성화고 학생들을 위한 장학금 500만원을 기탁받았다고 밝혔다.",
+    "published_at": "2026-12-01T06:49:47+09:00",
+    "cluster_id": "968c",
+    "publisher": "메가충청뉴스",
+    "title_clean": "충북교육청, 대한기계설비건설협회 충청북도회로부터 장학금 500만원 기탁받아",
+    "summary": "대한기계설비건설협회 충청북도회가 충북교육청에 도내 특성화고 학생 지원을 위해 장학금 500만원을 기탁했다. 건설업계의 사회 공헌 활동으로, 미래 인력 양성에 기여하는 사례이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-01T07:01:59+09:00",
+    "event_label": "대한기계설비건설협회 장학금 500만원 기탁",
+    "importance": 5
+  },
+  {
     "keyword": "건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -5149,6 +5166,22 @@
     "collected_at": "2026-11-01T14:08:35+09:00",
     "event_label": "대한기계설비건설협회 2026년 기계설비 기술세미나 개최",
     "importance": 5
+  },
+  {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "LNG선·특수선 경쟁 본격화…HD현대중공업·한화오션 수익성 시험대 - pinpointnews.co.kr",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509801",
+    "description": "삼성중공업과 HD한국조선해양이 뒤를 이었고 한화오션은 4위에 올랐다. 상위 5개 기업의 브랜드평판지수는 모두 전월보다 하락했다. 조선업의 수주 경쟁력과 중장기 성장 기대가 이어지는 상황에서도 온라인상...",
+    "published_at": "2026-12-01T06:54:00+09:00",
+    "cluster_id": "61a7",
+    "publisher": "pinpointnews.co.kr",
+    "title_clean": "LNG선·특수선 경쟁 본격화…HD현대중공업·한화오션 수익성 시험대",
+    "summary": "조선업계에서 LNG선과 특수선 수주 경쟁이 심화되고 있으며, HD현대중공업과 한화오션 등 주요 조선사들의 수익성이 시험대에 오르고 있다. 상위 5개 조선사의 브랜드평판지수는 전월 대비 하락세를 보이고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-01T07:01:59+09:00",
+    "importance": 2
   },
   {
     "keyword": "삼성중공업",
@@ -21135,22 +21168,6 @@
     "importance": 2
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "더블티-태국 DPU, '헤임달' 현지 사업화 계약... 산학협력 결실 - mt.co.kr",
-    "link": "https://www.mt.co.kr/industry/2026/11/24/2026112410192645491",
-    "description": "더블티는 유진하이텍, 에이치엔티, 두산에너빌리티 현장에서 축적한 구축 경험을 바탕으로 태국 제조환경에 맞춘 솔루션을 공급할 예정이다. 회사 측은 \"산학협력 MOU를 실질적 상용화 계약으로 발전시켰다\"며 \"이번...",
-    "published_at": "2026-11-24T16:37:00+09:00",
-    "cluster_id": "4cd9",
-    "publisher": "mt.co.kr",
-    "title_clean": "더블티-태국 DPU, '헤임달' 현지 사업화 계약... 산학협력 결실",
-    "summary": "더블티가 태국 DPU와 'hemdal' 현지 사업화 계약을 체결했으며, 국내 주요 제조업체들의 구축 경험을 바탕으로 태국 제조환경에 맞춘 솔루션을 공급할 예정이다. 산학협력 MOU가 실질적인 상용화 계약으로 발전하여 해외 시장 진출을 성공적으로 추진하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-24T16:51:11+09:00",
-    "importance": 2
-  },
-  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32285,21 +32302,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-26T17:48:40+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대구경제 회복세에도 기업 체감경기 '한겨울' ···투자 위축 심화 - seoulfn.com",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=644061",
-    "description": "건설경기 침체와 내수 부진, 원가 부담이 겹치면서 올해 실적 목표 달성에 어려움을 겪고 있으며, 내년에도 투자 확대보다 안정과 긴축에 무게를 두는 기업이 대부분인 것으로 조사됐다. 대구상공회의소는 26일...",
-    "published_at": "2026-11-26T17:26:00+09:00",
-    "cluster_id": "d422",
-    "publisher": "seoulfn.com",
-    "title_clean": "대구경제 회복세에도 기업 체감경기 '한겨울' ···투자 위축 심화",
-    "summary": "대구 경제가 회복세를 보이고 있으나, 건설경기 침체와 내수 부진, 원가 부담으로 인해 기업들의 체감경기는 악화되고 있다. 대부분의 기업이 내년 투자를 확대하기보다 안정과 긴축에 중점을 두고 있는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-26T17:48:40+09:00",
-    "importance": 4
   }
 ]
