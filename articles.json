@@ -5117,6 +5117,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "\"옛 대한방직 개발사업 제대로 검증하지 않아 도시 발전 '골든타임' 허비... - jbsori.com",
+    "link": "http://www.jbsori.com/news/articleView.html?idxno=18281",
+    "description": "자기자본 없이 롯데건설(주)의 보증만으로 이루어진 극악의 레버리지 계약이었다. 결국 2024년 10월 롯데건설이 사업에서 철수하자, 채권단(대주단)으로부터 기한의이익상실(EOD) 통보를 받은 데 이어, 재산세 미납에 따른...",
+    "published_at": "2026-12-01T04:40:00+09:00",
+    "cluster_id": "7481",
+    "publisher": "jbsori.com",
+    "title_clean": "\"옛 대한방직 개발사업 제대로 검증하지 않아 도시 발전 '골든타임' 허비...",
+    "summary": "대한방직 개발사업이 롯데건설의 과도한 레버리지 계약으로 진행되다 2024년 10월 롯데건설의 철수로 사업이 중단됐다. 채권단의 기한이익상실 통보와 재산세 미납 등으로 인한 PF 부실 사례로, 건설업계의 리스크 관리 미흡을 드러냈다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-01T04:53:30+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21098,22 +21114,6 @@
     "summary": "신세계건설이 스타필드 청라 건설 현장에 적용한 BIM(건설정보모델링) 기술로 BIM AWARDS 2026에서 대상을 수상했다. 이는 국내 스마트건설 분야에서 신세계건설의 기술 역량이 인정받은 사례다.",
     "sentiment": "positive",
     "collected_at": "2026-11-24T15:42:02+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "[건설업계 10월 동향] IPARK현대산업개발, 도시정비사업 수주 확대···... - wsobi.com",
-    "link": "http://www.wsobi.com/news/articleView.html?idxno=322451",
-    "description": "IPARK현대산업개발은 지난달 도시정비사업 수주 성과를 확대하며 수주 목표를 10조원으로 상향한 가운데 광주 센테니얼 아이파크 현장에서 산학연 연합자문 품질 점검을 진행하며 안전ㆍ품질 현장 구현에 나섰다....",
-    "published_at": "2026-11-24T15:18:00+09:00",
-    "cluster_id": "df5f",
-    "publisher": "wsobi.com",
-    "title_clean": "[건설업계 10월 동향] IPARK현대산업개발, 도시정비사업 수주 확대···...",
-    "summary": "IPARK현대산업개발이 도시정비사업 수주를 확대하며 연간 수주 목표를 10조원으로 상향 조정했다. 광주 센테니얼 아이파크 현장에서 안전·품질 점검을 강화하며 현장 구현에 주력하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-24T15:26:53+09:00",
     "importance": 2
   },
   {
