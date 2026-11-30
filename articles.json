@@ -21100,6 +21100,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "충청권 '악성 미분양' 3천861호…충북 미분양 10채 중 7채 준공 후 미분... - jbnews.com",
+    "link": "https://www.jbnews.com/news/articleView.html?idxno=1517273",
+    "description": "특히 충북은 전체 미분양 주택 10채 중 7채가 준공 후 미분양인 것으로 조사돼 지역 건설경기 회복에 부담으로 작용하고 있다. 30일 국토교통부가 발표한 '2026년 10월 주택통계'에 따르면 10월 말 기준 충청권 준공...",
+    "published_at": "2026-11-30T22:56:00+09:00",
+    "cluster_id": "e438",
+    "publisher": "jbnews.com",
+    "title_clean": "충청권 '악성 미분양' 3천861호…충북 미분양 10채 중 7채 준공 후 미분...",
+    "summary": "충청권의 미분양 주택이 3,861호에 달하며, 특히 충북의 경우 전체 미분양의 70%가 준공 후 미분양인 것으로 나타났다. 이는 지역 건설경기 회복에 부담으로 작용하고 있는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-11-30T23:03:39+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32282,21 +32298,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-26T17:18:02+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "추경호 대구시장, \"경제지표의 평균의 함정 경계해야\" - kbsm.net",
-    "link": "https://www.kbsm.net/news/view.php?idx=543552",
-    "description": "또 “대구 역시 제조업 생산과 수출, 고용 등 주요 지표가 개선되고 있지만, 건설경기 침체와 소비 위축으로 지역경제의 체감 회복은 더디다”며 “기업 현장의 신속한 애로 해소와 산업 전반의 AI 전환, 미래 신산업...",
-    "published_at": "2026-11-26T16:56:00+09:00",
-    "cluster_id": "0b4c",
-    "publisher": "kbsm.net",
-    "title_clean": "추경호 대구시장, \"경제지표의 평균의 함정 경계해야\"",
-    "summary": "추경호 대구시장이 경제지표 평균의 함정을 경고하며, 제조업·수출·고용은 개선되고 있으나 건설경기 침체와 소비 위축으로 지역경제 체감 회복이 더디다고 지적했다. 기업 애로 해소와 AI 전환, 신산업 육성 필요성을 강조했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-26T17:18:02+09:00",
-    "importance": 4
   }
 ]
