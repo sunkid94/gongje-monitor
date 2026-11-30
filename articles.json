@@ -20386,6 +20386,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "부천시, 12월 1~11일 대형 건설공사장 20곳 겨울철 안전점검 - 한국사회복지저널",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FN2JZdnVVY2pWUjBZUlJleXlVbFpiMTd6SDBVNXFnTDBsZ1lOTGVXSFpqYzVpQlZCMWtwY2RhQUxCQ0lyeWo1VzdrYVFXa1Znb1BvRlkyb1hKUzdkMFhPUnJfbGpJNXMzWmh3?oc=5",
+    "description": "부천시가 겨울철 한파와 폭설에 대비해 관내 대형 건설공사장 20곳을 대상으로 안전점검에 나선다. 시는 12월 1일부터 11일까지 공사비 50억 원 이상인 현장을 중심으로 점검을 진행한다고 밝혔다. 재난안전과와 관계 부서, 안전관리자문단이 함께 참여하는 민관 합동점검반을 꾸려 현장 중심",
+    "published_at": "2026-11-30T12:46:44+09:00",
+    "cluster_id": "3d26",
+    "publisher": "한국사회복지저널",
+    "title_clean": "부천시, 12월 1~11일 대형 건설공사장 20곳 겨울철 안전점검",
+    "summary": "부천시가 겨울철 한파와 폭설에 대비하여 12월 1~11일 공사비 50억 원 이상의 대형 건설공사장 20곳에 대한 안전점검을 실시한다. 재난안전과와 안전관리자문단이 참여하는 민관 합동점검반을 구성하여 현장 중심의 점검을 진행할 계획이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-11-30T12:54:34+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "스마트건설",
     "category": "신기술",
     "is_company": false,
@@ -32240,21 +32256,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-26T01:45:44+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "철근 구조조정 1년 ‘공회전’… 제강업계 “죄수의 딜레마 상태” - kmib.co.kr",
-    "link": "https://www.kmib.co.kr/article/20261125502033",
-    "description": "건설경기 침체로 내수 부진이 장기화하자 일부 제강사들은 생존을 위해 자체적인 감산과 설비 감축에 나서는 실정이다. 철근 시장의 구조적 공급과잉을 해소하고 업계 경쟁력을 회복하기 위해 정부 주도의 실효성 있는...",
-    "published_at": "2026-11-26T00:51:00+09:00",
-    "cluster_id": "d52a",
-    "publisher": "kmib.co.kr",
-    "title_clean": "철근 구조조정 1년 ‘공회전’… 제강업계 “죄수의 딜레마 상태”",
-    "summary": "건설경기 침체로 철근 수요가 부진하면서 제강사들이 자발적 감산과 설비 감축을 추진 중이다. 철근 시장의 구조적 공급과잉 해소를 위해 정부의 실효성 있는 대책이 필요한 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-26T01:03:13+09:00",
-    "importance": 4
   }
 ]
