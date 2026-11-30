@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "기계설비건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "복기왕 의원, 건설 분야 공제조합 폐쇄적 지배구조 개선 및 투명성 향상... - newstnt.com",
+    "link": "https://www.newstnt.com/news/articleView.html?idxno=731449",
+    "description": "더불어민주당 복기왕(재선, 충남 아산갑) 의원은 건설공제조합·전문건설공제조합·기계설비건설공제조합 등 건설 분야 공제조합의 폐쇄적인 지배구조를 개선하고 투명성을 높이기 위한 '건설산업기본법 일부개정법률안...",
+    "published_at": "2026-12-01T04:30:00+09:00",
+    "cluster_id": "1371",
+    "publisher": "newstnt.com",
+    "title_clean": "복기왕 의원, 건설 분야 공제조합 폐쇄적 지배구조 개선 및 투명성 향상...",
+    "summary": "복기왕 의원이 건설공제조합의 폐쇄적 지배구조 개선을 위해 건설산업기본법 개정안을 발의했다. 대의원 임기 제한, 운영위원회 축소, 외부 독립 감독위원회 신설 등을 통해 소수 기득권의 장기 독점을 차단하고 투명성을 높일 계획이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-01T04:43:28+09:00",
+    "event_label": "건설공제조합·전문건설공제조합·기계설비건설공제조합 지배구조 개선 법안 발의",
+    "importance": 7
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5098,6 +5115,22 @@
     "collected_at": "2026-11-01T14:08:35+09:00",
     "event_label": "대한기계설비건설협회 2026년 기계설비 기술세미나 개최",
     "importance": 5
+  },
+  {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[현장속으로]무인車가 24시간 하역… 잠들지 않는 부두 - donga.com",
+    "link": "https://www.donga.com/news/Society/article/all/20261130/135117601/2",
+    "description": "신항 7부두의 자동화 장비는 HJ중공업, 현대삼호중공업, 현대로템, 두산에너빌리티 등 국내 기업이 생산했다. 신항 개장 이후 6개 부두에 도입된 하역 장비 상당수는 외국산이어서 국산 비중이 15% 미만에 그쳤지만...",
+    "published_at": "2026-12-01T04:35:00+09:00",
+    "cluster_id": "70b0",
+    "publisher": "donga.com",
+    "title_clean": "[현장속으로]무인車가 24시간 하역… 잠들지 않는 부두",
+    "summary": "부산신항 7부두에 도입된 무인 하역 장비 중 국산 비중이 증가하고 있으며, HJ중공업, 현대삼호중공업, 현대로템, 두산에너빌리티 등 국내 기업이 자동화 장비를 생산하고 있다. 이전 6개 부두의 국산 비중이 15% 미만이었던 것과 비교하면 국내 기계설비 업계의 수주 기회가 확대되는 추세를 보이고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-01T04:43:28+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21084,22 +21117,6 @@
     "importance": 2
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "'청약 자격부터 가점까지'…서초 롯데캐슬 아트팰리스, 사전점검 서비스... - ebn.co.kr",
-    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732841",
-    "description": "시공은 롯데건설이 맡았다. 준공 후 분양하는 단지로 계약 이후 빠른 입주가 가능하다. 지하철 3호선 남부터미널역과 예술의전당을 도보로 이용할 수 있으며 단지 내에는 피트니스와 라운지, 독서실 등이 마련된다. 일부...",
-    "published_at": "2026-11-24T15:10:00+09:00",
-    "cluster_id": "f046",
-    "publisher": "ebn.co.kr",
-    "title_clean": "'청약 자격부터 가점까지'…서초 롯데캐슬 아트팰리스, 사전점검 서비스...",
-    "summary": "롯데건설이 시공한 서초 롯데캐슬 아트팰리스는 준공 후 분양하는 단지로 빠른 입주가 가능하다. 남부터미널역과 예술의전당 인접 등 입지 우수성과 다양한 커뮤니티 시설을 갖춘 프리미엄 주택으로 출시된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-24T15:15:47+09:00",
-    "importance": 2
-  },
-  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32280,22 +32297,6 @@
     "title_clean": "플랜트건설노조, 제8기11대 임원선거에서 이주안 (현)위원장 당선",
     "summary": "전국플랜트건설노동조합이 제8기11대 임원선거를 개최하여 이주안 위원장이 75% 찬성률로 3선에 당선되었다. 고희승 수석부위원장과 이승우 사무처장 후보도 함께 당선되어 노조 지도부가 안정적으로 구성되었다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-26T17:32:09+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[포토] 나를 따라오는 물류 로봇 - enewstoday.co.kr",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497575",
-    "description": "26일 오전 경기 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI 엑스포' 한국철도공사 부스를 찾은 방문객들이 전시된 물류 로봇을 살펴보고 있다.",
-    "published_at": "2026-11-26T17:12:00+09:00",
-    "cluster_id": "f308",
-    "publisher": "enewstoday.co.kr",
-    "title_clean": "[포토] 나를 따라오는 물류 로봇",
-    "summary": "2026 스마트건설·안전·AI 엑스포에서 한국철도공사가 선보인 물류 로봇이 전시되고 있다. 건설 현장의 자동화 및 스마트화 추진을 보여주는 사례로, 업계의 기술 혁신 동향을 담고 있다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-26T17:32:09+09:00",
     "importance": 2
   }
