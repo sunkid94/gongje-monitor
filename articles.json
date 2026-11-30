@@ -21100,6 +21100,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "광양시, 포스코 노사 임금·단체협약 잠정합의안 환영 - jnilbo.com",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087981",
+    "description": "시는 건설경기 침체와 중국산 철강 공급 과잉 등으로 철강산업이 어려움을 겪는 상황에서 노사가 상생의 길을 선택한 데 의미를 뒀다. 박성현 시장은 \"동주공제(同舟共濟)의 정신처럼 상생과 화합을 바탕으로 노사가...",
+    "published_at": "2026-12-01T00:20:00+09:00",
+    "cluster_id": "ac81",
+    "publisher": "jnilbo.com",
+    "title_clean": "광양시, 포스코 노사 임금·단체협약 잠정합의안 환영",
+    "summary": "광양시가 포스코 노사의 임금·단체협약 잠정합의를 환영했다. 건설경기 침체와 중국산 철강 공급 과잉으로 어려운 철강산업에서 노사가 상생을 선택한 것으로 평가된다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-01T00:33:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32279,22 +32295,6 @@
     "publisher": "seoulfn.com",
     "title_clean": "'재무통'에서 '건설통'으로···현대엔지니어링, 나태준 신임 대표 통해...",
     "summary": "현대엔지니어링이 국토교통부로부터 토목건축공사업에 대해 2025년 1월 1일부터 8개월간 영업정지 처분을 받았다. 영업정지 금액은 지난해 연결 기준 매출액의 약 40%에 해당한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-26T17:18:02+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "추경호, 경제지표 ‘평균의 함정’ 지적…대구 기업 체감경기 냉랭 - kbmaeil.com",
-    "link": "https://www.kbmaeil.com/article/20261126500558",
-    "description": "이어 대구 역시 제조업 생산과 수출, 고용 등 주요 지표가 개선되고 있지만 건설경기 침체와 소비 위축으로 지역경제의 체감 회복은 더디다며 기업 현장의 신속한 애로 해소와 산업 전반의 AI 전환, 미래 신산업 육성을...",
-    "published_at": "2026-11-26T17:02:00+09:00",
-    "cluster_id": "9c8f",
-    "publisher": "kbmaeil.com",
-    "title_clean": "추경호, 경제지표 ‘평균의 함정’ 지적…대구 기업 체감경기 냉랭",
-    "summary": "추경호 부총리가 경제지표 평균의 함정을 지적하며 대구 지역경기의 체감 회복이 더딘 상황을 언급했다. 제조업 지표는 개선되고 있으나 건설경기 침체와 소비 위축이 지역경제 회복을 가로막고 있는 상황이다.",
     "sentiment": "negative",
     "collected_at": "2026-11-26T17:18:02+09:00",
     "importance": 4
