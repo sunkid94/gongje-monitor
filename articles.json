@@ -20386,6 +20386,22 @@
     "importance": 4
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "현대건설, 힐스테이트 20년 담은 브랜드북 발간…\"주거 철학과 미래 비... - s-journal.co.kr",
+    "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45787",
+    "description": "한편, 현대건설은 지난 25일 '2026 스마트건설 챌린지'에서 단지·주택, BIM, 철도 등 3개 분야 혁신상을 수상했다. 2021년 로보틱스와 BIM 활용 기술로 첫 수상한 이후 6년간 총 15회의 수상 실적을 기록하며 스마트건설...",
+    "published_at": "2026-11-30T12:30:00+09:00",
+    "cluster_id": "7978",
+    "publisher": "",
+    "title_clean": "현대건설, 힐스테이트 20년 담은 브랜드북 발간…\"주거 철학과 미래 비... - s-journal.co.kr",
+    "summary": "현대건설이 힐스테이트 브랜드북을 발간하며 20년의 주거 철학을 정리했다. 2026 스마트건설 챌린지에서 3개 분야 혁신상을 수상하며 6년간 총 15회 수상 기록을 세웠다.",
+    "sentiment": "positive",
+    "collected_at": "2026-11-30T12:35:14+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32240,21 +32256,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-26T01:03:13+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "안전·혁신·상생 '3박자' 지속가능 산업 발전 견인 - kado.net",
-    "link": "https://www.kado.net/news/articleView.html?idxno=2087220",
-    "description": "대한건설협회 강원특별자치도회(회장 최상순)가 건설경기 침체 극복과 지역 건설산업의 지속가능한 성장 기반 마련에 힘을 쏟고 있다. 공공 건설투자 확대와 지역업체의 수주 기회 확보, 불합리한 제도 개선을 통해...",
-    "published_at": "2026-11-26T00:05:00+09:00",
-    "cluster_id": "8017",
-    "publisher": "kado.net",
-    "title_clean": "안전·혁신·상생 '3박자' 지속가능 산업 발전 견인",
-    "summary": "대한건설협회 강원특별자치도회가 건설경기 침체 극복을 위해 공공투자 확대, 지역업체 수주 기회 확보, 제도 개선에 주력하고 있다. 안전·혁신·상생을 통해 지역 건설산업의 지속가능한 성장 기반을 마련하고자 노력 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T00:16:10+09:00",
-    "importance": 2
   }
 ]
