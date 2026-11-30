@@ -21100,6 +21100,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "10월 광주 제조업 질주, 전남은 제자리 - gjdream.com",
+    "link": "http://www.gjdream.com/news/articleView.html?idxno=674767",
+    "description": "건설수주액은 7474억원으로 28.0% 증가했다. 광주의 10월 생산지수는 159.4로 전남(98.6)보다 약 61포인트 높았다. 광주는 자동차(75.2%), 의료정밀광학(78.0%), 담배(56.5%), 전기장비(36.5%) 등이 크게 늘었다. 전남은...",
+    "published_at": "2026-12-01T00:00:00+09:00",
+    "cluster_id": "8672",
+    "publisher": "gjdream.com",
+    "title_clean": "10월 광주 제조업 질주, 전남은 제자리",
+    "summary": "광주 제조업이 10월 생산지수 159.4로 전남(98.6)을 큰 폭으로 앞서며 성장세를 보였다. 자동차, 의료정밀광학, 담배, 전기장비 등 주요 산업에서 호조를 나타냈으며, 건설수주액은 28.0% 증가한 7474억원을 기록했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-01T00:09:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32282,21 +32298,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-26T17:18:02+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "강원도, 지역건설위 개최…공공발주기관에 지역업체 참여 요청 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202611261655075451",
-    "description": "위원회에서는 지역건설산업 활성화 추진실적과 내년 건설경기 전망, 주요 사회기반시설 투자 계획이 공유됐고 건설단체 건의사항도 나왔다. 도는 요청 사항이 관계 법령과 기관별 여건에 맞춰 실제 사업에 반영되면...",
-    "published_at": "2026-11-26T16:58:00+09:00",
-    "cluster_id": "6091",
-    "publisher": "fnnews.com",
-    "title_clean": "강원도, 지역건설위 개최…공공발주기관에 지역업체 참여 요청",
-    "summary": "강원도가 지역건설위원회를 개최하여 지역건설산업 활성화 실적을 공유하고, 공공발주기관에 지역업체 참여를 요청했다. 도는 건설단체의 건의사항을 관계 법령과 기관 여건에 맞춰 실제 사업에 반영할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T17:18:02+09:00",
-    "importance": 2
   }
 ]
