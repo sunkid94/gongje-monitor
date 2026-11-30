@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "대한기계설비건설협회 대구광역시 장학금 기탁 - 대구광역일보",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hNjlySEFxczlrcFdTcGhxMGcwa1oyNTd3dXhtdlZmZFQyQk9fN3pzN05SdFFMRnBsZ1VqYkpnclBCdzhFV0xSelloSnJQTHFXNnotMjJiUnc?oc=5",
+    "description": "대구시교육청(교육감 강은희)은 11월 24일(화) 오후 5시 시교육청 접견실(본관 2층)에서 대한기계설비건설협회 대구광역시회(회장 이민균)가 대구교육미래인재재단에 장학금 1천만 원을 기탁했다고 밝혔다.대한기계설비건설..",
+    "published_at": "2026-11-30T16:15:00+00:00",
+    "cluster_id": "cd88",
+    "publisher": "대구광역일보",
+    "title_clean": "대한기계설비건설협회 대구광역시 장학금 기탁",
+    "summary": "대한기계설비건설협회 대구광역시회가 대구교육미래인재재단에 장학금 1천만 원을 기탁했다. 업계의 사회 공헌 활동으로, 지역 인재 육성에 동참하는 사례이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-11-30T22:02:44+09:00",
+    "event_label": "대한기계설비건설협회 장학금 1천만 원 기탁",
+    "importance": 5
+  },
+  {
     "keyword": "건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -5081,6 +5098,22 @@
     "collected_at": "2026-11-01T14:08:35+09:00",
     "event_label": "대한기계설비건설협회 2026년 기계설비 기술세미나 개최",
     "importance": 5
+  },
+  {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "남부발전·두산에너빌리티, 고양창릉복합 일괄 설치조건부 구매계약 체... - e-platform.net",
+    "link": "http://www.e-platform.net/news/articleView.html?idxno=107461",
+    "description": "남부발전과 두산에너빌리티가 고양창릉복합 건설을 위한 일괄 설치조건부 구매계약을 체결하고 본격적인 건설에 나선다. 30일 한국남부발전(주)(사장 김준동), 두산에너빌리티는 3기 신도시의 안정적열공급과 수도권...",
+    "published_at": "2026-11-30T21:52:00+09:00",
+    "cluster_id": "3057",
+    "publisher": "",
+    "title_clean": "남부발전·두산에너빌리티, 고양창릉복합 일괄 설치조건부 구매계약 체... - e-platform.net",
+    "summary": "남부발전과 두산에너빌리티가 고양창릉복합 사업을 위한 일괄 설치조건부 구매계약을 체결하고 본격 건설에 착수한다. 3기 신도시의 안정적인 열공급을 위한 대규모 에너지설비 구축 프로젝트로, 기계설비건설업계에 수주 기회를 제공한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-11-30T22:02:44+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21067,20 +21100,20 @@
     "importance": 2
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "[단독]첫 ‘3조원대’ 시공권 걸린 목동7단지, 25일 입찰공고 낸다 - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026112414264797951",
-    "description": "7단지는 사업 추진 초기 재건축 준비위원회 단계부터 삼성물산과 현대건설, 롯데건설 등이 수주 활동을 이어왔다. 하지만 삼성물산은 비슷한 시기 시공사 선정을 준비하고 있는 5단지와 9단지, 롯데건설은 2단지와...",
-    "published_at": "2026-11-24T14:30:00+09:00",
-    "cluster_id": "5281",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "[단독]첫 ‘3조원대’ 시공권 걸린 목동7단지, 25일 입찰공고 낸다",
-    "summary": "목동7단지 재건축이 사상 처음 3조원대 시공권 규모로 25일 입찰공고를 낸다. 삼성물산, 현대건설, 롯데건설 등 대형 건설사들이 수주를 위해 경합하고 있으며, 각사는 여러 단지의 시공사 선정에 동시에 참여 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-24T14:36:19+09:00",
-    "importance": 2
+    "title": "대전시의회 산업건설위원회, 2027년도 예산안 88억 원 삭감… 고금리 차입·관행적 이월에 제동 - 경기인터넷신문",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xcXFSMWZUdGU3T28wUmFwdUUwM1ZXTFV4aUhORW9icDRIWFJmNnZ5LU1rOW9FbHBsbUFjZEFlZGdwUVVsbmlv?oc=5",
+    "description": "대전시의회 산업건설위원회 [경기인터넷신문=이은미 기자] 대전광역시의회 산업건설위원회(위원장 하경옥)는 30일 제300회 제2차 정례회 회의를 열어 소",
+    "published_at": "2026-11-30T20:51:00+09:00",
+    "cluster_id": "3073",
+    "publisher": "경기인터넷신문",
+    "title_clean": "대전시의회 산업건설위원회, 2027년도 예산안 88억 원 삭감… 고금리 차입·관행적 이월에 제동",
+    "summary": "대전시의회 산업건설위원회가 2027년도 예산안에서 88억 원을 삭감했으며, 고금리 차입과 관행적 이월 관행에 제동을 걸었다. 이는 재정 건전성 강화를 위한 조치로 보인다.",
+    "sentiment": "negative",
+    "collected_at": "2026-11-30T22:02:44+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
@@ -32263,38 +32296,6 @@
     "title_clean": "[산업소식] LG전자, 종로 독거 어르신 300가구 김치 3톤 전달",
     "summary": "동부건설이 전국 건설현장의 건설장비 약 1,300대에 대한 안전점검을 실시하고 사고 위험요인 개선에 나선다. LG전자는 종로 지역 독거 어르신 300가구를 대상으로 김치 3톤을 전달하는 사회공헌 활동을 진행 중이다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-26T17:18:02+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한국NGO연합 \"민주유공자법 제정과 함께 산업화유공자보상법도 추진해야... - fntoday.co.kr",
-    "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=400718",
-    "description": "한국NGO연합은 광부와 간호사, 건설노동자, 제조업 종사자, 해외 파견 근로자 등 산업화 과정에서 국가 성장에 기여한 이들의 공헌이 충분히 조명되지 않고 있다고 지적했다. 또한 민주화 관련 유공자 예우가 법률로...",
-    "published_at": "2026-11-26T16:56:00+09:00",
-    "cluster_id": "a517",
-    "publisher": "fntoday.co.kr",
-    "title_clean": "한국NGO연합 \"민주유공자법 제정과 함께 산업화유공자보상법도 추진해야...",
-    "summary": "한국NGO연합이 광부, 간호사, 건설노동자 등 산업화 과정의 근로자들이 충분히 조명받지 못하고 있다며 산업화유공자보상법 제정을 촉구했다. 민주화 유공자와 함께 산업 발전에 기여한 근로자들의 공헌 인정 필요성을 주장하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-26T17:18:02+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[포토] \"불이야\" 외치는 로봇 - enewstoday.co.kr",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497574",
-    "description": "26일 오전 경기 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI 엑스포' 한국철도공사 부스를 찾은 방문객들이 화재 감지 기능 시연 중인 피지컬 AI 기반 사족보행 로봇을 관람하고 있다.",
-    "published_at": "2026-11-26T17:01:00+09:00",
-    "cluster_id": "0c38",
-    "publisher": "enewstoday.co.kr",
-    "title_clean": "[포토] \"불이야\" 외치는 로봇",
-    "summary": "한국철도공사가 2026 스마트건설·안전·AI 엑스포에서 화재 감지 기능을 갖춘 피지컬 AI 기반 사족보행 로봇을 선보였다. 건설 현장의 안전성 강화와 자동화 기술 발전을 보여주는 사례로, 건설업계의 혁신 기술 도입을 시사한다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-26T17:18:02+09:00",
     "importance": 2
   }
