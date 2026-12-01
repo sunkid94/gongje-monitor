@@ -5576,6 +5576,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[산업 직썰] AI로 위험 미리 잡고 현장서 차단…건설사, 안전관리 고도... - ziksir.com",
+    "link": "https://www.ziksir.com/news/articleView.html?idxno=155314",
+    "description": "현대건설과 대우건설 등은 AI 기반 CCTV 영상분석 시스템을 통해 작업자의 안전보호구 착용 여부와 위험구역 접근, 추락 위험 행동 등을 실시간으로 모니터링하고 있다. 금호건설은 근로자의 스마트폰 위치와 위험구역...",
+    "published_at": "2026-12-02T00:00:00+09:00",
+    "cluster_id": "268c",
+    "publisher": "ziksir.com",
+    "title_clean": "[산업 직썰] AI로 위험 미리 잡고 현장서 차단…건설사, 안전관리 고도...",
+    "summary": "현대건설, 대우건설, 금호건설 등 주요 건설사들이 AI 기반 CCTV 영상분석과 스마트폰 위치추적 등의 첨단 기술을 도입해 현장 안전관리를 고도화하고 있다. 작업자의 안전보호구 착용, 위험구역 접근, 추락 위험 행동 등을 실시간으로 모니터링함으로써 사고를 사전에 예방하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-02T00:21:44+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21560,20 +21576,20 @@
     "importance": 2
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "롯데지주, 롯데바이오로직스 송도 캠퍼스서 IR…성장 전략 발표 - cnbizm.com",
-    "link": "https://www.cnbizm.com/news/articleView.html?idxno=322850",
-    "description": "롯데는 화학·정밀화학 사업의 생산·품질관리 경험과 롯데건설 등의 설계·조달·시공(EPC) 역량을 바탕으로 CDMO 사업 기반을 다졌다. 이와 함께 국내에서는 송도에 생산공장을 새로 짓고, 미국에서는 글로벌 제약사...",
-    "published_at": "2026-11-26T14:56:00+09:00",
-    "cluster_id": "e87c",
-    "publisher": "cnbizm.com",
-    "title_clean": "롯데지주, 롯데바이오로직스 송도 캠퍼스서 IR…성장 전략 발표",
-    "summary": "롯데지주가 롯데바이오로직스의 송도 캠퍼스에서 IR을 개최하여 CDMO 사업 성장 전략을 발표했다. 화학·정밀화학 사업 경험과 롯데건설의 EPC 역량을 바탕으로 국내 송도에 생산공장 신규 건설 및 미국 진출을 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T15:05:28+09:00",
-    "importance": 2
+    "title": "국토부, 울주군 건설현장 6억상당 재하도급 적발 - ksilbo.co.kr",
+    "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074141",
+    "description": "국토부는 이를 건설산업기본법상 재하도급 제한 위반으로 판단했다. 국토부는 경상권 민간 건설현장 89곳을 점검해 15개 현장에서 18개 업체의 불법하도급 28건을 확인했다.",
+    "published_at": "2026-12-02T00:04:00+09:00",
+    "cluster_id": "7187",
+    "publisher": "ksilbo.co.kr",
+    "title_clean": "국토부, 울주군 건설현장 6억상당 재하도급 적발",
+    "summary": "국토부가 경상권 민간 건설현장 89곳 점검 결과 15개 현장에서 18개 업체의 불법하도급 28건을 적발했다. 울주군 건설현장에서 6억원 상당의 재하도급 위반이 적발되었으며, 건설산업기본법상 재하도급 제한 위반으로 판단되었다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-02T00:21:44+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
@@ -32308,22 +32324,6 @@
     "title_clean": "부산 사상구, 국토교통부 장관과 부전~마산 복선전철 현장 동행 점검",
     "summary": "국토교통부 장관이 부산 사상구의 부전~마산 복선전철 현장을 직접 방문하여 점검했습니다. 이는 대규모 철도 인프라 프로젝트의 진행 상황을 정부 차원에서 적극 모니터링하고 있음을 의미합니다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-28T16:59:44+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설기계개별연명사업자협의회 경기도연천지회, 이웃돕기 성금 200만원 기탁 - 일간투데이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ed1Y4SEtDV0FoNW1XR0o4eHFsVkVwa0JTSFRjbkM1NnJvQy0tc19SQjVTck5PaHBSdlpqSGlZYVJ3cHpSLVNYQjJBalBvclA3NEx4ZDRiWkpEaG5hRW5vV241eTY5TzNnMWJN?oc=5",
-    "description": "[일간투데이 엄명섭 기자] 건설기계개별연명사업자협의회 경기도 연천지회(회장 김봉준)는 지난 24일 연천군청 군수실을 방문해 지역 내 어려운 이웃을 돕기 위한 성금 200만원을 기탁했다고 밝혔다.이날 기탁식에는 김덕현 연천군수 및 군 관계자와 건설기계개별연명사업자협의회",
-    "published_at": "2026-11-28T12:37:26+09:00",
-    "cluster_id": "8cc5",
-    "publisher": "일간투데이",
-    "title_clean": "건설기계개별연명사업자협의회 경기도연천지회, 이웃돕기 성금 200만원 기탁",
-    "summary": "건설기계개별연명사업자협의회 경기도 연천지회가 지역 사회공헌활동의 일환으로 연천군청에 이웃돕기 성금 200만원을 기탁했다. 건설기계 관련 업체들의 사회공헌 활동 사례를 보도하는 기사다.",
-    "sentiment": "neutral",
     "collected_at": "2026-11-28T16:59:44+09:00",
     "importance": 2
   }
