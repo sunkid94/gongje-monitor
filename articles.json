@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[인터뷰] '제21회 LPG의 날' 산업통상부장관 표창 받은 ㈜미래토건 정승... - gasnews.com",
+    "link": "https://www.gasnews.com/news/articleView.html?idxno=127958",
+    "description": "앞으로도 기술력과 시공 품질을 높여 신뢰받는 기업으로 성장하겠습니다.\" 정 대표는 건설경기 침체와 투자 위축으로 가스시공업계가 어렵지만 무리한 외형 확장보다 기존 사업의 내실을 다지는 한편 마을단위나...",
+    "published_at": "2026-12-02T07:20:00+09:00",
+    "cluster_id": "bbb7",
+    "publisher": "gasnews.com",
+    "title_clean": "[인터뷰] '제21회 LPG의 날' 산업통상부장관 표창 받은 ㈜미래토건 정승...",
+    "summary": "미래토건이 제21회 LPG의 날에서 산업통상부장관 표창을 수상했으며, 정 대표는 건설경기 침체 속에서도 기술력과 시공 품질을 강화하여 내실 있는 성장을 추구하겠다고 밝혔습니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-02T07:42:31+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32309,22 +32325,6 @@
     "title_clean": "인천시, 7호선 청라 연장 현장 터널 붕락 대비 모의훈련",
     "summary": "인천시가 서울도시철도 7호선 청라국제도시연장 건설현장에서 터널 붕락 상황에 대비한 모의훈련을 실시했다. 안전관리 체계를 강화하고 위험요소에 대한 대응능력을 점검하는 훈련이다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-28T17:08:29+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "공공공사 3D 도면에 자재·공사비까지…조달청, BIM 확대 - 뉴스후플러스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93MkFXZ3VucUNaWkNXMG1yZzZZV1ZTZlJSaXZoX3hhQ2stbkJycHM4Y2I1LUt3d0dDenJYZXRFWFg3U1EwbkxZY0JKVTVVZ05lNGJfZE44M0RJT0xCMlZRYlhicE9Uc1diODh0T0t3?oc=5",
-    "description": "조달청이 공공공사에서 건설정보모델링(BIM) 활용을 확대한다. 건축물을 3차원으로 구현한 모델에 자재와 공사비 등 정보를 담아 설계부터 시공, 준공 후 유지관리까지 이어서 활용할 수 있도록 공공공사 조달체계를 개선할 방침이다.조달청은 27일 국민대학교에서 한국BIM학회 주관으로 열린",
-    "published_at": "2026-11-28T07:45:00+09:00",
-    "cluster_id": "5657",
-    "publisher": "뉴스후플러스",
-    "title_clean": "공공공사 3D 도면에 자재·공사비까지…조달청, BIM 확대",
-    "summary": "조달청이 공공공사에 건설정보모델링(BIM) 활용을 확대한다. 3D 도면에 자재·공사비 등 정보를 통합하여 설계부터 준공 후 유지관리까지 전 생애주기에 걸쳐 활용할 수 있도록 조달체계를 개선할 계획이다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-28T17:08:29+09:00",
     "importance": 2
   }
