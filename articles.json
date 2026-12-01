@@ -21559,6 +21559,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "허태정 대전시장, \"줄도산 막아라\"···건설경기 살리기 공공 총력전 주... - paxetv.com",
+    "link": "http://www.paxetv.com/news/articleView.html?idxno=288410",
+    "description": "허태정 대전시장(오른쪽 두 번째)이 1일 주재한 확대간부회의에서 지역 건설경기 회복을 위한 공공부문의 적극적인 대응과 민선 9기 주요 정책의 속도감 있는 추진을 주문하고 있다. [사진제공=대전시] 허태정 대전시장이...",
+    "published_at": "2026-12-01T22:22:00+09:00",
+    "cluster_id": "0353",
+    "publisher": "paxetv.com",
+    "title_clean": "허태정 대전시장, \"줄도산 막아라\"···건설경기 살리기 공공 총력전 주...",
+    "summary": "허태정 대전시장이 건설경기 회복을 위해 공공부문의 적극적 대응을 지시했으며, 줄도산 방지와 지역 건설경기 살리기에 총력을 기울이겠다는 의지를 표현했다. 민선 9기 주요 정책을 속도감 있게 추진하여 건설업계 활성화를 도모하려는 행보로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-01T22:38:27+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32309,21 +32325,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-28T16:59:44+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "과천도시공사, 공사현장 동절기 대비 안전점검 실시 - 이뉴스투데이",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CVWlUZjVyMFBscjhFd1lFZXB6bVVvYlF1ZzJZeXpwTkRBYlhRWWxoTDVKVU1Cai15eGFXOExfSGllRkZqM3hJQ0owNmVtb1ZodEppUVZSeEtKQmRod3pMT2cxZ1d6Mjd0c1NJeHNEeDnSAXRBVV95cUxOMzNrUDZ4Skhwc240dHQyeGFHOTBFajUtRW5QbUozNEpYNFpvUE9YeHdmOXdSN1JXc3pwWGhOcm5WanhXU0dKRzcyNEtDbWgwZzUyVGlHUkZ0MGh2cWhPLUNvRVByZ1JEcFg2cTRSN01hSjFKZQ?oc=5",
-    "description": "[이뉴스투데이 경기2취재본부 안상철 기자] 과천도시공사는 24일 동절기 건설현장 안전사고 예방과 안전한 작업환경 조성을 위해「과천과천 공공주택지구 3구역 지장물 해체공사」현장을 대상으로 안전점검을 실시했다.주요 점검사항은 ▲사면 안전성 검토 및 침투방지 조치 ▲세륜시설 내 침사지 개구",
-    "published_at": "2026-11-28T09:10:00+09:00",
-    "cluster_id": "3f53",
-    "publisher": "이뉴스투데이",
-    "title_clean": "과천도시공사, 공사현장 동절기 대비 안전점검 실시",
-    "summary": "과천도시공사가 동절기 건설현장 안전사고 예방을 위해 공공주택지구 3구역 지장물 해체공사 현장에 대한 안전점검을 실시했다. 사면 안전성, 침투방지, 세륜시설 등 주요 항목을 중점적으로 점검했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-28T16:59:44+09:00",
-    "importance": 3
   }
 ]
