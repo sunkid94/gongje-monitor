@@ -21576,6 +21576,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[시론] ‘건설사고 감소세’ 정착 위한 제도개선 서둘러야 - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301711531920303",
+    "description": "건설안전 강화를 위하여 출범한 국토안전원은 올해 국토교통부가 주관하는 건설현장 안전점검(3만 1800여건)의 80%(2만 5400건)를 담당하고 있다. 2021년부터 5년 간 7만 7000여개소의 현장을 점검하여 14만 1000여건의...",
+    "published_at": "2026-12-02T04:20:00+09:00",
+    "cluster_id": "7c85",
+    "publisher": "대한경제",
+    "title_clean": "[시론] ‘건설사고 감소세’ 정착 위한 제도개선 서둘러야",
+    "summary": "국토안전원이 건설현장 안전점검을 주도적으로 수행하며 사고 감소세를 이어가고 있다. 기사는 건설안전 강화를 위한 제도개선의 필요성을 강조하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-02T04:37:16+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32308,22 +32324,6 @@
     "title_clean": "홍지선 국토교통부 장관, 27일 부전~마산 복선전철 및 반송‧반여지구 정책이주지 현장 방문",
     "summary": "홍지선 국토교통부 장관이 부전~마산 복선전철 건설현장을 방문하여 사업 추진현황을 점검했습니다. 오랫동안 개통을 기다려온 주요 인프라 사업의 진행 상황을 확인하는 현장 방문입니다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-28T16:59:44+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "홍지선 \"부전~마산 복선전철 내년 4월 부분개통 차질 없도록\" - 더팩트",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYUlBWT0piZUN3bzhvNHRlWExwOUM5bHRURGRnSkpYXzBqVHJoUk1oS1dvMS1rTHpna28tUWVNZXFtMzE4RTF4a2ozUEhaVzFxSFV2d0pnS21kUdIBVEFVX3lxTE5Kd1lBcWxzNUR2a19qLWQ3Ymh6a2o3ZUNYQ1hCNDItb3hDcUxIUGxQM1ZJbXNVNF93eVl6RUdvaGNXdnNoQlFoN2JiR2hSbFlfMVZIWQ?oc=5",
-    "description": "낙동1터널 복구 구간 점검…전체 개통 시기 단축 당부 부산 반송·반여 정책이주지 정주환경 개선방안도 논의 홍지선 국토교통부 장관이 27일 부전~마산 복선전철 건설현장을 찾아…",
-    "published_at": "2026-11-27T17:13:52+09:00",
-    "cluster_id": "3d23",
-    "publisher": "더팩트",
-    "title_clean": "홍지선 \"부전~마산 복선전철 내년 4월 부분개통 차질 없도록\"",
-    "summary": "홍지선 국토교통부 장관이 부전~마산 복선전철 건설현장을 점검하고 내년 4월 부분개통을 차질없이 추진할 것을 강조했습니다. 낙동1터널 복구 구간을 확인하고 전체 개통 시기 단축을 당부했습니다.",
-    "sentiment": "neutral",
     "collected_at": "2026-11-28T16:59:44+09:00",
     "importance": 2
   }
