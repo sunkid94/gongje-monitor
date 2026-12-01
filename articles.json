@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "경기노동청, 건설노동자 고용·안전·복지 통합지원 추진 - livesnews.com",
+    "link": "https://www.livesnews.com/news/article.html?no=66558",
+    "description": "안전·보건·근로복지 5개 기관 업무협약…산재 예방부터 건강관리·고용 지원까지 협력 강화 고용노동부 경기지방고용노동청이 건설노동자의 산업재해 예방과 건강관리, 고용·복지 증진을 위한 관계기관 협력체계 구축에...",
+    "published_at": "2026-12-01T20:02:00+09:00",
+    "cluster_id": "6846",
+    "publisher": "livesnews.com",
+    "title_clean": "경기노동청, 건설노동자 고용·안전·복지 통합지원 추진",
+    "summary": "경기노동청이 안전·보건·근로복지 관련 5개 기관과 업무협약을 체결하여 건설노동자의 산재 예방, 건강관리, 고용 지원을 통합 지원하는 협력체계를 구축했다. 산업재해 예방부터 복지 증진까지 다층적 지원으로 건설현장의 안전성 강화를 추진 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-01T20:18:43+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32307,21 +32323,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-28T10:32:40+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "조달청, 공공공사 BIM 활용 확대…건설산업 디지털 전환 지원 - kukinews.com",
-    "link": "https://www.kukinews.com/article/view/kuk202611270046",
-    "description": "조달청에 따르면 이날 신동헌 조달청 혁신행정담당관은 ‘스마트건설기술 활성화를 위한 공공공사 조달정책 방향’을 주제로 발표하고 공공 분야의 BIM 활용 확대 방안을 설명했다. BIM은 건축물을 3차원 모델로...",
-    "published_at": "2026-11-28T10:24:00+09:00",
-    "cluster_id": "aa20",
-    "publisher": "kukinews.com",
-    "title_clean": "조달청, 공공공사 BIM 활용 확대…건설산업 디지털 전환 지원",
-    "summary": "조달청이 공공공사에서 BIM(건축정보모델링) 활용을 확대하여 건설산업의 디지털 전환을 지원한다. 3차원 모델링 기술 도입으로 설계·시공 효율성 개선 및 건설산업의 경쟁력 강화가 기대된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-28T10:32:40+09:00",
-    "importance": 2
   }
 ]
