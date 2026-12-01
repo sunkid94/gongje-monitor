@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "내년 수도권 집값 2~3% 상승 전망…전셋값은 3~4% 오를 듯 - mediaus.co.kr",
+    "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319276",
+    "description": "박선구 건정연 연구위원은 공공주택과 공공건축, 수도권 정비사업, 반도체·데이터센터 등 첨단산업 시설 투자가 건설경기 회복을 뒷받침할 것으로 내다봤다. 다만 올해 9월까지 건설공사비지수가 지난해 말보다 5.1...",
+    "published_at": "2026-12-01T20:08:00+09:00",
+    "cluster_id": "8c74",
+    "publisher": "mediaus.co.kr",
+    "title_clean": "내년 수도권 집값 2~3% 상승 전망…전셋값은 3~4% 오를 듯",
+    "summary": "내년 수도권 집값이 2~3% 상승하고 전셋값은 3~4% 오를 것으로 전망된다. 공공주택, 반도체·데이터센터 등 첨단산업 시설 투자가 건설경기 회복을 뒷받침할 것으로 예상되나, 건설공사비지수 상승이 비용 부담 요인이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-01T20:33:49+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32306,22 +32322,6 @@
     "summary": "대구 기업 74.1%가 올해 실적 목표 미달을 예상하며, 86.7%가 내년 경영을 안정·긴축 기조로 전환할 계획이다. 제조업 생산·수출 증가에도 불구하고 건설경기 침체와 내수 부진으로 기업들의 체감경기가 여전히 어렵다고 평가했다.",
     "sentiment": "negative",
     "collected_at": "2026-11-28T12:52:25+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[PPSS 기업인사이트] 실적 부진 책임은 직원 몫인가…DL이앤씨 심야 소집... - ppss.kr",
-    "link": "https://www.ppss.kr/news/articleView.html?idxno=323560",
-    "description": "건설경기 침체와 공사비 상승, 신규 사업 수주 경쟁 등 국내 건설업계가 처한 경영환경이 녹록지 않은 것은 사실이다. DL이앤씨의 실적 역시 외형 성장 측면에서는 부진한 모습을 보이고 있다. 회사가 지난달 30일 발표한...",
-    "published_at": "2026-11-28T10:18:00+09:00",
-    "cluster_id": "267b",
-    "publisher": "ppss.kr",
-    "title_clean": "[PPSS 기업인사이트] 실적 부진 책임은 직원 몫인가…DL이앤씨 심야 소집...",
-    "summary": "DL이앤씨가 건설경기 침체, 공사비 상승, 신규 수주 경쟁 등 어려운 경영환경 속에서 실적 부진을 보이고 있다. 회사가 심야에 직원을 소집하는 등 실적 개선을 위한 조치를 취하고 있는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-28T10:32:40+09:00",
     "importance": 4
   }
 ]
