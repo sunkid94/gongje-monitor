@@ -21576,6 +21576,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "李대통령, 대구 간담회 이어 월배시장 방문…TK 민심·물가 점검 - dt.co.kr",
+    "link": "https://www.dt.co.kr/article/12098387?ref=naver",
+    "description": "시장 일대에서는 건설경기 침체로 이사 일감이 줄었다며 거시 현안 못지않게 서민이 체감할 민생 문제에 신경 써달라는 자영업자의 호소도 나왔다. 시장 방문에 앞서 추경호 대구시장, 이철우 경북도지사, 홍지선...",
+    "published_at": "2026-12-02T05:00:00+09:00",
+    "cluster_id": "b0c6",
+    "publisher": "dt.co.kr",
+    "title_clean": "李대통령, 대구 간담회 이어 월배시장 방문…TK 민심·물가 점검",
+    "summary": "李대통령이 대구 월배시장을 방문하여 건설경기 침체로 인한 이사 일감 감소 등 서민 민생 문제를 점검했다. 자영업자들이 거시 현안뿐 아니라 체감 민생 문제에 대한 관심을 호소했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-02T05:17:02+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32308,22 +32324,6 @@
     "title_clean": "부전~마산 복선전철, 내년 4월 부분 개통 추진…잔여공정 재개",
     "summary": "부전~마산 복선전철이 2020년 붕괴사고 이후 5년 이상 지연되었던 공정을 재개하여 내년 4월 부분 개통을 목표로 추진 중이다. 국토교통부 장관이 건설현장을 직접 방문하여 사업 진행 상황을 점검하고 안전 확보를 최우선으로 강조했다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-28T16:59:44+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "홍지선 국토교통부 장관, 27일 부전~마산 복선전철 및 반송‧반여지구 정책이주지 현장 방문 - OTN뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1meXNxZ3BNaFoxY1JMWjAtRHFzMFRDYmo1ZjVCNkVfRnlkSjhBODJWQnBJMXI4WDIwNS1CTG5YY1laT0FzaUxRY25UU2dQNHpBR1JtSXZmc21DTEszSEc3OHJmZFRuaHlm?oc=5",
-    "description": "[OTN뉴스 임헌선 기자] 홍지선 국토교통부 장관은 11월 27일 오후 부전~마산 복선전철 건설현장을 방문하여 사업 추진현황을 점검하고, 오랜 기간 개통을 기다려",
-    "published_at": "2026-11-27T17:56:53+09:00",
-    "cluster_id": "415f",
-    "publisher": "OTN뉴스",
-    "title_clean": "홍지선 국토교통부 장관, 27일 부전~마산 복선전철 및 반송‧반여지구 정책이주지 현장 방문",
-    "summary": "홍지선 국토교통부 장관이 부전~마산 복선전철 건설현장을 방문하여 사업 추진현황을 점검했습니다. 오랫동안 개통을 기다려온 주요 인프라 사업의 진행 상황을 확인하는 현장 방문입니다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-28T16:59:44+09:00",
     "importance": 2
   }
