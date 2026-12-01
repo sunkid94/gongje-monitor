@@ -21545,6 +21545,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "퇴근 미루고 두 시간 기다린 주민…이 대통령이 찾은 대구 월배시장 - kyongbuk.co.kr",
+    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092831",
+    "description": "\"올해 건설경기가 너무 좋지 않아 일감이 크게 줄었습니다. 대통령께서 지역 민생경제를 살리는 데 힘을 보태주셨으면 좋겠습니다.\" 1일 이재명 대통령이 방문한 대구 달서구 월배시장 일대에는 대통령을 직접 보기 위해...",
+    "published_at": "2026-12-01T21:18:00+09:00",
+    "cluster_id": "f774",
+    "publisher": "kyongbuk.co.kr",
+    "title_clean": "퇴근 미루고 두 시간 기다린 주민…이 대통령이 찾은 대구 월배시장",
+    "summary": "이재명 대통령이 대구 월배시장을 방문하여 건설경기 부진으로 일감이 줄어든 주민의 애로사항을 청취했다. 건설업계의 경기 악화 현황이 드러났으며 민생경제 활성화를 바라는 현장의 목소리가 보도되었다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-01T21:39:01+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "안양시, ‘2026년 경기도 지역 건설 산업 활성화 평가’ 우수 시군 선정 - globalepic.co.kr",
     "link": "https://www.globalepic.co.kr/view.php?ud=2026120114252032445f69d33b22_29",
     "description": "건설경기 침체 속에서 지역 업체의 공사 수주 기회와 자재 납품 판로를 넓힌 점이 높은 평가를 받았다. 경기도는 도내 31개 시군을 인구 규모별로 나눠 지난해 10월 1일부터 올해 9월 30일까지 1년간의 실적을 평가했다....",
@@ -32307,22 +32323,6 @@
     "summary": "건설현장에 AI와 로봇 기술이 본격 도입되면서 현장 순찰, 안전점검, 자재 운반, 품질관리 등이 자동화되고 있다. 스마트건설 기술이 생산성 향상과 작업자 안전 강화를 동시에 실현하는 단계로 접어들고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-11-28T16:59:44+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[현장] 더 빠르게 더 안전하게…건설현장 파고드는 AI·로봇 - bizhankook.com",
-    "link": "https://bizhankook.com/articles/ai-robots-in-construction.html",
-    "description": "27일 경기 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI 엑스포'에서는 이런 건설업계 변화를 확인할 수 있었다. 국토교통부 주최로 지난 25일부터 사흘간 열린 이번 행사에는 258개 기업이 참가해 818개 부스를...",
-    "published_at": "2026-11-28T15:06:00+09:00",
-    "cluster_id": "4776",
-    "publisher": "bizhankook.com",
-    "title_clean": "[현장] 더 빠르게 더 안전하게…건설현장 파고드는 AI·로봇",
-    "summary": "국토교통부 주최로 열린 '2026 스마트건설·안전·AI 엑스포'에 258개 기업이 참가하며 건설현장에 AI와 로봇 기술이 확산되고 있다. 업계가 생산성 향상과 안전성 개선을 위해 디지털 혁신을 가속화하고 있는 현황을 보여주는 행사다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-28T15:10:38+09:00",
     "importance": 2
   }
 ]
