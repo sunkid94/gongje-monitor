@@ -5474,23 +5474,6 @@
     "importance": 6
   },
   {
-    "keyword": "전문건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "K-FINCO, 조합원 전용 통합 플랫폼 문 열어 - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=500536",
-    "description": "전문건설공제조합(K-FINCO)은 조합원 전용 서비스 플랫폼 '비즈니스 라운지'를 2일 정식 개설했다고 밝혔다. 건설경영에 필요한 서비스를 통합 안내하고 조합원 대상 혜택을 제공하는 방식이다. 이번 플랫폼은 K-FINCO의...",
-    "published_at": "2026-11-02T12:36:00+09:00",
-    "cluster_id": "8e7d",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "K-FINCO, 조합원 전용 통합 플랫폼 문 열어",
-    "summary": "전문건설공제조합(K-FINCO)이 조합원 전용 통합 플랫폼 '비즈니스 라운지'를 정식 개설했다. 건설자재 조달과 전자카드 단말기 서비스 등을 한곳에서 이용할 수 있으며, 향후 조합원 수요에 맞는 제휴 서비스를 계속 확대할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-02T12:39:11+09:00",
-    "event_label": "전문건설공제조합 조합원 전용 통합 플랫폼 '비즈니스 라운지' 정식 개설",
-    "importance": 5
-  },
-  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21489,6 +21472,22 @@
     "sentiment": "positive",
     "collected_at": "2026-11-27T06:46:49+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "국토부, 기중기·타워크레인 와이어로프 절단시험 안전기준 개정 - snmnews.com",
+    "link": "http://www.snmnews.com/news/articleView.html?idxno=578232",
+    "description": "한편 '건설기계 안전기준 시행세칙' 일부개정안에 대하여 의견이 있는 단체 또는 개인은 다음 사항을 기재한 의견서를 2026년 12월 22일까지 국토교통부 건설산업과(일반우편 : 30103 세종특별자치시 도움6로 11...",
+    "published_at": "2026-12-02T12:56:00+09:00",
+    "cluster_id": "e2eb",
+    "publisher": "snmnews.com",
+    "title_clean": "국토부, 기중기·타워크레인 와이어로프 절단시험 안전기준 개정",
+    "summary": "국토교통부가 기중기와 타워크레인의 와이어로프 절단시험 관련 건설기계 안전기준을 개정하고, 2026년 12월 22일까지 의견 수렴을 진행 중이다. 건설기계의 안전성 강화를 위한 기준 개정안이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-02T13:05:07+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설산업기본법",
