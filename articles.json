@@ -5440,6 +5440,22 @@
     "importance": 5
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "IPARK현대산업개발, 2곳 입찰…용산 주거벨트 구상 - mbnmoney.mbn.co.kr",
+    "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975510",
+    "description": "IPARK현대산업개발이 숙대입구역에서 용산역을 거쳐 한강변까지 이어지는 '용산 아이파크 주거벨트' 구상을 구체화하고 있습니다. 지난달 30일에는 숙대입구역세권 갈월동 재개발사업과 이촌동 강변강서아파트...",
+    "published_at": "2026-12-02T17:34:00+09:00",
+    "cluster_id": "3360",
+    "publisher": "mbnmoney.mbn.co.kr",
+    "title_clean": "IPARK현대산업개발, 2곳 입찰…용산 주거벨트 구상",
+    "summary": "IPARK현대산업개발이 숙대입구역부터 용산역을 거쳐 한강변까지 연결하는 '용산 아이파크 주거벨트' 조성을 추진 중입니다. 갈월동 재개발사업과 이촌동 강변강서아파트 사업 등 2곳 입찰에 참여하며 대규모 주거 프로젝트를 확대하고 있습니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-02T17:44:34+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21424,19 +21440,19 @@
     "importance": 2
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "한수원, 체코 두코바니 원전 현장 방문...주요 사업 일정 점검 - m-economynews.com",
-    "link": "https://www.m-economynews.com/news/article.html?no=73664",
-    "description": "발주사와 시공·설계·인허가 준비 상황 점검...현지 건설소 개소식 참석 2027년 건설허가 신청·2029년 착공 일정 논의...체코 기업 참여 확대 협의 한국수력원자력이 두산에너빌리티, 한국전력기술 등 팀코리아 참여...",
-    "published_at": "2026-11-27T09:54:00+09:00",
-    "cluster_id": "e8b9",
-    "publisher": "",
-    "title_clean": "한수원, 체코 두코바니 원전 현장 방문...주요 사업 일정 점검 - m-economynews.com",
-    "summary": "한수원이 체코 두코바니 원전 사업의 현장 방문을 통해 발주사, 시공, 설계, 인허가 준비 상황을 점검했으며, 2027년 건설허가 신청과 2029년 착공을 목표로 진행 중이다. 두산에너빌리티, 한국전력기술 등 팀코리아가 참여하여 체코 기업과의 협력 확대를 협의했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-27T10:17:27+09:00",
+    "title": "[아유경제_재건축] 개포현대2차 200동ㆍ220동 소규모재건축, 최근 시공자... - areyou.co.kr",
+    "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100104",
+    "description": "일반경쟁입찰 방식으로 진행되는 이번 입찰에 참여를 원하는 업체는 ▲「건설산업기본법」에 따른 토목공사업과 건축공사업 면허를 겸유하거나 토목건축공사업 면허를 보유하고, 「건설산업기본법」에 따른...",
+    "published_at": "2026-12-02T17:32:00+09:00",
+    "cluster_id": "3658",
+    "publisher": "areyou.co.kr",
+    "title_clean": "[아유경제_재건축] 개포현대2차 200동ㆍ220동 소규모재건축, 최근 시공자...",
+    "summary": "개포현대2차 200동·220동 소규모재건축 프로젝트가 일반경쟁입찰 방식으로 진행되며, 토목공사업과 건축공사업 면허를 겸유하거나 토목건축공사업 면허를 보유한 업체들이 참여 가능합니다. 최근 시공자 선정이 임박한 상황입니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-02T17:44:34+09:00",
     "importance": 2
   },
   {
@@ -32301,22 +32317,6 @@
     "summary": "경기도의회 안전행정위원회가 2027년도 본예산 심사에서 동천119안전센터 설치를 추진하고 있습니다. 소방안전 인프라 확충으로 지역 안전 체계 강화를 도모하고 있습니다.",
     "sentiment": "neutral",
     "collected_at": "2026-11-30T00:28:39+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "국토부, 2026년 우수건설기술인 126명 선정 - 전기신문",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qN0NZeDFROFYtUEtrbzVLSzZPZkNvUEFWX1duWDVJTUs0cEZJRDVzZ1IwNTlSNEpzTFFFYzdpd0cxWFJJWVAweHp2UVY3RHdVN1ZPRlNUcW5DM0o1UkVSak96b1FwLUlmb1owQdIBcEFVX3lxTE91QnUxUkd6V0tBeV81YzU5U1JkdUpuMDVwcS14WURIQWdiM2tieXpPdmQwR2RfRUpNUldMY1dFWVVJeHV6ODRaSVpUUF9FSXNKQVV3amllMFVPYTlSR1RqOHZqTWYtb3VMdnozd01rdGk?oc=5",
-    "description": "건설현장의 안전과 품질을 높이기 위해 국가가 인증하는 우수건설기술인 126명이 선정됐다.국토교통부는 국가인증감리제에 따라 ‘2026년 우수건설기술인’으로 건축시설 분야 90명, 도로 및 교통시설 분야 36명을 선정했다고 29일 밝혔다. 지난해 건축시설 분야에서 75명을 처음 선정한 데 이어, 올해는 국민 생활과 밀접한 도로·교통시설 분야까지 대상 범위를 넓혔다.국가인증감리제는 2023년 4월 인천 검단 아파트 지하주차장 붕괴사고 이후 감리의 전문성을 강화하기 위해 도입됐다. 현장 경험과 기술력, 소양 등을 갖춘 감리인을 국가가 인증",
-    "published_at": "2026-11-29T23:18:50+09:00",
-    "cluster_id": "709f",
-    "publisher": "전기신문",
-    "title_clean": "국토부, 2026년 우수건설기술인 126명 선정",
-    "summary": "국토교통부가 2026년 우수건설기술인 126명을 선정했으며, 건축시설 90명, 도로·교통시설 36명으로 구성됐다. 2023년 인천 검단 아파트 붕괴사고 이후 도입된 국가인증감리제를 통해 감리의 전문성을 강화하고 건설현장의 안전과 품질을 높이기 위한 조치다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-29T23:28:44+09:00",
     "importance": 2
   }
 ]
