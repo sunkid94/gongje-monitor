@@ -5491,23 +5491,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "전문조합, 통합 서비스 플랫폼 '비즈니스 라운지' 정식 출범 - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611021728395200273",
-    "description": "전문건설공제조합(K-FINCO)은 2일 조합원의 경영활동을 지원하기 위해 각종 서비스를 제공하는 통합 플랫폼 ‘비즈니스 라운지(사진)’를 정식 출범했다. 해당 플랫폼은 현재 건설자재 조달 서비스 ‘공새로’와...",
-    "published_at": "2026-11-03T06:22:00+09:00",
-    "cluster_id": "fc6f",
-    "publisher": "대한경제",
-    "title_clean": "전문조합, 통합 서비스 플랫폼 '비즈니스 라운지' 정식 출범",
-    "summary": "전문건설공제조합(K-FINCO)이 조합원의 경영활동을 지원하기 위해 건설자재 조달, 금융, 교육 등 다양한 서비스를 한 곳에서 제공하는 통합 플랫폼 '비즈니스 라운지'를 정식 출범했다. 이는 건설업체들의 경영 효율성 강화와 비용 절감을 목표로 한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-03T06:29:48+09:00",
-    "event_label": "전문건설공제조합 통합 서비스 플랫폼 '비즈니스 라운지' 정식 출범",
-    "importance": 5
-  },
-  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21506,6 +21489,22 @@
     "sentiment": "positive",
     "collected_at": "2026-11-27T14:13:02+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "1년 반 새 정규직 547명 퇴사·징계 5배 급증… DL이앤씨, 오너 '갑질 논... - it.chosun.com",
+    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002421",
+    "description": "건설경기 침체 등으로 인한 보수적인 인력 운용을 고려하더라도 다른 주요 건설사와 비교해 퇴사 인원이 많다. 또한 지난해 내부 징계 조치가 전년 대비 5배 가량 급증하면서 '오너의 불편한 심기'와 경직된...",
+    "published_at": "2026-12-03T06:30:00+09:00",
+    "cluster_id": "a5ab",
+    "publisher": "it.chosun.com",
+    "title_clean": "1년 반 새 정규직 547명 퇴사·징계 5배 급증… DL이앤씨, 오너 '갑질 논...",
+    "summary": "DL이앤씨에서 1년 반간 정규직 547명이 퇴사하고 내부 징계가 5배 급증하며 오너의 '갑질' 논란이 제기되고 있다. 건설경기 침체를 감안해도 다른 주요 건설사 대비 이탈 인원이 많아 경직된 조직문화 문제가 지적되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T06:35:02+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설 신기술",
