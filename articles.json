@@ -21457,6 +21457,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "평택시, 건설 현장 위험 요소 선제 차단…노동자 생명 보호에 행정력 집... - weekly.hankooki.com",
+    "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196794",
+    "description": "점검단은 건설 노동자의 생명을 위협하는 ▲고소작업 중 추락 가능성 ▲기계·설비에 의한 끼임 위험 ▲자재 낙하 방지 조치 ▲현장 안전시설의 관리 상태 ▲작업자 보호장비 착용 실태 등을 중점적으로 확인했다. 아울러...",
+    "published_at": "2026-12-02T16:28:00+09:00",
+    "cluster_id": "ad3f",
+    "publisher": "weekly.hankooki.com",
+    "title_clean": "평택시, 건설 현장 위험 요소 선제 차단…노동자 생명 보호에 행정력 집...",
+    "summary": "평택시가 건설 현장의 추락, 끼임, 낙하 등 주요 위험 요소를 점검하여 노동자 안전을 강화하고 있다. 고소작업, 기계설비, 보호장비 등 5가지 주요 항목을 중점 점검하며 선제적 안전관리를 추진 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-02T16:44:13+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32303,21 +32319,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-29T14:03:12+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "현대건설, 스마트건설 챌린지 3개 분야 수상…AI·디지털 기술 성과 - sportsseoul.com",
-    "link": "https://www.sportsseoul.com/news/read/1652959?ref=naver",
-    "description": "현대건설이 인공지능(AI)과 디지털 기술을 활용한 건설 현장 품질관리와 설계 자동화, 철도 통합 관리 기술로 ‘2026 스마트건설 챌린지’에서 3개 분야 혁신상을 수상했다. 현대건설은 지난 25일 열린 ‘2026 스마트건설...",
-    "published_at": "2026-11-29T13:47:00+09:00",
-    "cluster_id": "a025",
-    "publisher": "sportsseoul.com",
-    "title_clean": "현대건설, 스마트건설 챌린지 3개 분야 수상…AI·디지털 기술 성과",
-    "summary": "현대건설이 AI와 디지털 기술을 활용한 건설 현장 품질관리, 설계 자동화, 철도 통합 관리 기술로 '2026 스마트건설 챌린지'에서 3개 분야 혁신상을 수상했다. 이는 건설업계의 디지털 혁신과 기술 고도화를 선도하는 성과로 평가된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-29T13:58:15+09:00",
-    "importance": 2
   }
 ]
