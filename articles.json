@@ -5508,6 +5508,22 @@
     "importance": 5
   },
   {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[오늘의 주요일정]사회(12월3일 목요일) - newsis.com",
+    "link": "https://www.newsis.com/view/NISX20261202_0003893311",
+    "description": "▲오전 6시 건설노조 서경지부, 순화동 포스코이앤씨 건설현장 앞, 불법고용 하도급 근절 촉구 ▲오전 6시 건설노조 서경지부, 노량진동 노량진 6구역 앞 1~3G 앞, 노조원 고용 촉구 ▲오전 6시30분 촛불행동, 여의도동...",
+    "published_at": "2026-12-03T06:00:00+09:00",
+    "cluster_id": "30d7",
+    "publisher": "newsis.com",
+    "title_clean": "[오늘의 주요일정]사회(12월3일 목요일)",
+    "summary": "건설노조 서경지부가 12월 3일 오전 포스코이앤씨 건설현장과 노량진 6구역 앞에서 불법고용 하도급 근절과 노조원 고용 촉구 집회를 개최할 예정이다. 건설 현장의 근로 조건 개선을 위한 노조의 항의 활동이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T06:04:11+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21489,22 +21505,6 @@
     "summary": "플로리젠로보틱스가 창업진흥원의 오픈이노베이션 사업에 참여해 롯데건설 현장에서 건설용 멀티로봇 통합관제 기술을 실증하고 있다. 2026년 9월부터 2027년까지 진행되는 본 사업은 건설현장 자동화 및 로봇 활용도 확대를 의미한다.",
     "sentiment": "positive",
     "collected_at": "2026-11-27T14:13:02+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "HDC그룹, 2027년 조직개편 및 정기인사 단행 - getnews.co.kr",
-    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888691",
-    "description": "IPARK현대산업개발은 구조설계 전문성과 시공분야의 폭넓은 경험을 중심으로   건축본부를 성공적으로 이끌어 온 강민석 부사장을 대표이사로 선임했다. DX실장과 인사에 이르기까지 각종 분야의 경험과 전문성을 갖춘...",
-    "published_at": "2026-11-27T13:46:00+09:00",
-    "cluster_id": "1a0c",
-    "publisher": "getnews.co.kr",
-    "title_clean": "HDC그룹, 2027년 조직개편 및 정기인사 단행",
-    "summary": "HDC그룹 산하 IPARK현대산업개발이 2027년 조직개편을 단행하며 강민석 부사장을 대표이사로 선임했다. 구조설계 전문성과 시공 경험을 갖춘 리더십으로 조직 역량 강화를 추진하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-27T13:58:29+09:00",
     "importance": 2
   },
   {
