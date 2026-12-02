@@ -5508,6 +5508,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "주가 74% 폭락·단기빚 56%↑…조문수·조연호 한국카본 무리수 - hansbiz.co.kr",
+    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889590",
+    "description": "한국카본은 국내 조선3사(HD현대중공업·한화오션·삼성중공업)에 LNG운반선용 보냉재를 납품하며 성장해 왔다. 올해 3분기 말 기준 LNG선 화물창 판넬 수주잔고만 10억8818만달러(약 1조4417억원)에 달한다. 업계...",
+    "published_at": "2026-12-03T06:10:00+09:00",
+    "cluster_id": "6948",
+    "publisher": "hansbiz.co.kr",
+    "title_clean": "주가 74% 폭락·단기빚 56%↑…조문수·조연호 한국카본 무리수",
+    "summary": "한국카본이 주가 74% 폭락과 단기 부채 56% 증가로 경영 위기를 맞고 있다. LNG운반선용 보냉재 사업으로 성장했지만 경영진의 무리한 의사결정으로 재무 상황이 악화되었다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T06:14:09+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21487,22 +21503,6 @@
     "publisher": "kookje.co.kr",
     "title_clean": "산업부, “관계 기관과 힘 합쳐 체코 두코바니 원전 사업 차질 없이 완...",
     "summary": "산업부가 체코 두코바니 원전 사업 추진을 위해 한수원과 대우건설·두산에너빌리티 컨소시엄 간 시공 계약 협상 문제를 해결하고자 매주 장·차관 주재 점검 회의를 개최 중이다. 정부가 주도적으로 사업 차질 해소에 나서고 있으나, 계약 협상이 무위로 끝난 상태로 건설업계의 대규모 수주 프로젝트 진행에 불확실성이 존재한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-27T14:13:02+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "HDC그룹, 정기인사 단행...IPARK현대산업개발 대표 강민석 선임 - wolyo.co.kr",
-    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321152",
-    "description": "핵심 계열사인 IPARK현대산업개발 신임 대표이사에는 강민석 부사장이 선임됐다. 강 신임 대표는 구조설계 전문성과 시공 분야의 폭넓은 경험을 바탕으로 건축본부를 성공적으로 이끌어온 인물이다. 특히 DX(디지털...",
-    "published_at": "2026-11-27T13:56:00+09:00",
-    "cluster_id": "b859",
-    "publisher": "wolyo.co.kr",
-    "title_clean": "HDC그룹, 정기인사 단행...IPARK현대산업개발 대표 강민석 선임",
-    "summary": "HDC그룹이 정기인사를 단행하여 강민석 부사장을 IPARK현대산업개발의 신임 대표이사로 선임했다. 강 신임 대표는 구조설계 전문성과 시공 경험을 바탕으로 건축본부를 성공적으로 이끈 인물로, DX 역량을 갖추고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-11-27T14:13:02+09:00",
     "importance": 2
