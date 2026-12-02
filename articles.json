@@ -21474,6 +21474,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "\"이해욱 DL그룹 회장 퇴진해야… 경영복귀도 안 돼\" - m.skyedaily.com",
+    "link": "https://m.skyedaily.com/news_view.html?ID=315629",
+    "description": "민주노총 전국건설노동조합도 전날 성명을 통해 \"이번 일은 돌발 사건이 아니다\"라며 \"DL이앤씨지부는 '직원이라면 이번 일이 그렇게 놀랍지도 않다'고 밝혔다\"고 전했다. 지부에 따르면 안전업무 경험이 없던 직원들이...",
+    "published_at": "2026-12-02T22:28:00+09:00",
+    "cluster_id": "12c1",
+    "publisher": "m.skyedaily.com",
+    "title_clean": "\"이해욱 DL그룹 회장 퇴진해야… 경영복귀도 안 돼\"",
+    "summary": "DL그룹 회장 이해욱의 퇴진을 요구하는 목소리가 커지고 있다. 민주노총 전국건설노동조합은 발생 사건이 돌발적이 아니며 안전업무 미경험 직원 배치 등 체계적 문제가 있다고 지적했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-02T22:43:34+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32301,22 +32317,6 @@
     "publisher": "기계설비신문",
     "title_clean": "[건설분쟁 해결 사례] (31) 공사중단 시 대처방안(2)",
     "summary": "공사중단 시 하도급업체의 대처방안을 설명하는 건설분쟁 해결 사례. 발주자에 대한 가압류 후 직접지급 청구 불가 등 법적 제한사항을 안내하여 업체들의 올바른 권리 행사를 돕는 정보 제공.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T06:08:31+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[업체탐방] 현장 중심 기술혁신 기업  '(주)동영기건' - 기계설비신문",
-    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53005",
-    "description": "대학교를 찾아 진로특강과 숙련기술 전수 활동을 꾸준히 펼치고 있는 것이 대표적이다. 조 대표는 \"건설경기 침체로 업계 전반이 어렵지만, 이럴 때일수록 기술개발에 투자하고 사람을 키워야 미래를 지킬 수 있다\"고 말했다.",
-    "published_at": "2026-11-30T06:06:00+09:00",
-    "cluster_id": "6e99",
-    "publisher": "기계설비신문",
-    "title_clean": "[업체탐방] 현장 중심 기술혁신 기업  '(주)동영기건'",
-    "summary": "동영기건이 대학교 진로특강과 기술 전수를 통해 인재 양성에 힘쓰고 있다. 건설경기 침체 속에서도 기술개발 투자와 인력 육성을 통해 업계의 미래를 준비하는 기업 사례를 보도했다.",
     "sentiment": "neutral",
     "collected_at": "2026-11-30T06:08:31+09:00",
     "importance": 2
