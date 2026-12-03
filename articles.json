@@ -21426,6 +21426,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[THE Biz&CEO] 철강 불황에도 최대 매출… '37년 세아맨' 조영빈의 저력 - the-biz.co.kr",
+    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732701",
+    "description": "◆철강 불황 뚫은 북미 강관… AI 인프라도 새 고객 세아제강지주는 국내 건설경기 침체와 미국의 철강 관세 인상이라는 악재 속에서도 북미 에너지 시장에서 돌파구를 찾았다. 지난달 제출한 분기보고서에 따르면...",
+    "published_at": "2026-12-04T07:00:00+09:00",
+    "cluster_id": "06a0",
+    "publisher": "",
+    "title_clean": "[THE Biz&CEO] 철강 불황에도 최대 매출… '37년 세아맨' 조영빈의 저력 - the-biz.co.kr",
+    "summary": "세아제강지주는 국내 건설경기 침체와 미국 철강 관세 인상 악재 속에서도 북미 에너지 시장의 강관 수요와 AI 인프라 고객 확보로 최대 매출을 기록했다. 철강 불황을 극복하고 새로운 시장에서 성장 동력을 찾은 사례이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T07:04:37+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "[시론] 건물용 연료전지, 일몰 아닌 연착륙이 답이다 - gasnews.com",
     "link": "https://www.gasnews.com/news/articleView.html?idxno=128011",
     "description": "그러나 정부 에너지정책의 변화, 관련 법·제도 개편, 건설경기 침체가 겹치면서 산업 전반의 불확실성이 커졌다. 특히 신재생에너지법과 수소법이 분리된 뒤 천연가스를 원료로 쓰는 건물용 연료전지는 사실상 일몰 수순에...",
@@ -32301,21 +32317,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-30T17:53:51+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설경기 최악 불황에 대중소 건설기업간 양극화도 심각 - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026113016201959651",
-    "description": "건설경기 침체가 장기화하면서 건설사들의 매출은 줄어들고 돈을 회수하는 데 걸리는 시간은 점차 늘어나고 있습니다.특히 대형 건설사들의 수익성은 개선된 반면 중소건설사들의 경영 여건은 오히려 악화되고...",
-    "published_at": "2026-11-30T17:46:00+09:00",
-    "cluster_id": "68bd",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "건설경기 최악 불황에 대중소 건설기업간 양극화도 심각",
-    "summary": "건설경기 침체 장기화로 건설사들의 매출 감소와 자금 회수 시간 증가가 심화되고 있습니다. 대형 건설사와 중소건설사 간 수익성 격차가 벌어지면서 중소건설사의 경영 여건이 악화되고 있습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-30T17:53:51+09:00",
-    "importance": 5
   }
 ]
