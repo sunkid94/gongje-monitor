@@ -21426,6 +21426,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[시론] 건물용 연료전지, 일몰 아닌 연착륙이 답이다 - gasnews.com",
+    "link": "https://www.gasnews.com/news/articleView.html?idxno=128011",
+    "description": "그러나 정부 에너지정책의 변화, 관련 법·제도 개편, 건설경기 침체가 겹치면서 산업 전반의 불확실성이 커졌다. 특히 신재생에너지법과 수소법이 분리된 뒤 천연가스를 원료로 쓰는 건물용 연료전지는 사실상 일몰 수순에...",
+    "published_at": "2026-12-04T06:38:00+09:00",
+    "cluster_id": "3365",
+    "publisher": "gasnews.com",
+    "title_clean": "[시론] 건물용 연료전지, 일몰 아닌 연착륙이 답이다",
+    "summary": "정부 에너지정책 변화, 법·제도 개편, 건설경기 침체로 건물용 연료전지 산업의 불확실성이 증가하고 있다. 천연가스 기반 건물용 연료전지가 신재생에너지법과 수소법 분리로 사실상 일몰 위기에 직면해 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-04T06:49:42+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "건설수주 72% 급증했는데 현장은 여전히 침체…건설경기 회복 언제쯤 - wolyo.co.kr",
     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321507",
     "description": "높은 공사비도 건설경기 회복을 가로막고 있다. 한국건설산업연구원에 따르면 지난 8월 건설공사비지수는 138.74로 전년 동월 대비 6.0% 상승했다. 자재비와 인건비 부담이 높아진 상태에서 발주처와 시공사 간 공사비...",
@@ -32301,21 +32317,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-30T17:53:51+09:00",
     "importance": 5
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "한국동서발전, 여수에 500㎿급 천연가스발전소 건설…1조 투입 - news1.kr",
-    "link": "https://www.news1.kr/local/gwangju-jeonnam/6370989",
-    "description": "한국서부발전이 묘도동에 추진 중인 500㎿ 천연가스발전소 사업과 연계해 건설경기 활성화, 일자리 창출에 시너지가 발생할 것으로 전망한다. 묘도동 천연가스발전소는 총 8162억 원이 투입, 지난 4월 착공해 2029년 4월...",
-    "published_at": "2026-11-30T17:37:00+09:00",
-    "cluster_id": "f0e5",
-    "publisher": "news1.kr",
-    "title_clean": "한국동서발전, 여수에 500㎿급 천연가스발전소 건설…1조 투입",
-    "summary": "한국동서발전이 여수 묘도동에 500㎿급 천연가스발전소를 건설 중이며, 총 8,162억 원이 투입되어 2029년 4월 완공 예정이다. 이 사업으로 건설경기 활성화와 일자리 창출 등 긍정적 경제 효과가 기대된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T17:53:51+09:00",
-    "importance": 2
   }
 ]
