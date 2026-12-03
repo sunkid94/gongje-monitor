@@ -21423,6 +21423,38 @@
     "importance": 3
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "평택시, 건설현장 2곳 산업재해 예방 합동점검 - siminilbo.co.kr",
+    "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160272841860139",
+    "description": "▲ 평택시 관련기관 합동 건설 현장 안전 점검. 경기 평택시(시장 최원용)가 지난 11월27일 고용노동부 평택지청, 평택시 노동안전지킴이와 함께 지역내 건설현장 2곳의 안전관리 실태를 점검했다. 점검 대상은 이충동...",
+    "published_at": "2026-12-03T18:24:00+09:00",
+    "cluster_id": "a8d4",
+    "publisher": "siminilbo.co.kr",
+    "title_clean": "평택시, 건설현장 2곳 산업재해 예방 합동점검",
+    "summary": "평택시가 고용노동부, 노동안전지킴이와 함께 지역 건설현장 2곳에 대한 합동 안전점검을 실시했다. 건설현장의 안전관리 실태를 점검하는 정기적인 감시활동이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T18:30:15+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형 - yna.co.kr",
+    "link": "https://www.yna.co.kr/view/AKR20261203184700054?input=1195m",
+    "description": "공소청 \"최고 징역 4년 원심 부당\"…내년 2월 선고 건설노동자 6명이 희생된 '광주 화정아이파크 붕괴사고'의 책임자들에게 공소청이 항소심에서 최고 징역 10년을 구형했다. 광주광역공소청은 3일 광주고법 형사1부...",
+    "published_at": "2026-12-03T18:20:00+09:00",
+    "cluster_id": "e303",
+    "publisher": "yna.co.kr",
+    "title_clean": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
+    "summary": "광주 화정아이파크 붕괴사고로 건설노동자 6명이 희생된 사건의 항소심에서 공소청이 원심의 최고 징역 4년에서 10년으로 상향 구형했다. 내년 2월 선고 예정으로, 건설업계의 안전 관리 부실에 대한 법적 책임이 강화되는 양상이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T18:30:15+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32285,37 +32317,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-30T16:52:57+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "중흥그룹, 건설현장 산업재해 예방 강화… 안전관리자 체험교육 실시 - safetynews.co.kr",
-    "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251868",
-    "description": "중흥그룹 안전보건관계자 체험교육 기념사진 /사진 = 중흥그룹 제공 중흥그룹 계열사인 중흥건설과 중흥토건이 전국 건설현장 안전관리자를 대상으로 산업재해 예방과 사고 대응 능력 강화를 위한 체험교육을 실시했다....",
-    "published_at": "2026-11-30T16:44:00+09:00",
-    "cluster_id": "1eea",
-    "publisher": "safetynews.co.kr",
-    "title_clean": "중흥그룹, 건설현장 산업재해 예방 강화… 안전관리자 체험교육 실시",
-    "summary": "중흥그룹 계열사인 중흥건설과 중흥토건이 전국 건설현장 안전관리자를 대상으로 산업재해 예방 및 사고 대응 능력 강화를 위한 체험교육을 실시했다. 건설업계의 안전관리 강화 및 산업재해 예방을 위한 자발적 노력을 보여주는 사례이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T16:52:57+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "청소·건설 현장인 줄 알았는데…필리핀인, 취업사기로 러시아군 입대 - yonhapnewstv.co.kr",
-    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261130164241Ilm",
-    "description": "이들은 러시아에서 청소부나 건설 노동자로 일하기로 했으나, 실제로는 우크라이나 전선에 투입되기 위한 전투 훈련을 강요받고 있다고 주장했습니다. 또 러시아에 자신들과 같은 처지의 필리핀인이 약 30명 있다고...",
-    "published_at": "2026-11-30T16:43:00+09:00",
-    "cluster_id": "b8a4",
-    "publisher": "yonhapnewstv.co.kr",
-    "title_clean": "청소·건설 현장인 줄 알았는데…필리핀인, 취업사기로 러시아군 입대",
-    "summary": "필리핀인들이 러시아의 청소·건설 노동자 채용이라는 명목으로 모집되었으나, 실제로는 우크라이나 전선 투입을 위한 군사 훈련을 강요받고 있는 취업사기 사건이 보도되었습니다. 현지에 약 30명의 필리핀인이 같은 상황에 처해 있는 것으로 알려졌습니다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T16:52:57+09:00",
-    "importance": 2
   }
 ]
