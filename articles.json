@@ -21474,6 +21474,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "\"AI, 일자리 1,900만개 만들고 1,800만개 없앤다\" - yonhapnewstv.co.kr",
+    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261203115730iMW",
+    "description": "일자리 증가 규모로는 농업 종사자(1,200만 개)와 건설 노동자(1천만 개), 간호 인력(800만 개)이 두드러졌습니다. 반면 계산원은 1,100만 개가 줄어 감소 폭이 가장 클 것으로 전망됐고, 재고·물품 관리 사무직과 행정...",
+    "published_at": "2026-12-03T11:58:00+09:00",
+    "cluster_id": "ba36",
+    "publisher": "yonhapnewstv.co.kr",
+    "title_clean": "\"AI, 일자리 1,900만개 만들고 1,800만개 없앤다\"",
+    "summary": "AI 기술 도입으로 향후 1,900만개 일자리가 창출되는 한편 1,800만개가 감소할 것으로 전망됐습니다. 건설 노동자는 1천만개 증가가 예상되지만, 계산원과 사무직은 대폭 감소할 것으로 예측됩니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T12:04:05+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "울진군 숙원 남북10축 고속도로 건설 ‘한 걸음 더’…국토부 적극 검토 - 드림저널",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Cay1ZemhhZnNyUDZYYzBiNkNERE9QSERfTHZiaXYzT0RpWFlaQ29ZYm54WFhEMlJpRWhwd3p5eEhpV0ZidFE?oc=5",
+    "description": "© 드림저널[울진/드림저널 = 김영호 기자] 울진군의 오랜 숙원인 남북10축 고속도로 건설사업 가운데 영덕~울진 구간이 정부의 주요 검토사업으로 언",
+    "published_at": "2026-12-02T21:14:00+09:00",
+    "cluster_id": "55ae",
+    "publisher": "드림저널",
+    "title_clean": "울진군 숙원 남북10축 고속도로 건설 ‘한 걸음 더’…국토부 적극 검토",
+    "summary": "울진군의 오랜 숙원사업인 남북10축 고속도로 건설 중 영덕~울진 구간이 정부의 주요 검토사업으로 선정되어 추진에 한 발 더 나아갔다. 국토부가 적극적으로 검토 중으로, 향후 사업 진행 시 건설업계에 대규모 공사 기회를 제공할 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T12:04:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32287,38 +32319,6 @@
     "summary": "LH가 향후 5년간 수도권에 공공주택 49.7만 호를 착공하고 총 182조 원 규모의 건설공사를 발주하는 역대 최대 규모 사업을 추진한다. 정부의 주택공급 정책 실행과 침체된 건설경기 활성화를 목표로 한다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T11:55:07+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "10월 대구 건설 수주 92.5% '급감'···신규 주택 등 민간 부문 98.2% 감... - dgmbc.com",
-    "link": "https://dgmbc.com/NewsArticle/876068",
-    "description": "동북지방데이터청이 발표한 '2026년 10월 대구·경북 산업활동동향'을 보면, 10월 대구의 건설수주액은 230억 원으로 1년 전보다 92.5% 줄었습니다. 공공 부문이 562.9% 늘었지만 민간 부문이 98.2% 줄었습니다. 신규...",
-    "published_at": "2026-11-30T11:46:00+09:00",
-    "cluster_id": "380a",
-    "publisher": "dgmbc.com",
-    "title_clean": "10월 대구 건설 수주 92.5% '급감'···신규 주택 등 민간 부문 98.2% 감...",
-    "summary": "10월 대구 건설수주액이 230억 원으로 전년 대비 92.5% 급감했습니다. 공공 부문은 562.9% 증가했지만 신규 주택 등 민간 부문이 98.2% 감소하며 건설업계의 심각한 부진을 드러냈습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-30T11:50:01+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "\"사고 예방부터 대응까지\"...중흥건설·중흥토건 안전체험교육 - 중앙이코노미뉴스",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jNF9WOUxFeTlUY1d4MXFNNEZGY3hnQVVCWG84MHlHVk1iOEhjSGttSWNyZHVrUTVMaGhBeG5vaENxT2xZN3VPcDdsZjdBNFU3RWVMbGZiUG5adVZtMElEZ2ZpRmIzWWNORHpKSXQ3Y1VDQQ?oc=5",
-    "description": "[중앙이코노미뉴스 엄현식] 중흥그룹 중흥건설과 중흥토건이 전국 공사현장 안전관리자를 대상으로 사고 상황 체험과 위기대응 실습을 진행했다. 산업재해에 대한 경각심을",
-    "published_at": "2026-11-30T10:29:32+09:00",
-    "cluster_id": "cd79",
-    "publisher": "중앙이코노미뉴스",
-    "title_clean": "\"사고 예방부터 대응까지\"...중흥건설·중흥토건 안전체험교육",
-    "summary": "중흥그룹 계열사들이 전국 공사현장 안전관리자를 대상으로 사고 예방 및 위기대응 실습 교육을 실시했다. 산업재해 예방과 안전관리 강화를 위한 선제적 대응 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T11:50:01+09:00",
     "importance": 2
   }
 ]
