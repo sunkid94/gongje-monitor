@@ -5491,6 +5491,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "원자력연, 요르단에 '중성자변환도핑' 기술 수출 - view.asiae.co.kr",
+    "link": "https://view.asiae.co.kr/article/2026120309373774198",
+    "description": "원자력연과 대우건설 컨소시엄은 2010년 'JRTR 건설사업'을 수주해 2016년 준공했다. NTD는 고순도 실리콘에 중성자를 조사해 실리콘 원자 일부를 인(P)으로 전환하는 기술이다. 실리콘 내부에 인을 균일하게 분포시켜...",
+    "published_at": "2026-12-03T09:37:00+09:00",
+    "cluster_id": "4824",
+    "publisher": "view.asiae.co.kr",
+    "title_clean": "원자력연, 요르단에 '중성자변환도핑' 기술 수출",
+    "summary": "원자력연과 대우건설 컨소시엄이 요르단의 JRTR 건설사업을 수주하여 2016년 준공했으며, 중성자변환도핑(NTD) 기술을 수출하고 있다. 이는 반도체 고순도 실리콘 가공 기술로 해외 시장 진출과 기술 수출을 통한 건설업계의 외형 확대 사례다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T09:43:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산퓨얼셀",
     "category": "종합건설사",
     "is_company": false,
@@ -21470,22 +21486,6 @@
     "publisher": "popcornnews.net",
     "title_clean": "HDC그룹 정기인사 실시...강민석 부사장, IPARK현대산업개발 대표 선임",
     "summary": "HDC그룹이 정기인사를 실시하여 강민석 부사장을 IPARK현대산업개발의 신임 대표이사로 선임했다. 구조설계 전문성과 시공 경험을 갖춘 인물로 건축본부를 주도할 예정이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-27T15:33:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현대산업개발, 신임 대표에 강민석 부사장 선임 - segyebiz.com",
-    "link": "http://www.segyebiz.com/newsView/20261127509664?OutUrl=naver",
-    "description": "HDC그룹은 2027년 조직개편과 정기인사를 단행하고 강민석(57) 부사장을 IPARK현대산업개발 신임 대표이사로 선임했다고 27일 밝혔다. 강 신임 대표는 구조설계와 시공 경험을 바탕으로 건축본부를 이끌어 왔다....",
-    "published_at": "2026-11-27T15:16:00+09:00",
-    "cluster_id": "7933",
-    "publisher": "segyebiz.com",
-    "title_clean": "IPARK현대산업개발, 신임 대표에 강민석 부사장 선임",
-    "summary": "HDC그룹이 2027년 조직개편을 단행하여 강민석 부사장을 IPARK현대산업개발의 신임 대표이사로 선임했다. 강 신임 대표는 구조설계와 시공 경험을 바탕으로 건축본부를 이끌어온 인물이다.",
     "sentiment": "neutral",
     "collected_at": "2026-11-27T15:33:28+09:00",
     "importance": 2
