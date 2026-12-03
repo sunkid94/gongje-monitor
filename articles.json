@@ -5494,6 +5494,22 @@
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
+    "title": "롯데건설, 겨울철 한랭질환 예방 강화…57개 취약 현장 특별점검 - sportsseoul.com",
+    "link": "https://www.sportsseoul.com/news/read/1654184?ref=naver",
+    "description": "롯데건설은 고용노동부의 동절기 한파 안전 대책기간에 맞춰 건설현장 근로자 보호활동을 강화하고 있다고 3일 밝혔다. 고용노동부의 동절기 특별 대책기간은 지난 11월 15일부터 2027년 3월 15일까지다. 롯데건설은 이...",
+    "published_at": "2026-12-03T14:43:00+09:00",
+    "cluster_id": "9960",
+    "publisher": "sportsseoul.com",
+    "title_clean": "롯데건설, 겨울철 한랭질환 예방 강화…57개 취약 현장 특별점검",
+    "summary": "롯데건설이 고용노동부의 동절기 한파 안전 대책기간(11월 15일~2027년 3월 15일)에 맞춰 한랭질환 예방 활동을 강화하고 있다. 57개 취약 현장에 대한 특별점검을 실시하여 건설현장 근로자 보호에 나서고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-03T14:50:10+09:00",
+    "importance": 3
+  },
+  {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
     "title": "롯데건설, 한파 단계별 휴식·작업시간 조정…취약 현장 57곳 점검 - onews.tv",
     "link": "https://www.onews.tv/news/articleView.html?idxno=293160",
     "description": "롯데건설이 경기도 시흥시 신안산선 복선전철 공사 현장에서 근로자들에게 한랭질환 예방 방한 물품을 전달하고 있다. (사진=롯데건설 제공)©열린뉴스통신ONA 롯데건설이 겨울철 현장 근로자의 한랭질환 예방을 위해...",
@@ -21475,20 +21491,20 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설 노동",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "미래형 디지털 주거환경 구현… 분양가 상한제 적용 주목 - hankookilbo.com",
-    "link": "https://www.hankookilbo.com/news/article/A2026112718000005517?did=NA",
-    "description": "대우건설 ㅣ 청라 아크원 푸르지오 ㈜청라스마트시티가 시행하고 대우건설이 시공하는 청라 아크원 푸르지오(인천 서해구 청라동 86-1번지 일원)가 11월 분양을 시작한다. 단지는 청라국제도시의 핵심 개발축인...",
-    "published_at": "2026-11-30T05:10:00+09:00",
-    "cluster_id": "62af",
-    "publisher": "hankookilbo.com",
-    "title_clean": "미래형 디지털 주거환경 구현… 분양가 상한제 적용 주목",
-    "summary": "대우건설이 시공하는 청라 아크원 푸르지오가 11월 분양을 시작하며, 미래형 디지털 주거환경 구현과 분양가 상한제 적용이 주목된다. 청라국제도시 핵심 개발축에 위치한 대규모 주택 프로젝트로 건설사에 수주 기회를 제공한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T05:13:19+09:00",
-    "importance": 2
+    "title": "강경 이민단속으로 소상공인 타격 - koreadaily.com",
+    "link": "https://www.koreadaily.com/article/20261202214533710",
+    "description": "브롱스 일대에서 이어진 이민세관단속국(ICE) 단속과, 특히 건설 노동자로 위장한 ICE 요원이 다섯 살 아들과 함께 차를 몰던 남성을 쏜 사건까지 겹치면서 주민들의 외출 기피와 상권 위축이 심화됐다는 것이다. 트럼프...",
+    "published_at": "2026-12-03T14:46:00+09:00",
+    "cluster_id": "8e3f",
+    "publisher": "koreadaily.com",
+    "title_clean": "강경 이민단속으로 소상공인 타격",
+    "summary": "미국 ICE의 강경한 이민 단속으로 주민들의 외출이 줄어들고 상권이 위축되고 있다. 특히 건설 노동자가 많이 종사하는 지역에서 단속이 심화되면서 건설업계의 인력 수급과 경기에 부정적 영향을 미칠 것으로 예상된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T14:50:10+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설 노동",
@@ -32305,21 +32321,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-30T13:50:56+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "10월 경남 광공업 생산 12%↑… 소비는 16%↓ - sidae.com",
-    "link": "https://www.sidae.com/article/2026113011394957589",
-    "description": "10월 경남지역 산업생산과 건설수주액은 큰 폭으로 증가했지만 소비는 뒷걸음질 친 것으로 나타났다. 30일 동남지방데이터청이 발표한 '10월 경남 산업활동동향'에 따르면 경남 지역의 광공업 생산은 지난해 같은...",
-    "published_at": "2026-11-30T13:39:00+09:00",
-    "cluster_id": "a6b3",
-    "publisher": "sidae.com",
-    "title_clean": "10월 경남 광공업 생산 12%↑… 소비는 16%↓",
-    "summary": "10월 경남지역 광공업 생산이 전년 동월 대비 12% 증가하고 건설수주액도 큰 폭으로 늘어나며 건설업계에 긍정 신호를 보였다. 다만 소비가 16% 감소하면서 전반적인 경기 회복에는 여전한 약세를 드러냈다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T13:50:56+09:00",
-    "importance": 2
   }
 ]
