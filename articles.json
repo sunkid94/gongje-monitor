@@ -21508,6 +21508,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "현대차증권 “대한제강, 내년 철근 수요 6년 만에 반등 기대”…목표가... - mk.co.kr",
+    "link": "https://www.mk.co.kr/article/12225882",
+    "description": "대한제강도 건설경기 침체 장기화에 따른 가동률 하락 및 원가 부담 증가로 오는 31일부터 연산 60만t 규모의 신평공장 철근 압연라인 가동을 중단하기로 했다. 현대차증권은 다른 철강사들의 가동 중단까지...",
+    "published_at": "2026-12-04T08:29:00+09:00",
+    "cluster_id": "380c",
+    "publisher": "mk.co.kr",
+    "title_clean": "현대차증권 “대한제강, 내년 철근 수요 6년 만에 반등 기대”…목표가...",
+    "summary": "대한제강이 건설경기 침체로 인한 가동률 하락과 원가 부담으로 신평공장 철근 압연라인 가동을 중단하기로 결정했다. 현대차증권은 내년 철근 수요가 6년 만에 반등할 것으로 예상하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-04T08:34:41+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 PF",
     "category": "시장·경기",
     "is_company": false,
@@ -32306,21 +32322,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-30T19:33:51+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "10월 경남 소비 줄고 생산·투자 늘었다 - knnews.co.kr",
-    "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556249",
-    "description": "공장 생산과 건설수주가 나란히 늘어난 것과 달리 소비만 뒷걸음질했다. 동남지방데이터청이 30일 발표한 ‘2026년 10월 경상남도 산업활동동향’에 따르면 지난달 도내 대형소매점 판매액지수는 92.2로 전년...",
-    "published_at": "2026-11-30T19:18:00+09:00",
-    "cluster_id": "490c",
-    "publisher": "knnews.co.kr",
-    "title_clean": "10월 경남 소비 줄고 생산·투자 늘었다",
-    "summary": "10월 경남 지역의 공장 생산과 건설수주가 증가했으나 소비는 감소한 것으로 나타났다. 건설업계에는 긍정적인 신호인 수주 증가가 주목된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T19:33:51+09:00",
-    "importance": 2
   }
 ]
