@@ -5423,6 +5423,22 @@
     "importance": 8
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "한국형 연구로 수출 10년, 요르단에 전력반도체 생산기술 공급 - energy-news.co.kr",
+    "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230316",
+    "description": "연구원과 대우건설 컨소시엄이 지난 2010년 건설사업을 수주, 2016년 준공한 국내 최초의 연구용원자로 수출 사례다. 현재 방사성동위원소 생산과 중성자방사화분석, 원자력 전문인력 교육훈련 등 다양한 분야에 활용되고...",
+    "published_at": "2026-12-03T18:58:00+09:00",
+    "cluster_id": "cd2a",
+    "publisher": "",
+    "title_clean": "한국형 연구로 수출 10년, 요르단에 전력반도체 생산기술 공급 - energy-news.co.kr",
+    "summary": "한국 연구원과 대우건설 컨소시엄이 2010년 요르단 연구용원자로 건설사업을 수주하여 2016년 준공했다. 국내 최초의 연구용원자로 수출 사례로, 방사성동위원소 생산 및 원자력 인력 교육 등 다양한 분야에 활용 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T19:05:46+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21404,22 +21420,6 @@
     "summary": "롯데건설이 내년 20여개 현장 준공을 대비해 1.1조 원 규모의 선제적 자금조달을 완료했다. 신한은행 7000억원, 하나은행 2900억원 등을 확보하여 마무리 공정 자금을 사전에 확보함으로써 책임준공 이행 안정성을 높였다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T10:34:45+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "롯데건설, 유동성 우려 씻어내…20여 개 현장 공사비 재원 확보 - newscape.co.kr",
-    "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126179",
-    "description": "롯데건설이 현장 준공을 앞두고 선제적으로 유동성을 확보하며 해당 사업장들의 안정적 책임준공 의지를 확고히 했다. 롯데건설이 국내 시중은행 및 금융기관으로부터 약 1조1000억원 규모의 자금을 조달하는 데...",
-    "published_at": "2026-11-30T10:26:00+09:00",
-    "cluster_id": "2458",
-    "publisher": "newscape.co.kr",
-    "title_clean": "롯데건설, 유동성 우려 씻어내…20여 개 현장 공사비 재원 확보",
-    "summary": "롯데건설이 20여 개 현장의 준공을 앞두고 시중은행으로부터 1조1000억원 규모의 자금을 조달해 유동성을 확보했다. 이는 건설사의 안정적인 책임준공 이행 의지를 보여주는 사례로, 업계의 자금 조달 환경 개선을 시사한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T10:30:08+09:00",
     "importance": 2
   },
   {
