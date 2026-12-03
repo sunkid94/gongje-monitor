@@ -5474,6 +5474,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "목동7단지 현설에 삼성·현대 등 5곳…빅매치 '주목' - dealsite.co.kr",
+    "link": "https://dealsite.co.kr/articles/174019",
+    "description": "8단지 역시 대우건설의 두 차례 단독 응찰 끝에 수의계약 절차에 돌입했으며 4단지도 현대건설의 단독 응찰로 첫 입찰이 유찰됐다. 공사비 상승과 금융비용 부담 등으로 건설사들이 정비사업 선별 수주 기조를...",
+    "published_at": "2026-12-03T12:24:00+09:00",
+    "cluster_id": "19dd",
+    "publisher": "dealsite.co.kr",
+    "title_clean": "목동7단지 현설에 삼성·현대 등 5곳…빅매치 '주목'",
+    "summary": "목동7단지 현설에 삼성, 현대 등 5곳이 참여하며 주목을 받고 있으나, 8단지는 대우건설 수의계약, 4단지는 현대건설 단독응찰로 유찰되는 등 양극화를 보이고 있다. 공사비 상승과 금융비용 부담으로 건설사들의 정비사업 선별 수주 기조가 강화되는 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T12:29:22+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21456,22 +21472,6 @@
     "sentiment": "negative",
     "collected_at": "2026-11-29T06:08:13+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "가덕도신공항 공사비 증액 기대감에 건설사 기류 반전, '대형 국책사업... - businesspost.co.kr",
-    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452895",
-    "description": "주간사인 대우건설(55%)을 필두로 중흥토건·HJ중공업(각 9%), 동부건설·BS한양(각 5%), 두산건설(4%), 부산·경남 지역 건설사 13곳(합계 13%)이 참여하고 있다. 이 가운데 BS한양은 지난 9월 대우건설에 가덕도신공항 부지 조성...",
-    "published_at": "2026-11-29T06:00:00+09:00",
-    "cluster_id": "3502",
-    "publisher": "businesspost.co.kr",
-    "title_clean": "가덕도신공항 공사비 증액 기대감에 건설사 기류 반전, '대형 국책사업...",
-    "summary": "가덕도신공항 공사비 증액 기대감으로 건설사들의 기류가 반전되고 있다. 대우건설(55%), 중흥토건·HJ중공업 등 다양한 건설사들이 참여 중이며, 대형 국책사업으로서 업계에 긍정적 신호를 주고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-29T06:08:13+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설 노동",
