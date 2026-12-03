@@ -21423,6 +21423,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "추미애 지사, JTX 조기 추진 위해 KDI 직접 설득 - 경기인저널",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBONXhPV3ZsaElTcmhXU2N2aVM2bGw3NTZQNFVaWmZ2SUQ5X18xVGx1TlViUy1MNnZOOWZIaTc2bExFMjQzT0paODVQcTNKb0lSTFNaLU1hZ0xjWmZPOEJtNkxMc1E?oc=5",
+    "description": "추미애 경기도지사가 3일 세종시 한국개발연구원(KDI)에서 열린 잠실~청주공항 광역급행철도(JTX) 민자적격성조사 종합평가 회의에 참석해 사업 추진의 필요성을 강조했다.추 지사는 이날 경기 남부와 충북을 연결하는 JTX가 반도체 산업 경쟁력 강화와 철도교통 사각지대 해소, 지역균형발전에 기여할 핵심 교통인프라라고 설명했다.특히 성남·광주·용인·화성·안성과 충북 진천·청주 등 7개 시군 약 470만 명의 생활권을 연결하는 사업이라며 수도권에 국한하지 않은 국가적 관점의 평가를 요청했다.추 지사는 “오늘의 교통수요만으로 대한민국의 미래",
+    "published_at": "2026-12-03T23:22:43+09:00",
+    "cluster_id": "fe48",
+    "publisher": "경기인저널",
+    "title_clean": "추미애 지사, JTX 조기 추진 위해 KDI 직접 설득",
+    "summary": "추미애 경기도지사가 KDI에서 열린 잠실~청주공항 JTX 민자적격성조사 회의에 참석해 사업 추진의 필요성을 강조했다. 경기 남부와 충북을 연결하는 광역철도 사업으로 약 470만 명의 생활권을 연결하며 국가적 관점의 평가를 요청했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T23:31:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32300,22 +32316,6 @@
     "summary": "신세계프라퍼티가 건설 기술 혁신을 위해 R&D 전담 조직인 '건설솔루션파트'를 신설했다. 이는 건설 산업의 기술력 강화와 경쟁력 제고를 위한 움직임으로 평가된다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T17:43:36+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[아유경제_재개발] 943가구 건립 연산11구역 재개발, 시공자 재입찰 '3번... - areyou.co.kr",
-    "link": "http://www.areyou.co.kr/news/articleView.html?idxno=96536",
-    "description": "일반경쟁입찰 방식으로 진행되는 이번 입찰에 참여를 원하는 업체는 공고일 현재 「건설산업기본법」 제9조에 따른 건설업자 또는 「주택법」 제7조제1항에 따라 건설업자로 보는 등록사업자 현설에 참석해 조합이...",
-    "published_at": "2026-11-30T17:22:00+09:00",
-    "cluster_id": "f760",
-    "publisher": "areyou.co.kr",
-    "title_clean": "[아유경제_재개발] 943가구 건립 연산11구역 재개발, 시공자 재입찰 '3번...",
-    "summary": "부산 연산11구역 재개발사업(943가구)의 시공자 선정을 위해 일반경쟁입찰을 재진행하고 있으며, 건설업자 등록사업자가 참여할 수 있다. 재입찰은 이번이 3번째로 진행되는 것으로 보인다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T17:35:23+09:00",
     "importance": 2
   }
 ]
