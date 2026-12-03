@@ -21423,6 +21423,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "AI 지게차, 현장 지형 파악해 자율주행… 지게발 끼우기도 척척 - donga.com",
+    "link": "https://www.donga.com/news/Economy/article/all/20261203/135140439/2",
+    "description": "국토교통부 스마트건설 챌린지에서 안전·주택 분야 최우수 혁신상을 수상하는 등 건설 기술 개발도 지속하고 있다. 지난해 11월 삼성물산은 업무 과정과 임직원 의사결정을 AI 기반으로 하는 AI 네이티브 건설사로...",
+    "published_at": "2026-12-04T00:31:00+09:00",
+    "cluster_id": "a322",
+    "publisher": "donga.com",
+    "title_clean": "AI 지게차, 현장 지형 파악해 자율주행… 지게발 끼우기도 척척",
+    "summary": "삼성물산이 AI 기반 자율주행 지게차 개발로 국토교통부 스마트건설 챌린지에서 안전·주택 분야 최우수 혁신상을 수상했다. AI 네이티브 건설사로의 전환을 추진하며 건설 기술 혁신을 지속하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T00:40:16+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32299,22 +32315,6 @@
     "title_clean": "[산업소식] LG유플러스, 협력사와 취약 어르신 겨울나기 지원",
     "summary": "LG유플러스가 협력사와 함께 취약 어르신의 겨울나기를 지원하는 사회공헌 활동을 추진 중이다. 중흥그룹 계열사들은 건설현장 안전관리자를 대상으로 사고 대응 교육훈련을 강화하여 현장 안전성을 제고하고 있다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-30T17:43:36+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "충남 서산공항 건설 사업 분수령…국가재정법 개정안 법사위 통과 - 뉴스티앤티",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQVpzQlUyWmdfNXJjcWxmUlo4dVpCXzhRNHlON0JfR1lON2s2VTBPQks3X0Ezd1NhV2F6eENyMmRhTXByc044Q2pBbEdGOXpKaFlLT0s5YVlHUWdQa0x0NFN3ZWtSdmtGdFE?oc=5",
-    "description": "사업비 증가로 타당성재조사가 진행 중인 충남 서산공항 건설 사업이 국가재정법 개정안의 국회 법제사법위원회 통과로 재추진 가능성이 커졌다.30일 충남도에 따르면 예",
-    "published_at": "2026-11-30T15:01:33+09:00",
-    "cluster_id": "c244",
-    "publisher": "뉴스티앤티",
-    "title_clean": "충남 서산공항 건설 사업 분수령…국가재정법 개정안 법사위 통과",
-    "summary": "충남 서산공항 건설 사업이 국가재정법 개정안의 국회 법제사법위원회 통과로 재추진 가능성이 커졌다. 사업비 증가로 진행 중이던 타당성재조사를 극복할 수 있는 길이 열린 것으로 평가된다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-30T17:43:36+09:00",
     "importance": 2
   }
