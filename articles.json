@@ -5457,6 +5457,22 @@
     "importance": 5
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "용산 강변강서 공공재건축 입찰… 자이S＆D 단지명 ‘아메트린 용산’ ... - seoul.co.kr",
+    "link": "https://www.seoul.co.kr/news/economy/estate/2026/12/03/20261203500218?wlog_tag3=naver",
+    "description": "변경안을 수정 가결하면서 사업이 본궤도에 올랐다. 지난 11월 30일 오후 2시 마감된 시공사 선정 입찰에는 자이S＆D와 HDC현대산업개발이 최종 참여했다. 조합은 오는 12월 27일 총회를 열고 시공사를 선정할 예정이다.",
+    "published_at": "2026-12-03T16:23:00+09:00",
+    "cluster_id": "a669",
+    "publisher": "seoul.co.kr",
+    "title_clean": "용산 강변강서 공공재건축 입찰… 자이S＆D 단지명 ‘아메트린 용산’ ...",
+    "summary": "용산 강변강서 공공재건축 사업이 본궤도에 올랐으며, 11월 30일 시공사 선정 입찰에 자이S&D와 HDC현대산업개발이 최종 참여했다. 조합은 12월 27일 총회에서 시공사를 선정할 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T16:30:55+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21441,19 +21457,19 @@
     "importance": 3
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "롯데건설, 1조1000억원 조달…내년 준공 20여곳 공사비 미리 확보 - seoultimes.news",
-    "link": "https://www.seoultimes.news/news/article.html?no=2000102855",
-    "description": "기자]  롯데건설은 내년 준공 예정인 전국 20여개 사업장의 마무리 공사에 필요한 재원 약 1조1000억원을 국내 시중은행과 금융기관에서 조달했다고 30일 밝혔다. 신한은행에서 7000억원, 하나은행에서 2900억원 등을 빌렸다....",
-    "published_at": "2026-11-30T09:18:00+09:00",
-    "cluster_id": "bd0e",
-    "publisher": "seoultimes.news",
-    "title_clean": "롯데건설, 1조1000억원 조달…내년 준공 20여곳 공사비 미리 확보",
-    "summary": "롯데건설이 내년 준공 예정인 20여 개 사업장의 마무리 공사비 약 1조1000억원을 국내 시중은행 등에서 조달했다. 신한은행 7000억원, 하나은행 2900억원 등으로 필요 자금을 미리 확보해 공사 진행을 뒷받침할 계획이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T09:24:08+09:00",
+    "title": "남인순, 위례∼신사선 건설사업 설계비 10억원 신규 반영 - 송파타임즈",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ncEtiOWVjVXViYzRxTlhlZ0gtUXV6OU5XV256QjVFTHFJMUhuWnVaX3lkVndDLUd6RUJrdVFpTHJXVXRvdE9qdGxHR1RyRDVGanFXLVYxMFZwUVVwd2t3RnBkU0t5M2toSG4xTUR0cw?oc=5",
+    "description": "남인순 국회 부의장(더불어민주당·송파병)은 2일 825조원 규모의 정부 예산안 국회 통과와 관련, 송파지역 현안사업인 위례 유휴부지 활용방안 연구용역 2억원과 위례∼신사선 건설사업 설계비 10억원을 신규 반영했다고 밝혔다.남인순 부의장은 “위례 유휴부지는 브니엘교회 뒷편인 송파구 거여동 594-1에 위치한 국방부 소유 3만51㎡ 규모의 업무15부지로, 국가보훈부 예산 2억원이 반영돼 제대군인 및 지역주민들을 위한 파크골프장을 비롯한 체육문화공간과 주차시설 등 주민편의 시설 조성에 대한 사업타당성 연구용역을 추진할 수 있게 됐다”고",
+    "published_at": "2026-12-03T14:57:12+09:00",
+    "cluster_id": "d5ff",
+    "publisher": "송파타임즈",
+    "title_clean": "남인순, 위례∼신사선 건설사업 설계비 10억원 신규 반영",
+    "summary": "남인순 국회 부의장이 송파지역 현안사업으로 위례 유휴부지 활용방안 연구용역 2억원과 위례∼신사선 건설사업 설계비 10억원을 2024년 정부예산안에 신규 반영했다. 위례 유휴부지는 국방부 소유 3만51㎡ 규모로 제대군인과 지역주민을 위한 체육문화공간 조성 사업이 추진될 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T16:30:55+09:00",
     "importance": 2
   },
   {
@@ -32301,22 +32317,6 @@
     "title_clean": "2026년 10월 수도권 시도별 산업활동동향",
     "summary": "경인지방데이터청이 2026년 10월 수도권 산업활동동향을 발표했다. 건설수주액은 서울과 경기에서 증가했으나 인천에서는 감소했으며, 광공업 생산·출하 등 전반적인 산업지표 현황을 보여준다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-30T15:31:59+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "충남 서산공항, 다시 날개 - 코리아플러스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tNExQTkpzWGd0RkJLSHJDZ3Rjb19VekR4R2dDeWhNbnVrRFlOVi1pSllUaUhBNnlQeWVZajdrNEZ2YnAxVG83ZlNjMXV2STlmZkFkYXlaT3JEdDE2aW5sS3hZQVdMZw?oc=5",
-    "description": "【충남=더플러스 코리아플러스 코리아플러스방송】 류상현 김정숙 장영래 기자 = 충남도가 사업비 증가에 따라 타당성 재조사를 받으며 잠시 멈춰선 충남 서산공항 건설 사업을 다시 정상 추진할 수 있는 길을 열었다.예비 타당성 조사 대상 기준 사업비를 상향하는 국가재정법 개정안이 국회 재정경",
-    "published_at": "2026-11-30T14:44:19+09:00",
-    "cluster_id": "ded0",
-    "publisher": "코리아플러스",
-    "title_clean": "충남 서산공항, 다시 날개",
-    "summary": "충남도가 사업비 증가로 중단된 서산공airport 건설사업을 재추진할 수 있는 길을 열었다. 국가재정법 개정안을 통해 예비타당성 조사 기준을 상향하여 사업 정상화를 추진 중이다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-30T15:31:59+09:00",
     "importance": 2
   }
