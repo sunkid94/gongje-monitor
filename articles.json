@@ -21423,6 +21423,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "해외건설 ‘500억 달러’ 빨간불…업계 '수익성' · 정부 ‘외형' 엇박자 - 글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR050MER1a05BdmRKdElUaFdtR1NMaWF0RDU3bjhGM21XS21QbEp5M2JtWk5uYzhvZUY1ZzF5SjdlZEdwUl9MWEVCUmZ2VTllTExvakJJakRCMjZVWmxzVkJ2cUZlaEs0cmdKdHB5ZVZFNFc1NGViakdJUm4wWUxMaWFSUQ?oc=5",
+    "description": "올해 국내 건설사들의 해외 수주 실적이 지난해의 절반 수준에 머물며 정부가 제시한 연간 500억 달러 목표 달성이 사실상 어려워졌다. 원전 기저효과와 중동 정세 불안 등 외부 변수가 겹치며 전체 수주 외형이 줄어든 탓이다. 업계가 저가 출혈 경쟁을 접고 수익성 위주의 선별수주로 방향을",
+    "published_at": "2026-12-03T11:09:33+09:00",
+    "cluster_id": "58f5",
+    "publisher": "글로벌이코노믹",
+    "title_clean": "해외건설 ‘500억 달러’ 빨간불…업계 '수익성' · 정부 ‘외형' 엇박자",
+    "summary": "올해 해외건설 수주 실적이 지난해 절반 수준으로 급감하며 정부의 연간 500억 달러 목표 달성이 불가능해졌다. 원전 기저효과와 중동 정세 불안 등으로 전체 수주 외형이 축소되고 있으며, 업계는 저가 경쟁에서 벗어나 수익성 중심의 선별 수주로 전환하는 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-03T22:40:33+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32299,22 +32315,6 @@
     "title_clean": "[아유경제_재개발] 943가구 건립 연산11구역 재개발, 시공자 재입찰 '3번...",
     "summary": "부산 연산11구역 재개발사업(943가구)의 시공자 선정을 위해 일반경쟁입찰을 재진행하고 있으며, 건설업자 등록사업자가 참여할 수 있다. 재입찰은 이번이 3번째로 진행되는 것으로 보인다.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-30T17:35:23+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[아유경제_가로주택정비] 수유동2-5구역, 시공권 결정 시도 '본격화' - areyou.co.kr",
-    "link": "http://www.areyou.co.kr/news/articleView.html?idxno=96535",
-    "description": "일반경쟁입찰 방식으로 진행되는 이번 입찰에 참여를 원하는 업체는 「건설산업기본법」에 따른 토목공사업과 건축공사업 면허를 겸유하거나 토목건축공사업 면허를 보유한 업체 「건설산업기본법」에 따른...",
-    "published_at": "2026-11-30T17:22:00+09:00",
-    "cluster_id": "cf0c",
-    "publisher": "areyou.co.kr",
-    "title_clean": "[아유경제_가로주택정비] 수유동2-5구역, 시공권 결정 시도 '본격화'",
-    "summary": "수유동2-5구역 가로주택정비사업의 시공권자 선정을 위한 일반경쟁입찰이 본격화되고 있습니다. 토목공사업과 건축공사업 면허를 겸유하거나 토목건축공사업 면허를 보유한 업체들이 입찰에 참여할 수 있습니다.",
-    "sentiment": "positive",
     "collected_at": "2026-11-30T17:35:23+09:00",
     "importance": 2
   }
