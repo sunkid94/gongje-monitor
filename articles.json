@@ -21474,6 +21474,22 @@
     "importance": 3
   },
   {
+    "keyword": "모듈러 건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "엔알비, 해체·이축 가능한 모듈러 공공건축 첫선 - FETV",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jS2R0dGFkTm80bWl5UkVBQ2JwUkRPMjdXcDJvUEVLeHl3dFpxdHZVQzBWc01ERlBKM0N0VHhFYTFyZWtsYWFfejVUM3VRLVJhT2JMZW4xRGJTaUh0TzFWWGxFZmFtN2xp?oc=5",
+    "description": "[FETV=임요한 기자] 엔알비가 경기 광명시 하안동에 통째로 옮겨 다시 쓸 수 있는 콘크리트 모듈러 공공건축물을 완공했다. 지상 2층 규모의 주민편의시설 '하안",
+    "published_at": "2026-12-03T13:07:29+09:00",
+    "cluster_id": "bfc4",
+    "publisher": "FETV",
+    "title_clean": "엔알비, 해체·이축 가능한 모듈러 공공건축 첫선",
+    "summary": "엔알비가 경기 광명시에 해체·이축이 가능한 콘크리트 모듈러 공공건축물을 완공했다. 모듈러 건설 기술의 실제 적용으로 건설산업의 새로운 시장 가능성을 제시하는 사례다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-03T13:24:22+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32304,21 +32320,5 @@
     "sentiment": "negative",
     "collected_at": "2026-11-30T12:14:26+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "LH, AI·로봇 기반 건설현장 안전관리 기술·미래형 주택 공개 - webeconomy.co.kr",
-    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2390410",
-    "description": "한국토지주택공사(LH)는 25~27일 일산 킨텍스 '2026 스마트건설·안전·AI EXPO'에서  인공지능(AI)·로봇... LH는 사족보행 로봇이 위험을 감지·경고하는 피지컬 AI '늘봄 A-Eye'와 고위험 건설현장을 집중 관제하는...",
-    "published_at": "2026-11-30T12:08:00+09:00",
-    "cluster_id": "fde9",
-    "publisher": "webeconomy.co.kr",
-    "title_clean": "LH, AI·로봇 기반 건설현장 안전관리 기술·미래형 주택 공개",
-    "summary": "LH가 AI와 로봇 기반 건설현장 안전관리 기술을 선보이며 스마트건설 솔루션을 제시하고 있다. 사족보행 로봇 '늘봄 A-Eye' 등 혁신 기술로 건설현장의 안전성을 강화하려는 움직임이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T12:14:26+09:00",
-    "importance": 2
   }
 ]
