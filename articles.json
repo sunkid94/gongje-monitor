@@ -5525,6 +5525,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[초점] LNG선 '슬롯 전쟁'···中 추격에 K조선 납기·선가 시험대 - seoulfn.com",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=644520",
+    "description": "같은 MISC가 카타르에너지의 장기 용선에 투입할 LNG선은 삼성중공업이 수주했다. 한 선주가 장기 운송계약에 따라 한국과 중국 조선소에 물량을 나눠 맡긴 것이다. 중국 조선소가 대형 LNG선을 잇달아 건조해...",
+    "published_at": "2026-12-05T08:00:00+09:00",
+    "cluster_id": "7123",
+    "publisher": "seoulfn.com",
+    "title_clean": "[초점] LNG선 '슬롯 전쟁'···中 추격에 K조선 납기·선가 시험대",
+    "summary": "중국 조선소의 대형 LNG선 건조 경쟁력 강화로 한국 조선업계가 납기와 선가 경쟁 압력에 직면하고 있다. 선주들이 물량을 한중 조선소에 분산 발주하는 추세 속에서 한국 조선업의 시장 점유율 위협이 심화되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-05T08:59:37+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21504,22 +21520,6 @@
     "publisher": "smarttoday.co.kr",
     "title_clean": "상반기 부진 털어낸 IPARK현산…도시정비 수주 5조 넘었다",
     "summary": "IPARK현대산업개발이 하반기 도시정비사업 시공권을 잇달아 확보하며 연간 수주액이 5조 원을 넘겼다. 상반기 부진을 만회하며 하반기 수주 확대에 성공했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T16:13:03+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "[비즈+]IPARK현대산업개발, 방화2·산수2 동시 수주…도시정비 5조원 돌... - businessplus.kr",
-    "link": "https://www.businessplus.kr/news/articleView.html?idxno=120724",
-    "description": "/사진=IPARK현대산업개발 IPARK현대산업개발이 서울 강서구 방화2구역과 광주 동구 산수2구역 재개발사업을 같은 날 수주하며 올해 도시정비사업 누적 수주액을 5조원대로 끌어올렸다. 서울 서남권과 광주 도심에서 약...",
-    "published_at": "2026-11-30T16:00:00+09:00",
-    "cluster_id": "97d3",
-    "publisher": "businessplus.kr",
-    "title_clean": "[비즈+]IPARK현대산업개발, 방화2·산수2 동시 수주…도시정비 5조원 돌...",
-    "summary": "IPARK현대산업개발이 서울 강서구 방화2구역과 광주 동구 산수2구역 재개발사업을 동시 수주하며 올해 도시정비사업 누적 수주액을 5조원대로 달성했다. 서울 서남권과 광주 도심의 대규모 도시정비사업 수주로 건설사의 수주 확대를 보여주는 사례다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T16:13:03+09:00",
     "importance": 2
