@@ -5525,6 +5525,22 @@
     "importance": 6
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "11월 글로벌 선박 발주 22% 감소...中 점유율 80% 넘어 - www.ebn.co.kr",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jM25mSnM3QkJiekRNd3dYcWxrWUptRE9XUG9NRktadHRNSm9PcUZhSkVEVVc3bnNqQ010WDkwSW0tUGJDOWxES2ZpVUNyTWVqZEt0RTM3ZXBnbU11d1pVcU1nblZvZGhJ?oc=5",
+    "description": "지난달 글로벌 선박 발주량이 전년 동기 대비 20% 이상 감소했다. 중국이 전체 발주량의 80% 이상을 가져간 가운데 한국은 14%의 수주 점유율을 기록했다.4일",
+    "published_at": "2026-12-04T15:26:11+09:00",
+    "cluster_id": "5e10",
+    "publisher": "www.ebn.co.kr",
+    "title_clean": "11월 글로벌 선박 발주 22% 감소...中 점유율 80% 넘어",
+    "summary": "11월 글로벌 선박 발주량이 전년 동기 대비 22% 감소했으며, 중국이 80% 이상의 점유율을 차지했다. 한국은 14%의 수주 점유율을 기록하며 선박 시장의 약세가 지속되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-04T20:25:14+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
@@ -21504,22 +21520,6 @@
     "publisher": "smarttoday.co.kr",
     "title_clean": "'괴정역 푸르지오 더 센트럴' 12월 분양…괴정·당리 1만2천세대 정비사...",
     "summary": "대우건설이 부산 사하구 괴정동에 '괴정역 푸르지오 더 센트럴' 757세대 규모의 재건축 단지를 12월 분양한다. 괴정·당리 1만 2천세대 정비사업의 일환으로 추진되는 프로젝트다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T15:53:01+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "12월 중견건설사 9731가구 공급…작년보다 117% 늘어 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202611301519217349",
-    "description": "동일스위트가 '일광 THE S' 1968가구를 공급한다. 준공 목표는 2029년이다. 경북 예천군에서는 대우건설이 시공하는 '경북도청 푸르지오 퍼스티온' 1165가구가 2029년 준공을 목표로 공급될 예정이다.",
-    "published_at": "2026-11-30T15:38:00+09:00",
-    "cluster_id": "c395",
-    "publisher": "fnnews.com",
-    "title_clean": "12월 중견건설사 9731가구 공급…작년보다 117% 늘어",
-    "summary": "12월 중견건설사의 공급량이 작년 대비 117% 증가한 9731가구 수준을 기록했다. 동일스위트의 '일광 THE S' 1968가구, 대우건설의 '경북도청 푸르지오 퍼스티온' 1165가구 등 대규모 프로젝트들이 2029년 준공을 목표로 진행 중이다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T15:53:01+09:00",
     "importance": 2
