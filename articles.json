@@ -5508,6 +5508,22 @@
     "importance": 8
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "롯데건설, 내년 2월 입주 '서초 롯데캐슬 아트팰리스' 공급…146가구 일... - socialvalue.kr",
+    "link": "https://www.socialvalue.kr/news/view/1065571586110159",
+    "description": "롯데건설이 서울 서초동에서 내년 2월 입주가 가능한 준공 후 분양 방식의 아파트를 분양한다. 롯데건설은 서울 서초구 서초동 1448번지 일원에 조성된 '서초 롯데캐슬 아트팰리스'의 사이버 견본주택을 개관한다고...",
+    "published_at": "2026-12-04T09:50:00+09:00",
+    "cluster_id": "5ee2",
+    "publisher": "socialvalue.kr",
+    "title_clean": "롯데건설, 내년 2월 입주 '서초 롯데캐슬 아트팰리스' 공급…146가구 일...",
+    "summary": "롯데건설이 서울 서초동에 준공 후 분양 방식의 '서초 롯데캐슬 아트팰리스' 146가구를 내년 2월 입주 예정으로 공급한다. 사이버 견본주택을 개관하며 분양을 진행 중이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-04T09:55:10+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21492,19 +21508,19 @@
     "importance": 3
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "스마트건설",
+    "category": "신기술",
     "is_company": false,
-    "title": "롯데건설, 1조1000억원 자금 조달…내년 준공 현장 공사비 확보 - fntimes.com",
-    "link": "https://www.fntimes.com/html/view.php?ud=202611301341312375048b718333_18",
-    "description": "롯데건설(대표이사 오일근)이 내년 준공을 앞둔 전국 20여개 사업장의 공사비 확보를 위해 1조1000억원 규모의 자금을 조달했다. 준공 직전 공사비 지출이 늘어나는 데 대비한 것으로 내년 상반기부터 입주 잔금...",
-    "published_at": "2026-11-30T13:46:00+09:00",
-    "cluster_id": "8c80",
-    "publisher": "fntimes.com",
-    "title_clean": "롯데건설, 1조1000억원 자금 조달…내년 준공 현장 공사비 확보",
-    "summary": "롯데건설이 내년 준공을 앞둔 전국 20여개 사업장의 공사비 확보를 위해 1조1000억원 규모의 자금을 조달했다. 준공 직전 공사비 지출 증가에 대비한 것으로, 내년 상반기부터 입주 잔금 수익 창출을 예상하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T13:50:56+09:00",
+    "title": "대우건설, AI·로봇으로 건설현장 디지털 전환 가속 - businesskorea.co.kr",
+    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282890",
+    "description": "대우건설이 인공지능(AI)과 로봇, 디지털 공간정보 기술을 건설 현장에 이식하며 스마트건설 혁신에 박차를 가하고 있다. 대우건설은 지난 11월 25일부터 27일까지 경기도 고양시 킨텍스에서 열린 '2026 스마트건설·안전...",
+    "published_at": "2026-12-04T09:48:00+09:00",
+    "cluster_id": "41e9",
+    "publisher": "businesskorea.co.kr",
+    "title_clean": "대우건설, AI·로봇으로 건설현장 디지털 전환 가속",
+    "summary": "대우건설이 AI, 로봇, 디지털 공간정보 기술을 건설현장에 도입하여 스마트건설 혁신을 추진 중이다. 2026 스마트건설·안전 전시회에 참여하며 업계의 디지털 전환을 주도하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T09:55:10+09:00",
     "importance": 2
   },
   {
@@ -32306,21 +32322,5 @@
     "sentiment": "positive",
     "collected_at": "2026-11-30T20:13:21+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "하나증권 \"글로벌 철강 가격 오르는데 국내는 하락…포스코홀딩스의 반... - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509773",
-    "description": "건설경기 부진과 제조업 수요 회복 지연, 수입 철강재와의 가격 경쟁 등이 부담으로 남아 있기 때문이다. 국내 업체들의 실적 개선을 위해서는 해외 가격 상승뿐 아니라 내수 판매량 회복과 유통 재고 감소가 함께...",
-    "published_at": "2026-11-30T19:56:00+09:00",
-    "cluster_id": "3491",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "하나증권 \"글로벌 철강 가격 오르는데 국내는 하락…포스코홀딩스의 반...",
-    "summary": "글로벌 철강 가격 상승에도 불구하고 국내 철강업체들은 건설경기 부진, 제조업 수요 회복 지연, 수입재 경쟁 등으로 어려움을 겪고 있다. 포스코홀딩스 등 국내 업체들의 실적 개선을 위해서는 내수 판매량 회복과 유통 재고 감소가 필수적이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-30T20:02:32+09:00",
-    "importance": 4
   }
 ]
