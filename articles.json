@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "엔지니어링공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "LS증권, PF 소송 4건 청구원금 1180억…220억 1심 패소 - sateconomy.co.kr",
+    "link": "http://sateconomy.co.kr/news/view/1065622722012084",
+    "description": "4일 토요경제가 LS증권의 금융감독원 전자공시를 분석한 결과, 엔지니어링공제조합이 제기한 PF 관련 소송은 총 4건으로 청구원금 합계가 1180억원에 달하는 것으로 집계됐다. 서울중앙지방법원은 지난 3일...",
+    "published_at": "2026-12-04T23:20:00+09:00",
+    "cluster_id": "6915",
+    "publisher": "sateconomy.co.kr",
+    "title_clean": "LS증권, PF 소송 4건 청구원금 1180억…220억 1심 패소",
+    "summary": "엔지니어링공제조합이 LS증권을 상대로 제기한 PF 관련 소송에서 1심 판결이 나왔다. 220억원 원금과 약 90억원의 지연손해금 지급을 명령받았으며, 추가 소송 3건 960억원을 포함해 총 1180억원 규모의 분쟁이 진행 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-04T23:30:28+09:00",
+    "event_label": "엔지니어링공제조합 LS증권 상대 PF 소송 1심 패소 판결",
+    "importance": 7
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5523,6 +5540,22 @@
     "collected_at": "2026-11-05T08:36:07+09:00",
     "event_label": "대한기계설비건설협회 공공 발주처에 기계설비공사 직접발주 활성화 요청",
     "importance": 5
+  },
+  {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "현대건설·포스코이앤씨, 파나마 철도 185억 중재…공사 3년 연장에 비용... - sateconomy.co.kr",
+    "link": "http://sateconomy.co.kr/news/view/1065622445219269",
+    "description": "현대건설·포스코이앤씨·현대엔지니어링 컨소시엄이 시공하는 파나마 메트로 3호선 터널 공사 현장. [파나마 메트로청] ▲ 현대건설·포스코이앤씨·현대엔지니어링 컨소시엄이 시공하는 파나마 메트로 3호선...",
+    "published_at": "2026-12-04T23:18:00+09:00",
+    "cluster_id": "c417",
+    "publisher": "sateconomy.co.kr",
+    "title_clean": "현대건설·포스코이앤씨, 파나마 철도 185억 중재…공사 3년 연장에 비용...",
+    "summary": "현대건설·포스코이앤씨 컨소시엄이 시공 중인 파나마 메트로 3호선에서 약 185억 원 규모의 중재 결정으로 공사 기간이 3년 연장되고 추가 비용이 발생했다. 해외 대형 인프라 프로젝트에서의 공기 지연 및 원가 증가로 인한 손실이 발생한 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-04T23:30:28+09:00",
+    "importance": 4
   },
   {
     "keyword": "두산퓨얼셀",
@@ -21509,22 +21542,6 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현산 방화2·광주 산수2구역 동시 수주 - newsclaim.co.kr",
-    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084808",
-    "description": "IPARK현대산업개발 방화2구역 재개발정비사업 조감도. IPARK현대산업개발 제공 IPARK현대산업개발(대표 정경구)이 서울 방화2구역과 광주 산수2구역 재개발정비사업 시공권을 동시에 확보했습니다....",
-    "published_at": "2026-11-30T15:52:00+09:00",
-    "cluster_id": "9559",
-    "publisher": "newsclaim.co.kr",
-    "title_clean": "IPARK현산 방화2·광주 산수2구역 동시 수주",
-    "summary": "IPARK현대산업개발이 서울 방화2구역과 광주 산수2구역 재개발정비사업 시공권을 동시에 수주했다. 대형 프로젝트 수주로 건설사의 수주 실적 증가를 나타낸다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T16:01:56+09:00",
-    "importance": 2
-  },
-  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32304,22 +32321,6 @@
     "publisher": "mk.co.kr",
     "title_clean": "“건설 한파에 발목” … 내년 韓 철강 수요 1.3% 늘어난 4500만t 그쳐",
     "summary": "내년 한국 철강 수요가 4500만톤으로 전년 대비 1.3% 증가에 그칠 것으로 예상된다. 건설경기 침체로 철근 수요가 감소하고 자동차 등 제조업 회복도 지연되면서 성장이 미흡한 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T15:02:48+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "서남부 경제 조선업 호황 타고 수출·소비 동반 성장 - kjdaily.com",
-    "link": "http://www.kjdaily.com/article.php?aid=1796103481694011008",
-    "description": "전남광주 서남부지역 실물경제가 조선업 호황에 힘입어 생산과 수출, 소비에서 뚜렷한 성장세를 보인 반면, 건설경기 위축과 물가 상승은 부담으로 남아 있는 것으로 나타났다. 1일 한국은행이 발표한...",
-    "published_at": "2026-12-01T14:46:00+09:00",
-    "cluster_id": "c393",
-    "publisher": "kjdaily.com",
-    "title_clean": "서남부 경제 조선업 호황 타고 수출·소비 동반 성장",
-    "summary": "전남광주 서남부지역이 조선업 호황으로 생산·수출·소비가 동반 성장하고 있다. 다만 건설경기 위축과 물가 상승이 경제 성장의 부담 요인으로 작용하고 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-01T15:02:48+09:00",
     "importance": 4
