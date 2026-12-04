@@ -21508,6 +21508,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "이해욱 회장 8년 DL그룹 곳곳서 '빨간불'…안전·인사·노무 전반 도마 - socialvalue.kr",
+    "link": "https://www.socialvalue.kr/news/view/1065595916760285",
+    "description": "◇ 안전감시단 120여명 퇴직 권유 의혹…올해 사망사고 3차례 DL이앤씨는 지난해 8월 건설현장 안전관리 강화를 위해 세이프티 패트롤(안전감시단) 제도를 도입했다. 그러나 최근 안전감시단 운영 과정에서 일부...",
+    "published_at": "2026-12-04T19:06:00+09:00",
+    "cluster_id": "ecf4",
+    "publisher": "socialvalue.kr",
+    "title_clean": "이해욱 회장 8년 DL그룹 곳곳서 '빨간불'…안전·인사·노무 전반 도마",
+    "summary": "DL그룹 이해욱 회장 체제 8년 간 안전감시단 120여명 퇴직 권유 의혹, 올해 사망사고 3차례 발생 등 안전·인사·노무 문제가 도마 위에 올랐다. 건설현장 안전관리 강화 명목으로 도입된 제도가 오히려 부작용을 초래하고 있는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-04T19:12:36+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32306,21 +32322,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-01T14:06:51+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "GS건설·현대건설·현대엔지니어링, 건설로봇 현장 도입 확대 맞손 - megaeconomy.co.kr",
-    "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588436112845",
-    "description": "현대엔지니어링은 작업자가 원격으로 조종할 수 있는 외벽 도장로봇을 개발해 국토교통부 건설신기술로 지정받았다. 현대엔지니어링의 외벽 도장로봇은 2020년부터 연구개발과 현장 실증을 거쳐 완성된 기술로, 올해 2월...",
-    "published_at": "2026-12-01T13:52:00+09:00",
-    "cluster_id": "14e1",
-    "publisher": "megaeconomy.co.kr",
-    "title_clean": "GS건설·현대건설·현대엔지니어링, 건설로봇 현장 도입 확대 맞손",
-    "summary": "현대엔지니어링이 원격 조종 외벽 도장로봇을 국토교통부 건설신기술로 지정받았으며, GS건설·현대건설과 함께 건설로봇의 현장 도입을 확대하기로 협력했다. 이는 건설업의 자동화·로봇화를 통한 안전성 향상과 생산성 개선으로 이어질 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T14:06:51+09:00",
-    "importance": 2
   }
 ]
