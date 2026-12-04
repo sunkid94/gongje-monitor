@@ -21542,6 +21542,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "현대건설·삼성물산 '13조 시대'···도시정비 수주 경쟁의 명암 - 폴리뉴스 Polinews",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44bHFKWlhKeDFKVW5FX19tVHhfQTVoMnlUUzZuZklwLXNtQ2t5bUZjTTJaSWlSZkhQUHJyYzRzNUxXZjFlakpXTUZkemFmUWloaU5EeEwyQjI2UmlRbUo2MkZLcmdGWUFEOWZid21R?oc=5",
+    "description": "국내 건설사들의 도시정비사업 연간 수주 규모가 70조원에 육박하고 있다. 서울 압구정·목동·성수·여의도 등 주요 재건축·재개발 사업의 시공사 선정이 이어지면서 현",
+    "published_at": "2026-12-04T17:42:42+09:00",
+    "cluster_id": "9cd5",
+    "publisher": "폴리뉴스 Polinews",
+    "title_clean": "현대건설·삼성물산 '13조 시대'···도시정비 수주 경쟁의 명암",
+    "summary": "국내 건설사들의 도시정비사업 연간 수주 규모가 70조원에 육박하며 호황을 보이고 있다. 서울의 주요 재건축·재개발 사업 시공사 선정이 이어지면서 현대건설, 삼성물산 등 대형사들의 수주 경쟁이 심화되고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T23:55:19+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32308,21 +32324,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-01T15:02:48+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "“건설 한파에 발목” … 내년 韓 철강 수요 1.3% 늘어난 4500만t 그쳐 - mk.co.kr",
-    "link": "https://www.mk.co.kr/article/12222758",
-    "description": "수요가 줄어든 가장 큰 배경은 건설경기 침체다. 아파트 등 주거용 건축은 철근의 주요 수요처다. 착공이 줄면 골조 공사에 투입할 철근 주문도 시차를 두고 감소한다. 자동차 등 제조업의 회복도 지연되면서...",
-    "published_at": "2026-12-01T14:48:00+09:00",
-    "cluster_id": "f493",
-    "publisher": "mk.co.kr",
-    "title_clean": "“건설 한파에 발목” … 내년 韓 철강 수요 1.3% 늘어난 4500만t 그쳐",
-    "summary": "내년 한국 철강 수요가 4500만톤으로 전년 대비 1.3% 증가에 그칠 것으로 예상된다. 건설경기 침체로 철근 수요가 감소하고 자동차 등 제조업 회복도 지연되면서 성장이 미흡한 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T15:02:48+09:00",
-    "importance": 4
   }
 ]
