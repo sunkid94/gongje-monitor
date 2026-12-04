@@ -5491,6 +5491,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "서부발전, 오만 1조3000억 가스복합발전소 착공…2029년 상업운전 - segye.com",
+    "link": "https://www.segye.com/newsView/20261204504475?OutUrl=naver",
+    "description": "1조여원 금융조달 완료…수출입은행 4000억 지원 877㎿급 발전소 건설…2029년부터 20년간 운영 두산에너빌리티도 참여…국내 기업 해외 진출 뒷받침 한국서부발전이 오만에서 추진하는 1조3000억원 규모의...",
+    "published_at": "2026-12-04T14:58:00+09:00",
+    "cluster_id": "090d",
+    "publisher": "segye.com",
+    "title_clean": "서부발전, 오만 1조3000억 가스복합발전소 착공…2029년 상업운전",
+    "summary": "한국서부발전이 오만에서 877㎿급 가스복합발전소 1조3000억원 규모 프로젝트를 착공하며 2029년부터 20년간 운영할 예정이다. 수출입은행 4000억원 지원과 두산에너빌리티 참여로 국내 건설·기계설비 기업의 해외 진출을 뒷받침하는 호재다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T15:11:20+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21475,19 +21491,19 @@
     "importance": 2
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "스마트건설",
+    "category": "신기술",
     "is_company": false,
-    "title": "롯데건설, 1조1000억원 유동성 확보…재무 안정화 속도 - 뉴스저널리즘",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBra1A0U1YtMVlzbU94NzFFTnY3VkRDc042QmUtMHV3SGZiUW9VRGV5NnNSNmtsdnZUVUFpMU5JUmQ3NkRsbFRwaWQ2RGdyZjJyRktBTWFycnlzcEpKS0RRTVpqMUF4dmxWeEUw?oc=5",
-    "description": "롯데건설이 내년 준공 예정인 사업장의 공사비 지급에 대비해 1조1000억원 규모의 유동성을 확보했다. 프로젝트파이낸싱(PF) 우발채무 축소와 공사 원가율 개선을 추진하는 가운데 준공 전후 자금 수급 관리에도 나서며 재무 안정화에 속도를 내는 모습이다.30일 롯데건설에 따르면 국내 시중",
-    "published_at": "2026-11-30T14:57:11+09:00",
-    "cluster_id": "8c01",
-    "publisher": "뉴스저널리즘",
-    "title_clean": "롯데건설, 1조1000억원 유동성 확보…재무 안정화 속도",
-    "summary": "롯데건설이 내년 준공 사업장의 공사비 지급에 대비해 1조1000억원의 유동성을 확보했다. PF 우발채무 축소와 공사 원가율 개선을 추진하며 준공 전후 자금 관리를 통해 재무 안정화를 가속화하고 있다.",
+    "title": "대우건설, 스마트건설 얼라이언스 제3기 활동 성료…AI 기반 건설 혁신... - econovill.com",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=759658",
+    "description": "지난해 11월 스마트건설 얼라이언스 제3기 의장사로 취임한 대우건설이 인공지능(AI)와 로봇, 디지털 공간정보 등 첨단기술을 건설 현장에 접목하며 AI 기반의 건설 혁신을 확대하고 있다. 대우건설은 지난 11월 25일부터...",
+    "published_at": "2026-12-04T15:02:00+09:00",
+    "cluster_id": "d994",
+    "publisher": "econovill.com",
+    "title_clean": "대우건설, 스마트건설 얼라이언스 제3기 활동 성료…AI 기반 건설 혁신...",
+    "summary": "대우건설이 스마트건설 얼라이언스 제3기 의장사로서 AI, 로봇, 디지털 공간정보 등 첨단기술을 건설 현장에 적용하며 AI 기반 건설 혁신을 주도하고 있다. 이는 건설업계의 디지털 혁신과 기술 고도화를 선도하는 긍정적 움직임이다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-30T15:01:21+09:00",
+    "collected_at": "2026-12-04T15:11:20+09:00",
     "importance": 2
   },
   {
@@ -32305,21 +32321,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-01T11:54:16+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "플랜트 이어 주택서도 잡음… DL이앤씨, 부실시공 민원 청문 절차 - mt.co.kr",
-    "link": "https://www.mt.co.kr/estate/2026/12/01/2026120110261847099",
-    "description": "1일 업계에 따르면 서울시는 최근 DL이앤씨에 건설산업기본법 위반 혐의로 영업정지 처분 사전통지서를... 다수의 법 위반 주장이 제기된 데 따른 조치다. 소명 대상은 △인천시의 골조 강도 상향 의결을 무시한 원가절감...",
-    "published_at": "2026-12-01T11:34:00+09:00",
-    "cluster_id": "ec88",
-    "publisher": "mt.co.kr",
-    "title_clean": "플랜트 이어 주택서도 잡음… DL이앤씨, 부실시공 민원 청문 절차",
-    "summary": "DL이앤씨가 건설산업기본법 위반 혐의로 서울시로부터 영업정지 처분 사전통지서를 받았다. 골조 강도 상향 의결 무시 등 다수의 부실시공 민원이 제기되어 청문 절차를 진행 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T11:46:34+09:00",
-    "importance": 4
   }
 ]
