@@ -21542,6 +21542,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "iH, 건설현장 안전관리 점검회의 개최 - 서울일보",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM3VpeXpwVkNfd01TZHZjQWxPb2dRUDdYT09ObnRVY19Nbl9LWHJOQ19NSUlpS1c3RzVtWFBTM3N5MVo0ZDF2bGctMk1GY3hyOWFsY3JUYlhFSTlzOVJMZDlmaVVsVk5hdXR6dtIBb0FVX3lxTE44ckhEME5JTXFOMUU4ZzZLblR5OGFJc3BjS0YyVmhjdVNzbk1uTkN4YlFSRlFmblF6TVpHVGt4ZktMODV1VjFWd0hYRWt5VVduU3FTb0Y2ZEhoSWVLZ2JUR2tTenlxT1c5SS1vZlRJaw?oc=5",
+    "description": "(서울일보/차강수 기자) 인천도시공사(iH)는 지난 1일 신도시사업단 홍보관에서 iH 임직원, 시공사, 현장별 안전관리 분야 전문가 등이 참석한 가운데 ‘건설현장 안전관리 점검회의’를 개최했다고 밝혔다. 이날 회의에서 참석자들은 올해 현장에서 발생한 안전사고 사례와 원인을 공유하고, 사고 발생 현장의 안전관리 실태와 문제점을 점검했다. 이와 함께 유사 사고 예방을 위한 현장별 안전 대책과 향후 사고 방지 대책의 이행 방안도 논의했다. iH는 이번 회의가 현장의 위험 요인을 재점검하고 안전관리 관계자 간 협력을 강화하는 계기가 될 것",
+    "published_at": "2026-12-05T00:23:42+09:00",
+    "cluster_id": "351d",
+    "publisher": "서울일보",
+    "title_clean": "iH, 건설현장 안전관리 점검회의 개최",
+    "summary": "인천도시공사(iH)가 건설현장 안전관리 점검회의를 개최하여 올해 발생한 안전사고 사례를 공유하고 원인을 분석했다. 현장의 위험요인을 재점검하고 유사 사고 예방을 위한 안전 대책과 방지 방안을 논의했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-05T03:29:50+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32305,22 +32321,6 @@
     "publisher": "yna.co.kr",
     "title_clean": "건설정책硏 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
     "summary": "대한건설정책연구원이 내년 수도권 주택 매매가 2~3%, 전셋값 3~4% 상승을 전망했다. 건설경기는 완만한 개선이 예상되고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T15:17:03+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "내년 수도권 집값 2~3% 상승 전망…서울 외곽·경기 남부 강세 - dailian.co.kr",
-    "link": "https://www.dailian.co.kr/news/view/1721931/?sc=Naver",
-    "description": "김희수 건정연 원장은 “2027년 건설경기는 6년 만에 회복국면에 들어서지만 반도체 중심의 고성장과 달리 현장의 체감 회복은 더디고 지역·업종 간 격차도 커질 것”이라며 “이번 회복을 단순한 반등이 아닌 성숙기...",
-    "published_at": "2026-12-01T14:59:00+09:00",
-    "cluster_id": "9a54",
-    "publisher": "dailian.co.kr",
-    "title_clean": "내년 수도권 집값 2~3% 상승 전망…서울 외곽·경기 남부 강세",
-    "summary": "2027년 수도권 집값이 2~3% 상승할 것으로 전망되며 서울 외곽과 경기 남부가 강세를 보일 것으로 예상된다. 건설경기는 6년 만에 회복국면에 진입하지만 반도체 중심의 고성장과 달리 현장의 체감 회복은 더디고 지역·업종 간 격차가 심화될 것으로 보인다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-01T15:17:03+09:00",
     "importance": 2
