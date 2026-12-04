@@ -5491,6 +5491,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "롯데건설, 광주 최대 민간공원 주주권 다툼 승소…내년 8월 준공 박차 - mk.co.kr",
+    "link": "https://www.mk.co.kr/article/12226193",
+    "description": "대법원, 케이앤지스틸 상고 기각 주식 취득 적법성 인정한 원심 확정 롯데건설이 광주 최대 규모 민간공원 특례사업인 중앙공원 1지구의 주주권 소송에서 최종 승소했다. 4년간 이어진 지분 분쟁이 마무리되면서...",
+    "published_at": "2026-12-04T15:08:00+09:00",
+    "cluster_id": "6785",
+    "publisher": "mk.co.kr",
+    "title_clean": "롯데건설, 광주 최대 민간공원 주주권 다툼 승소…내년 8월 준공 박차",
+    "summary": "롯데건설이 광주 중앙공원 1지구 민간공원 특례사업의 주주권 소송에서 대법원 최종 승소했다. 4년간의 지분 분쟁이 마무리되면서 내년 8월 준공을 목표로 사업을 추진할 수 있게 되었다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T15:16:36+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21475,19 +21491,19 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "IPARK현대산업개발, ‘방화2구역 재개발’ 수주 - 뉴스웰",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83MnI2dDdsY1ZHbG43d3JiNDNaZEI5a3pjS3hGREl1NjdSekhjTkZEOE9DRmdaeFg4WnVKVDI4LU1OeFNjajN3LVU5V2RVdGtwSWZ0REFIOVFFeWlxYl9lTGZfNmpGeFJBMF90MA?oc=5",
-    "description": "IPARK현대산업개발은 3084억원 규모의 방화2구역 재개발정비사업의 시공사로 선정되며, 올해 도시정비 누적 수주액 총 5조2237억원을 달성했다.IPARK현대산업개발은 28일 개최된 방화2구역 재개발정비사업 시공사 선정 총회에서 토지등소유자 참석 300명 중 찬성 282표(94%)를 받았다.방화2구역 재개발은 서울시 강화구 방화동 589-13번지 일원에 지하 3층~지상 최고 16층, 10개 동, 아파트 740세대를 조성하는 도시정비사업으로 공사비 규모는 3084억원에 달한다.방화2구역은 도심 속 개화산과 방화근린공원, 강서둘레길,",
-    "published_at": "2026-11-30T14:52:28+09:00",
-    "cluster_id": "4518",
-    "publisher": "뉴스웰",
-    "title_clean": "IPARK현대산업개발, ‘방화2구역 재개발’ 수주",
-    "summary": "IPARK현대산업개발이 3084억원 규모의 방화2구역 재개발정비사업 시공사로 선정되었으며, 토지등소유자의 94%인 282표의 찬성을 획득했다. 이로써 올해 도시정비 누적 수주액은 총 5조2237억원에 달했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T15:01:21+09:00",
+    "title": "[아유경제_재건축] 현우산호맨션 소규모재건축, 최근 시공자 재입찰 '공... - areyou.co.kr",
+    "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100154",
+    "description": "일반경쟁입찰 방식으로 진행되는 이번 입찰에 참여를 원하는 업체는 ▲「건설산업기본법」 제2조제7호에 따른 건설업자 또는 「주택법」 제7조제1항에 따라 건설업자로 보는 등록사업자 ▲현설에 참석해 조합이...",
+    "published_at": "2026-12-04T15:08:00+09:00",
+    "cluster_id": "a1b5",
+    "publisher": "areyou.co.kr",
+    "title_clean": "[아유경제_재건축] 현우산호맨션 소규모재건축, 최근 시공자 재입찰 '공...",
+    "summary": "현우산호맨션 소규모재건축 프로젝트에서 시공자 재입찰이 진행 중이며, 일반경쟁입찰 방식으로 건설업자 등록사업자의 참여를 모집하고 있다. 현장설명회 참석 등 입찰 참가 조건을 명시하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-04T15:16:36+09:00",
     "importance": 2
   },
   {
@@ -32303,22 +32319,6 @@
     "title_clean": "12·3 비상계엄 2년…국회서 첫 '국민주권의 날' 기념식 개최",
     "summary": "12·3 비상계엄 2주년을 맞아 국회에서 '국민주권의 날' 기념식을 개최했다. 당시 계엄군의 국회 진입을 저지한 국회사무처 직원과 시민들의 증언과 함께 계엄 해제를 주도한 우원식 전 의장이 현장을 돌아봤다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-01T11:54:16+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 신기술",
-    "category": "신기술",
-    "is_company": false,
-    "title": "현대건설·GS건설·현대엔지니어링 '로봇 동맹' … 현장 생산성 높인다 - biz.newdaily.co.kr",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150180.html",
-    "description": "현대엔지니어링은 작업자가 원격으로 조종할 수 있는 외벽도장로봇을 개발해 건설신기술로 지정받는 등 건설 로봇 기술 고도화에 나서고 있다. GS건설 역시 지난 9월 용인 기술연구소에 PoC센터(사전검증센터)를 구축하고...",
-    "published_at": "2026-12-01T11:42:00+09:00",
-    "cluster_id": "4f71",
-    "publisher": "biz.newdaily.co.kr",
-    "title_clean": "현대건설·GS건설·현대엔지니어링 '로봇 동맹' … 현장 생산성 높인다",
-    "summary": "현대건설, GS건설, 현대엔지니어링 등 주요 건설사들이 외벽도장로봇 등 건설 로봇 기술 개발에 협력하며 현장 생산성 향상을 추진 중이다. 건설신기술 지정 및 PoC센터 구축 등을 통해 로봇 기술 고도화에 나서고 있다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-01T11:54:16+09:00",
     "importance": 2
   }
