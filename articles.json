@@ -21542,6 +21542,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "인천도시공사, 건설현장 안전사고 원인 점검…재발 방지 대책 논의 - globalepic.co.kr",
+    "link": "https://www.globalepic.co.kr/view.php?ud=202612041702206806e1e092a28_29",
+    "description": "인천도시공사(iH)는 지난 1일 신도시사업단 홍보관에서 ‘건설현장 안전관리 점검회의’를 열고 올해 발생한 안전사고의 원인과 현장별 재발 방지 대책을 논의했다고 밝혔다. 회의에는 iH 임직원과 시공사 관계자, 현장별...",
+    "published_at": "2026-12-05T06:46:00+09:00",
+    "cluster_id": "a9da",
+    "publisher": "globalepic.co.kr",
+    "title_clean": "인천도시공사, 건설현장 안전사고 원인 점검…재발 방지 대책 논의",
+    "summary": "인천도시공사가 건설현장 안전관리 점검회의를 개최하여 올해 발생한 안전사고의 원인을 분석하고 재발 방지 대책을 논의했다. 시공사 관계자와 함께 현장별 안전관리 강화 방안을 모색하는 적극적 대응 움직임이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-05T06:49:49+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32308,21 +32324,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-01T15:17:03+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "유진기업, 마포 통합사옥 시대 개막… 계열사 간 사업 시너지 강화 - biztribune.co.kr",
-    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363538",
-    "description": "업계 관계자는 \"이번 사옥 통합은 단순한 업무 공간 이전을 넘어 그룹 내 사업 역량을 결집하고 계열사 간 시너지를 극대화하기 위한 전략으로 풀이된다\"며 \"건설경기 불확실성이 지속되는 상황에서 건자재 제조부터...",
-    "published_at": "2026-12-01T15:04:00+09:00",
-    "cluster_id": "e026",
-    "publisher": "biztribune.co.kr",
-    "title_clean": "유진기업, 마포 통합사옥 시대 개막… 계열사 간 사업 시너지 강화",
-    "summary": "유진기업이 마포에 통합사옥을 완성하며 계열사 간 사업 시너지 강화에 나선다. 건설경기 불확실성 속에서 건자재 제조부터 시공까지 수직 계열화를 통해 경쟁력을 강화하려는 전략으로 평가된다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T15:17:03+09:00",
-    "importance": 2
   }
 ]
