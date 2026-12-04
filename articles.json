@@ -5491,6 +5491,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "광주 중앙공원 1지구 주주권 소송, 롯데건설 최종 승소 - sidae.com",
+    "link": "https://www.sidae.com/article/2026120412591041054",
+    "description": "전남광주통합특별시 중앙공원 1지구 주주권 확인 소송에서 대법원이 시행사인 빛고을중앙공원개발과 시공사 롯데건설의 손을 들어줬다. 대법원 민사1부는 지난 3일 케이앤지스틸이 빛고을중앙공원개발과 롯데건설을...",
+    "published_at": "2026-12-04T13:34:00+09:00",
+    "cluster_id": "b640",
+    "publisher": "sidae.com",
+    "title_clean": "광주 중앙공원 1지구 주주권 소송, 롯데건설 최종 승소",
+    "summary": "광주 중앙공원 1지구 주주권 확인 소송에서 대법원이 시행사 빛고을중앙공원개발과 시공사 롯데건설의 손을 들어주며 최종 승소했다. 이는 건설사의 법적 지위와 권리를 인정한 판결로, 대형 프로젝트 시행 과정에서의 분쟁 해결에 긍정적 선례가 될 것으로 보인다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-04T13:41:29+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21475,19 +21491,19 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "스마트건설",
+    "category": "신기술",
     "is_company": false,
-    "title": "IPARK현대산업개발, 6,638억원 규모 광주 산수2구역 재개발 수주 - 한국건설신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SSXRIeVJhMi0yNV9NLXJJV1YzSFZMdTFCNW14NUx6dFU4ZmtLNWRmU1JpOXVhT3JpQl80MDZ4R0tBVnZqcDdTaW04ekdGMldMUmxOZElDdDJjZ0hZTnpCSUx5Z3RGNmEtUkpr?oc=5",
-    "description": "HDC그룹의 IPARK현대산업개발이 광주 산수2구역 재개발정비사업의 시공사로 최종 선정됐다.IPARK현대산업개발은 28일 개최된 광주 산수2구역 시공사 선정총회에서 투표된 총 601표 중 545표(득표율 90.6%)를 얻어 6,638억 원 규모의 도급시공권을 확보했다.광주 산수2구역 재개발정비사업은 전남광주통합특별시 동구 산수동 463-9번지 일원에 지하 3층~지상 최고 39층, 15개 동, 총 1,704세대 규모의 공동주택과 부대복리시설, 근린생활시설을 새로 짓는 사업이다. 사업지는 개통 예정인 광주 도시철도 2호선 산수역과 주요",
-    "published_at": "2026-11-30T14:38:35+09:00",
-    "cluster_id": "c84c",
-    "publisher": "한국건설신문",
-    "title_clean": "IPARK현대산업개발, 6,638억원 규모 광주 산수2구역 재개발 수주",
-    "summary": "HDC그룹의 IPARK현대산업개발이 광주 산수2구역 재개발사업 시공사로 선정되어 6,638억원 규모의 도급시공권을 확보했다. 1,704세대 규모의 공동주택과 부대시설을 건설하는 사업으로, 90.6%의 높은 찬성율로 최종 확정됐다.",
+    "title": "대우건설, AI·로봇으로 건설 현장 디지털화…측량·설계·안전관리 기술... - e-science.co.kr",
+    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141543",
+    "description": "| 이코노미사이언스 김연옥 기자 | 대우건설이 인공지능(AI)과 자율주행 로봇, 드론, 3차원 공간정보 기술을 건설 현장에 적용하며 스마트건설 체계 구축에 속도를 내고 있다. 측량과 설계도면 분석부터 시공 상태 확인...",
+    "published_at": "2026-12-04T13:28:00+09:00",
+    "cluster_id": "cbcc",
+    "publisher": "",
+    "title_clean": "대우건설, AI·로봇으로 건설 현장 디지털화…측량·설계·안전관리 기술... - e-science.co.kr",
+    "summary": "대우건설이 AI, 자율주행 로봇, 드론, 3D 공간정보 기술을 건설 현장에 적용하여 스마트건설 체계를 구축 중이다. 측량, 설계, 시공, 안전관리 등 건설 전 단계의 디지털화를 추진하고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-30T14:46:50+09:00",
+    "collected_at": "2026-12-04T13:41:29+09:00",
     "importance": 2
   },
   {
@@ -32303,22 +32319,6 @@
     "title_clean": "[초점] '오너 4세' GS건설 허윤홍, 연임 앞두고…'성과·사고' 엇갈린 성...",
     "summary": "GS건설 허윤홍 회장이 연임을 앞두고 있으며, 건설경기 침체 속에서도 플랜트·인프라·신사업 등 비주력 부문에서 각 부문 매출 1조원을 돌파하는 성과를 거두었다. 주택 중심의 기존 사업 구조에서 벗어나 다각화된 성장을 이루고 있는 것으로 평가된다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-01T10:40:19+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설로봇 도입·확산 속도전… \"비용·적합성·수용성 장벽 넘어야\" - safetynews.co.kr",
-    "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251882",
-    "description": "첨단 기술이 아니라 위험을 줄이면서 비용이 저렴하고 유지보수가 쉽고 현장 인력이 쉽게 쓸 수 있는 현장 맞춤형 기술이 필요한데, 건설현장 안전관리자 120명을 대상으로 한 조사에서 스마트 안전장비가 제대로...",
-    "published_at": "2026-12-01T10:10:00+09:00",
-    "cluster_id": "1156",
-    "publisher": "safetynews.co.kr",
-    "title_clean": "건설로봇 도입·확산 속도전… \"비용·적합성·수용성 장벽 넘어야\"",
-    "summary": "건설로봇 도입 확산을 위해 첨단 기술보다는 현장 맞춤형 기술이 필요하며, 비용·적합성·수용성이 주요 장벽으로 지적되었다. 현장 안전관리자 조사에서 스마트 안전장비의 실효성 문제가 드러났다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-01T10:40:19+09:00",
     "importance": 2
   }
