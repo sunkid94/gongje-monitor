@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "대한기계설비건설협회 가스공사업협의회·가스안전공사, 탈북민 김장나... - gasnews.com",
+    "link": "https://www.gasnews.com/news/articleView.html?idxno=128056",
+    "description": "대한기계설비건설협회 가스공사업협의회(회장 김영태)와 한국가스안전공사(사장 박경국)는 12월 4일 충북 충주에서 세계탈북여성지원연합(대표 김희연)이 주관하는 '북한이탈주민을 위한 사랑의 김장김치 나눔 행사'에...",
+    "published_at": "2026-12-04T18:52:00+09:00",
+    "cluster_id": "27c4",
+    "publisher": "gasnews.com",
+    "title_clean": "대한기계설비건설협회 가스공사업협의회·가스안전공사, 탈북민 김장나...",
+    "summary": "대한기계설비건설협회 가스공사업협의회와 한국가스안전공사가 충주에서 탈북민 지원을 위한 김장김치 나눔 행사를 개최했다. 양 기관은 총 600만 원의 후원금을 전달하고 직접 김장을 담그며 사회공헌활동을 실천했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-04T19:02:39+09:00",
+    "event_label": "대한기계설비건설협회 탈북민 지원 사랑의 김장김치 나눔 행사 개최",
+    "importance": 5
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32302,22 +32319,6 @@
     "publisher": "megaeconomy.co.kr",
     "title_clean": "GS건설·현대건설·현대엔지니어링, 건설로봇 현장 도입 확대 맞손",
     "summary": "현대엔지니어링이 원격 조종 외벽 도장로봇을 국토교통부 건설신기술로 지정받았으며, GS건설·현대건설과 함께 건설로봇의 현장 도입을 확대하기로 협력했다. 이는 건설업의 자동화·로봇화를 통한 안전성 향상과 생산성 개선으로 이어질 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T14:06:51+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "천안시, 대형 건설공사 지역업체 하도급 참여 확대 모색 - ccdn.co.kr",
-    "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114706",
-    "description": "김석필 부시장은 \"어려운 건설경기 속에서 지역업체의 실질적인 수주 기회를 늘리는 것이 무엇보다 중요하다\"며 \"앞으로도 현장의 목소리를 적극 반영해 지역건설산업의 경쟁력을 높이고 지역경제 활성화에 힘쓰겠다\"고...",
-    "published_at": "2026-12-01T13:52:00+09:00",
-    "cluster_id": "3a8d",
-    "publisher": "ccdn.co.kr",
-    "title_clean": "천안시, 대형 건설공사 지역업체 하도급 참여 확대 모색",
-    "summary": "천안시가 어려운 건설경기 속에서 지역업체의 대형 건설공사 하도급 참여 기회를 확대하기로 모색 중이다. 부시장은 현장의 목소리를 반영해 지역건설산업의 경쟁력 강화와 지역경제 활성화에 힘쓰겠다고 밝혔다.",
     "sentiment": "positive",
     "collected_at": "2026-12-01T14:06:51+09:00",
     "importance": 2
