@@ -21542,6 +21542,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "주택건설협회, 보훈대상자 노후주택 개선 지원 강화 - asiatime.co.kr",
+    "link": "https://www.asiatime.co.kr/article/20261204500343",
+    "description": "국제통화기금(IMF) 외환위기 등 건설경기가 어려운 시기에도 사업을 이어왔다. 10년 이상부터 30년 이상까지 장기간 참여한 기업도 있다. 이번 협약으로 기존 주거환경 개선사업에 전문기관의 안전점검이 더해진다. 보수...",
+    "published_at": "2026-12-05T00:02:00+09:00",
+    "cluster_id": "0b4d",
+    "publisher": "asiatime.co.kr",
+    "title_clean": "주택건설협회, 보훈대상자 노후주택 개선 지원 강화",
+    "summary": "주택건설협회가 보훈대상자의 노후주택 개선 지원을 강화하기로 협약했다. 기존 주거환경 개선사업에 전문기관의 안전점검을 추가하여 사업 품질을 높인다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-05T00:09:57+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32307,22 +32323,6 @@
     "summary": "국토교통부가 주최하고 공공기관 7곳이 공동 주관한 '2026 스마트건설·안전·AI 엑스포'가 성공적으로 개최되었다. 이번 행사는 AI와 로봇 기술을 통해 건설산업의 안전성과 스마트화를 추진하는 미래 건설산업 발전 방향을 제시한 것으로 평가된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-01T15:17:03+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설경기 침체에도 채용문 열렸다···반도건설·서한 등 인력 확보 나... - smartbizn.com",
-    "link": "https://www.smartbizn.com/news/articleView.html?idxno=161167",
-    "description": "| 스마트비즈 = 최형호 기자 | 건설경기 침체로 건설업계 채용시장이 위축된 가운데 주요 건설사들이 현장과 사업 운영에 필요한 실무 인력 확보에 나서고 있다. 신규 채용 규모와 범위가 제한적인 상황에서도 건축·토목...",
-    "published_at": "2026-12-01T14:50:00+09:00",
-    "cluster_id": "2f14",
-    "publisher": "smartbizn.com",
-    "title_clean": "건설경기 침체에도 채용문 열렸다···반도건설·서한 등 인력 확보 나...",
-    "summary": "건설경기 침체 속에서도 반도건설, 서한 등 주요 건설사들이 현장 운영과 사업 추진에 필요한 실무 인력 확보에 나서고 있다. 신규 채용 규모는 제한적이지만 건축·토목 등 핵심 분야 인력 수급에 집중하는 상황이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T15:02:48+09:00",
     "importance": 2
   }
 ]
