@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[국토부] 전문건설공제조합 운영 틀 바꿀 용역 발주 임박 - 국토교통신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13Y3B1NWRwOXlIWVE5QWUwTHlLVnY4WlRuMkF3RlZ5TmNNeUlMZVQzWDcwcW5QZTZwRmN4a1RXOHhqRmN3bFJacVpJZm16c182ZWFTZ0hlTUlSVHVNLWp4dmxXTUNLSUE?oc=5",
+    "description": "이사장 선임안 부결 이후 국회 개혁 압박 거세져국토부, 공제조합 지배구조·기능·권한 재정립 추진국토부 고위 관료 출신 전무이사 선임…경영 독립성도 과제조합원 중심의 책임경영과 건설전문 금융기관으로 거듭나야 전문건설공제조합의 운영체계가 중대한 변화의 기로에 섰다.지난 7월 차기 이사장 선임안 부결을 계기로 경영진 인선 문제가 불거진 데 이어 국정감사에서 운영위원회의 권한 집중과 견제 기능에 대한 문제까지 제기되면서 조합 운영 전반에 대한 개혁 요구가 거세지고 있다.특히 정치권 출신 인사의 이사장 선임 논란이 반복되는 상황에서 최근 국",
+    "published_at": "2026-12-05T13:49:17+09:00",
+    "cluster_id": "039a",
+    "publisher": "국토교통신문",
+    "title_clean": "[국토부] 전문건설공제조합 운영 틀 바꿀 용역 발주 임박",
+    "summary": "국토부가 전문건설공제조합의 지배구조·기능·권한을 재정립하는 용역을 발주하며 개혁을 추진 중이다. 이사장 선임 부결과 국정감사에서의 운영위원회 권한 집중 지적 등으로 조합 운영 전반에 대한 개혁 요구가 거세지고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-05T13:58:43+09:00",
+    "event_label": "전문건설공제조합 운영체계 개혁 용역 발주",
+    "importance": 7
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -21455,6 +21472,22 @@
     "sentiment": "positive",
     "collected_at": "2026-11-30T16:32:39+09:00",
     "importance": 3
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "인천도시공사, 건설현장 안전관리 점검회의 - 일간투데이",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5aWtFR2tFZFJhNV9OTFZpcEZQWThrQmphRExheVRMZkRTeW9jUzNQTWFnWXc3aVZWVjhVNWFlV21lbmk2bmhTZnNGN0ZnaHNrekZ1LTAzQkNTclg3SEh6Qk02VjJ6TGZiY1Ew?oc=5",
+    "description": "[일간투데이 안종삼 기자]인천도시공사(iH)는 지난 1일 신도시사업단 홍보관에서 iH 임직원, 시공사, 현장별 안전관리 분야 전문가 등이 참석한 가운데 ‘건설현장 안전관리 점검회의’를 개최했다고 6일 밝혔다.회의에서 참석자들은 올해 현장에서 발생한 안전사고 사례와 원인",
+    "published_at": "2026-12-05T13:42:26+09:00",
+    "cluster_id": "b00e",
+    "publisher": "일간투데이",
+    "title_clean": "인천도시공사, 건설현장 안전관리 점검회의",
+    "summary": "인천도시공사가 건설현장 안전관리 점검회의를 개최하여 올해 발생한 안전사고 사례와 원인을 분석했다. 임직원, 시공사, 안전전문가 등이 참석하여 현장 안전관리 강화 방안을 논의했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-05T13:58:43+09:00",
+    "importance": 2
   },
   {
     "keyword": "스마트건설",
