@@ -21392,6 +21392,22 @@
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
+    "title": "대구도시개발공사, 대구대공원 공사현장 겨울철 안전점검 - 경북신문",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5R2dkZTVPZldsRTJONlFud3hGZ3pQYThHQWVLNk04Mnc4ODRrNGlBaXJaYi02NHpYZExXYzFRR05xWFF2UFBUNnlQaGFfaUxaNjBpWEVYTl8?oc=5",
+    "description": "대구도시개발공사가 겨울철 건설현장의 화재와 한파 등 안전사고 예방을 위해 현장 점검을 벌였다. 공사는 지난 2일 이재용 사장이 대구대공원 조성공사 현장을 방문해 화재·산불 예방과 한파 대비 안전관리 실태를 ..",
+    "published_at": "2026-12-05T21:20:34+00:00",
+    "cluster_id": "c1bb",
+    "publisher": "경북신문",
+    "title_clean": "대구도시개발공사, 대구대공원 공사현장 겨울철 안전점검",
+    "summary": "대구도시개발공사가 대구대공원 공사현장에서 겨울철 화재, 산불, 한파 등 안전사고 예방을 위한 현장점검을 실시했다. 사장 직접 방문을 통해 안전관리 실태를 점검하고 예방 조치를 강화하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-05T21:28:00+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "[건설산업 기획] 안전·품질·AI·도시정비… 건설업계, 미래 경쟁력 확보에 속도 - 코리아포스트 한글판",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HcUxUbFMway1tTWxyVnFiZG9CVWE5bk44Z0lIWU1ZQ2d0eGFtaWRXMm0ybV9pUjVzUzNGWEdYczUtUHVvQkZWLVMwVEJpaG5ldnh1UFUzWGJ1OGE5ellmMy1kX3lfS0hNZk10TUNR?oc=5",
     "description": "[코리아포스트 한글판 이은숙 기자] 국내 건설업계가 안전관리와 시공품질 향상, 첨단기술 도입, 대규모 도시정비사업 등을 중심으로 미래 경쟁력 확보에 나서고 있다.",
@@ -32299,21 +32315,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-01T15:38:12+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "한화솔루션·LG화학, 中 저가 PVC 차단 나섰지만…美 물량 유입 우려 - newspim.com",
-    "link": "https://www.newspim.com/news/view/20261201000543",
-    "description": "최근 PVC 업황은 중국의 생산설비 증설과 글로벌 건설경기 침체가 맞물리면서 부진을 이어가고 있다. 주요 용도가 건축자재인 만큼 부동산 및 건설경기에 따른 수요 변동이 큰 제품이기 때문이다. 특히 중국은...",
-    "published_at": "2026-12-01T15:10:00+09:00",
-    "cluster_id": "dfa8",
-    "publisher": "newspim.com",
-    "title_clean": "한화솔루션·LG화학, 中 저가 PVC 차단 나섰지만…美 물량 유입 우려",
-    "summary": "중국의 PVC 생산설비 증설과 글로벌 건설경기 침체로 PVC 업황이 부진 중이며, 한화솔루션·LG화학 등 국내 기업들이 중국 저가 제품 차단에 나섰으나 미국 물량 유입 우려가 제기되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T15:38:12+09:00",
-    "importance": 4
   }
 ]
