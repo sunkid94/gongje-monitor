@@ -5457,21 +5457,20 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "충북기계설비건설협회, 한국교통대에 발전기금 기탁 - 충북일보",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKV3hUNlBFTHdyM2pENGtHazBrZ2UxSVQxWlpVUXN1MS1IcTB3Qi1RZHpWb3Q3bmo2Q0VVcU9sM3hkTzYtSzQtREl6Y3BFbnpoRFgtY21pa3FDc3dlc2JYY213?oc=5",
-    "description": "［충북일보］ 대한기계설비건설협회 충청북도회가 최근 기계설비·건설산업 분야의 미래 인재 양성을 위해 국립한국교통대학교에 발전기금 500만 원을 기탁했다. 이번 기탁은 기계설비 및 건설산업 분야의 우수 인재를 육성하고 대학 발전을 지원하기 위해 마련됐다. 충청북도회는 2014년부터 매년 교통대에 발전기금을 전달하며 지역 대학과 산업계의 상생협력에 힘을 보태",
-    "published_at": "2026-11-05T13:54:59+09:00",
-    "cluster_id": "9e5d",
-    "publisher": "충북일보",
-    "title_clean": "충북기계설비건설협회, 한국교통대에 발전기금 기탁",
-    "summary": "대한기계설비건설협회 충청북도회가 기계설비·건설산업 분야 인재 양성을 위해 한국교통대에 500만 원의 발전기금을 기탁했다. 2014년부터 매년 지속해온 기탁으로 지역 대학과 산업계 상생협력을 도모하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-05T13:59:38+09:00",
-    "event_label": "대한기계설비건설협회 한국교통대에 발전기금 500만 원 기탁",
-    "importance": 5
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "네팔 대홍수 희생자 DNA로 신원 확인…4개월 만에 가족 품으로 돌아간다 - khan.co.kr",
+    "link": "https://www.khan.co.kr/article/202612051403001",
+    "description": "수력발전소 건설 현장에서 일하다 실종된 두산에너빌리티 소속 6명과 한국남동발전 소속 3명이다. 사망자 공식 판정은 유족들이 법적 절차를 밟을 수 있도록 하기 위한 조치이기도 하다. 기존 네팔 법률은 실종자가...",
+    "published_at": "2026-12-05T14:03:00+09:00",
+    "cluster_id": "f79a",
+    "publisher": "khan.co.kr",
+    "title_clean": "네팔 대홍수 희생자 DNA로 신원 확인…4개월 만에 가족 품으로 돌아간다",
+    "summary": "네팔 수력발전소 건설 현장에서 실종된 두산에너빌리티 6명과 한국남동발전 3명이 DNA 검사로 신원 확인되었다. 유족들의 법적 절차 진행과 유해 송환을 위한 조치로 사망자 공식 판정이 이루어졌다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-05T14:08:32+09:00",
+    "importance": 4
   },
   {
     "keyword": "대우건설",
@@ -21456,22 +21455,6 @@
     "sentiment": "positive",
     "collected_at": "2026-11-30T16:43:21+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "두산에너빌리티, 매출 3.17% 규모 고양창릉복합 발전소 공사 수주 - topstarnews.net",
-    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289783",
-    "description": "두산에너빌리티(034020)가 한국거래소에 제출한 공시에 따르면 한국남부발전(주)과 '고양창릉복합 발전소 일괄 설치조건부 구매' 단일판매·공급계약을 체결했다. 계약금액은 541,818,181,819원이며 부가가치세는...",
-    "published_at": "2026-11-30T16:20:00+09:00",
-    "cluster_id": "14f7",
-    "publisher": "topstarnews.net",
-    "title_clean": "두산에너빌리티, 매출 3.17% 규모 고양창릉복합 발전소 공사 수주",
-    "summary": "두산에너빌리티가 한국남부발전과 고양창릉복합 발전소 일괄 설치조건부 구매 계약을 체결했으며, 계약금액은 약 5,418억 원 규모다. 이는 회사 매출의 3.17%에 해당하는 규모의 수주로 기계설비건설업체의 매출 증가에 긍정적인 영향을 미칠 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T16:32:39+09:00",
-    "importance": 3
   },
   {
     "keyword": "건설현장 안전",
