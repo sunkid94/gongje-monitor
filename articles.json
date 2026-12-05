@@ -5508,23 +5508,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "뱅크오브호프, 건설공제조합과 업무협약 - koreadaily.com",
-    "link": "https://www.koreadaily.com/article/20261104180257650",
-    "description": "",
-    "published_at": "2026-11-05T11:04:00+09:00",
-    "cluster_id": "c65e",
-    "publisher": "koreadaily.com",
-    "title_clean": "뱅크오브호프, 건설공제조합과 업무협약",
-    "summary": "뱅크오브호프가 건설공제조합과 업무협약을 체결했습니다. 구체적인 협약 내용이 제시되지 않아 상세 평가는 어렵습니다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-05T11:09:33+09:00",
-    "event_label": "건설공제조합 뱅크오브호프와 업무협약 체결",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21522,6 +21505,22 @@
     "summary": "HDC그룹 IPARK현대산업개발이 광주 산수2구역(6638억 원)과 서울 방화2구역(3084억 원) 재개발 사업의 시공사로 선정되어 총 97억 원대 규모 수주를 확보했다. 도시정비 시장에서의 지속적인 수주 수득으로 건설업계의 사업 기회 확대를 의미한다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T16:32:39+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대 - news.bbsi.co.kr",
+    "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122946",
+    "description": "대우건설이 인공지능(AI)과 로봇, 디지털 공간정보 등 첨단기술을 건설 현장에 접목하며 스마트건설 혁신을 확대하고 있습니다. 대우건설은 지난달 25일부터 27일까지 경기도 고양시 킨텍스에서 열린 '2026 스마트건설...",
+    "published_at": "2026-12-05T11:36:00+09:00",
+    "cluster_id": "7c5b",
+    "publisher": "news.bbsi.co.kr",
+    "title_clean": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대",
+    "summary": "대우건설이 AI, 로봇, 디지털 공간정보 등 첨단기술을 건설 현장에 적용하여 스마트건설 혁신을 추진 중입니다. 이는 건설업계의 생산성 향상과 기술 고도화를 선도하는 사례로, 업계 전반의 디지털 혁신 추세를 반영합니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-05T11:38:43+09:00",
     "importance": 2
   },
   {
