@@ -21355,6 +21355,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "롯데·CJ·쿠팡 입주 물류센터에 몰리는 자금…건설 불황의 역설 - greened.kr",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=356550",
+    "description": "롯데 제공 건설경기 침체로 신규 물류센터 공급이 줄어들면서 롯데글로벌로지스와 CJ대한통운, 쿠팡 등 대기업이 입주한 기존 물류센터에 투자자금이 몰리고 있다. 건설 불황이 오히려 기존 물류센터의 투자 매력을...",
+    "published_at": "2026-12-06T08:29:00+09:00",
+    "cluster_id": "cc67",
+    "publisher": "greened.kr",
+    "title_clean": "롯데·CJ·쿠팡 입주 물류센터에 몰리는 자금…건설 불황의 역설",
+    "summary": "건설경기 침체로 신규 물류센터 공급이 감소하면서, 기존 물류센터에 투자자금이 집중되고 있다. 대기업 입주 물류센터의 투자 매력이 높아지는 현상이 나타나고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-06T08:37:49+09:00",
+    "importance": 5
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32297,21 +32313,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-01T15:38:12+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "가전·가구 소매판매, 2020년 이후 최저…건설경기 위축 영향 - hani.co.kr",
-    "link": "https://www.hani.co.kr/arti/economy/economy_general/1289968.html",
-    "description": "소비가 둔화하면서 반드시 필요하지 않은 물품에는 돈을 덜 쓰는데다, 건설경기 침체로 입주 수요가 낮아진 영향이다. 1일 국가데이터처의 10월 계절조정 소매판매액 지수(2020=100)를 보면, 가전은 71.0, 가구는 67....",
-    "published_at": "2026-12-01T15:20:00+09:00",
-    "cluster_id": "c174",
-    "publisher": "hani.co.kr",
-    "title_clean": "가전·가구 소매판매, 2020년 이후 최저…건설경기 위축 영향",
-    "summary": "10월 가전·가구 소매판매가 2020년 이후 최저 수준으로 하락했다. 소비 둔화와 건설경기 침체로 인한 입주 수요 감소가 주요 원인이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T15:38:12+09:00",
-    "importance": 4
   }
 ]
