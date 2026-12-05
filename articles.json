@@ -5372,23 +5372,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "대한기계설비건설협회 충북도회, 한국교통대에 발전기금 500만원 기탁 - dynews.co.kr",
-    "link": "https://www.dynews.co.kr/news/articleView.html?idxno=872737",
-    "description": "［동양일보 윤규상 기자］ 대한기계설비건설협회 충청북도회가 5일 한국교통대에 발전기금 500만원을 기탁했다. 충청북도회는 지난 2014년부터 매년 발전기금을 기탁하며 지역 대학과 산업계 상생 협력에 힘을 보태고...",
-    "published_at": "2026-11-05T17:20:00+09:00",
-    "cluster_id": "a0eb",
-    "publisher": "dynews.co.kr",
-    "title_clean": "대한기계설비건설협회 충북도회, 한국교통대에 발전기금 500만원 기탁",
-    "summary": "대한기계설비건설협회 충청북도회가 한국교통대에 발전기금 500만원을 기탁했다. 2014년부터 매년 기탁하며 지역 대학과 산업계 상생 협력을 지속하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-05T17:30:10+09:00",
-    "event_label": "대한기계설비건설협회 충청북도회 한국교통대 발전기금 500만원 기탁",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21387,6 +21370,22 @@
     "sentiment": "positive",
     "collected_at": "2026-11-30T16:43:21+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "[국토부] 철도 데이터 행정의 민낯② - 국토교통신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6Umc1WGZlWlp0VzExZC1WYVJhYkYwWTJlSEZSQ0wzY3AtdVFUSTFHc2Y5bTRwTmZnaGtCbFlQNEpRakEyaE5ZT1lENHdKMWNoOWxiOHFueTVvbGJVMVI5VkpjSWlHbW8?oc=5",
+    "description": "철도공단·코레일, 건설·유지관리 데이터 통합에 오랜 시간 소요2024년 철도시설 종합정보시스템 개통…추가 고도화에 막대한 예산 필요건설 당시 지반조사·시공·계측 원천데이터 실제 활용 여부 따져야시스템 구축 중심에서 데이터 활용 중심으로 정책 대전환 필요 철도시설 정보화 사업이 도대체 어디로 가고 있는 것인가.국가철도공단과 한국철도공사가 철도시설 정보 통합관리를 위해 막대한 예산을 투입했지만 국가 차원의 철도안전정보 통합분석은 여전히 어려운 실정이다.최근 국토교통부가 마련한 ‘철도안전정보 데이터 통합관리 기획연구’ 제안요청서를 계기로",
+    "published_at": "2026-12-05T17:28:06+09:00",
+    "cluster_id": "57bb",
+    "publisher": "국토교통신문",
+    "title_clean": "[국토부] 철도 데이터 행정의 민낯②",
+    "summary": "국가철도공단과 한국철도공사의 철도시설 정보 통합관리가 막대한 예산 투입에도 불구하고 실질적인 데이터 활용과 안전정보 통합분석에 어려움을 겪고 있다. 2024년 철도시설 종합정보시스템 개통 예정이나 추가 고도화에 추가 예산이 필요하며, 시스템 구축 중심에서 데이터 활용 중심으로의 정책 전환이 요구된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-05T17:38:05+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설현장 안전",
