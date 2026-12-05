@@ -5406,23 +5406,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "대한기계설비건설협회 충북도회, 국립한국교통대에 발전기금 전달 - 이뉴스투데이",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XOXZKSUlyMzJUeHYxY1hqaktoR3dhRHJNUkFxUk45VGkydTVTejZnQ0Z4R2VEUGhKWmptVFJLekwxZzhFZE5FbVJmV2xDdnRiX2ZwaDRpcjUyOTNXQXpXWlNYenZqQ2d1amRoNVh1SF_SAXRBVV95cUxNeE5KcGZBaGhmZkM5eC05dWJkN21Dc29yQ2ctSGlRSUkwSElXZ185bEo5ZFlkNWhWTEZETXRwZzFaM1AwdHgwV0taNnNiNDhjM05adV8wMVdiVGJTNGs0bWlGc19SOG15SmN1Z1lJSHR1NG9ncQ?oc=5",
-    "description": "[이뉴스투데이 정영미 기자] 국립한국교통대학교(총장 윤승조)가 대한기계설비건설협회 충청북도회로부터 대학 발전기금 500만원을 전달받았다. 대학은 지난 4일 충주캠퍼스 총장실에서 대학 주요 보직자와 협회 관계자들이 참석한 가운데 발전기금 기탁식을 개최했다고 밝혔다.대한기계설비건설협회 충",
-    "published_at": "2026-11-05T16:30:43+09:00",
-    "cluster_id": "594b",
-    "publisher": "이뉴스투데이",
-    "title_clean": "대한기계설비건설협회 충북도회, 국립한국교통대에 발전기금 전달",
-    "summary": "대한기계설비건설협회 충청북도회가 국립한국교통대학교에 500만원의 발전기금을 기탁했다. 업계 단체의 교육기관 지원 활동으로, 사회공헌 차원의 기부금이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-05T16:49:36+09:00",
-    "event_label": "대한기계설비건설협회 국립한국교통대학교에 발전기금 500만원 기탁",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21420,6 +21403,22 @@
     "summary": "롯데건설이 구조화 금융 기법을 활용하여 자금 조달 방식을 다변화하고 있으며, 내년 20여 개 현장 준공을 앞두고 1조1000억원 규모의 유동성을 선제적으로 확보하고 있다. 이는 건설사의 자금난 완화 및 재무 건전성 강화 노력으로 평가된다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T16:43:21+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "(사)대전건설건축자재협회, 제7대 고종국 회장 취임… \"지역 건설경기 활성화 앞장\" - 중도일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZZE1OenpJd185d1p6dDRaendUSTRDTHRVQWhUd0R6UFFDM2VzaW5TczgyMGpxN2t0WGJ0cFpva1lmSkE4TW5BbG9XZ2hGc2k4XzFQQ1JDVHlTSDRZM2gyTDhGSkI?oc=5",
+    "description": "사단법인 대전건설건축자재협회가 제7대 고종국 회장 취임을 계기로 회원사 상생 기반 확대와 지역 건설경기 활성화에 나선다. 협회는 4일 대전 유성구 라도무스에서 회원사 및 내빈 등..",
+    "published_at": "2026-12-05T16:04:06+09:00",
+    "cluster_id": "2e79",
+    "publisher": "중도일보",
+    "title_clean": "(사)대전건설건축자재협회, 제7대 고종국 회장 취임… \"지역 건설경기 활성화 앞장\"",
+    "summary": "대전건설건축자재협회가 제7대 고종국 회장의 취임을 통해 회원사 상생 기반 확대와 지역 건설경기 활성화를 추진한다. 협회는 회원사 및 내빈이 참석한 취임식을 개최하며 새로운 리더십 출범을 알렸다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-05T16:58:03+09:00",
     "importance": 2
   },
   {
