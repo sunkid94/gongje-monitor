@@ -21457,6 +21457,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "GS건설, 여의도 삼익·은하 등 이틀간 1.6조 수주 - https://www.2news.co.kr/",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sYko2XzlxU2ZRc2NyQ0pDLW9uS0VPai1NN2VKd3U1TFliVWkwYm9DcDJGYmxUUWVaX3FZcTJhZFFDdXBDOS03ZDJXWnlmVUFCd2N1bU90UTF0S0M0eWF0S2ZVN0wtOXFu?oc=5",
+    "description": "GS건설이 서울 여의도 삼익아파트에 이어 은하아파트 재건축 시공권까지 연달아 확보하며 이틀간 총 1조 6208억 원 규모의 도시정비사업 수주고를 올렸다.6일 뉴스",
+    "published_at": "2026-12-06T17:10:00+09:00",
+    "cluster_id": "4813",
+    "publisher": "https://www.2news.co.kr/",
+    "title_clean": "GS건설, 여의도 삼익·은하 등 이틀간 1.6조 수주",
+    "summary": "GS건설이 여의도 삼익아파트와 은하아파트 재건축 사업의 시공권을 연달아 확보했다. 이틀간 총 1조 6208억 원 규모의 도시정비사업 수주고를 기록했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-06T18:08:12+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32302,22 +32318,6 @@
     "summary": "내년 철강 수요가 4500만톤 수준으로 감소할 것으로 예상된다. 건설경기 침체로 철근 수요가 줄어들고 있으며, 자동차 등 제조업의 회복 지연이 추가적인 악재로 작용하고 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-01T17:33:33+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설현장 일용직 부정수급자 79명 적발 - 대한전문건설신문",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=327732",
-    "description": "중부지방고용노동청이 조사를 통해 79명의 부정수급자를 적발하고 11억3600만원 규모의 반환 명령을 내렸다.중부노동청은 건설현장 일용근로자 부정수급 정기 기획조사를 통해 부정수급자 79명을 적발하고, 이중 70명(11월26일 기준)을 고용보험법 위반 혐의로 관할 공소청에 송치했다고 30일 밝혔다. 나머지 9명도 조만간 같은 혐의로 송치할 계획이다. 이들이 부정수급한 금액은 총 8억1000만원에 달한다.인천에 거주하는 30대 여성 A씨는 건설현장에서 근무하다 퇴직한 것처럼 실업급여를 신청하는 수법으로 2022년과 2024년, 올해 총",
-    "published_at": "2026-12-01T17:09:21+09:00",
-    "cluster_id": "e48c",
-    "publisher": "대한전문건설신문",
-    "title_clean": "건설현장 일용직 부정수급자 79명 적발",
-    "summary": "중부지방고용노동청이 건설현장 일용직 근로자의 부정수급 적발에 나섰으며, 79명을 적발하고 11억3600만원의 반환 명령을 내렸다. 적발된 근로자들은 퇴직한 것처럼 위장하여 실업급여를 부정수급한 혐의로 고용노동청에 송치되었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T17:18:12+09:00",
     "importance": 4
   }
 ]
