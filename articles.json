@@ -21457,6 +21457,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "GS건설, 여의도 삼익·은하 재건축 등 1조 6208억원 수주 - 천지일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VU2ExWTBTa0lRYTFCdFBJTVhDVnRkd1dQdjZWOTRuUzZMZHpKa01LTHZsbU52dGs4ZkR2ZVRjYlZadmlHOXg0NzcxNnBfYklBSWE3M2drVEM1cTVwaFlEYk5pU2g0N2s3Rmc?oc=5",
+    "description": "[천지일보=정다준 기자] GS건설이 서울 중랑구와 영등포구에서 총 1조 6208억원 규모의 도시정비사업 3건을 수주했다. 올해 도시정비사업 누적 수주액은 8조 9572억원으로 늘어 역대 최대 실적을 경신했다.GS건설은 지난 5일 중랑구 사가정역 인근 도심복합사업과 영등포구 여의도 삼익",
+    "published_at": "2026-12-06T19:46:49+09:00",
+    "cluster_id": "14f9",
+    "publisher": "천지일보",
+    "title_clean": "GS건설, 여의도 삼익·은하 재건축 등 1조 6208억원 수주",
+    "summary": "GS건설이 서울 중랑구와 영등포구에서 총 1조 6208억원 규모의 도시정비사업 3건을 수주했다. 올해 누적 수주액이 8조 9572억원으로 역대 최대 실적을 기록했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-06T21:28:21+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32303,21 +32319,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-01T18:38:19+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "DL이앤씨, 오너 심야 소집에 부실시공 의혹까지...\"충분히 소명할 것\" - newslock.co.kr",
-    "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141487",
-    "description": "노동당국은 감독 과정에서 법 위반 사항이 확인되면 관련 법에 따라 조치할 방침이다. 앞서 이 회장은... 서울시는 DL이앤씨가 시공한 인천 연수구 송도동 'e편한세상 송도'와 관련해 건설산업기본법 위반 혐의로...",
-    "published_at": "2026-12-01T18:06:00+09:00",
-    "cluster_id": "f667",
-    "publisher": "newslock.co.kr",
-    "title_clean": "DL이앤씨, 오너 심야 소집에 부실시공 의혹까지...\"충분히 소명할 것\"",
-    "summary": "DL이앤씨가 오너 심야 소집과 부실시공 의혹으로 논란 중이며, 노동당국은 법 위반 사항 적발 시 조치할 방침입니다. 서울시는 송도 'e편한세상 송도' 건설산업기본법 위반 혐의로 조사 중입니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T18:17:51+09:00",
-    "importance": 4
   }
 ]
