@@ -21491,6 +21491,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "안전모 감지부터 무인 배송까지…AI·로봇이 바꾸는 미래 건설현장[출동... - newsis.com",
+    "link": "https://www.newsis.com/view/NISX20261125_0003882833",
+    "description": "지난달 25일 경기도 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI 엑스포'에서는 이러한 변화를 보여주는 다양한 기술이 소개됐다. 건설현장의 위험을 감지하는 AI부터 사람을 대신해 작업하는 로봇, 완공된...",
+    "published_at": "2026-12-07T05:30:00+09:00",
+    "cluster_id": "f1d1",
+    "publisher": "newsis.com",
+    "title_clean": "안전모 감지부터 무인 배송까지…AI·로봇이 바꾸는 미래 건설현장[출동...",
+    "summary": "2026 스마트건설·안전·AI 엑스포에서 건설현장의 안전 감지 AI, 작업 대체 로봇 등 미래 건설 기술이 소개되었다. AI와 로봇 기술이 건설현장의 위험 관리와 작업 효율화를 주도할 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T05:33:01+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32305,21 +32321,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-01T22:06:33+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "퇴근 미루고 두 시간 기다린 주민…이 대통령이 찾은 대구 월배시장 - kyongbuk.co.kr",
-    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092831",
-    "description": "\"올해 건설경기가 너무 좋지 않아 일감이 크게 줄었습니다. 대통령께서 지역 민생경제를 살리는 데 힘을 보태주셨으면 좋겠습니다.\" 1일 이재명 대통령이 방문한 대구 달서구 월배시장 일대에는 대통령을 직접 보기 위해...",
-    "published_at": "2026-12-01T21:18:00+09:00",
-    "cluster_id": "f774",
-    "publisher": "kyongbuk.co.kr",
-    "title_clean": "퇴근 미루고 두 시간 기다린 주민…이 대통령이 찾은 대구 월배시장",
-    "summary": "이재명 대통령이 대구 월배시장을 방문하여 건설경기 부진으로 일감이 줄어든 주민의 애로사항을 청취했다. 건설업계의 경기 악화 현황이 드러났으며 민생경제 활성화를 바라는 현장의 목소리가 보도되었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T21:39:01+09:00",
-    "importance": 4
   }
 ]
