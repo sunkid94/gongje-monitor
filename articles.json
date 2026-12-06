@@ -21491,6 +21491,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "국토부·고용부, 건설 추락사고 예방 콘텐츠 16점 선정 - BBS 불교방송",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZclZpOVFKSTZhMmVHbzU3QVVMbUFaVjRGLWhRdkUyQVZPcnR2dllzWXhiTkFNVlpwazhuM1g1bnZJREl5Q0hvQkdmVkJfLTZfRWNQb3MzWVFmTFNhcmFXSXFwV3ZJSFBSTTFz?oc=5",
+    "description": "국토교통부와 고용노동부가 건설현장 추락사고 예방을 위한 콘텐츠 공모전에서 수상작 16점을 선정하고 지난 4일 시상식을 개최했습니다.이번 공모전은 건설현장 사망사고 가운데 가장 큰 비중을 차지하는 추락사고를 예방하고 안전의식을 높이기 위해 마련됐습니다.지난 9월 14일부터 10월 13일",
+    "published_at": "2026-12-06T22:13:58+09:00",
+    "cluster_id": "c318",
+    "publisher": "BBS 불교방송",
+    "title_clean": "국토부·고용부, 건설 추락사고 예방 콘텐츠 16점 선정",
+    "summary": "국토교통부와 고용노동부가 건설현장 추락사고 예방을 위한 콘텐츠 공모전에서 수상작 16점을 선정하고 시상식을 개최했다. 건설현장 사망사고의 주요 원인인 추락사고 예방과 안전의식 고취를 목표로 진행된 행사다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-06T22:28:11+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32304,22 +32320,6 @@
     "summary": "건설정책연구원이 내년 건설투자를 전년 대비 2.5% 증가로 전망했다. 다만 증가율에 비해 체감 회복도는 낮을 것으로 예측했다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-01T18:59:12+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "포스코 임단협 합의…광양시 “상생 결단 환영” - jndn.com",
-    "link": "http://www.jndn.com/article.php?aid=1796116886444158107",
-    "description": "박 시장은 서한문에서 철강산업이 중국산 공급 과잉과 건설경기 침체 등으로 어려움을 겪는 상황에서 노사가 서로 입장을 존중하고 합의에 이른 점에 의미를 부여했다. 장기간 이어진 교섭 과정에서 인내와 노력을...",
-    "published_at": "2026-12-01T18:24:00+09:00",
-    "cluster_id": "113e",
-    "publisher": "jndn.com",
-    "title_clean": "포스코 임단협 합의…광양시 “상생 결단 환영”",
-    "summary": "포스코가 임단협 합의를 도출했으며, 광양시가 노사의 상생 결단을 환영했다. 철강산업의 중국산 공급 과잉과 건설경기 침체 속에서 이루어진 합의로 평가된다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T18:38:19+09:00",
     "importance": 2
   }
 ]
