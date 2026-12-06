@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "20년 베테랑도 참변…여수산단 끊이지 않는 '산재' - kjmbc.co.kr",
+    "link": "https://kjmbc.co.kr/NewsArticle/1549004",
+    "description": "* 문길주 / 전라남도산업안전지킴이 단장 \"(연말을 앞두고)대정비, 소정비가 많이 이뤄지다보니까 협력업체 노동자들, 플랜트 건설노동자들, 사내 하청 노동자들이 위험에 많이 노출돼 있고…\" 끊임없는 사고와 대책에도...",
+    "published_at": "2026-12-07T07:45:00+09:00",
+    "cluster_id": "253b",
+    "publisher": "kjmbc.co.kr",
+    "title_clean": "20년 베테랑도 참변…여수산단 끊이지 않는 '산재'",
+    "summary": "여수산단에서 연말 대소정비 시즌에 협력업체 및 하청 노동자들의 산재사고가 계속 발생하고 있다. 20년 경력 베테랑도 피해를 입을 정도로 위험 노출이 심각한 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-07T07:48:14+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32304,22 +32320,6 @@
     "publisher": "breaknews.com",
     "title_clean": "전남광주통합시, 7200억 투입해 반도체산단에 하루 30만t 하수재이용수...",
     "summary": "전남광주 통합시가 반도체산단 하수재이용수 공급을 위해 7200억 원을 투입하는 프로젝트에서 지역 건설업체의 입찰 참여 기회를 확대한다. 이를 통해 지역 건설경기 활성화와 일자리 창출에 기여할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-02T09:35:46+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "제이씨에프테크놀러지·LG CNS 등 4개사, 'AI 모듈러 홈' 추진 - newsquest.co.kr",
-    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306311",
-    "description": "4개 기업은 지난 11월 25일 스마트건설·안전 AI 엑스포 전시장에서 'AI 모듈러 홈 사업 공동 추진 업무협약(MOU)'을 체결했다고 2일 밝혔다. 협약에 따라 4개 기업은 AI 모듈러 홈의 공동 기획부터 기술개발, 실증, 마케팅 및...",
-    "published_at": "2026-12-02T09:18:00+09:00",
-    "cluster_id": "9eae",
-    "publisher": "newsquest.co.kr",
-    "title_clean": "제이씨에프테크놀러지·LG CNS 등 4개사, 'AI 모듈러 홈' 추진",
-    "summary": "제이씨에프테크놀러지, LG CNS 등 4개사가 AI 모듈러 홈 사업 추진을 위한 업무협약을 체결했다. 공동 기획부터 기술개발, 실증, 마케팅까지 전 단계에서 협력하여 스마트 주택 시장을 개척할 계획이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-02T09:35:46+09:00",
     "importance": 2
