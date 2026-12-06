@@ -21491,6 +21491,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "현대제철·동국제강, 포항 고철 매입가 또 내린다 - kbmaeil.com",
+    "link": "https://www.kbmaeil.com/article/20261206500481",
+    "description": "건설경기 둔화로 철근·형강 출하가 부진한 가운데 제강사들이 원료비 부담과 재고 조절에 나선 모습이다. 철강업계에 따르면 현대제철(인천·당진·포항)과 동국제강(인천·포항)을 비롯해 한국철강, 대한제강 등 주요...",
+    "published_at": "2026-12-06T23:02:00+09:00",
+    "cluster_id": "7a9d",
+    "publisher": "kbmaeil.com",
+    "title_clean": "현대제철·동국제강, 포항 고철 매입가 또 내린다",
+    "summary": "건설경기 둔화로 철근·형강 수요가 감소하면서 제강사들이 고철 매입가를 인하하고 있다. 현대제철, 동국제강 등 주요 철강사들이 원료비 부담 완화와 재고 조절에 나서는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-06T23:08:11+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32304,22 +32320,6 @@
     "summary": "대전의료원 신축 프로젝트가 턴키 발주 방식으로 진행되면서 지역 건설업계가 참여 기회를 잃게 되었다. 경기 침체 속에서 지역업계와의 상생을 고려하지 않은 시의 행정 효율 중심 의사결정이 비판받고 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-01T19:13:36+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "내수부진에 막혔을 뿐… 해외선 잘나간 K-철강 - dt.co.kr",
-    "link": "https://www.dt.co.kr/article/12098369?ref=naver",
-    "description": "하지만 국내에서는 건설경기 침체에 따라 철근 수요가 회복되지 못하면서 부진이 이어지고 있다. 한국철강협회에 따르면 올해 1월부터 9월까지 철근 내수 판매는 약 468만톤으로 전년 동기보다 5.9% 감소했다. 내수...",
-    "published_at": "2026-12-01T18:40:00+09:00",
-    "cluster_id": "2157",
-    "publisher": "dt.co.kr",
-    "title_clean": "내수부진에 막혔을 뿐… 해외선 잘나간 K-철강",
-    "summary": "K-철강이 해외시장에서는 호조를 보이고 있으나, 국내 건설경기 침체로 철근 내수 수요가 회복되지 못하고 있다. 올해 1월부터 9월까지 철근 내수 판매가 전년 동기대비 5.9% 감소했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T18:59:12+09:00",
     "importance": 4
   }
 ]
