@@ -5491,6 +5491,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "롯데건설, '서초 롯데캐슬 아트팰리스' 146가구 분양 - koreareport.co.kr",
+    "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55593",
+    "description": "롯데건설이 서울 서초구 서초동 '서초 롯데캐슬 아트팰리스'의 사이버 견본주택을 열고 전용면적 35~46㎡ 아파트 146가구를 일반분양한다. 준공 후 분양하는 단지로, 오는 14일 특별공급을 시작해 내년 1월 계약을...",
+    "published_at": "2026-12-06T22:00:00+09:00",
+    "cluster_id": "4027",
+    "publisher": "koreareport.co.kr",
+    "title_clean": "롯데건설, '서초 롯데캐슬 아트팰리스' 146가구 분양",
+    "summary": "롯데건설이 서초동에서 '서초 롯데캐슬 아트팰리스' 146가구를 분양한다. 전용면적 35~46㎡의 소형 아파트로 14일 특별공급을 시작해 내년 1월 계약 예정이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-06T22:03:16+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21472,22 +21488,6 @@
     "summary": "IPARK현대산업개발이 광주 산수2구역과 서울 방화2구역 재개발정비사업을 수주하며 올해 정비사업 누적 수주액 5조원을 돌파했다. 건설사의 수주 증가로 건설업계에 긍정적 신호를 보내고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T17:35:23+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현대산업개발, AI로 0.2㎜ 균열 찾는다 - asiatoday.co.kr",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011730",
-    "description": "아시아투데이 전원준 기자 = IPARK현대산업개발이 드론으로 촬영한 건설 현장 영상을 인공지능(AI)으로 분석해 0.2㎜ 이상 미세 균열을 찾아내는 공사 관리 시스템을 도입한다. 골조를 3차원(3D)으로 재현해 설계와 실제...",
-    "published_at": "2026-11-30T17:06:00+09:00",
-    "cluster_id": "8587",
-    "publisher": "asiatoday.co.kr",
-    "title_clean": "IPARK현대산업개발, AI로 0.2㎜ 균열 찾는다",
-    "summary": "IPARK현대산업개발이 드론 촬영 영상을 AI로 분석하여 0.2㎜ 이상의 미세 균열을 감지하는 건설 현장 관리 시스템을 도입한다. 3D 골조 재현을 통해 설계와 실제 공사의 편차를 파악하는 등 건설 관리의 효율성과 품질 관리를 강화하는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T17:14:12+09:00",
     "importance": 2
   },
   {
