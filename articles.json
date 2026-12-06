@@ -21491,6 +21491,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "주종섭 전 의원, '2026 대한민국 민주공헌대상' 수상 - nocutnews.co.kr",
+    "link": "https://www.nocutnews.co.kr/news/6617722?utm_source=naver&utm_medium=article&utm_campaign=20261206221629",
+    "description": "특히 1980대 전두환·노태우 군사독재정권에 항거와 건설노동자들의 노동기본권 향상을 위한 노동운동으로 두 차례 구속됐고, 대학도 제적되어 학업이 중단됐으나, 사면복권됐고, 민주화운동 유공자(관련자)로...",
+    "published_at": "2026-12-06T22:17:00+09:00",
+    "cluster_id": "bed0",
+    "publisher": "nocutnews.co.kr",
+    "title_clean": "주종섭 전 의원, '2026 대한민국 민주공헌대상' 수상",
+    "summary": "주종섭 전 의원이 민주화운동 유공자로서 2026 대한민국 민주공헌대상을 수상했다. 1980년대 군사독재정권에 항거하고 건설노동자의 노동기본권 향상을 위해 활동한 공로를 인정받았다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-06T22:23:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32303,22 +32319,6 @@
     "title_clean": "포스코 임단협 합의…광양시 “상생 결단 환영”",
     "summary": "포스코가 임단협 합의를 도출했으며, 광양시가 노사의 상생 결단을 환영했다. 철강산업의 중국산 공급 과잉과 건설경기 침체 속에서 이루어진 합의로 평가된다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-01T18:38:19+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설 한파에도… 현대L&C, 태양광 방수 수주 훈풍 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202612011813162423",
-    "description": "건설경기 침체로 건자재 시장이 위축된 가운데 현대L&C가 태양광 설비용 방수 시장에서 성장세를 이어가고 있다. 기업들이 전기요금 부담을 줄이기 위해 공장과 물류센터 지붕에 태양광 설비를 도입하면서 관련 방수...",
-    "published_at": "2026-12-01T18:14:00+09:00",
-    "cluster_id": "7665",
-    "publisher": "fnnews.com",
-    "title_clean": "건설 한파에도… 현대L&C, 태양광 방수 수주 훈풍",
-    "summary": "건설경기 침체 속에서도 현대L&C가 태양광 설비용 방수 시장에서 성장세를 지속하고 있다. 기업들의 전기요금 절감을 위한 태양광 설비 도입 확대로 관련 방수 수주가 증가하고 있는 상황이다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-01T18:38:19+09:00",
     "importance": 2
   }
