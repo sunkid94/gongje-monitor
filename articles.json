@@ -21491,6 +21491,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "칠곡군, 건축안전지킴이 편성해 화재 취약 공사장 41개소 안전점검 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EcG9vaTlvcF90WUVNRDZzU0ZRbUdRTnlzdDVfMXhSWVlSc1FobmJNby0taVFxVlRiRGZNMW1uVVV3UlFhcl9TMWJ5b3paSjdoTEFFbW9tYVVSYmYwY0lXaC1QdS0?oc=5",
+    "description": "매일일보 = 이정수 기자 | 칠곡군은 공무원과 건축·토목 관련 전문가로 건축안전지킴이를 편성해 지난 2일부터 4일까지 관내 화재 취약 주요 건축 공사현장 41개소",
+    "published_at": "2026-12-06T21:34:21+09:00",
+    "cluster_id": "604a",
+    "publisher": "매일일보",
+    "title_clean": "칠곡군, 건축안전지킴이 편성해 화재 취약 공사장 41개소 안전점검",
+    "summary": "칠곡군이 공무원과 건축·토목 전문가로 구성된 건축안전지킴이를 편성하여 관내 화재 취약 공사장 41개소에 대한 안전점검을 실시했다. 이는 건설 현장의 화재 예방 및 안전 강화를 위한 행정적 감시 활동이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-07T03:48:09+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32305,21 +32321,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-01T20:33:49+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "경기노동청, 건설노동자 고용·안전·복지 통합지원 추진 - livesnews.com",
-    "link": "https://www.livesnews.com/news/article.html?no=66558",
-    "description": "안전·보건·근로복지 5개 기관 업무협약…산재 예방부터 건강관리·고용 지원까지 협력 강화 고용노동부 경기지방고용노동청이 건설노동자의 산업재해 예방과 건강관리, 고용·복지 증진을 위한 관계기관 협력체계 구축에...",
-    "published_at": "2026-12-01T20:02:00+09:00",
-    "cluster_id": "6846",
-    "publisher": "livesnews.com",
-    "title_clean": "경기노동청, 건설노동자 고용·안전·복지 통합지원 추진",
-    "summary": "경기노동청이 안전·보건·근로복지 관련 5개 기관과 업무협약을 체결하여 건설노동자의 산재 예방, 건강관리, 고용 지원을 통합 지원하는 협력체계를 구축했다. 산업재해 예방부터 복지 증진까지 다층적 지원으로 건설현장의 안전성 강화를 추진 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T20:18:43+09:00",
-    "importance": 4
   }
 ]
