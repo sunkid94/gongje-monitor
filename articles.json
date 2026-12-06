@@ -21491,6 +21491,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "GS건설, 1조6000억원 추가 수주 … 11년 만에 ‘역대 최대 수주액’ 경신 - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1V4d2pXVDJ2ZnNVSFJUeS13ZGRtaEszQzhWRkN6NTFha3ZwRlhTOGNrVjYybTh4U0xpdWV6NGd6RUtUaHEyWS1CNWRSVVJqa1Q3YnF0Tmx3dHd5dE9iOVZrbE8tTzNhbFFSTGtQRG9DTFpyT3NPb0oyMXlCV1Z2cjZ6YXNUVEN4aVlVNFFlR2FDOTVwTlJ2WNIBrAFBVV95cUxNeF9ObWN5czJOR1lYLWQydlo1Y3lqTzBlTk5ja290cWVTSy13VG1PRWFWSVhjeGhCb3g5N25PUVpremxIVlNSQ1BwWjlFekg3S1VveGxVUDRxMFBMdzlUUjlVSVFiSktpLWJhMXVSaXBkc25pUmN5OTNwWC1ITFBWSEY3c2I3SHdiTnpic2dDbDA0V19uaXZJZlZnQjFFNkFNeUUzMS1MNHJTdnV1?oc=5",
+    "description": "GS건설, 1조6000억원 추가 수주 11년 만에 역대 최대 수주액 경신 사가정·여의도 3곳 시공권 확보 누적 8조9572억, 2015년 기록 경신 하안12·독산2구역 추가 수주 대기",
+    "published_at": "2026-12-06T08:45:46.550000+00:00",
+    "cluster_id": "84ee",
+    "publisher": "Chosunbiz",
+    "title_clean": "GS건설, 1조6000억원 추가 수주 … 11년 만에 ‘역대 최대 수주액’ 경신",
+    "summary": "GS건설이 1조6000억원의 추가 수주로 올해 누적 수주액 8조9572억원을 기록하며 11년 만에 역대 최대 수주액을 경신했다. 사가정, 여의도 등 3곳의 시공권을 확보했으며 추가 수주를 대기 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-06T22:58:12+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32305,21 +32321,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-01T18:59:12+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건정연 “건설투자 2.5% 증가 전망… 회복 체감은 낮을 것” - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026120118352986900",
-    "description": "이 자리에선 박선구 연구위원이 건설경기 전망을, 이호일 부연구위원이 주택경기 전망을 각각 발표했다. /제공=건설정책연구원내년 건설투자가 크게 늘어 2.5%의 증가율을 보일 것이라는 전망이 나왔다. 하지만...",
-    "published_at": "2026-12-01T18:36:00+09:00",
-    "cluster_id": "706c",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "건정연 “건설투자 2.5% 증가 전망… 회복 체감은 낮을 것”",
-    "summary": "건설정책연구원이 내년 건설투자를 전년 대비 2.5% 증가로 전망했다. 다만 증가율에 비해 체감 회복도는 낮을 것으로 예측했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T18:59:12+09:00",
-    "importance": 2
   }
 ]
