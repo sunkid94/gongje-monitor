@@ -21423,6 +21423,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "GTX D·E·F 21조 제시…민자 추진에 지연 우려 : 부동산 - 재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tNE1CUEJoNlZJTFdUb3ViRlVrOHgtNDJEUzh0bzAtOFBWeUNpVUFsTmt3aUlKMGpHQVZxMjZFVHAySlQxMElQc253WQ?oc=5",
+    "description": "국토교통부가 수도권광역급행철도 D·E·F 노선 건설에 총 21조 6000억 원의 사업비를 제시하며 민자 사업으로 추진할 방침을 밝혔다. 다만 기존 A·B·C 노선이 민자 추진 과정에서 공사비 갈등과 시공 문제로 지연된 사례가 있어 이번 사업의 차질을 우려하는 목소리가 나온다.",
+    "published_at": "2026-12-05T23:57:23+00:00",
+    "cluster_id": "8416",
+    "publisher": "재경일보",
+    "title_clean": "GTX D·E·F 21조 제시…민자 추진에 지연 우려 : 부동산",
+    "summary": "국토교통부가 수도권광역급행철도 D·E·F 노선 건설에 21조 6000억 원 사업비를 제시하고 민자 사업으로 추진하기로 결정했다. 다만 기존 A·B·C 노선의 민자 추진 과정에서 공사비 갈등과 시공 지연 사례가 있어 이번 사업의 차질을 우려하는 의견이 제기되고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-06T15:13:01+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32300,22 +32316,6 @@
     "summary": "한국CM협회가 AI·디지털 기술 확산에 대응하는 전략을 논의했으며, AI 책임관리, 데이터 기반 VE 활용, 2027년 글로벌 건설시장 16조6,849억 달러 전망 등을 공유했다. 공공 인프라와 데이터센터 투자 확대로 시장 성장이 견인될 것으로 예측되며, CM기업의 DX·AX 추진과 역량 강화가 강조됐다.",
     "sentiment": "positive",
     "collected_at": "2026-12-01T17:17:27+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "허태정 대전시장 \"건설경기 역대 최악…공공부문 적극 나서야\" - cctoday.co.kr",
-    "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241274",
-    "description": "2분기 수주 물량 전년 동기比 44.2% 급감 인허가·심의 단축 등 4대 대응 전략 마련 원도심 개발, 규제 완화로 민간투자 유도 [충청투데이 ] 허태정 대전시장이 지역 건설경기 회복을 위해 공공사업 조기 발주와 원도심...",
-    "published_at": "2026-12-01T16:50:00+09:00",
-    "cluster_id": "1ba2",
-    "publisher": "cctoday.co.kr",
-    "title_clean": "허태정 대전시장 \"건설경기 역대 최악…공공부문 적극 나서야\"",
-    "summary": "대전시장이 2분기 건설수주가 전년 동기 대비 44.2% 급감한 건설경기 최악의 상황을 언급하며 공공부문의 적극적 역할을 강조했다. 공공사업 조기 발주, 인허가·심의 단축, 규제 완화 등 4대 대응 전략으로 건설경기 회복을 추진하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T17:03:12+09:00",
     "importance": 2
   }
 ]
