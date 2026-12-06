@@ -3,6 +3,23 @@
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
+    "title": "소송충당부채 39억 잡고 1330억 회사채 공모...LS증권, 43일 만에 310억 지... - insight.co.kr",
+    "link": "https://www.insight.co.kr/news/585022",
+    "description": "두 사건에 설정한 금액을 빼면 남는 돈은 약 7500만원이다.LS증권이 회사채를 공모할 당시 엔지니어링공제조합으로부터 당한 PF 관련 소송은 이미 네 건이었다. 청구 원금만 1180억원에 달했다.홍 대표가 직접 확인...",
+    "published_at": "2026-12-07T07:18:00+09:00",
+    "cluster_id": "b08f",
+    "publisher": "insight.co.kr",
+    "title_clean": "소송충당부채 39억 잡고 1330억 회사채 공모...LS증권, 43일 만에 310억 지...",
+    "summary": "LS증권이 1330억원 규모 회사채 공모 중 43일 만에 310억원을 상환했으나, 엔지니어링공제조합의 PF 관련 소송 4건(청구 원금 1180억원)으로 인해 실질적 수익이 7500만원에 불과한 상황.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-07T07:23:14+09:00",
+    "event_label": "엔지니어링공제조합 LS증권 상대 PF 소송 적립",
+    "importance": 7
+  },
+  {
+    "keyword": "엔지니어링공제조합",
+    "category": "조합·협회",
+    "is_company": true,
     "title": "[N2 모닝 경제 브리핑-12월 7일] 美 증시, 반도체·기술주 동반 약세에 ... - news2day.co.kr",
     "link": "https://www.news2day.co.kr/article/20261205500065",
     "description": "LS증권 : 엔지니어링공제조합과의 부당이득금 소송 1심서 220억원(자기자본 대비 2.5%) 지급 판결 - 엑셈 : 한국전력공사와 56억2577만4000원 규모 MDMS 수용기반 확대 및 운영환경 개선사업 자재 공급계약 - 오늘이엔엠...",
@@ -32306,21 +32323,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-02T09:35:46+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "민덕희 여수시의원, \"여수 테크니션 스쿨 개편 필요\" - ikbc.co.kr",
-    "link": "https://www.ikbc.co.kr/article/view/kbc202612020014",
-    "description": "지난달 30일 열린 제259회 여수시의회 정례회 제4차 본회의 시정질문에서 민덕희 의원은 여수산단 노동자가 1년 새 23.6% 줄고 플랜트 건설 노동자가 81.3% 급감하는 상황에서 '여수 정착을 잇는 테크니션 스쿨 개편'이...",
-    "published_at": "2026-12-02T08:56:00+09:00",
-    "cluster_id": "20ae",
-    "publisher": "ikbc.co.kr",
-    "title_clean": "민덕희 여수시의원, \"여수 테크니션 스쿨 개편 필요\"",
-    "summary": "민덕희 여수시의원이 여수산단 노동자 감소(1년간 23.6%)와 플랜트 건설 노동자 급감(81.3%)을 지적하며 여수 테크니션 스쿨 개편 필요성을 제기했습니다. 건설산업 인력난과 지역 산업 위축 문제를 반영한 정책 개선 요구입니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-02T09:15:16+09:00",
-    "importance": 4
   }
 ]
