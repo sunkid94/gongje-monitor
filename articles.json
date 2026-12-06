@@ -5406,6 +5406,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "내년 조선업, 수주 감소에도 실적 개선 전망 - kfenews.co.kr",
+    "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669470",
+    "description": "삼성중공업이 건조한 LNG선. 사진=삼성중공업 한국금융경제신문=허지현 기자 | 내년 국내 조선업계의 신규 수주가 감소할 것으로 예상되는 가운데, 고부가가치 선박을 중심으로 한 실적 개선세는 지속될 전망이다....",
+    "published_at": "2026-12-06T14:34:00+09:00",
+    "cluster_id": "717f",
+    "publisher": "kfenews.co.kr",
+    "title_clean": "내년 조선업, 수주 감소에도 실적 개선 전망",
+    "summary": "내년 국내 조선업계는 신규 수주 감소가 예상되지만, 고부가가치 선박 중심의 수익성 개선으로 실적 개선이 전망된다. 수량 감소에도 불구하고 품질 고도화를 통한 수익성 강화가 업계의 주요 흐름이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-06T14:37:59+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21387,22 +21403,6 @@
     "summary": "롯데건설이 내년 20여개 현장 준공을 대비해 약 1.1조원 규모의 자금을 금융기관으로부터 사전 조달했다. 신한은행 7000억원, 하나은행 2900억원 등 주요 시중은행들이 참여해 공사비 재원을 확보했다.",
     "sentiment": "positive",
     "collected_at": "2026-11-30T17:14:12+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "두산에너빌리티, 5418억 규모 고양창릉복합발전소 공사 수주 - news1.kr",
-    "link": "https://www.news1.kr/industry/general-industry/6370902",
-    "description": "두산에너빌리티(034020)가 30일 한국남부발전과 5400억 원 규모의 고양창릉복합발전소 설비 공급 및 설치 계약을 체결했다. 이날 금융감독원 전자공시시스템에 따르면 두산에너빌리티는 지난해 연결 기준 매출액의 3.17...",
-    "published_at": "2026-11-30T16:49:00+09:00",
-    "cluster_id": "bdd1",
-    "publisher": "news1.kr",
-    "title_clean": "두산에너빌리티, 5418억 규모 고양창릉복합발전소 공사 수주",
-    "summary": "두산에너빌리티가 한국남부발전과 5,418억 원 규모의 고양창릉복합발전소 설비 공급 및 설치 계약을 체결했다. 이는 기계설비건설업계의 대규모 수주 수익 창출 기회로 작용할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T17:02:37+09:00",
     "importance": 2
   },
   {
