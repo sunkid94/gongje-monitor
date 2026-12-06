@@ -5440,23 +5440,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설공제조합 창립 30주년…'미래 100년' 비전 선포 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202611061538391083",
-    "description": "기계설비건설공제조합이 창립 30주년을 맞아 다음 100년을 향한 비전을 내놓는다. 6일 기계설비건설공제조합에 따르면 조합은 오는 12일 오전 10시30분 서울 웨스틴조선호텔 그랜드볼룸에서 국토교통부 후원으로 창립...",
-    "published_at": "2026-11-06T15:41:00+09:00",
-    "cluster_id": "0e10",
-    "publisher": "fnnews.com",
-    "title_clean": "기계설비건설공제조합 창립 30주년…'미래 100년' 비전 선포",
-    "summary": "기계설비건설공제조합이 창립 30주년을 맞아 12일 서울 웨스틴조선호텔에서 기념행사를 개최하고 향후 100년을 향한 비전을 선포한다. 국토교통부가 후원하는 이번 행사는 조합의 장기 발전 전략을 수립하고 업계 위상을 강화하는 계기가 될 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-06T15:50:38+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념 비전 선포",
-    "importance": 5
-  },
-  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21454,6 +21437,22 @@
     "summary": "서울 용산구 강변강서아파트 재개발 사업 시공사 선정 입찰이 자이에스앤디와 IPARK현대산업개발 2개사 경쟁으로 진행됐다. 금호건설은 금융관련 서류미비로 입찰에서 최종 제외되며 3파전이 2파전으로 축소됐다.",
     "sentiment": "neutral",
     "collected_at": "2026-11-30T17:14:12+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "대구도시개발공사, 공사 현장 겨울철 화재 및 한파 위험 선제 차단 - www.hidomin.com",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oS2JudWR4SUxJZXdza3FENFFFbktDbE94cFJpd014Z2ZzTVZTdVJFUlVBT3hsSndkZllzazFiY0RpUEo2QTVsRWwyNmNKcXozQXA0bjVWM252Nkd0aEVZdG9wT0M0c1o3Qmc?oc=5",
+    "description": "대구도시개발공사가 건조한 날씨와 한파가 겹치는 겨울철을 맞아 건설 현장 안전사고 예방을 위한 선제적 안전 관리에 나섰다.6일 대구도시개발공사에 따르면 이재용 사장",
+    "published_at": "2026-12-06T15:18:00+09:00",
+    "cluster_id": "689d",
+    "publisher": "www.hidomin.com",
+    "title_clean": "대구도시개발공사, 공사 현장 겨울철 화재 및 한파 위험 선제 차단",
+    "summary": "대구도시개poblicreation공사가 겨울철 건설 현장의 화재 및 한파 위험에 대응하기 위해 선제적 안전 관리를 추진 중이다. 건조한 날씨와 한파가 겹치는 시즌에 안전사고 예방에 집중하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-06T16:03:11+09:00",
     "importance": 2
   },
   {
