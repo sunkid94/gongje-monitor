@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "엔지니어링공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "두산에너빌리티, '원전 부실 용접' 330억대 공제금 청구소송서 또 승소 - etoday.co.kr",
+    "link": "https://www.etoday.co.kr/news/view/2657298",
+    "description": "이투데이=박꽃 기자 | ‘한빛원전 5호기 부실 용접 사건’으로 338억원 규모의 재시공 비용을 지출한 두산에너빌리티가 엔지니어링공제조합을 상대로 ‘공제금을 지급해달라’며 청구한 300억대 소송에서 재차 승소했다....",
+    "published_at": "2026-12-06T10:46:00+09:00",
+    "cluster_id": "65c9",
+    "publisher": "etoday.co.kr",
+    "title_clean": "두산에너빌리티, '원전 부실 용접' 330억대 공제금 청구소송서 또 승소",
+    "summary": "두산에너빌리티가 한빛원전 5호기 부실 용접으로 발생한 338억원의 재시공 비용에 대해 엔지니어링공제조합을 상대로 청구한 공제금 소송에서 서울고법에서 재차 승소했다. 법원은 하자보수비용 지출이 손해배상금 지급과 경제적 실질이 같다고 판단하며 조합에 337억5000만원 지급을 명령했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-06T10:47:50+09:00",
+    "event_label": "엔지니어링공제조합 한빛원전 부실 용접 공제금 분쟁 항소심 판결",
+    "importance": 7
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -32297,21 +32314,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-01T15:53:08+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "허태정 시장, 공공사업 조기 발주·국방반도체 육성 등 주문 - daily.hankooki.com",
-    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430949",
-    "description": "사진=대전시 제공  대전시가 지역 건설경기 회복과 미래 성장동력 확보, 민선 9기 핵심 정책의 속도감 있는 추진을 위해 행정 역량을 집중한다. 허태정 대전시장은 1일 확대간부회의를 주재하고 공공사업 조기 발주와 지역...",
-    "published_at": "2026-12-01T15:30:00+09:00",
-    "cluster_id": "6910",
-    "publisher": "daily.hankooki.com",
-    "title_clean": "허태정 시장, 공공사업 조기 발주·국방반도체 육성 등 주문",
-    "summary": "허태정 대전시장이 공공사업 조기 발주와 국방반도체 육성 등을 주문하며 지역 건설경기 회복과 미래 성장동력 확보에 행정 역량을 집중하겠다고 발표했다. 민선 9기 핵심 정책의 속도감 있는 추진을 통해 지역 경제 활성화를 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T15:53:08+09:00",
-    "importance": 2
   }
 ]
