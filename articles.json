@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "중기중앙회, 중국서 차세대 CEO 간담회… 기업승계 금융 애로 청취 - viva100.com",
+    "link": "https://www.viva100.com/article/20261206500128",
+    "description": "지난 9월 대한기계설비건설협회와 기업승계 지원 업무협약을 맺고, 기계설비업계 차세대 CEO를 대상으로 가업상속공제와 유류분 분쟁 대응 등을 다룬 설명회를 열었다. 내년에는 가족승계를 준비 중이거나 승계 절차를...",
+    "published_at": "2026-12-06T12:02:00+09:00",
+    "cluster_id": "5ab5",
+    "publisher": "viva100.com",
+    "title_clean": "중기중앙회, 중국서 차세대 CEO 간담회… 기업승계 금융 애로 청취",
+    "summary": "중기중앙회가 중국에서 차세대 CEO 간담회를 개최하여 기업승계 금융 애로사항을 청취했다. 대한기계설비건설협회와의 협약을 통해 가업상속공제, 유류분 분쟁 대응 등 승계 관련 설명회를 진행 중이며, 내년에는 가족승계 지원 사업을 확대할 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-06T12:07:53+09:00",
+    "event_label": "대한기계설비건설협회 차세대 CEO 간담회 및 기업승계 지원",
+    "importance": 5
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -21372,6 +21389,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "국민 아이디어로 건설현장 추락사고 막는다…공모전 수상작 16점 선정 - 전기신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HamFoMzdhRkRqY0hjaUV2VEFNdG12S1ZSUEZqV1ZXTWp3ZzhVNjYzdzJsbGljc3FuQlZMUFZGbE1hNmI4VEdPQm1BMk5MbWdkYkVIcFVCNk1MTXhSYWYzN3NEY2Y3SUtwM2xiV9IBcEFVX3lxTE5Oa2Y2MjlLa0owOVNsQ21oTXNmdXRiT3h6QlBBcjhSaXZtMXllWXhFQ1oxbUsyd2k4NzQ1YmRTVmJ0U2U3NXBHdjlMamdCb1I5dVRlTWtpc3VXUVp6TlZvZkprUEdtaWl3N3g0VmluRnA?oc=5",
+    "description": "건설현장 사망사고의 가장 큰 비중을 차지하는 추락사고를 예방하기 위해 국민이 직접 제안한 안전 아이디어 16점이 선정됐다. 안전시설의 올바른 사용법을 알리는 영상부터 작업자의 안전 확보를 위한 제도 개선안까지 다양한 아이디어가 발굴되면서 실제 건설현장의 안전관리 개선으로 이어질 수 있을지 주목된다.고용노동부와 국토교통부는 ‘2026년 건설 추락사고 예방 콘텐츠 공모전’ 수상작 16점을 선정하고 지난 4일 시상식을 개최했다고 6일 밝혔다.이번 공모전은 건설현장의 추락사고 예방과 안전의식 제고를 위해 양 부처가 공동 주최하고 한국산업안",
+    "published_at": "2026-12-06T11:59:14+09:00",
+    "cluster_id": "a2ef",
+    "publisher": "전기신문",
+    "title_clean": "국민 아이디어로 건설현장 추락사고 막는다…공모전 수상작 16점 선정",
+    "summary": "고용노동부와 국토교통부가 건설현장 추락사고 예방을 위한 국민 아이디어 공모전에서 16점의 수상작을 선정했다. 안전시설 사용법 영상부터 제도 개선안까지 다양한 아이디어가 발굴되어 실제 건설현장의 안전관리 개선이 기대된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-06T12:07:53+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32282,37 +32315,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-01T17:03:12+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "내년 4월 안전보건 현황 첫 공시…사업주 관심집중 - koit.co.kr",
-    "link": "https://www.koit.co.kr/news/articleView.html?idxno=210205",
-    "description": "연간 건설공사금액은 '전년도 공사실적액'을 기준으로 산정하며, 건설산업기본법, 전기공사업법, 정보통신공사업법 등의 관련 규정이 적용된다. ■안전보건관리체계·산재 발생 현황 안전보건관리체계 공시항목에는...",
-    "published_at": "2026-12-01T16:24:00+09:00",
-    "cluster_id": "282b",
-    "publisher": "koit.co.kr",
-    "title_clean": "내년 4월 안전보건 현황 첫 공시…사업주 관심집중",
-    "summary": "내년 4월부터 건설업체의 안전보건 현황이 처음으로 공시되며, 연간 공사금액을 기준으로 산정된다. 안전보건관리체계와 산재 발생 현황 등이 공개되어 사업주들의 관심이 집중되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T16:48:21+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "내년에도 ‘반도체 효과’ 경기남부 집값 상승 전망…서울은 3% 오를 것... - biz.heraldcorp.com",
-    "link": "https://biz.heraldcorp.com/article/10955640?ref=naver",
-    "description": "김성환 국토교통부 건설산업과장은 “올해 건설투자가 당초 2~3% 증가할 것으로 전망됐으나 현재 추정치는 -0.2% 수준이었다”며 “재정당국과 중소벤처기업부 등 관계부처와 협의해 건설경기 활성화 대책을 지속적으로...",
-    "published_at": "2026-12-01T16:31:00+09:00",
-    "cluster_id": "f5d0",
-    "publisher": "biz.heraldcorp.com",
-    "title_clean": "내년에도 ‘반도체 효과’ 경기남부 집값 상승 전망…서울은 3% 오를 것...",
-    "summary": "내년 경기남부 집값이 반도체 효과로 상승할 것으로 전망되는 가운데, 올해 건설투자가 당초 예상(2~3% 증가)을 크게 밑돌아(-0.2%) 건설경기 부진이 심화되고 있다. 정부가 관계부처와 협의해 건설경기 활성화 대책을 추진하겠다고 밝혔다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T16:48:21+09:00",
-    "importance": 4
   }
 ]
