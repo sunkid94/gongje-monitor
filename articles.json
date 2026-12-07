@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 신기술",
+    "category": "신기술",
+    "is_company": false,
+    "title": "건설연, 모듈형 스마트 수처리 시스템 개발 - 기계설비신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRbTFZREViWHZoRWF5WGtrcXV1UFpZek8zenZIN1g4QXBqQVdtR2NIQkM0WGN3OWtzSE1veHR0aGxZSlRLRHY5ck1rb2c0QnpjTEhwUjVyVGZHVE14cHhkRnlHUUlkUzlLWUhhWg?oc=5",
+    "description": "한국건설기술연구원은 7일 해양 아세안(ASEAN) 지역의 생활용수 수질을 개선하고 안정적인 물 공급을 돕기 위해 현지 여건에 맞춘 ‘모듈형 스마트 수처리 시스템‘",
+    "published_at": "2026-12-07T12:46:49+09:00",
+    "cluster_id": "895b",
+    "publisher": "기계설비신문",
+    "title_clean": "건설연, 모듈형 스마트 수처리 시스템 개발",
+    "summary": "한국건설기술연구원이 아세안 지역의 물 공급 개선을 위해 모듈형 스마트 수처리 시스템을 개발했다. 현지 여건에 맞춘 기술로 해외 수처리 시장 진출 기회를 창출할 수 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T00:54:51+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32321,22 +32337,6 @@
     "title_clean": "\"2032년까지 AI가 없애는 일자리 1800만 개… AI 활용 직무 79%\"",
     "summary": "2032년까지 AI 도입으로 1,800만 개 일자리가 사라지는 반면, 농업·건설·간호 분야에서 3,000만 개 이상의 새로운 일자리가 창출될 것으로 예상된다. 건설 노동자는 1,000만 개의 신규 일자리 증가가 기대되지만, 기존 일자리 상실 인력의 직무 전환 어려움이 과제다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-03T17:30:27+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "[테크 리포트] 건설연, 땅 꺼짐 위험 진단기술 개발로 ‘안전 도모’ - 기계설비신문",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wN3RIUW9NRG5TMVZaRlhjRHRkbm04YnZOdUZnMU1jdDJFMGpzVW9SLXF6U2RJak5xSUtYWHRrWlpJYXFuWktDR3RLSzJ4WTRUM2ZVNm96NHY3cldhWk9fQmRXUFBHbmdMRThaSw?oc=5",
-    "description": "낙하중 변형계(FWD) 처짐 데이터와 하수관로 내부 CCTV 영상 GIS 융합 분석기존 지중레이더(GPR) 한계 극복…수분 많은 토양·공동 형성 전 지반 약화 포",
-    "published_at": "2026-12-03T17:00:00+09:00",
-    "cluster_id": "5ca8",
-    "publisher": "기계설비신문",
-    "title_clean": "[테크 리포트] 건설연, 땅 꺼짐 위험 진단기술 개발로 ‘안전 도모’",
-    "summary": "건설연이 낙하중 변형계(FWD) 데이터와 하수관로 CCTV 영상을 GIS로 융합 분석하는 땅 꺼짐 위험 진단기술을 개발했다. 기존 지중레이더(GPR)의 한계를 극복하고 공동 형성 전 지반 약화를 조기에 판단할 수 있어 건설 현장의 안전성을 높일 수 있다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-03T17:30:27+09:00",
     "importance": 2
   }
