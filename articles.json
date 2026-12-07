@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 신기술",
+    "category": "신기술",
+    "is_company": false,
+    "title": "국토교통진흥원, 국토교통 스타트업 19개사 유럽 시장 진출 지원 - 건설이코노미뉴스",
+    "link": "https://www.cenews.kr/news/articleView.html?idxno=50898",
+    "description": "[건설이코노미뉴스] 국토교통 분야 혁신기술을 보유한 국내 스타트업들이 독일과 핀란드 시장에서 투자유치와 사업 협력 성과를 거두며 유럽 진출의 발판을 마련했다.국토교통과학기술진흥원(원장 김정희, 이하 KAIA)은 '2026년 글로벌 액셀러레이팅(GMEP·Global Market Expansion Program) 지원사업'을 통해 국토교통 분야 창업기업 19개사의 독일·핀란드 시장 진출을 지원했다고 7일 밝혔다.GMEP는 해외 진출을 희망하는 유망 스타트업을 대상으로 국내외 액셀러레이팅 프로그램 운영과 비즈니스 현지화, 해외 투자유치",
+    "published_at": "2026-12-07T23:39:33+09:00",
+    "cluster_id": "3a3c",
+    "publisher": "건설이코노미뉴스",
+    "title_clean": "국토교통진흥원, 국토교통 스타트업 19개사 유럽 시장 진출 지원",
+    "summary": "국토교통과학기술진흥원이 국토교통 분야 스타트업 19개사의 독일, 핀란드 등 유럽 시장 진출을 지원하여 투자유치와 사업 협력 성과를 창출했다. GMEP 사업을 통해 액셀러레이팅 프로그램, 비즈니스 현지화, 해외 투자유치 등을 지원하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T23:44:59+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32321,22 +32337,6 @@
     "title_clean": "[아유경제_재건축] 명일삼익그린11차 소규모재건축, 시공자 물색 위해 ...",
     "summary": "명일삼익그린11차 소규모재건축 프로젝트가 일반경쟁입찰 방식으로 시공자를 모집 중입니다. 건설업자 등록사업자를 대상으로 한 입찰을 통해 시공사를 선정할 예정입니다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-03T17:00:32+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "드론 띄우고 AI가 위험 찾아낸다...대구대공원 건설현장 안전관리 ‘스... - pressian.com",
-    "link": "https://www.pressian.com/pages/articles/2026120315292672027?utm_source=naver&utm_medium=search",
-    "description": "사람의 눈과 발에 의존하던 건설현장 안전관리가 드론과 AI를 만나 한층 똑똑해지고 있다. 대구도시개발공사가 대구대공원 민간공원조성 특례사업 현장의 안전 사각지대를 줄이기 위해 드론과 인공지능을 결합한 자체...",
-    "published_at": "2026-12-03T16:47:00+09:00",
-    "cluster_id": "e10e",
-    "publisher": "pressian.com",
-    "title_clean": "드론 띄우고 AI가 위험 찾아낸다...대구대공원 건설현장 안전관리 ‘스...",
-    "summary": "대구도시개발공사가 대구대공원 건설현장에 드론과 AI 기술을 도입하여 안전관리 체계를 고도화하고 있다. 기존의 인력 중심 안전관리에서 벗어나 자동화된 위험 감시 시스템으로 사고 예방을 강화하는 사례다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-03T17:00:32+09:00",
     "importance": 2
   }
