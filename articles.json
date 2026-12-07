@@ -21814,6 +21814,22 @@
     "importance": 4
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "[현장리포트] 2026 스마트건설·안전·AI 엑스포, 설계부터 시공·안전까지 건설 전 주기의 AI 전환 모색 - 인베스트 | invest",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YNGtoRENiY1BBbjRnZWdnZjNxOFhKM3VPV2xjejJJZVJiNHNhalRDV0xfRGE0RDg1NG9iX2plNHd3Tjd6YklwWTF0dzhPemU3d1ZmOXRHQy1pcTN2N25VNHVxSlN3QWV5OWJheHR2MFFJZ9IBdkFVX3lxTE5rU1ktMEtLblJZTEF3am5wbWI2ZEVuT1RZUVhmeVRYMUhZTi1XbWdwcTQ4bFVNNm5nSzhBM01QQXlEOHA1UVlpVlpUSkU4MUdtZ0ZvYVREdGlIWnNIU3hhTHFRQlpTVE1IOFFLcUs0c0VYbzE4Znc?oc=5",
+    "description": "11월 25일부터 27일까지 사흘간 경기도 고양시 일산 킨텍스 제1전시장에서 국토교통부가 주최하고 한국도로공사·한국건설기술연구원·한국철도공사·국가철도공단·한국토지주택공사·국토안전관리원·국토교통과학기술진흥원이 공동 주관한",
+    "published_at": "2026-12-07T10:01:13+09:00",
+    "cluster_id": "0a4a",
+    "publisher": "인베스트 | invest",
+    "title_clean": "[현장리포트] 2026 스마트건설·안전·AI 엑스포, 설계부터 시공·안전까지 건설 전 주기의 AI 전환 모색",
+    "summary": "국토교통부가 주최하는 '2026 스마트건설·안전·AI 엑스포'가 11월 25-27일 킨텍스에서 개최되며, 건설 전 주기(설계·시공·안전)에 AI 기술을 적용하는 방안을 모색한다. 관련 공공기관들이 공동 주관하여 건설산업의 디지털 전환을 촉진하는 정책 행사다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T07:29:33+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32324,21 +32340,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-03T18:10:51+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "포스코 ‘하청업체 분리교섭’ 불복 첫 재판…사용자성 공방 - etoday.co.kr",
-    "link": "https://www.etoday.co.kr/news/view/2656665",
-    "description": "전국플랜트건설노동조합(플랜트건설노조) 소속 노동자들은 일감에 따라 전국 사업장을 이동하는 일용직 근로자로, 포스코에 상시적·전속적으로 노무를 제공하지 않는다는 것이다. 포스코 측 법률대리인은 “(포스코가...",
-    "published_at": "2026-12-03T17:54:00+09:00",
-    "cluster_id": "9734",
-    "publisher": "etoday.co.kr",
-    "title_clean": "포스코 ‘하청업체 분리교섭’ 불복 첫 재판…사용자성 공방",
-    "summary": "포스코가 하청업체와 분리교섭을 거부한 것에 대해 플랜트건설노조가 소송을 제기했으며, 첫 재판에서 노동자의 사용자성 인정 여부가 쟁점이 되고 있다. 포스코는 일용직 근로자들이 상시·전속적 노무 제공이 아니라며 직접 사용자가 아니라는 입장을 보이고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-03T18:00:55+09:00",
-    "importance": 4
   }
 ]
