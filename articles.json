@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "식약처 ‘NEXT-G’ 워크숍…AI·ADC 등 첨단 의약품 가이드라인 성과 공... - medicalworldnews.co.kr",
+    "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978859",
+    "description": "식품의약품안전처(처장 오유경) 소속 식품의약품안전평가원(원장 강석연)이 오는 9일(수) 서울 강남구 건설공제조합에서 ‘2026년 의약품 신속개발 지원 가이드라인 개발 사업 성과공유 워크숍’을 개최한다. ◆첨단기술...",
+    "published_at": "2026-12-07T21:40:00+09:00",
+    "cluster_id": "2e0d",
+    "publisher": "medicalworldnews.co.kr",
+    "title_clean": "식약처 ‘NEXT-G’ 워크숍…AI·ADC 등 첨단 의약품 가이드라인 성과 공...",
+    "summary": "식품의약품안전처 산하 평가원이 서울 강남구 건설공제조합에서 의약품 신속개발 지원 가이드라인 성과공유 워크숍을 개최한다. 행사는 AI, ADC 등 첨단 의약품 관련 가이드라인 개발 성과를 공유하는 자리다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-07T21:50:19+09:00",
+    "event_label": "건설공제조합 행사 개최",
+    "importance": 5
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5778,6 +5795,22 @@
     "collected_at": "2026-11-08T08:57:41+09:00",
     "event_label": "전문건설공제조합 모듈러 건설 특화 상품 검토 필요 제언",
     "importance": 5
+  },
+  {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "47.5조 호주 가스전 초기설계 2곳 압축…삼성중공업, 본계약 정조준 - 한국신용신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10Q3h3RlFvczU2Vm5NRWhVaVRYUDZSWmZyQ3RMRGVjeF9EY1ZRTkJfTVk3QXlwbEpWdzZBT3BqQWxNdTloMmVpWVVOREdDV1R2TFlvaDF1dW5HTFJJWlNJZFNqZFN6eTY0YzBJ?oc=5",
+    "description": "삼성중공업 컨소시엄이 호주 최대 미개발 해상 가스전인 '브라우즈(Browse)' 개발 사업의 초기 엔지니어링 연구사로 낙점됐다. 수조원 규모의 부유식 원유·가스",
+    "published_at": "2026-12-07T21:26:00+09:00",
+    "cluster_id": "b85e",
+    "publisher": "한국신용신문",
+    "title_clean": "47.5조 호주 가스전 초기설계 2곳 압축…삼성중공업, 본계약 정조준",
+    "summary": "삼성중공업 컨소시엄이 호주 최대 미개발 해상 가스전 '브라우즈' 개발 사업의 초기 엔지니어링 연구사로 선정되었다. 수조원 규모의 부유식 원유·가스 플랜트 건설으로 이어질 본계약 수주를 목표로 하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T21:50:19+09:00",
+    "importance": 2
   },
   {
     "keyword": "현대산업개발",
@@ -21764,20 +21797,20 @@
     "importance": 2
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "두산에너빌리티, 고양창릉에 5400억원 규모 복합발전소 수주 - hansbiz.co.kr",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888854",
-    "description": "두산에너빌리티 제공 | 서울=한스경제 김혜지 기자 | 두산에너빌리티가 수도권 3기 신도시의 전기와 난방열 공급을 위한 가스복합발전소 건설사업을 수주했다. 두산에너빌리티는 지난 30일 한국남부발전과...",
-    "published_at": "2026-12-01T09:28:00+09:00",
-    "cluster_id": "d5fd",
-    "publisher": "hansbiz.co.kr",
-    "title_clean": "두산에너빌리티, 고양창릉에 5400억원 규모 복합발전소 수주",
-    "summary": "두산에너빌리티가 고양창릉 수도권 3기 신도시 가스복합발전소 건설사업을 5400억원 규모로 수주했다. 한국남부발전과의 계약으로 전기와 난방열 공급 인프라 구축이 진행된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T09:44:13+09:00",
-    "importance": 2
+    "title": "경남 소규모 사업장 50곳 노동감독제 시행 - gnmaeil.com",
+    "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600410",
+    "description": "경남도가 소규모 사업장의 임금 지급 실태와 건설현장 안전조치 등을 직접 살피는 노동감독 업무에 들어간다. 중앙정부가 맡아온 사업장 감독 권한 일부가 지방정부로 넘어오면서 지역 산업 현장을 중심으로 노동권...",
+    "published_at": "2026-12-07T21:44:00+09:00",
+    "cluster_id": "f4b9",
+    "publisher": "gnmaeil.com",
+    "title_clean": "경남 소규모 사업장 50곳 노동감독제 시행",
+    "summary": "경남도가 중앙정부로부터 소규모 사업장에 대한 노동감독 권한을 이양받아 임금 지급 실태와 건설현장 안전조치를 직접 감시하는 체계를 시작한다. 지방정부의 노동감독 강화로 건설현장의 규제가 더욱 엄격해질 전망이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-07T21:50:19+09:00",
+    "importance": 4
   },
   {
     "keyword": "국토교통부 건설",
@@ -32306,37 +32339,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-03T16:35:29+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 신기술",
-    "category": "신기술",
-    "is_company": false,
-    "title": "\"신기술로 여는 건설·교통의 미래!\", 2026 건설교통신기술인 축제 성료 - 건설이코노미뉴스",
-    "link": "https://www.cenews.kr/news/articleView.html?idxno=50862",
-    "description": "[건설이코노미뉴스] 한국건설교통신기술협회(회장 박철)는 2일 서울 소노펠리체컨벤션 사파이어홀에서 '2026 건설교통신기술인의 밤'을 개최했다. 이날 행사에는 건설·교통신기술 개발자 및 사용자 등 250명이 참석해 한 해의 성과를 공유하고 신기술의 현장 활용 확대 방안을 모색했다.이번 행사에서 협회는 건설·교통신기술이 현장에서 거둔 성과를 사회와 나누기 위해 올해 기부운영위원회를 출범시켜 눈길을 끌었다. 박철 협회장을 비롯한 임원사와 신기술 개발자들이 뜻을 모아 기부금을 마련했으며, 협회는 이를 바탕으로 첫 사업인 '미래 건설교통신기",
-    "published_at": "2026-12-03T16:30:37+09:00",
-    "cluster_id": "bdbf",
-    "publisher": "건설이코노미뉴스",
-    "title_clean": "\"신기술로 여는 건설·교통의 미래!\", 2026 건설교통신기술인 축제 성료",
-    "summary": "한국건설교통신기술협회가 '2026 건설교통신기술인의 밤'을 개최하여 250명의 건설·교통신기술 개발자 및 사용자가 모여 한 해 성과를 공유하고 신기술의 현장 활용 확대 방안을 논의했다. 협회는 기부운영위원회를 출범시켜 건설·교통신기술의 사회적 가치 확대에 나섰다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T16:35:29+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "남인순, 위례∼신사선 건설사업 설계비 10억원 신규 반영 - 송파타임즈",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ncEtiOWVjVXViYzRxTlhlZ0gtUXV6OU5XV256QjVFTHFJMUhuWnVaX3lkVndDLUd6RUJrdVFpTHJXVXRvdE9qdGxHR1RyRDVGanFXLVYxMFZwUVVwd2t3RnBkU0t5M2toSG4xTUR0cw?oc=5",
-    "description": "남인순 국회 부의장(더불어민주당·송파병)은 2일 825조원 규모의 정부 예산안 국회 통과와 관련, 송파지역 현안사업인 위례 유휴부지 활용방안 연구용역 2억원과 위례∼신사선 건설사업 설계비 10억원을 신규 반영했다고 밝혔다.남인순 부의장은 “위례 유휴부지는 브니엘교회 뒷편인 송파구 거여동 594-1에 위치한 국방부 소유 3만51㎡ 규모의 업무15부지로, 국가보훈부 예산 2억원이 반영돼 제대군인 및 지역주민들을 위한 파크골프장을 비롯한 체육문화공간과 주차시설 등 주민편의 시설 조성에 대한 사업타당성 연구용역을 추진할 수 있게 됐다”고",
-    "published_at": "2026-12-03T14:57:12+09:00",
-    "cluster_id": "d5ff",
-    "publisher": "송파타임즈",
-    "title_clean": "남인순, 위례∼신사선 건설사업 설계비 10억원 신규 반영",
-    "summary": "남인순 국회 부의장이 송파지역 현안사업으로 위례 유휴부지 활용방안 연구용역 2억원과 위례∼신사선 건설사업 설계비 10억원을 2024년 정부예산안에 신규 반영했다. 위례 유휴부지는 국방부 소유 3만51㎡ 규모로 제대군인과 지역주민을 위한 체육문화공간 조성 사업이 추진될 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T16:30:55+09:00",
-    "importance": 2
   }
 ]
