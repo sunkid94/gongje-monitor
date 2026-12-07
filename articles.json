@@ -21763,6 +21763,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "건설용 리프트 업계, 승강기 공사업 등록제 적용 반발 - kyeongin.com",
+    "link": "https://www.kyeongin.com/article/1776164",
+    "description": "7일 국토교통부에 따르면 건설용리프트 업체는 건설산업기본법상 승강기 설치 공사업으로 등록해야 한다. 이에 따라 업체들은 ‘국가기술자격법’에 따른 관련 종목의 기술자격취득자 2명 이상을 보유해야 하며...",
+    "published_at": "2026-12-07T20:00:00+09:00",
+    "cluster_id": "9208",
+    "publisher": "kyeongin.com",
+    "title_clean": "건설용 리프트 업계, 승강기 공사업 등록제 적용 반발",
+    "summary": "국토교통부가 건설용 리프트를 승강기 공사업으로 등록해야 한다고 규정하면서 업체들이 기술자격 요건 충족을 강제당하고 있다. 이는 기존 건설용 리프트 업체들에게 신규 진입장벽 상향으로 작용할 것으로 예상된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-07T20:05:15+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32321,21 +32337,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-03T15:55:35+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 PF",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "신한은행·현대건설, 대형 복합개발 PF 금융주선 이어간다 - 중앙이코노미뉴스",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4UDlGdk4yeDhfQUgyTGZ6NklCVWVVcUpJVmJxZk5odzB0Slg4Q2ZDLWtraXdXT1lDd1Y4bjNrSnZFVTdsVnZrUTRLR1lGdzVEUTBBU3NaTE51bU43dHc5NVNyV2pBTjFnSzdzdXk5S1JYQQ?oc=5",
-    "description": "[중앙이코노미뉴스 임이랑] 신한은행(은행장 정상혁)이 서울역 인근 옛 밀레니엄 힐튼호텔 부지 복합개발사업의 프로젝트파이낸싱(PF) 금융주선을 3조7000억원 규모",
-    "published_at": "2026-12-03T15:17:19+09:00",
-    "cluster_id": "49cc",
-    "publisher": "중앙이코노미뉴스",
-    "title_clean": "신한은행·현대건설, 대형 복합개발 PF 금융주선 이어간다",
-    "summary": "신한은행이 서울역 인근 옛 밀레니엄 힐튼호텔 부지 복합개발사업의 프로젝트파이낸싱(PF) 금융주선을 3조7000억원 규모로 주선하고 있다. 현대건설과 협력하여 대형 복합개발 PF 금융을 지속적으로 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T15:50:01+09:00",
-    "importance": 2
   }
 ]
