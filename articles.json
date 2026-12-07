@@ -5797,6 +5797,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "'경북도청 푸르지오 퍼스티온' 8일 1순위 청약...특공 소진율은? - straightnews.co.kr",
+    "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317141",
+    "description": "대우건설·중흥건설·제일건설이 짓는 이 단지는 도청신도시 2단계 B-10블록에 지하 2층~지상 25층 12개 동, 1165가구 규모로 들어선다. 분양가상한제가 적용되며 전매제한은 1년, 거주의무는 없다. 계약금은 10%(1차...",
+    "published_at": "2026-12-08T01:46:00+09:00",
+    "cluster_id": "5d68",
+    "publisher": "straightnews.co.kr",
+    "title_clean": "'경북도청 푸르지오 퍼스티온' 8일 1순위 청약...특공 소진율은?",
+    "summary": "경북도청 푸르지오 퍼스티온이 8일 1순위 청약을 진행한다. 대우·중흥·제일건설이 시공하는 도청신도시 2단계 프로젝트로 1165가구 규모이며, 분양가상한제 적용으로 규제 시장 조건에서 진행된다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-08T01:54:39+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
@@ -21781,19 +21797,19 @@
     "importance": 2
   },
   {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "삼성중공업, LNG선·셔틀탱커 5354억원 수주… 고부가 선박 경쟁력 강화 - viva100.com",
-    "link": "https://www.viva100.com/article/20261201500348",
-    "description": "삼성중공업이 고부가가치 선박 수주를 이어가며 연간 수주 목표 달성에 속도를 내고 있다. 삼성중공업은 오세아니아 지역 선주로부터 액화천연가스(LNG) 운반선 1척, 유럽 지역 선주로부터 셔틀탱커 1척 등 총 2척을...",
-    "published_at": "2026-12-01T09:42:00+09:00",
-    "cluster_id": "8d8f",
-    "publisher": "viva100.com",
-    "title_clean": "삼성중공업, LNG선·셔틀탱커 5354억원 수주… 고부가 선박 경쟁력 강화",
-    "summary": "삼성중공업이 오세아니아와 유럽 지역 선주로부터 LNG선과 셔틀탱커 2척을 5354억원에 수주했다. 고부가가치 선박 수주를 통해 연간 수주 목표 달성을 추진하며 경쟁력을 강화하고 있다.",
+    "title": "CJ대한통운 건설부문, 차세대 방수기술 'BS' 복합방수공법 인증 획득 - enewstoday.co.kr",
+    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501659",
+    "description": "CJ대한통운 건설부문은 현대엔지니어링, LIP솔루션과 공동개발한 차세대 방수기술인 'BS(Building Science) 복합방수공법'으로 국토교통부 건설신기술 인증을 획득했다고 7일 밝혔다. 'BS 복합방수공법'은 △기능성 코팅재...",
+    "published_at": "2026-12-08T01:48:00+09:00",
+    "cluster_id": "a27e",
+    "publisher": "enewstoday.co.kr",
+    "title_clean": "CJ대한통운 건설부문, 차세대 방수기술 'BS' 복합방수공법 인증 획득",
+    "summary": "CJ대한통운 건설부문이 현대엔지니어링, LIP솔루션과 공동개발한 차세대 방수기술 'BS 복합방수공법'으로 국토교통부 건설신기술 인증을 획득했다. 이는 기능성 코팅재를 활용한 혁신적인 방수공법으로 건설시장의 기술 고도화를 의미한다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-01T09:58:41+09:00",
+    "collected_at": "2026-12-08T01:54:39+09:00",
     "importance": 2
   },
   {
@@ -32321,22 +32337,6 @@
     "title_clean": "경남도, 지역 전문건설업체 지원책 모색… 현장 간담회 개최",
     "summary": "경남도가 건설경기 침체로 어려움을 겪는 지역 전문건설업체의 수주 확대 방안을 모색하기 위해 대한전문건설협회 경남도회와 간담회를 개최했다. 2026년 하반기 우수 지역전문건설업체 지원을 위한 현장 논의가 진행되었다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-03T17:30:27+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "\"2032년까지 AI가 없애는 일자리 1800만 개… AI 활용 직무 79%\" - hankookilbo.com",
-    "link": "https://www.hankookilbo.com/news/article/A2026120317000002768?did=NA",
-    "description": "일자리 증가 규모 측면에서는 △농업 종사자(1,200만 개) △건설 노동자(1,000만 개) △간호 인력(800만 개)이 두드러졌다. 기존 일자리를 잃는 노동자 상당수는 새 직무로 이동하는 데 어려움을 겪을 것으로 보인다....",
-    "published_at": "2026-12-03T17:20:00+09:00",
-    "cluster_id": "fc5c",
-    "publisher": "hankookilbo.com",
-    "title_clean": "\"2032년까지 AI가 없애는 일자리 1800만 개… AI 활용 직무 79%\"",
-    "summary": "2032년까지 AI 도입으로 1,800만 개 일자리가 사라지는 반면, 농업·건설·간호 분야에서 3,000만 개 이상의 새로운 일자리가 창출될 것으로 예상된다. 건설 노동자는 1,000만 개의 신규 일자리 증가가 기대되지만, 기존 일자리 상실 인력의 직무 전환 어려움이 과제다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-03T17:30:27+09:00",
     "importance": 2
   }
