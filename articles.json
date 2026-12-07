@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[새얼굴]목영춘 대한건설협회 원주협의회장 - kwnews.co.kr",
+    "link": "https://www.kwnews.co.kr/article/20261207501327",
+    "description": "목영춘(52) 대한건설협회 원주협의회장은 “중대재해처벌법 시행 등으로 건설현장 안전의 중요성이 커진 만큼 사고율을 낮추고 근로자 안전교육을 확대하는 데 힘쓰겠다”며 “회원사와 함께 안전한 건설현장 조성에...",
+    "published_at": "2026-12-08T00:08:00+09:00",
+    "cluster_id": "0e22",
+    "publisher": "kwnews.co.kr",
+    "title_clean": "[새얼굴]목영춘 대한건설협회 원주협의회장",
+    "summary": "목영춘 대한건설협회 원주협의회장이 취임하며 중대재해처벌법 시행에 따른 건설현장 안전 강화를 주요 과제로 제시했다. 사고율 감소와 근로자 안전교육 확대를 통해 안전한 건설현장 조성에 주력하겠다고 밝혔다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-08T00:14:54+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32320,22 +32336,6 @@
     "publisher": "weeklytoday.com",
     "title_clean": "[위클리오늘]연제구 소식 (12.3)",
     "summary": "부산 연제구청이 건축행정 분야에서 3관왕을 달성했으며, 구청장은 안전한 건축행정 구현과 전문성 강화를 통해 지역 건설경기 활성화를 추진하겠다고 밝혔습니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T17:11:01+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "전주시, 코오롱글로벌과 업무협약…\"지역 건설산업 활성화 노력\" - news1.kr",
-    "link": "https://www.news1.kr/local/jeonbuk/6375396",
-    "description": "이미영 전북도 건설수주팀장은 \"앞으로도 시·군 및 건설 관련 단체와 연계한 건설수주 지원 활동을 강화해 지역건설업체의 공사참여 기회를 확대해 나가겠다\"고 전했다. 전주시 건축과 관계자는 \"지역건설산업 활성화를...",
-    "published_at": "2026-12-03T16:55:00+09:00",
-    "cluster_id": "baa1",
-    "publisher": "news1.kr",
-    "title_clean": "전주시, 코오롱글로벌과 업무협약…\"지역 건설산업 활성화 노력\"",
-    "summary": "전주시가 코오롱글로벌과 업무협약을 체결하여 지역 건설산업 활성화에 나섰다. 전북도는 시·군 및 건설 관련 단체와 연계하여 건설수주 지원을 강화하고 지역건설업체의 공사참여 기회 확대를 추진할 계획이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-03T17:11:01+09:00",
     "importance": 2
