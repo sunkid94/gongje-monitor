@@ -21814,6 +21814,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건설경기 얼어붙었는데 공사비는 4.5% 상승…전쟁·AI가 끌어올렸다 - newsian.co.kr",
+    "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102773",
+    "description": "［뉴시안= 이태영 기자］건설경기 침체에도 건설공사비가 가파르게 오르고 있다. 중동 지역의 지정학적 불안과 국제 원자재 공급망 차질에 더해 인공지능(AI) 데이터센터와 전력망 투자가 확대되면서 전선·케이블...",
+    "published_at": "2026-12-08T06:48:00+09:00",
+    "cluster_id": "cfff",
+    "publisher": "newsian.co.kr",
+    "title_clean": "건설경기 얼어붙었는데 공사비는 4.5% 상승…전쟁·AI가 끌어올렸다",
+    "summary": "건설경기 침체 속에서도 중동 지정학적 불안, 국제 원자재 공급망 차질, AI 데이터센터와 전력망 투자 확대로 건설공사비가 4.5% 상승하고 있다. 전선·케이블 등 건설자재 수요가 증가하면서 기계설비건설 분야에 긍정적 영향을 미치고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T06:54:27+09:00",
+    "importance": 3
+  },
+  {
     "keyword": "중대재해 건설",
     "category": "안전·노동",
     "is_company": false,
@@ -32324,21 +32340,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-03T18:00:55+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 신기술",
-    "category": "신기술",
-    "is_company": false,
-    "title": "'2026 건설교통신기술인의 밤' 개최…신기술대상 5개 기업 시상 - bizwork.co.kr",
-    "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421442",
-    "description": "국토인프라 분야는 신원RPC가 건설신기술 제751호 '리브데크 공법'으로 수상했다. 보강리브와 파형 전단연결재 등을 적용한 콘크리트 바닥판을 미리 제작해 교량 현장에서 조립하는 기술이다. 건설환경 분야 수상...",
-    "published_at": "2026-12-03T17:46:00+09:00",
-    "cluster_id": "b7e3",
-    "publisher": "bizwork.co.kr",
-    "title_clean": "'2026 건설교통신기술인의 밤' 개최…신기술대상 5개 기업 시상",
-    "summary": "2026 건설교통신기술인의 밤 행사에서 신원RPC가 '리브데크 공법'으로 건설신기술상을 수상했다. 이 기술은 콘크리트 바닥판을 사전 제작 후 현장에서 조립하는 혁신적인 공법으로, 건설업계의 기술 발전을 보여주는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T18:00:55+09:00",
-    "importance": 2
   }
 ]
