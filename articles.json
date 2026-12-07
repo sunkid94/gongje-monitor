@@ -5814,6 +5814,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\" - mt.co.kr",
+    "link": "https://www.mt.co.kr/industry/2026/12/08/2026120713483283205",
+    "description": "8일 한국수출입은행 해외경제연구소의 'SMR의 기회와 도전' 보고서에 따르면 국내 기업의 해외 SMR 사업 협력 주요 사례 12건 중 제작·설계 본계약에 이른 것은 두산에너빌리티와 HD현대중공업, 태웅의 미국 테라파워...",
+    "published_at": "2026-12-08T05:30:00+09:00",
+    "cluster_id": "a04d",
+    "publisher": "mt.co.kr",
+    "title_clean": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\"",
+    "summary": "국내 기업들이 소형모듈원전(SMR) 해외 사업에 진출하고 있으나, 12건의 협력 사례 중 본계약 체결은 소수에 불과한 상황. 확정 수주 없이 설비투자를 진행하는 것에 대한 경계가 필요하다는 전문가 조언.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-08T05:39:37+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21798,20 +21814,20 @@
     "importance": 2
   },
   {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
+    "keyword": "건설 PF",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "삼성重, LNG운반선·셔틀탱커 5354억원 수주…\"연간 목표 94% 달성\" - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261201_0003890028",
-    "description": "삼성중공업이 액화천연가스(LNG) 운반선과 셔틀탱커를 1척씩 총 5354억원에 수주하며 연간 목표 달성에 한 발 더 다가섰다. 삼성중공업은 오세아니아 지역 선주로부터 LNG운반선 1척을, 유럽 지역 선주로부터...",
-    "published_at": "2026-12-01T09:45:00+09:00",
-    "cluster_id": "6cfc",
-    "publisher": "newsis.com",
-    "title_clean": "삼성重, LNG운반선·셔틀탱커 5354억원 수주…\"연간 목표 94% 달성\"",
-    "summary": "삼성중공업이 LNG운반선과 셔틀탱커 2척을 5354억원에 수주했다. 이로써 연간 수주 목표의 94%를 달성하며 조선업계의 호실적을 보이고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T09:58:41+09:00",
-    "importance": 2
+    "title": "[핀포인트] [현대건설] 르메르디앙 첫 삽 못 떠…보증 장기화, 손실 누적 - DealSite경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XTnNGa0llRVNXNzF2SFZFTGtsaWdSQ3pxY2ktMUJ1WFE1cjVVdXlrRkZFQ0pLS0Jwbmh6Q1RjRXYxbHNFUWZsZ2JFWWFIMWtGMzU5a0ZR?oc=5",
+    "description": "현대건설이 시공과 지분 투자를 맡은 서울 강남구 역삼동 옛 르메르디앙 호텔 개발사업이 장기 표류하면서 재무 부담이 커지고 있다. 시행사에 제공한 신용보강 규모가 1조2700억원에 달하는 가운데 투자지분은 전액 손실 처리됐다. 장부에 반영되지 않은 지분법 손실도 1152억원까지 불어났다. 인허가 지연으로 착공과 본PF 전환이 모두 불투명해지면서 잠재 부실이",
+    "published_at": "2026-12-07T08:00:00+09:00",
+    "cluster_id": "ad84",
+    "publisher": "DealSite경제TV",
+    "title_clean": "[핀포인트] [현대건설] 르메르디앙 첫 삽 못 떠…보증 장기화, 손실 누적",
+    "summary": "현대건설이 서울 강남구 르메르디앙 호텔 개발사업에서 1조2700억원의 신용보강을 제공했으나, 인허가 지연으로 착공이 미루어지면서 투자지분 전액 손실 및 1152억원의 지분법 손실이 발생했다. 본PF 전환 불투명으로 잠재 부실이 증가하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-08T05:39:37+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설현장 안전",
@@ -32324,21 +32340,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-03T17:51:02+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "\"AI가 일자리 1900만개 만들고 1800만개 없앨것\" - mk.co.kr",
-    "link": "https://www.mk.co.kr/article/12225479",
-    "description": "절대 증가 규모에서는 농업 종사자(1200만개), 건설 노동자(1000만개), 간호 인력(800만개) 등이 두드러졌다. 반면 계산원은 1100만개가 줄어 감소 폭이 가장 클 것으로 전망됐다. 재고·물품 관리 사무직과 행정...",
-    "published_at": "2026-12-03T17:44:00+09:00",
-    "cluster_id": "2424",
-    "publisher": "mk.co.kr",
-    "title_clean": "\"AI가 일자리 1900만개 만들고 1800만개 없앨것\"",
-    "summary": "AI 기술로 인해 농업, 건설, 간호 등 육체노동 분야에서 1900만개의 일자리가 새로 창출되는 반면, 계산원 등 사무직 중심으로 1800만개 일자리가 감소할 것으로 전망된다. 건설 노동자는 1000만개 증가로 긍정적인 영향을 받을 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T17:51:02+09:00",
-    "importance": 2
   }
 ]
