@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설업 규제",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "집 짓는 데 1년 덜 걸린다…트럼프 주택 건설 규제 대폭 완화 - 애틀랜타 중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qdHNXUzc4dnZYaWpNS0dmVUtjVjhzY0dkNXFGdEFiUkRNMmFiY051VmFSVDhtTkFNc3JBMUpmb0NoTTd6Tk9FSUtyQUZTNzA?oc=5",
+    "description": "건당 42만5천불 절약 전망 도널드 트럼프 대통령이 주택과 사회기반시설 건설에 필요한 연방정부의 인허가 절차를 대폭 간소화하는 법안에 서명했다. 트럼프 대통령은",
+    "published_at": "2026-12-07T13:34:59-05:00",
+    "cluster_id": "533e",
+    "publisher": "애틀랜타 중앙일보",
+    "title_clean": "집 짓는 데 1년 덜 걸린다…트럼프 주택 건설 규제 대폭 완화",
+    "summary": "트럼프 대통령이 주택과 사회기반시설 건설의 연방정부 인허가 절차를 대폭 간소화하는 법안에 서명했습니다. 건설 기간이 1년 단축되고 건당 42만5천불의 비용 절감이 예상되어 건설업계의 수익성 개선이 기대됩니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T03:44:30+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32323,21 +32339,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-03T17:40:32+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "경남도, 건설경기 침체 속 지역 건설업계 활로 모색...현장 소통 강화 - 경남경제",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GMlVFUmNxNnExTTRIWWg3aGFNWVJIYkxnbGhFX2VaRlQ5NXpQT1AtN3E4WjFXbTJWYUNjUFlCcjNiMm5XeG1KTWk4Y3RYWVBITzNBNTVLUGVmRzQ4S3FCNFZ1RDBMd9IBaEFVX3lxTE5lVkpST3R5RTNxOHNZVkxsSjZNT0xjS0JJMmZmdGtJQnVZNXk3cmZmLWpYTjJHbGNyWVJMYTVwOGI5akZrSWVfY09BSzRieEtkRWk3SGtONWx5XzgzOE1aMkNhOHFFbndy?oc=5",
-    "description": "경상남도는 3일 대한전문건설협회 경상남도회 회의실에서 ‘2026년 하반기 우수 지역전문건설업체 간담회’를 열고, 고금리·고물가와 건설경기 침체로 어려움을 겪고 있는 지역 건설업계의 활로 모색에 나섰다. 지난해부터 이어져 온 이번 간담회는 고금리·고물가와 건설경기 침체로 어려움을 겪는 지역 전문건설업체의 애로사항을 청취하고 실질적인 지원 방안을 모색하기 위해 마련됐다. 이날 간담회에는 도내 우수 전문건설업체 대표 9명이 참석했다. 경남도는 올해 지역건설산업 활성화 주요 추진상황을 공유하고, 대형 공사 현장에서 도내 업체들의 참여 기회",
-    "published_at": "2026-12-03T16:55:16+09:00",
-    "cluster_id": "aa91",
-    "publisher": "경남경제",
-    "title_clean": "경남도, 건설경기 침체 속 지역 건설업계 활로 모색...현장 소통 강화",
-    "summary": "경상남도가 건설경기 침체 속 지역 전문건설업체들의 애로사항을 청취하고 지원방안을 모색하는 간담회를 개최했다. 고금리·고물가로 어려움을 겪는 업체들을 위해 대형 공사 현장 참여 기회 확대 등 실질적 지원을 추진 중이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-03T17:40:32+09:00",
-    "importance": 2
   }
 ]
