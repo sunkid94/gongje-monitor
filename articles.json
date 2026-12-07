@@ -21593,6 +21593,22 @@
     "importance": 3
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "현대엔지니어링, 'BS 복합방수공법' 국토부 건설신기술 인증 획득 - 국토일보",
+    "link": "http://www.ikld.kr/news/articleView.html?idxno=345512",
+    "description": "현대엔지니어링이 LIP솔루션, CJ대한통운 건설부문과 공동 개발한 차세대 방수기술 'BS(Building Science) 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다. 최근 데이터센터, 배터리공장 등 첨단 산업시설이 빠르게...",
+    "published_at": "2026-12-07T09:24:00+09:00",
+    "cluster_id": "db71",
+    "publisher": "국토일보",
+    "title_clean": "현대엔지니어링, 'BS 복합방수공법' 국토부 건설신기술 인증 획득",
+    "summary": "현대엔지니어링이 LIP솔루션, CJ대한통운과 공동 개발한 'BS 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다. 데이터센터, 배터리공장 등 첨단 산업시설 증가로 고기능 방수기술 수요가 늘어나면서 신기술 활용 기회가 확대되고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T09:28:17+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32308,22 +32324,6 @@
     "publisher": "lawtalknews.co.kr",
     "title_clean": "인부들 일당은 줬는데…하청업체 폐업하면 원청에 돈 받을 수 있나?",
     "summary": "하청업체가 폐업했을 때 원청업체의 법적 책임을 다룬 기사로, 하청업체가 등록된 건설사업자가 아닐 경우 원청업체는 체불 임금에 대해 연대책임을 진다는 판례를 설명하고 있다. 건설산업기본법에 따른 원청업체의 책임 범위와 임금 체불 문제의 복잡성을 조명한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-02T12:04:39+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[데스크칼럼] DL이앤씨 이해욱 회장의 심야 소집..경영 책임까지 직원 ... - kpenews.com",
-    "link": "https://kpenews.com/View.aspx?No=4339464",
-    "description": "건설경기 침체기에 조직을 재편하고 비용을 줄이는 것은 합리적인 경영 전략일 수 있다. 다만 그 과정에서 기술인력의 가치를 충분히 고려했는지는 따져볼 문제다. 플랜트는 설계부터 구매, 시공에 이르기까지...",
-    "published_at": "2026-12-02T11:44:00+09:00",
-    "cluster_id": "6cee",
-    "publisher": "kpenews.com",
-    "title_clean": "[데스크칼럼] DL이앤씨 이해욱 회장의 심야 소집..경영 책임까지 직원 ...",
-    "summary": "DL이앤씨가 건설경기 침체기에 조직 재편과 비용 절감을 추진하면서 기술인력의 가치를 제대로 평가하지 못했다는 비판. 플랜트 사업의 복잡성을 고려할 때 기술인력 경시가 경영 책임으로까지 이어질 수 있다는 우려.",
     "sentiment": "negative",
     "collected_at": "2026-12-02T12:04:39+09:00",
     "importance": 4
