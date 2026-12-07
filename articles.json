@@ -21763,6 +21763,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경기국제공항 건설, 정부 계획에 이름 올렸다 - 인천일보",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IaEdmRVE0cWZFcEgtWUVVME85QktCTTJWVWtlNmZNbjY0QVFyYjRJbDltWWVhWEYxcG9HeWhMQ0hQTGh4QnJ6dTNfQ0ZRVVJSWjZTLURkSVhmd3I2cUFCbzFkMXZaSFFsUkcxWU1GZWI?oc=5",
+    "description": "'경기국제공항 건설'이 정부의 공항개발 종합계획안에 처음으로 명시됐다.제6차 계획에서 '경기남부 민간공항 건설'로 표기됐던 검토 과제가 이번에는 경기도가 추진해 온 사업명으로 담겼다.",
+    "published_at": "2026-12-07T19:50:00+09:00",
+    "cluster_id": "fd89",
+    "publisher": "인천일보",
+    "title_clean": "경기국제공항 건설, 정부 계획에 이름 올렸다",
+    "summary": "경기국제공항 건설이 정부의 공항개발 종합계획에 공식 명시되었다. 제6차 계획의 '경기남부 민간공항 건설'에서 사업명이 '경기국제공항'으로 격상되며 사업 추진 탄력이 붙었다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T20:50:19+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32321,21 +32337,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-03T16:11:00+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "국토부 주거예산 30.5조 푼다…공적주택 21.8만호 '역대 최대' 공급 - 더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42d3g1amdDSVpmcWF2N1g5M01tc0R6OGQyc09fZ0RvT0U1dHB6UnZWTUowVzlOLURHVnk4cHluYVhrdUdkVHg1cjZ2NEx5X01rVTBhZC00LW9WSThUUVBqWlZzTQ?oc=5",
-    "description": "[더구루=김수현 기자] 국토교통부가 내년 역대 최대 규모인 21만8000호의 공적주택을 공급한다. 이를 위해 전체 예산 69조4000억원 가운데 주거안정 분야에만 30조5000억원을 배정했다. 3일 국토부는 \"지난 2일 국회 본회의를 거쳐 2027년 예산과 기금이 69조4000억원으로 확정됐다\"고 밝혔다. 올해 본예산 62조8000억원보다",
-    "published_at": "2026-12-03T13:51:45+09:00",
-    "cluster_id": "a005",
-    "publisher": "더구루",
-    "title_clean": "국토부 주거예산 30.5조 푼다…공적주택 21.8만호 '역대 최대' 공급",
-    "summary": "국토부가 2027년 역대 최대 규모인 21만8000호의 공적주택 공급을 위해 전체 예산 69조4000억원 중 주거안정에 30조5000억원을 배정했다. 공적주택 대량 공급으로 건설수주 증가가 예상되나, 공공주도 공급 확대는 민간건설 시장 축소 우려를 동반한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-03T16:11:00+09:00",
-    "importance": 2
   }
 ]
