@@ -21817,6 +21817,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "아산시의회 건설도시위, 2027년도 건설·교통 주요 현안 집중 점검 - 경기인터넷신문",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UZF9ZUU9XT1kwME9zeFJPcUZtT3AwLXVTMXpMblh5WFY2VFdkTEtWOVlJRGZvakhtWjhocXMxSmVBcUU3Nk9z?oc=5",
+    "description": "아산시의회 건설도시위원회가 제269회 제2차 정례회 중 2027년도 주요업무 추진계획을 청취하고 있다. [경기인터넷신문=이은미 기자] 아산시의회 건설도",
+    "published_at": "2026-12-07T22:47:00+09:00",
+    "cluster_id": "b516",
+    "publisher": "경기인터넷신문",
+    "title_clean": "아산시의회 건설도시위, 2027년도 건설·교통 주요 현안 집중 점검",
+    "summary": "아산시의회 건설도시위원회가 2027년도 건설·교통 분야 주요업무 추진계획을 청취하며 현안을 점검했다. 지역 건설·교통 정책의 계획 수립 단계로 보이는 행정 사항이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-08T07:49:34+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "목동신시가지 재건축 14개 단지...\"6개 단지 '무혈' 입성, 나머지는 '조... - weekly.hankooki.com",
     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197176",
     "description": "한국건설산업연구원에 따르면 지난 9월 건설공사비지수는 139.48로 1년 전보다 5.9% 올랐고, 10월 건설경기실사지수(CBSI)는 70.6으로 한 달 새 2.6포인트 내렸다. 설계 대안과 홍보관, 인력 배치에 드는 비용이 만만치 않은...",
@@ -32323,22 +32339,6 @@
     "summary": "광주 화정아이파크 붕괴사고로 건설노동자 6명이 희생된 사건의 항소심에서 공소청이 원심의 최고 징역 4년에서 10년으로 상향 구형했다. 내년 2월 선고 예정으로, 건설업계의 안전 관리 부실에 대한 법적 책임이 강화되는 양상이다.",
     "sentiment": "negative",
     "collected_at": "2026-12-03T18:30:15+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "DL이앤씨, ‘심야 직원 소집’ 논란 대책엔 회장 사과는 빠져 - donga.com",
-    "link": "https://www.donga.com/news/Economy/article/all/20261203/135139686/1",
-    "description": "이날 전국건설노동조합 DL이앤씨 지부는 이사회 발표에 대한 성명을 내고 “조직의 생각부터 변화시키는 것이 먼저”라며 “의미 없는 내부 절차만 추가하는 게 아니라 실효성 있는 조치가 필요하다”는 입장을 밝혔다....",
-    "published_at": "2026-12-03T18:17:00+09:00",
-    "cluster_id": "5a47",
-    "publisher": "donga.com",
-    "title_clean": "DL이앤씨, ‘심야 직원 소집’ 논란 대책엔 회장 사과는 빠져",
-    "summary": "DL이앤씨의 심야 직원 소집 논란에 대해 회사가 내부 절차 개선 대책을 발표했으나, 전국건설노동조합은 형식적 조치일 뿐 조직 문화 변화와 실효성 있는 대책이 부족하다고 비판했다. 회장의 공식 사과는 이루어지지 않은 상태다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-03T18:25:33+09:00",
     "importance": 4
   }
 ]
