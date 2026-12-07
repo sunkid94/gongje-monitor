@@ -21763,6 +21763,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "허태정 대전시장, 트램 2호선 1~3공구 건설현장 점검 - 경충일보",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tRTBWU2dMRmh1am5ZVTJLVnd4V0MxUk5sR2pGRURtbDJyMHY1SVU1ZzRKd0tHOF9nd3hFbGFDUTZnbFhqUXlFbk1CVDNyZWluTW56b1NBM0Q?oc=5",
+    "description": "허태정 대전시장은 7일 오후 대전도시철도 2호선 트램 1~3공구 건설현장을 방문해 공사 추진 상황과 시민 불편 사항을 점검했다. 이번에 방문한 구간은 트램 차...",
+    "published_at": "2026-12-07T18:18:18+09:00",
+    "cluster_id": "fcf7",
+    "publisher": "경충일보",
+    "title_clean": "허태정 대전시장, 트램 2호선 1~3공구 건설현장 점검",
+    "summary": "허태정 대전시장이 대전도시철도 2호선 트램 1~3공구 건설현장을 점검하며 공사 추진 상황을 모니터링했다. 공공 인프라 사업으로 건설업계에 직접적인 영향을 미치는 프로젝트이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-07T19:55:14+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 PF",
     "category": "시장·경기",
     "is_company": false,
@@ -32320,22 +32336,6 @@
     "summary": "대구도시개발공사가 드론과 AI 기술을 활용한 자체 안전점검 모델을 개발하여 건설현장의 안전 사각지대를 개선하고 있다. 대구대공원 건설현장에 시범 적용하여 위험구역 잔류 인원을 10분 이내에 분석할 수 있게 되었다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-03T15:50:01+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "오태식 계룡건설 대표, 내년 연임 '청신호'…수익성 개선 두각 - 1conomynews.co.kr",
-    "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51808",
-    "description": "이승찬 회장이 올해 초 제시한 매출 4조원 목표에는 미치지 못하지만, 건설경기 부진이 이어지는 상황에서 3조원대 매출을 달성할 것으로 예상된다는 점은 의미가 있다는 평가다. 최근 건설업계에서는 매출이나 수주...",
-    "published_at": "2026-12-03T15:38:00+09:00",
-    "cluster_id": "75d3",
-    "publisher": "1conomynews.co.kr",
-    "title_clean": "오태식 계룡건설 대표, 내년 연임 '청신호'…수익성 개선 두각",
-    "summary": "계룡건설 오태식 대표가 내년 연임이 유력해지면서 수익성 개선이 두각을 나타내고 있다. 건설경기 부진 속에서도 3조원대 매출 달성이 예상되며, 이는 업계 전반적으로 긍정적 신호로 평가된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T15:45:35+09:00",
     "importance": 2
   }
 ]
