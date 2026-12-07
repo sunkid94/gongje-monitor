@@ -5763,6 +5763,22 @@
     "importance": 5
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "HDC, 자회사 공사 계약금액 103,282,738,250원으로 정정… 종료일 2031년 말 - 파이낸스투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cFRheGxWbWxoREd5djFDazd5MTlPLWM2MWROVkxYb0g3TkFDUjJGaWxvMzFNYkpkdHlHR2UzOURocnNKSDBXd2FvSVdHb09SdXdxQVp4VGk3ZS1CbFB2UWRuQ1ZicGZfLWsxMg?oc=5",
+    "description": "유가증권시장 상장사 HDC가 자회사 아이파크현대산업개발의 신림-봉천 터널 도로건설공사(1공구) 계약금액과 계약기간을 변경하는 정정 공시를 7일 제출했다고 공시했다. 변경계약 체결에 따라 계약금액은 951억 2,450만 원에서 1,032억 8,273만 8,250원으로 정정됐다. 2022년 말 연결재무제표 기준 매출액 대비 비율은 2.9%에서 3.1%로 바뀌었다. 계약금액은 아이파크현대산업개발 지분 25%에 해당하며 부가가치세를 포함한다. 계약기간 종료일은 2026년 12월 31일에서 2031년 12월 31일로 변경됐다. 회사는 향후",
+    "published_at": "2026-12-07T17:27:15+09:00",
+    "cluster_id": "0d26",
+    "publisher": "파이낸스투데이",
+    "title_clean": "HDC, 자회사 공사 계약금액 103,282,738,250원으로 정정… 종료일 2031년 말",
+    "summary": "HDC의 자회사 아이파크현대산업개발이 신림-봉천 터널 도로건설공사 계약금액을 951억 원에서 1,032억 원으로 증액하고 공사 기간을 2031년까지 연장했다. 계약금액 증가는 2022년 매출액 대비 비율이 2.9%에서 3.1%로 상향되어 건설업계에 긍정적인 신호를 보낸다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T20:00:28+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21747,19 +21763,19 @@
     "importance": 2
   },
   {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
+    "keyword": "건설수주",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "삼성중공업, LNG선·셔틀탱커 2척 5354억 규모 수주 - biz.heraldcorp.com",
-    "link": "https://biz.heraldcorp.com/article/10954794?ref=naver",
-    "description": "삼성중공업이 오세아니아 지역 선주로부터 액화천연가스(LNG) 운반선 1척, 유럽 지역 선주로부터 셔틀탱커 1척 등 2척을 5354억원에 수주했다고 1일 밝혔다. 이번 수주로 삼성중공업은 올해 누계 총 51척, 131억달러를...",
-    "published_at": "2026-12-01T09:35:00+09:00",
-    "cluster_id": "d738",
-    "publisher": "biz.heraldcorp.com",
-    "title_clean": "삼성중공업, LNG선·셔틀탱커 2척 5354억 규모 수주",
-    "summary": "삼성중공업이 오세아니아와 유럽 지역 선주로부터 LNG선과 셔틀탱커 2척을 5354억원에 수주했다. 이는 올해 누계 수주 실적 증대로 조선업계의 호재 신호를 보여준다.",
+    "title": "현대건설, 2026 글로벌 전략회의 개최…해외수주 1,500억달러 돌파·선진시장 공략 가속화 - 뉴스티앤티",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yTTlEM3hNT29tTmZweVhlaG5MWV9WZWwyanpON1MycU10czJZMjA5TXhZYk10NGN0N2lIN1F0TkIyejFIb2hXVHpTMF9TS2dMWTM3VDYyZnFTek42N1BOblJUMzBIdnJHSkE?oc=5",
+    "description": "현대건설은 내년 창립 80주년을 앞두고 해외 시장 확대와 사업 포트폴리오 고도화에 속도를 낸다고 7일 밝혔다. 지난 2~3일 서울 종로구 계동 본사에서 ‘2026",
+    "published_at": "2026-12-07T14:50:37+09:00",
+    "cluster_id": "61df",
+    "publisher": "뉴스티앤티",
+    "title_clean": "현대건설, 2026 글로벌 전략회의 개최…해외수주 1,500억달러 돌파·선진시장 공략 가속화",
+    "summary": "현대건설이 2026년 창립 80주년을 맞아 글로벌 전략회의를 개최하여 해외수주 1,500억달러 돌파와 선진시장 공략을 가속화할 계획이다. 해외 시장 확대와 사업 포트폴리오 고도화를 통해 성장을 도모하고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-01T09:44:13+09:00",
+    "collected_at": "2026-12-07T20:00:28+09:00",
     "importance": 2
   },
   {
@@ -32319,22 +32335,6 @@
     "title_clean": "신한은행·현대건설, 대형 복합개발 PF 금융주선 이어간다",
     "summary": "신한은행이 서울역 인근 옛 밀레니엄 힐튼호텔 부지 복합개발사업의 프로젝트파이낸싱(PF) 금융주선을 3조7000억원 규모로 주선하고 있다. 현대건설과 협력하여 대형 복합개발 PF 금융을 지속적으로 추진 중이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-03T15:50:01+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "대구도시개발공사, 드론·AI로 건설현장 안전 사각지대 잡는다…자체 기술 개발 - 아이뉴스24",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDeWcta1ZyWURPM0RUdzVwM19Ybm45LWc5b0R5SFkyYTN5WHZya1pNZ192bkZyNDlreGk1ejdNQWZ1QVBMVmVjcDhTd00?oc=5",
-    "description": "외부 용역 없이 사내 전문인력 주도로 AI 안전점검 모델 개발 대구대공원 건설현장 시범 적용&hellip;위험구역 잔류 인원 10분 이내 분석 드론이 건설현장을 촬영하고 인공지능(AI)이 위험구역에 남아 있는 작업자를 찾아낸다. 기존 현장 순찰과 고정형 CCTV로는 확인하기 어려웠던 건설현장의 안전 사각지대를 디지털 기술로 보완하는 것이다.대구도시개발공사가 [아이뉴스24 이창재 기자] 드론이 건설현장을 촬영하고 인공지능(AI)이 위험구역에 남아 있는 작업자를 찾아낸다. 기존 현장 순찰과 고정형 CCTV로는 확인하기 어려웠던 건설현장의 안전 사각지대를 디지털 기술로 보완하는 것이다.",
-    "published_at": "2026-12-03T15:39:54+09:00",
-    "cluster_id": "3d1a",
-    "publisher": "아이뉴스24",
-    "title_clean": "대구도시개발공사, 드론·AI로 건설현장 안전 사각지대 잡는다…자체 기술 개발",
-    "summary": "대구도시개발공사가 드론과 AI 기술을 활용한 자체 안전점검 모델을 개발하여 건설현장의 안전 사각지대를 개선하고 있다. 대구대공원 건설현장에 시범 적용하여 위험구역 잔류 인원을 10분 이내에 분석할 수 있게 되었다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-03T15:50:01+09:00",
     "importance": 2
   }
