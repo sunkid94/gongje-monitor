@@ -21763,6 +21763,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "허태정 대전시장, 트램 1~3공구 건설 현장 점검 - 웹이코노미",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4bmg2MENnVklxQjRieUFZS19scWpMS3NvZE1rX1VyZDRZUlFGWUktSjdGZnMzME5fRE9ranllRlpqQThUTTFVdktpX2N1NkM3dU90QmowdlVZbklqU3NGamJVeFZlT3NoREo4bnZkM1VnUQ?oc=5",
+    "description": "허태정 대전시장은 7일 트램 1~3공구 건설 현장을 방문해 공사 진행 상황과 시민 불편 사항을 확인했다.트램 차량기지와 연결되는 주요 지선 구간을 포함한 이 구간",
+    "published_at": "2026-12-07T21:10:06+09:00",
+    "cluster_id": "a90a",
+    "publisher": "웹이코노미",
+    "title_clean": "허태정 대전시장, 트램 1~3공구 건설 현장 점검",
+    "summary": "허태정 대전시장이 트램 1~3공구 건설 현장을 점검하여 공사 진행 상황과 시민 불편 사항을 확인했다. 트램 차량기지와 연결되는 주요 지선 구간 등을 살펴본 것으로 보인다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-07T21:24:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32319,22 +32335,6 @@
     "title_clean": "공공임대주택 표준건축비 물가 반영 현실화 추진",
     "summary": "정부가 장기간 조정되지 않은 공공임대주택 표준건축비를 물가와 실제 건축원가에 맞춰 현실화하기로 결정했다. 국토교통부는 현행 기준의 문제점을 점검하고 새로운 조정방식과 관리체계를 마련할 계획이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-03T16:25:32+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "내년 국토부 예산 69조···공적주택 31조 투입 - 대한전문건설신문",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=327793",
-    "description": "내년 국토교통부 예산과 기금이 역대 최대 규모인 69조4000억원으로 확정됐다. 공적주택 공급과 건설산업의 인공지능(AI) 전환 등에 대한 재정투자가 확대되는 반면 도로·철도·공항 등 주요 사회간접자본(SOC) 시설 관련 예산은 줄어든 것으로 나타났다.국토부는 전날 국회 본회의 의결을 거쳐 2027년도 소관 예산 및 기금이 올해 본예산 62조8000억원보다 6조6000억원(10.6%) 증가한 69조4000억원으로 최종 확정됐다고 지난 3일 밝혔다.분야별로는 SOC 분야 지출이 올해 21조1000억원에서 내년 21조4000억원으로 소",
-    "published_at": "2026-12-03T16:15:46+09:00",
-    "cluster_id": "b577",
-    "publisher": "대한전문건설신문",
-    "title_clean": "내년 국토부 예산 69조···공적주택 31조 투입",
-    "summary": "2027년 국토부 예산이 69조4000억원으로 사상 최대 규모로 확정되었으며, 공적주택 31조원 투입 등 주택 공급과 건설산업 AI 전환에 재정투자를 확대한다. 다만 도로·철도·공항 등 SOC 예산은 소폭 증가에 그쳐 건설업계의 대형 프로젝트 수주 기회는 제한적일 것으로 보인다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-03T16:25:32+09:00",
     "importance": 2
   }
