@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "내년 국토부 기계설비 예산 21억7300만원 확정…취약계층 지원은 미정 - 기계설비신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yZ1JIUF9sQ0ozRjhlMVVEUzRYV3NhWUw2S090RFQtMFdRMW1na2Y1XzNRcHhxUE9JRS1RQVFnMmNVWE9CTWpVRS13UzBIZ0ZuajEzQTQ0dHRfa0hHc3VLaGpDNVNHNEx4cm5TQQ?oc=5",
+    "description": "내년도 국토교통부 기계설비 분야 예산이 올해보다 13.6% 늘어난 21억7300만원으로 확정됐다. 다만 취약계층의 기계설비 유지관리 지원을 위한 별도 사업비는 편",
+    "published_at": "2026-12-07T16:04:32+09:00",
+    "cluster_id": "70ae",
+    "publisher": "기계설비신문",
+    "title_clean": "내년 국토부 기계설비 예산 21억7300만원 확정…취약계층 지원은 미정",
+    "summary": "내년 국토부 기계설비 예산이 21억7300만원으로 올해 대비 13.6% 증액 확정되어 예산 규모는 증가했다. 그러나 취약계층 지원 사업비는 별도 편성되지 않아 실질적 지원 확대는 미정 상태다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-07T22:10:19+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32323,21 +32339,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-03T16:35:29+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "인천시의회 도시건설위, 준공 7개월 인천도시공사 사옥 안전 문제 살펴 - 매일일보",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxRjFEZEgwNXNQdDhpVnlsNk52YUx6MExiaE01VWYwdTdmMnpEZElHQ240QTE0LXVtSFVEcXhBSWR4Wk9tX0R1aUJqWWFFUUFNTDNZUDlBbzFFNXBGZElRc0lRcnc?oc=5",
-    "description": "매일일보 = 이종민 기자 | 올해 4월 준공된 인천 서해구 루원복합청사에서 천장 콘크리트가 떨어지는 사고가 발생하자 인천시의회가 현장 점검에 나섰다. 사고가 발생",
-    "published_at": "2026-12-03T16:22:39+09:00",
-    "cluster_id": "bf76",
-    "publisher": "매일일보",
-    "title_clean": "인천시의회 도시건설위, 준공 7개월 인천도시공사 사옥 안전 문제 살펴",
-    "summary": "인천 서해구 루원복합청사에서 준공 7개월 만에 천장 콘크리트 낙하 사고가 발생했다. 인천시의회 도시건설위가 현장 점검에 나서며 건설 안전 문제가 도마 위에 올랐다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-03T16:35:29+09:00",
-    "importance": 4
   }
 ]
