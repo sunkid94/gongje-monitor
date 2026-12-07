@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 PF",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[인더컴퍼니] GS건설, 앤트로픽 임차 협상에 커지는 기대…PF 조달이 관건 - 인더뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NZVZZeWZCODBwRDlUak8yS2lsZDVQd19Mc1Uwem82STRtZ21qNVhZWnR6cmpLSDJtWUxCS00tRlpyaDJzSVRKTUxoZnU3QXdOUU1uS3J2cVlUMFFnSkhjSXk0cFY?oc=5",
+    "description": "인더뉴스 김용운 기자ㅣGS건설이 주택사업의 실적 회복과 인공지능(AI) 데이터센터 사업 확대를 바탕으로 내년부터 본격적인 성장 국면에 진입할 것이라는 전망이 나오고 있습니다. 국내 주택사업의 수익성이 개선되는 가운데 강원도 동해 AI 데이터센터 프로젝트가 새로운 성장 동력으로 부상하면서 기업가치 재평가에 대한 기대가 커지고 있습니다. 12월 들어 신한투자증",
+    "published_at": "2026-12-07T12:51:09+09:00",
+    "cluster_id": "e164",
+    "publisher": "인더뉴스",
+    "title_clean": "[인더컴퍼니] GS건설, 앤트로픽 임차 협상에 커지는 기대…PF 조달이 관건",
+    "summary": "GS건설이 국내 주택사업 실적 회복과 강원도 동해 AI 데이터센터 프로젝트를 바탕으로 내년부터 성장 국면에 진입할 것으로 전망되고 있습니다. 앤트로픽 임차 협상 진행 중이며, PF 조달이 성공의 관건으로 지목되고 있습니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-07T12:59:28+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32311,21 +32327,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-03T00:48:45+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "평택시, 건설현장 2곳 합동점검…\"추락·끼임 산재 방지\" - 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqSHZXMXowTU5ST1F0RV91ZUF0alpOZTRJdXZEQk80YWQ3dE1jWEt0TnZNNGxoXy0wVWkxbDd1ZzBaVlBXTTc2RVJ3U2FzeXFoMVFiN3ZkUlNOOTZHeFBPdNIBeEFVX3lxTE5ibHZJdVlhcVNIZTFURlNadWhjeUxHU1hUUHoteTJSSWZVZ2xsUmZIQWVKSGdqSWJtUW0wNEZvbGsxVTZiSXNWcmgyTWE1QzdDTnM3dHhXQm9RRG1NTl9PTHp6ZG04YUQtQktSa3l3U0tSUWV4QmNwUA?oc=5",
-    "description": "[평택=뉴시스] 정숭환 기자 = 경기 평택시는 고용노동부 평택지청 및 노동안전지킴이 등과 합동으로 이충동 근린생활시설(예식장) 신축공사 현장과 브레인시티 산업단지 내 ㈜이노테크 신축공사 현장 등 2곳에 대한 안전점검을 진행했다고 2일 밝혔다.이번 점검은 건설현장 내 추락·끼임·낙하 등 주요 산업재해 위험요인을 사전에 파악하고 안전관리 사각지대를 해소하기 위..",
-    "published_at": "2026-12-02T14:15:59+09:00",
-    "cluster_id": "49b0",
-    "publisher": "뉴시스",
-    "title_clean": "평택시, 건설현장 2곳 합동점검…\"추락·끼임 산재 방지\"",
-    "summary": "평택시가 고용노동부와 함께 건설현장 2곳에 대한 합동 안전점검을 실시했다. 추락·끼임·낙하 등 주요 산업재해 위험요인을 파악하고 안전관리 사각지대를 해소하기 위한 조치다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-03T00:48:45+09:00",
-    "importance": 4
   }
 ]
