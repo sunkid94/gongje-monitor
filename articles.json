@@ -5814,6 +5814,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "中증설에 긴장하는 조선업계..내년 국내 선박 수주 줄어든다 - mt.co.kr",
+    "link": "https://www.mt.co.kr/industry/2026/12/08/2026120715145536540",
+    "description": "삼성중공업은 부유식 액화천연가스 생산설비(FLNG)와 부유식 데이터센터 등 고부가가치 해양 사업의 경쟁력을 강화하고 있다. 또 다른 업계 관계자는 \"중국은 자국 조선소에 선박을 발주하는 선사에 인센티브를...",
+    "published_at": "2026-12-08T05:50:00+09:00",
+    "cluster_id": "2e38",
+    "publisher": "mt.co.kr",
+    "title_clean": "中증설에 긴장하는 조선업계..내년 국내 선박 수주 줄어든다",
+    "summary": "중국의 조선업 공격적 확대와 인센티브 정책으로 국내 선박 수주가 감소할 것으로 예상된다. 국내 조선사들은 FLNG, 부유식 데이터센터 등 고부가가치 해양 사업으로 경쟁력을 강화하며 대응하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-08T05:59:52+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21796,22 +21812,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-01T10:28:54+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "포스코이앤씨",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대한결핵협회, 건설현장 외국인 노동자 건강관리 지원 - bosa.co.kr",
-    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017751",
-    "description": "대한결핵협회는 포스코이앤씨·포스코1%나눔재단과 함께 11월 27일 경남 김해시 소재 '더샵 신문 그리니티 2차' 건설현장에서 외국인 노동자의 건강증진과 질병 예방을 위한 'Safe Together' 건강 케어 활동을 진행했다고...",
-    "published_at": "2026-12-01T09:54:00+09:00",
-    "cluster_id": "5eaa",
-    "publisher": "bosa.co.kr",
-    "title_clean": "대한결핵협회, 건설현장 외국인 노동자 건강관리 지원",
-    "summary": "대한결핵협회가 포스코이앤씨, 포스코1%나눔재단과 협력하여 김해 건설현장의 외국인 노동자를 대상으로 결핵 등 질병 예방 및 건강관리 지원 활동을 실시했다. 건설업계의 외국인 노동자 보건 개선을 위한 사회공헌 사업으로 진행됐다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T10:28:54+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설 PF",
