@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "기계설비협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[오늘의 주요 일정] 제주(8일, 화) - news1.kr",
+    "link": "https://www.news1.kr/local/jeju/6378773",
+    "description": "(비인 공연장) - 고의숙 도교육감 09:30 제주-인천-4.3평화재단 공동 MOU, 학생 4·3문예대회 공모전 시상식(4·3평화공원) 14:00 농협 장학금 전달식(집무실) 15:00 기계설비협회 작은사랑의 씨앗 성금 전달식(집무실)",
+    "published_at": "2026-12-08T05:00:00+09:00",
+    "cluster_id": "c6f0",
+    "publisher": "news1.kr",
+    "title_clean": "[오늘의 주요 일정] 제주(8일, 화)",
+    "summary": "제주도교육감이 제주·인천·4.3평화재단 공동 MOU 체결 및 학생 문예대회 시상식을 개최하고, 농협 장학금과 기계설비협회의 성금 전달식을 진행하는 일정을 가집니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T05:09:35+09:00",
+    "event_label": "대한기계설비건설협회 작은사랑의 씨앗 성금 전달식",
+    "importance": 5
+  },
+  {
     "keyword": "건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32323,21 +32340,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-03T17:51:02+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "전선관, 건설 경기 침체에 9월 생산·판매 감소 - 철강금속신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LLUQydUU3TjljaklXRWswQUZ0LWExQ25MUFdyeHNVYWo0NVNtbTh6eUZWQ3hXNGhuVW5kQlV5X2R0S3dmTzNOenVyTGdsWDR0bFBzaGJkN0ZVR3NnTU9xWDlHZXJ4NWlO?oc=5",
-    "description": "전선관 제조업계가 9월 건설 경기 침체에 제품 생산과 내수 판매에 영향을 받은 것으로 나타났다.한국철강협회에 따르면 9월 전선관 누적 생산은 1만7,581톤으로 지난해 같은 기간 1만7,615톤 보다 0.2% 감소했다. 내수판매의 경우 1만3,353톤으로 지난해 같은 기간 1만3,519톤 보다 1.2% 줄었다. 전선관의 주요 수요처인 건설산업을 살펴보면 지식산업센터, 물류센터 등 주요 상업용 부동산시장의 침체가 깊어지고 있다. 물류센터의 경우도 공급 과잉 여파와 수요 둔화에 따른 공실 리스크가 이어지는 것으로 분석되고 있다. 코로나",
-    "published_at": "2026-12-03T17:43:36+09:00",
-    "cluster_id": "2ec0",
-    "publisher": "철강금속신문",
-    "title_clean": "전선관, 건설 경기 침체에 9월 생산·판매 감소",
-    "summary": "9월 전선관 생산량과 내수판매가 전월 대비 감소했으며, 이는 건설경기 침체와 상업용 부동산시장 부진에 따른 것으로 분석된다. 지식산업센터, 물류센터 등 주요 수요처의 공급 과잉과 공실 리스크가 지속되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-03T17:51:02+09:00",
-    "importance": 4
   }
 ]
