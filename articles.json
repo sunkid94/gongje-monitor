@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경기도의회 건설교통위, “경기남부광역철도의 국가계획 반영 환영” - 글로벌뉴스통신GNA",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzSmxhdnF2eU9FaUFFdUttajJKWVhWQU9HdjBVT1hKNzlqZ0tPU1JVVXAwZkxpbl9mZi1sUnJvN1hSTDJ4SzN0dFRUZVdjTDJYLXhGeHRLOS04QXdtcHcxVzN4QWR2VmRUT3FyNUgwbHhCUjhN?oc=5",
+    "description": "[경기=글로벌뉴스통신]경기도의회 건설교통위원회 고찬석 위원장(더불어민주당, 용인9), 조명자 의원(더불어민주당, 수원10), 채명기 의원(더불어민주당, 수원8),",
+    "published_at": "2026-12-07T21:44:33+09:00",
+    "cluster_id": "8ba4",
+    "publisher": "글로벌뉴스통신GNA",
+    "title_clean": "경기도의회 건설교통위, “경기남부광역철도의 국가계획 반영 환영”",
+    "summary": "경기도의회 건설교통위원회가 경기남부광역철도 사업의 국가계획 반영을 환영했다. 이는 광역철도 건설사업 추진으로 건설업계에 대규모 수주 기회를 제공할 수 있는 긍정적 신호이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T04:04:43+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설업 규제",
     "category": "정책·규제",
     "is_company": false,
@@ -32323,21 +32339,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-03T17:51:02+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "DL이앤씨 노조 \"지시 제한, 형식적 조치…이해욱 생각부터 바뀌어야\" - yonhapnewstv.co.kr",
-    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261203173125Dkz",
-    "description": "전국건설노동조합 DL이앤씨 지부는 오늘(3일) 성명을 내고 \"현재로서는 피해자인 직원들에 대한 어떤 보상이 이뤄질지, 노비가 아닌 근로자에게 어떤 식으로 회사가 대할 것인지에 대한 이야기가 생략된 것 같다“며...",
-    "published_at": "2026-12-03T17:32:00+09:00",
-    "cluster_id": "d0ca",
-    "publisher": "yonhapnewstv.co.kr",
-    "title_clean": "DL이앤씨 노조 \"지시 제한, 형식적 조치…이해욱 생각부터 바뀌어야\"",
-    "summary": "DL이앤씨 노조가 회사의 지시 제한 조치를 형식적이라고 비판하며, 피해 직원 보상과 근로자 대우 개선을 요구했습니다. 경영진의 근본적인 인식 변화가 필요하다는 입장을 표현했습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-03T17:40:32+09:00",
-    "importance": 4
   }
 ]
