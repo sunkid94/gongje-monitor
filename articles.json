@@ -6035,6 +6035,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "'미아리 텍사스' 70년 마침표…길음역 일대 주거지로 탈바꿈[출동!인턴... - newsis.com",
+    "link": "https://www.newsis.com/view/NISX20261208_0003900789",
+    "description": "집결지가 철거된 후 남은 빈자리에는 롯데건설이 지하 6층~지상 46층, 11개 동, 2201가구 규모로 아파트 단지를 짓는다. 성북동 성북2구역과 묶은 결합개발이다. 조합은 내년 착공을 목표로 하고 있다. 단지와 함께 주변...",
+    "published_at": "2026-12-09T04:30:00+09:00",
+    "cluster_id": "ba0e",
+    "publisher": "newsis.com",
+    "title_clean": "'미아리 텍사스' 70년 마침표…길음역 일대 주거지로 탈바꿈[출동!인턴...",
+    "summary": "서울 길음역 일대 '미아리 텍사스' 집결지 철거 후 롯데건설이 지하 6층~지상 46층 규모의 대형 아파트 단지(2201가구, 11개 동)를 건설한다. 성북동 성북2구역과의 결합개발 사업으로 내년 착공을 목표로 진행 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T04:35:25+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -22014,22 +22030,6 @@
     "publisher": "biz.chosun.com",
     "title_clean": "강민석 IPARK현대산업개발 대표 “최고의 품질이 최고의 서비스”",
     "summary": "강민석 IPARK현대산업개발 신임 대표가 취임 첫날 순천시 아파트 건설 현장을 방문하며 품질 관리와 현장 중심 경영을 강조했다. 고객 중심의 경영 철학으로 최고의 품질 제공에 주력하겠다는 의지를 표현했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T15:38:12+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "강민석 IPARK현산 대표, 취임 첫날 순천행····현장중심 강조 - whitepaper.co.kr",
-    "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269348",
-    "description": "화이트페이퍼, WHITEPAPER강민석 IPARK현대산업개발 대표(오른쪽 두 번째)가 취임 첫날인 1일 전남광주 순천시 '아이파크 순천 센트럴' 건설현장을 찾았다. (사진=IPARK현대산업개발)  강민석 IPARK현대산업개발 신임 대표가...",
-    "published_at": "2026-12-01T15:24:00+09:00",
-    "cluster_id": "1574",
-    "publisher": "whitepaper.co.kr",
-    "title_clean": "강민석 IPARK현산 대표, 취임 첫날 순천행····현장중심 강조",
-    "summary": "강민석 IPARK현대산업개발 신임 대표가 취임 첫날 순천 아이파크 센트럴 건설현장을 방문하여 현장 중심 경영 의지를 표현했다. 대표 교체 및 현장 점검을 통한 경영 정상화 신호로 해석된다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-01T15:38:12+09:00",
     "importance": 2
