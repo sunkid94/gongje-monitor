@@ -22001,6 +22001,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "교량·도로 등 7개 분야 건설기준 디지털화 완료…내년 상반기 공개 - 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tV2hWdzNiWm0tclRTbU5jZGNwTl9IX050R0IwOTBiS0J4dWJWLXd5czdlc0hCZkszcDNwaUZzTFNtSVpCODNHbUtDdy1PUjF3bklHb2I2OWM3UTQ?oc=5",
+    "description": "AI로 설계기준 검색·적합성 검토…설계·시공 자동화 기반 마련<br />국토부, 10일 성과발표회…시범운영 거쳐 무료 제공 국토교통부가 교량·건축·도로·철도 등 7개 주요 시설물 분야의 건설기준 디지털화를 마쳤다. 기존 문서 형태의 건설기준을 컴퓨터와 인공지능(AI)이 인식할 수 있는",
+    "published_at": "2026-12-09T06:00:00+09:00",
+    "cluster_id": "4e4c",
+    "publisher": "뉴스1",
+    "title_clean": "교량·도로 등 7개 분야 건설기준 디지털화 완료…내년 상반기 공개",
+    "summary": "국토교통부가 교량, 건축, 도로, 철도 등 7개 분야의 건설기준을 디지털화 완료했으며, AI 기반 설계기준 검색과 적합성 검토 기능을 제공할 예정이다. 내년 상반기 공개 예정이며 시범운영 후 무료로 제공되어 설계·시공 자동화의 기반이 마련된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T06:30:12+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32334,22 +32350,6 @@
     "summary": "서울시가 장평교와 전농교의 내진성능개선 사업을 위해 교량 인상공법 2차 평가를 진행 중이며, 교량별 6개사가 진출했다. 지승씨앤아이와 가인은 두 교량 모두 진출하여 추가 수주 기회를 얻을 수 있는 상황이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-06T19:43:24+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "제주도, 건설기술인 현장 맞춤형 전문교육 실시 - 지금제주",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12d0dPWllNY1dIM2hzRk5ta2tZRklvNVZuVmdrLWJNQnJfZmdNWUx4QWNiVnA5dnV0elpINWgybGRycnBnSm9nYkFqZFpsRUk4YVNXV2FSRXJUTHppUkFyMERWZEk2cThpRHRsRFpR?oc=5",
-    "description": "제주특별자치도가 도내 건설기술인의 실무 역량 강화와 건설현장의 품질·안전관리 수준 향상을 위한 전문교육을 실시한다.이번 교육은 오는 9일 오후 1시 30분부터 5시 40분까지 제주농어업인회관 대강당에서 도내 건설기술인과 기술직 공무원 등 200여 명을 대상으로 진행된다.교육은 전문강사진을 초빙해 ▲건설현장 콘크리트 품질관리 ▲첨단 이동장비를 활용한 시설물 안전관리 기술 ▲인공지능 에이전트(AI Agent)를 활용한 건설정보모델링(BIM) 시공 등 현장 실무 중심으로 구성했다.제주도는 오는 8일까지 교육 수강생을 모집하고 있다.도내",
-    "published_at": "2026-12-06T18:36:13+09:00",
-    "cluster_id": "aaf9",
-    "publisher": "지금제주",
-    "title_clean": "제주도, 건설기술인 현장 맞춤형 전문교육 실시",
-    "summary": "제주도가 도내 건설기술인 200여 명을 대상으로 콘크리트 품질관리, 안전관리 기술, BIM 시공 등 현장 맞춤형 전문교육을 9일 실시한다. 건설현장의 품질·안전관리 수준 향상과 기술인의 실무 역량 강화를 목표로 한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-06T18:43:19+09:00",
     "importance": 2
   }
 ]
