@@ -21984,6 +21984,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "중고 거래 플랫폼서 위조식권 판매한 30대 송치 - news.kbs.co.kr",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733579&ref=A",
+    "description": "일용직 건설 노동자인 A 씨는 지난 1월, 중고 거래 플랫폼을 통해 건설 현장 근로자들이 자주 이용하는 청주시 외북동의 한 식당 식권을 본뜬 위조 식권 37만 원어치를 3명에게 판매한 혐의를 받습니다. 식당 주인의...",
+    "published_at": "2026-12-08T22:16:00+09:00",
+    "cluster_id": "0142",
+    "publisher": "news.kbs.co.kr",
+    "title_clean": "중고 거래 플랫폼서 위조식권 판매한 30대 송치",
+    "summary": "건설 현장 근로자인 30대 남성이 중고 거래 플랫폼을 통해 위조 식권 37만 원어치를 판매한 혐의로 송치되었습니다. 건설업계 종사자에 의한 사기 범죄로 업계 이미지 악화를 초래했습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-08T22:26:13+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32334,21 +32350,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-06T11:28:01+09:00",
     "importance": 5
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "\"안전고리 걸 곳, 설계부터\" …건설현장 추락예방 공모전 16점 선정 - 머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Nb3dSQkc1Smg0M29tbXpnVGMyeWJTMDNpcWxaZjU5TTFzYUE0X0lsbnRUOG9hMDFScGJHbUxVb2Q4TUNpbElxcW1WQTIzWTRfR0Q4UFdXXzA4SEVNZW9PMFBqekd5Q01RRXfSAW9BVV95cUxPOGdhWUE2aHA3dnRYZGJsS0FsMEZWNmZCamE1aG1ZN3FIV1RDMEFsSW03bDBZdjMxUkdrcm5QdWM5aDBHcjExcFp6cmg5NTBXSUtIMXRSc1VKV3RWSE9qVlRVdnJJX1drUF9qUXFsR28?oc=5",
-    "description": "건설현장에서 작업자가 안전고리를 걸 수 있는 설비를 설계 단계부터 반영하자는 제안이 정부 공모전에서 대상을 받았다. 지난 9월 14일부터 10월 13일까지 접수된 449점 가운데 홍보영상(숏폼)과 정책제안·우수사례 부문에서 각각 8점씩 총 16점을 뽑았다.",
-    "published_at": "2026-12-06T11:18:22+09:00",
-    "cluster_id": "da0e",
-    "publisher": "머니투데이",
-    "title_clean": "\"안전고리 걸 곳, 설계부터\" …건설현장 추락예방 공모전 16점 선정",
-    "summary": "건설현장 안전고리 설비를 설계 단계부터 반영하자는 제안이 정부 공모전 대상을 수상했다. 9월 14일부터 10월 13일까지 접수된 449점 중 16점이 선정되었으며, 추락예방 중심의 안전 개선 아이디어가 주목받았다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-06T11:28:01+09:00",
-    "importance": 4
   }
 ]
