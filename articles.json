@@ -21984,6 +21984,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "국가철도공단, '2027년 철도건설 현장 안전점검 수행기관' 126곳 명부 확... - cstimes.com",
+    "link": "https://www.cstimes.com/news/articleView.html?idxno=731100",
+    "description": "앞서 국가철도공단은 올해에도 전국 철도건설 현장 39개소에 대한 안전점검 수행기관 지정을 마쳐 법정 점검이 차질 없이 진행되도록 조치한 바 있다. 정진혁 국가철도공단 이사장은 \"건설현장의 잠재적 위험요인을...",
+    "published_at": "2026-12-08T20:50:00+09:00",
+    "cluster_id": "9e73",
+    "publisher": "cstimes.com",
+    "title_clean": "국가철도공단, '2027년 철도건설 현장 안전점검 수행기관' 126곳 명부 확...",
+    "summary": "국가철도공단이 2027년 철도건설 현장 안전점검 수행기관 126곳을 명부에 등재했으며, 올해도 전국 39개 현장에 대한 안전점검 기관 지정을 완료했다. 건설현장의 잠재적 위험요인 제거를 통해 법정 점검이 차질 없이 진행되도록 조치하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-08T20:56:31+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32334,21 +32350,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-06T11:08:17+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "국토부, 노동부와 함께 건설 추락사고 예방 콘텐츠 공모전 수상작 16점 선정 - Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3JSY2I3WFE1T3VjT0NPLTRuRmt2dFB4a3dlbzFpeUxhai16UDQ1Q3FqU1RPTU1Lb21CMDlYcW9qSEhjVzVmdEtXZmRvUlVqaE9EWkZDU1VEcnRQcTlCMzA0SVh5QUpMV0N1YXkxUU1Ec09Ja1NJMVNScy1Qd2p6WWU2dVBrT2xoREtUdGQ5NUg1eVlJQ0JZZw?oc=5",
-    "description": "국토부, 노동부와 함께 건설 추락사고 예방 콘텐츠 공모전 수상작 16점 선정 4일 시상식 개최",
-    "published_at": "2026-12-04T06:07:23.767000+00:00",
-    "cluster_id": "b849",
-    "publisher": "Chosunbiz",
-    "title_clean": "국토부, 노동부와 함께 건설 추락사고 예방 콘텐츠 공모전 수상작 16점 선정",
-    "summary": "국토부와 노동부가 건설 추락사고 예방을 위한 콘텐츠 공모전을 개최하여 수상작 16점을 선정했다. 4일 시상식을 통해 안전 문화 확산에 나선다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-06T11:08:17+09:00",
-    "importance": 2
   }
 ]
