@@ -21984,6 +21984,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건설경기 침체에 수입 상용차 판매 뒷걸음…만트럭, 연말 구매 혜택 확대 - 지피코리아",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1Sjd3TTAyR1NUNUdReHRTUkVNbUFwZW5JWlMwaUcxVFV6anVwRFBZR1ZnbVlGaE44cTRRRnQ3NUZtWW1YUGFCWGx1YWwyN053NEUtb0VNLWJuaE4tY09wVXFpYUV0Y2pZUEHSAW5BVV95cUxNTkR5UEwyeWFjM3BEOXZhYXFaQmZ2UkRlVnhSTVZ3cG00RjcxNG9fRGwwZkdzSXdLNXVsN2Q5THZiOTJDbFdwTnlIejFFcXM0NDBtZEM2eEdVeGJPTGNfbWtyRmV2Qm81OUFHd1NKUQ?oc=5",
+    "description": "건설경기 침체 여파로 수입 상용차 시장의 부진이 이어지는 가운데 만트럭버스코리아가 기존 고객의 차량 교체와 신규 고객 확보를 위한 연말 특별 프로모션에 나섰다.8일 한국수입자동차협회(KAIDA)에 따르면 지난달 수입 상용차 신규 등록 대수는 317대로 전년 동월 대비 3.9% 감소했다. 올해 1∼11월 누적 등록 대수도 3428대로 지난해 같은 기간보다 4.6% 줄었다.브랜드별로는 볼보트럭이 117대로 가장 많았고 스카니아 72대, 메르세데스-벤츠 60대, 만트럭 36대, 메르세데스-벤츠 밴 23대, 이베코 9대 순이었다.덤프트럭과",
+    "published_at": "2026-12-08T18:31:54+09:00",
+    "cluster_id": "dbdc",
+    "publisher": "지피코리아",
+    "title_clean": "건설경기 침체에 수입 상용차 판매 뒷걸음…만트럭, 연말 구매 혜택 확대",
+    "summary": "건설경기 침체로 수입 상용차 시장이 부진을 지속하고 있으며, 11월 수입 상용차 신규 등록이 전년 동월 대비 3.9% 감소했다. 만트럭버스코리아가 시장 활성화를 위해 연말 특별 프로모션을 추진 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-08T22:45:54+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32334,21 +32350,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-06T11:32:54+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "국민 아이디어로 건설 추락사고 막는다…공모전 수상작 16점 선정 - view.asiae.co.kr",
-    "link": "https://view.asiae.co.kr/article/2026120611162128999",
-    "description": "소규모 건설현장 안전시설 지원과 안전고리 부착설비 관리 개선 등 현장 중심의 정책 제안이 발굴됐다. 고용노동부와 국토교통부는 4일 '2026년 건설 추락사고 예방 콘텐츠 공모전' 수상작 16점을 선정하고 시상식을...",
-    "published_at": "2026-12-06T11:16:00+09:00",
-    "cluster_id": "8122",
-    "publisher": "view.asiae.co.kr",
-    "title_clean": "국민 아이디어로 건설 추락사고 막는다…공모전 수상작 16점 선정",
-    "summary": "고용노동부와 국토교통부가 건설 추락사고 예방을 위한 공모전에서 16점의 수상작을 선정했다. 소규모 현장 안전시설 지원과 안전고리 부착설비 개선 등 현장 중심의 정책 제안이 발굴되었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-06T11:28:01+09:00",
-    "importance": 5
   }
 ]
