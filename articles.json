@@ -5984,6 +5984,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "12월 2주 주요 제조업 전망 - laborplus.co.kr",
+    "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
+    "description": "말함 □ 삼성중공업 미국 '부유식 데이터센터 수주' 속도 - 삼성중공업이 미국에서 AI 빅테크를 고객사로 확보할 수 있는 부유식 데이터센터 수주에 속도를 내고 있는 거로 알려짐 - 블룸버그통신은 1일 김경희...",
+    "published_at": "2026-12-08T21:16:00+09:00",
+    "cluster_id": "e0ec",
+    "publisher": "laborplus.co.kr",
+    "title_clean": "12월 2주 주요 제조업 전망",
+    "summary": "삼성중공업이 미국의 AI 빅테크 기업들로부터 부유식 데이터센터 수주를 추진 중이다. 이는 제조업 및 기계설비 건설 분야의 대형 수주 호재로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T21:26:28+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21968,19 +21984,19 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "강민석 IPARK현대산업개발 신임 대표…취임 첫날 순천 현장 찾아 - biz.heraldcorp.com",
-    "link": "https://biz.heraldcorp.com/article/10955451?ref=naver",
-    "description": "강민석 IPARK현대산업개발 신임 대표이사는 지난 1일 취임 첫 공식 일정으로 전남 순천시에 있는 아이파크 순천 센트럴 현장을 방문하며 본격적인 경영 행보를 시작했다. 강 대표는 취임 후 첫 회의에서 사업 추진...",
-    "published_at": "2026-12-01T14:52:00+09:00",
-    "cluster_id": "2257",
-    "publisher": "biz.heraldcorp.com",
-    "title_clean": "강민석 IPARK현대산업개발 신임 대표…취임 첫날 순천 현장 찾아",
-    "summary": "강민석이 IPARK현대산업개발의 신임 대표이사로 취임하여 전남 순천의 아이파크 순천 센트럴 현장을 첫 방문지로 선택했다. 새 경영진이 사업 추진을 중심으로 경영 활동을 본격화하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T15:17:03+09:00",
+    "title": "“국가 메가프로젝트 이끄는 기계설비산업” 2027년 청사진 확정 - 기계설비신문",
+    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53169",
+    "description": "대한기계설비산업연구원(이사장 허용주)은 8일 서울 강남구 소재 기계설비건설회관에서 ‘2026년도 제2차 이사회’<사진>를 열고 ‘2027회계연도 사업계획 및 수입·지출 예산안’을 의결했다.연구원은 2027년 운영방향을 국가 메가프로젝트를 선도하는 기계설비산업 역할 강화로 정했다. 반도체, AI 데이터센터(AIDC), 피지컬 AI 등 국가 메가프로젝트가 본격화하고 AIDC 특별법 시행이 예정되면서, 냉각·공조·클린룸 등 첨단시설의 핵심인 기계설비의 역할이 커지고 있다는 판단에서다.이를 위해 연구원은 △기계설비법 제도 고도화 선도 △회",
+    "published_at": "2026-12-08T21:23:40+09:00",
+    "cluster_id": "55db",
+    "publisher": "기계설비신문",
+    "title_clean": "“국가 메가프로젝트 이끄는 기계설비산업” 2027년 청사진 확정",
+    "summary": "대한기machinery설비산업연구원이 2027년 사업계획에서 반도체, AI 데이터센터, 피지컬 AI 등 국가 메가프로젝트를 선도하는 기계설비산업 역할 강화를 주요 목표로 설정했다. 기계설비법 제도 고도화, 발주제도 개선, 전문인력 양성, 데이터센터 모듈러 기술개발 등을 통해 새로운 시장 창출과 해외 진출 기반을 마련할 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-08T21:26:28+09:00",
     "importance": 2
   },
   {
@@ -32334,21 +32350,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-06T11:08:17+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "안전고리 걸 곳부터 설계한다…건설 추락사고 예방 아이디어 16점 선정 - dailian.co.kr",
-    "link": "https://www.dailian.co.kr/news/view/1723648/?sc=Naver",
-    "description": "정부는 국민 공모를 통해 선정한 예방 아이디어 16점을 건설현장 안전교육과 제도 개선에 활용할 계획이다. 고용노동부와 국토교통부는 지난 4일 ‘2026년 건설 추락사고 예방 콘텐츠 공모전’ 수상작 16점을 선정하고...",
-    "published_at": "2026-12-06T11:00:00+09:00",
-    "cluster_id": "922c",
-    "publisher": "dailian.co.kr",
-    "title_clean": "안전고리 걸 곳부터 설계한다…건설 추락사고 예방 아이디어 16점 선정",
-    "summary": "정부가 국민 공모를 통해 선정한 건설 추락사고 예방 아이디어 16점을 현장 안전교육과 제도 개선에 활용할 계획이다. 안전고리 설치 위치 설계 등 실용적 아이디어를 통해 건설현장 안전성을 강화하려는 정부 주도 사업이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-06T11:08:17+09:00",
-    "importance": 5
   }
 ]
