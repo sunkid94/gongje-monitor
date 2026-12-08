@@ -22035,6 +22035,22 @@
     "importance": 4
   },
   {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "사닥다리종합건설, ‘중대재해 제로’ 잇는다…김포 신축현장서 연말 안전데이 - 더미션",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzVDZlb1QxdklJLUFoNm9EeS0xeHlCcUlsMVZLOVd6eUp6Z3hjd0JYeXJUV2VrcVh3bjZBdWdpWG45aHdCMThOUjZQV21rWk1lWEhiallHclJ5bnJwTEJMUk5HN2N1NkYwTjRxTzZETdIBc0FVX3lxTE9lUTZfZEtNdG1LenRaUDdNSWxMWnVDaGlKNXZCclNrLTRBbWdXaUdrakVwZmZzLXhDTXgxNFdJd2VhUm5FZ1k1dXMyTko4c201UGJBZEhpM1RJcU0yTmppaDJoMGNXLWVTRWJGdkhqNzNlc1k?oc=5",
+    "description": "시공 현장에서 ‘중대재해 제로’를 이어온 ㈜사닥다리종합건설이 8일 경기 김포시의 한 신축공사 현장에서 연말 ‘안전데이’를 열었다. 이날 행사는 2026년 슬로건인 ‘사람중심의 안전보건 경영’ 아래 한 해 동안 이어온 안전활동을 돌아보고, 동절기 작업에 대비해 현장 안전관리와 비상대응 절차를 함께 점검하는 자리로 마련됐다.나성민 대표이사와 현장 관리자, 협력업체 관계자, 근로자가 행사에 참여했다. 참가자들은 심폐소생술(CPR)과 자동심장충격기(AED) 사용법을 조별로 실습했다. 이어 공사 현장에서 응급환자가 발생한 상황을 가정해 환자",
+    "published_at": "2026-12-08T23:05:04+09:00",
+    "cluster_id": "6500",
+    "publisher": "더미션",
+    "title_clean": "사닥다리종합건설, ‘중대재해 제로’ 잇는다…김포 신축현장서 연말 안전데이",
+    "summary": "사닥다리종합건설이 김포 신축현장에서 연말 안전데이를 개최하여 한 해 안전활동을 점검하고 동절기 작업에 대비했다. 심폐소생술, 자동심장충격기 사용법 등 비상대응 훈련을 실시하며 '중대재해 제로' 달성을 이어가고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T02:36:21+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32336,22 +32352,6 @@
     "summary": "국토교통부가 수도권광역급행철도 D·E·F 노선 건설에 21조 6000억 원 사업비를 제시하고 민자 사업으로 추진하기로 결정했다. 다만 기존 A·B·C 노선의 민자 추진 과정에서 공사비 갈등과 시공 지연 사례가 있어 이번 사업의 차질을 우려하는 의견이 제기되고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-06T15:13:01+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 신기술",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[건설신기술]하수관 정밀시공 기술로 지하안전의 새 지평 연다 - 토목신문",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ITXhFQnh0WkZBVGtIZGV1ZVdSLTJlVnJoUW1vTTZqWXJ1UXhvZnZkb0JrMnJFMzdFTGRheFZ6dFRhNlc1dW1Ca0NSUmM1OERtS0ZabDRHekpkX3dsRGt6M3lTbUNHMklsYmc?oc=5",
-    "description": "초유의 건설신기술 8관왕건설신기술 산업 발전에 헌신, 석탑산업훈장 받아레이저·관접합기·패킹식 고무링 결합한 CLS-II 공법, 건설신기술 제1064호 지정하수관",
-    "published_at": "2026-12-06T13:43:47+09:00",
-    "cluster_id": "6dbb",
-    "publisher": "토목신문",
-    "title_clean": "[건설신기술]하수관 정밀시공 기술로 지하안전의 새 지평 연다",
-    "summary": "하수관 시공 기술인 CLS-II 공법이 건설신기술 제1064호로 지정되었으며, 레이저·관접합기·패킹식 고무링을 결합한 정밀시공 기술로 지하안전성을 향상시킨다. 개발사는 건설신기술 8관왕 달성과 석탑산업훈장 수상으로 업계 기술 발전을 주도하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-06T13:58:00+09:00",
     "importance": 2
   }
 ]
