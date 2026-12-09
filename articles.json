@@ -22089,6 +22089,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "경기도의회 남종섭 의장, 대한건설협회 경기도회와 지역 건설업계 현안 논의 - 웹이코노미",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3TG1la1NWbGJqRE1lQ1E3MXdNQll2UWZIaGdXN05DMjByQmxRdVQ5VTdyT1hVZUNLYzBjUkprYlIzWGdKU29BZVkzN3hxbGtoUFB6ZHNncEZ3Wi12RG5ieTR2WDBydVZUZHVISmpYUEVMdw?oc=5",
+    "description": "남종섭 경기도의회 의장은 9일 대한건설협회 경기도회와 만나 지역 건설업계의 현안을 들었다.협회는 건설경기 침체와 공사 물량 감소로 인한 경영 어려움을 호소하며,",
+    "published_at": "2026-12-09T19:19:04+09:00",
+    "cluster_id": "b7dc",
+    "publisher": "웹이코노미",
+    "title_clean": "경기도의회 남종섭 의장, 대한건설협회 경기도회와 지역 건설업계 현안 논의",
+    "summary": "경기도의회 남종섭 의장이 대한건설협회 경기도회와 면담하여 지역 건설업계의 현안을 청취했습니다. 협회는 건설경기 침체와 공사 물량 감소로 인한 경영 어려움을 호소했습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-09T19:35:59+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "건협 경기도회·도의회, 지역 건설산업 활성화 간담회 개최 - 중부일보",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NazNUem1zVnVUb1NGTjFnLUttVFVBTW9UZXBuazJqVEFPNnNWdHJNYlc0ajRKM0JJSHhGQlJDS2VKUHhVNVFFdzBhclZfYS1WMFZWS0txWXN5MjdiYWRUR2pKbUJGaHlFMl9DMVB3?oc=5",
     "description": "대한건설협회 경기도회(이하 건협 경기도회)가 경기도의회와 함께 지역 건설산업 활성화 방안을 논의하기 위해 간담회를 개최했다고 9일 밝혔다.",
@@ -32339,22 +32355,6 @@
     "summary": "전북자치도와 전북건설단체연합회가 지역 건설산업 활성화를 위해 협력하기로 했다. 지역 건설근로자 우선 고용, 도내 자재·장비 우선 사용, 안전·품질 확보 및 부실시공 방지를 추진한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-07T13:59:44+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[건설 브리핑] 현대건설·대우건설·현대엔지니어링·아이에스동서 - niceeconomy.co.kr",
-    "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92193",
-    "description": "[사진 = 현대엔지니어링 제공] ◇ 현대엔지니어링, 복합방수공법 건설신기술 인증 획득 현대엔지니어링은 LIP솔루션, CJ대한통운 건설부문과 공동 개발한 'BS 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다고...",
-    "published_at": "2026-12-07T13:50:00+09:00",
-    "cluster_id": "8195",
-    "publisher": "niceeconomy.co.kr",
-    "title_clean": "[건설 브리핑] 현대건설·대우건설·현대엔지니어링·아이에스동서",
-    "summary": "현대엔지니어링이 LIP솔루션, CJ대한통운 건설부문과 공동 개발한 'BS 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다. 이는 건설사의 기술 경쟁력 강화와 신기술 도입을 통한 건설업계의 혁신을 의미한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T13:54:52+09:00",
     "importance": 2
   }
 ]
