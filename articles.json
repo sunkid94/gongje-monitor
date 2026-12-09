@@ -6018,6 +6018,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "한화오션, 3.2조 규모 LNG선 10척 수주⋯창사이래 최대 단일계약 - autodaily.co.kr",
+    "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602898",
+    "description": "한화오션을 비롯해 HD한국조선해양(23척), 삼성중공업(22척) 등 국내 조선 '빅3'는 올해 전 세계에서 발주된 LNG 운반선 95척 가운데 63척을 쓸어 담으며 66.3%의 시장 점유율을 기록 중이다. 한화오션 관계자는 \"축적된...",
+    "published_at": "2026-12-09T11:46:00+09:00",
+    "cluster_id": "a62c",
+    "publisher": "autodaily.co.kr",
+    "title_clean": "한화오션, 3.2조 규모 LNG선 10척 수주⋯창사이래 최대 단일계약",
+    "summary": "한화오션이 3.2조 원 규모의 LNG선 10척 수주로 창사 이래 최대 단일계약을 체결했다. 국내 조선 빅3가 올해 전 세계 LNG선 95척 중 63척(66.3%)을 수주하며 시장을 주도하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T11:51:28+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22000,22 +22016,6 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-01T17:33:33+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "중국 조선업계 공격적 증설에 K조선 수주 점유율 '위태', 친환경·고부가... - businesspost.co.kr",
-    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453400",
-    "description": "한화오션은 2010만DWT로 8위에 올랐으며, 삼성중공업은 10위권에 이름을 올리지 못했다. 국내 조선업계로서는 중국 조선사들의 대규모 생산능력 확충에 맞대응하기 어려운 실정이다. 이은창 산업연구원 연구위원은...",
-    "published_at": "2026-12-01T17:06:00+09:00",
-    "cluster_id": "3d4f",
-    "publisher": "businesspost.co.kr",
-    "title_clean": "중국 조선업계 공격적 증설에 K조선 수주 점유율 '위태', 친환경·고부가...",
-    "summary": "중국 조선사들의 공격적인 생산능력 확충으로 한국 조선업계의 수주 점유율이 위협받고 있다. 한화오션과 삼몬중공업 등 국내 대형 조선사들이 순위가 하락했으며, 중국과의 경쟁에서 대응이 어려운 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T17:17:27+09:00",
-    "importance": 4
   },
   {
     "keyword": "건설현장 안전",
