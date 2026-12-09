@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "국립창원대 건축공학도 5명에게 장학금 - newsclaim.co.kr",
+    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086120",
+    "description": "국립창원대,대한기계설비건설협회 울산·경남도회의 대학발전기금 기탁식 국립창원대 대학본부에서 열린 대학발전기금 기탁식 및 장학금 수여식 장면. 창원데 제공 후배들 공부에 힘내라는 응원이 올해도 이어졌어요....",
+    "published_at": "2026-12-09T11:18:00+09:00",
+    "cluster_id": "f4a7",
+    "publisher": "newsclaim.co.kr",
+    "title_clean": "국립창원대 건축공학도 5명에게 장학금",
+    "summary": "대한기계설비건설협회 울산·경남도회가 국립창원대에 발전기금을 기탁하고 건축공학전공 학생 5명에게 장학금을 수여했다. 올해로 4년째인 이 사업은 향후 10년간 매년 5명씩 지원할 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T11:26:58+09:00",
+    "event_label": "대한기계설비건설협회 국립창원대 장학금 기탁 및 수여",
+    "importance": 5
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -5999,6 +6016,22 @@
     "collected_at": "2026-11-09T15:29:59+09:00",
     "event_label": "대한기계설비건설협회 충북도회 장학금 500만원 기탁",
     "importance": 5
+  },
+  {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "아파트 절반이 20년 넘었다…잘 짓는 것보다 중요해진 '사후관리' - news.tf.co.kr",
+    "link": "https://news.tf.co.kr/read/economy/2398791.htm",
+    "description": "포스코이앤씨는 드론과 인공지능(AI)을 활용해 외벽의 0.3㎜ 미세 균열을 점검하는 기술을 현장에 적용하고 있다. 입주민의 민원을 접수한 뒤 하자를 보수하던 방식에서 벗어나 문제가 발생하기 전에 점검하는 체계로...",
+    "published_at": "2026-12-09T11:17:00+09:00",
+    "cluster_id": "c77f",
+    "publisher": "news.tf.co.kr",
+    "title_clean": "아파트 절반이 20년 넘었다…잘 짓는 것보다 중요해진 '사후관리'",
+    "summary": "아파트 노후화에 따라 건설사들이 사후관리의 중요성을 인식하고 있으며, 포스코이앤씨 등이 드론·AI 기술을 활용한 예방적 점검 체계를 도입하고 있다. 사후 하자보수 중심에서 사전 점검 중심으로 업계 패러다임이 전환되고 있는 추세다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T11:26:58+09:00",
+    "importance": 2
   },
   {
     "keyword": "삼성중공업",
@@ -21985,19 +22018,19 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "강민석 IPARK현대산업개발 대표, 취임 첫날 순천 건설현장 방문 - munhwa.com",
-    "link": "https://www.munhwa.com/article/11635479?ref=naver",
-    "description": "강민석 IPARK현대산업개발 신임 대표이사가 취임 첫날인 1일 전남 순천시 조례동 ‘아이파크 순천 센트럴’ 건설현장을 찾아 시공 품질과 안전관리 실태를 점검했다. IPARK현대산업개발에 따르면 강 대표는 이날 취임 후...",
-    "published_at": "2026-12-01T16:56:00+09:00",
-    "cluster_id": "92f7",
-    "publisher": "munhwa.com",
-    "title_clean": "강민석 IPARK현대산업개발 대표, 취임 첫날 순천 건설현장 방문",
-    "summary": "강민석 IPARK현대산업개발 신임 대표이사가 취임 첫날 순천 건설현장을 방문하여 시공 품질과 안전관리 실태를 점검했다. 신임 경영진의 현장 중심 경영 의지를 나타내는 인사 소식이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-01T17:17:27+09:00",
+    "title": "(사)대한전문건설협회 창녕군운영위, 어려운 이웃에게 따뜻한 온정 나눔... - pennmike.com",
+    "link": "https://www.pennmike.com/news/articleView.html?idxno=133886",
+    "description": "집중호우 등에 의한 재난 사고 발생시, 묻지도 따지지도 않고 중장비 건설기계 장비를 동원해 신속한 수습을 통해 군민들의 피해와 불편을 최소화해 온 지역 전문건설협회가 어려운 건설경기에도 불구하고 취약계층들에게...",
+    "published_at": "2026-12-09T11:18:00+09:00",
+    "cluster_id": "2491",
+    "publisher": "pennmike.com",
+    "title_clean": "(사)대한전문건설협회 창녕군운영위, 어려운 이웃에게 따뜻한 온정 나눔...",
+    "summary": "대한전문건설협회 창녕군운영위가 재난 복구 활동과 사회공헌 활동을 펼치고 있다. 어려운 경기 속에서도 취약계층 지원을 통해 지역사회에 기여하는 건설업계의 모습을 보여준다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-09T11:26:58+09:00",
     "importance": 2
   },
   {
@@ -32318,38 +32351,6 @@
     "summary": "LH가 주택공급 시기 단축을 위해 모듈러주택 공급 확대 정책을 발표하면서 모듈러 시장에 대한 관심이 증가하고 있다. 모듈러주택은 건설업계에 새로운 수주 기회와 시장 확대 가능성을 제공할 수 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-07T05:48:10+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "안전모 감지부터 무인 배송까지…AI·로봇이 바꾸는 미래 건설현장[출동!인턴] - 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQ2xQM1lKaFpwdTh0YnRPbmRNQ24zQkVhY1otbnlSSlZNV3R4UGY1WWlNaVNoVTZsTTVCS3NhNDRxMTcyYS1CajZSX29Zb1lzWVVXNWdWMmlScldfcFEzM9IBeEFVX3lxTFBJN20wTWNsYWczUkNScVN1MGNLRXFEc1JaZjRrLWtGX29SeTh2ajJEazI0UUtMdGNXYlRqWEo1OElKTXFOUXhTaElRTU9seHBVTjF1c3JLOG8tN3h5XzdyeU04WV9FYS03YW0zX1pJSzJ0R1NNcHF4Rg?oc=5",
-    "description": "[서울=뉴시스] 강세훈 기자, 한희승 인턴기자 = 건설현장에서 사람이 직접 수행하던 위험하고 힘든 작업을 로봇이 대신하고, 인공지능(AI)은 작업자의 안전을 실시간으로 살핀다. 공사 현장에 투입된 드론과 로봇은 측량과 순찰, 중량물 취급 등을 지원한다. 이렇게 지어진 아파트에서는 자율주행 배송로봇이 택배와 생수를 세대 앞까지 운반하고, AI가 조명과 냉난방..",
-    "published_at": "2026-12-07T05:34:24+09:00",
-    "cluster_id": "f491",
-    "publisher": "뉴시스",
-    "title_clean": "안전모 감지부터 무인 배송까지…AI·로봇이 바꾸는 미래 건설현장[출동!인턴]",
-    "summary": "건설현장에서 AI와 로봇이 안전 감지, 측량, 순찰, 중량물 취급 등 위험하고 힘든 작업을 대신하고 있다. 드론, 자율주행 배송로봇 등 첨단 기술이 건설 현장과 준공 후 아파트 운영까지 적용되고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T05:38:06+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "안전모 감지부터 무인 배송까지…AI·로봇이 바꾸는 미래 건설현장[출동... - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261125_0003882833",
-    "description": "지난달 25일 경기도 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI 엑스포'에서는 이러한 변화를 보여주는 다양한 기술이 소개됐다. 건설현장의 위험을 감지하는 AI부터 사람을 대신해 작업하는 로봇, 완공된...",
-    "published_at": "2026-12-07T05:30:00+09:00",
-    "cluster_id": "f1d1",
-    "publisher": "newsis.com",
-    "title_clean": "안전모 감지부터 무인 배송까지…AI·로봇이 바꾸는 미래 건설현장[출동...",
-    "summary": "2026 스마트건설·안전·AI 엑스포에서 건설현장의 안전 감지 AI, 작업 대체 로봇 등 미래 건설 기술이 소개되었다. AI와 로봇 기술이 건설현장의 위험 관리와 작업 효율화를 주도할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T05:33:01+09:00",
     "importance": 2
   }
 ]
