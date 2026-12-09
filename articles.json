@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "새만금 노동자 '추락사' … 태영건설 사과 요구 - safetimes.co.kr",
+    "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248415",
+    "description": "민주노총 건설산업연맹 전국플랜트건설노동조합은 9일 성명을 내고 \"작업중지권 요청을 묵살하고 노동자들을 사지로 내몬 태영건설은 유족에게 공식으로 사과하고 재발방지책을 마련하라\"고 밝혔다. 노조에 따르면 지난...",
+    "published_at": "2026-12-09T19:34:00+09:00",
+    "cluster_id": "bf56",
+    "publisher": "safetimes.co.kr",
+    "title_clean": "새만금 노동자 '추락사' … 태영건설 사과 요구",
+    "summary": "새만금 공사 현장에서 노동자 추락사 사고 발생. 민주노총 건설산업연맹이 태영건설의 안전 무시와 작업중지권 묵살을 비판하며 공식 사과 및 재발방지책 마련을 요구.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-09T19:40:48+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-07T14:09:24+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "전북자치도-전북건설단체연합회 '전북형 지역건설산업 활성화' 협력 - yonhapnewstv.co.kr",
-    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261207135600uhk",
-    "description": "또 지역 건설근로자 우선 고용 및 도내에서 생산한 자재·장비를 우선 사용하고 건설현장 안전·품질 확보와 부실시공 방지 등을 추진하기로 했습니다. 전북자치도는 지역업체의 참여를 뒷받침하기 위해 제도 개선과 행정...",
-    "published_at": "2026-12-07T13:56:00+09:00",
-    "cluster_id": "eacf",
-    "publisher": "yonhapnewstv.co.kr",
-    "title_clean": "전북자치도-전북건설단체연합회 '전북형 지역건설산업 활성화' 협력",
-    "summary": "전북자치도와 전북건설단체연합회가 지역 건설산업 활성화를 위해 협력하기로 했다. 지역 건설근로자 우선 고용, 도내 자재·장비 우선 사용, 안전·품질 확보 및 부실시공 방지를 추진한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T13:59:44+09:00",
-    "importance": 2
   }
 ]
