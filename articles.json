@@ -22069,6 +22069,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "포항해수청, 겨울철 항만시설·건설현장 안전점검 - phmbc.co.kr",
+    "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=205824&mode=view",
+    "description": "등 항만시설 123곳과 영일만항 남방파제 축조공사 등 건설현장 9곳입니다. 시설물의 균열과 파손, 건설현장의 안전 관리 계획 이행 여부 등을 집중 점검하고, 보수나 보강이 필요한 곳은 신속히 조치할 계획입니다.",
+    "published_at": "2026-12-09T20:42:00+09:00",
+    "cluster_id": "815a",
+    "publisher": "phmbc.co.kr",
+    "title_clean": "포항해수청, 겨울철 항만시설·건설현장 안전점검",
+    "summary": "포항해수청이 겨울철 항만시설 123곳과 건설현장 9곳에 대한 안전점검을 실시합니다. 시설물 균열·파손 여부와 안전관리 계획 이행 상황을 집중 점검하고 필요 시 보수·보강을 추진할 예정입니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-09T20:51:21+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32336,22 +32352,6 @@
     "publisher": "enetnews.co.kr",
     "title_clean": "㈜비아이엠팩토리, '제11회 서울특별시 건설상' 기술혁신 분야 우수상 ...",
     "summary": "비아이엠팩토리가 서울시 건설상 기술혁신 분야 우수상을 수상했으며, BIM 설계와 공공사업 담당자 교육을 통해 건설산업의 디지털 전환과 스마트건설기술 확산에 기여했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T14:09:24+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "과천시, 지역 전문건설업계와 상생 머리 맞대…건설경기 침체 돌파구 찾는다 - 이로운넷",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtcW9sNnlkQXUxSTN0YUZpYUZfQTdWYWdRc0dySi1TNzlqTXhlTEhvSG80MU5peG1ld3dXTzJfblF6SXItTi11U2tCTUlmWDlDdFhYZGNPTFJ4cDFGT0NtVkJ4NXBIZw?oc=5",
-    "description": "이로운넷 = 강우석 기자건설경기 한파가 장기화하는 가운데 과천시가 지역 전문건설업계의 목소리를 듣고 실효성 있는 지원책 마련에 나섰다.과천시(시장 신계용)는 4일 시청 상황실에서 '대한전문건설협회 경기도회' 및 관내 건설업체 관계자들을 초청해 간담회를 열었다고 밝혔다.이번 자리는 불황",
-    "published_at": "2026-12-07T13:57:38+09:00",
-    "cluster_id": "19c1",
-    "publisher": "이로운넷",
-    "title_clean": "과천시, 지역 전문건설업계와 상생 머리 맞대…건설경기 침체 돌파구 찾는다",
-    "summary": "과천시가 건설경기 침체 극복을 위해 지역 전문건설업계와 간담회를 개최하고 실효성 있는 지원책 마련에 나섰다. 대한전문건설협회 경기도회 및 관내 건설업체 관계자들의 의견을 청취하여 업계 애로사항 해결 방안을 모색하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-07T14:09:24+09:00",
     "importance": 2
