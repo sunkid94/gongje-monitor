@@ -22069,6 +22069,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[경상칼럼] 대구 경제, 한 해를 돌아보고 새로운 도약을 준비할 때 - ksmnews.co.kr",
+    "link": "https://www.ksmnews.co.kr/news/view.php?idx=632836",
+    "description": "건설수주는 40.5% 증가했지만 이는 수주 실적이지 실제 공사 완료나 경기 회복을 의미하는 것은 아니다.이러한 지표는 대구 경제의 현주소를 보여준다. 생산과 수출이 늘어도 시민의 소비가 살아나지 않는다면 지역경제의...",
+    "published_at": "2026-12-09T20:48:00+09:00",
+    "cluster_id": "dc49",
+    "publisher": "ksmnews.co.kr",
+    "title_clean": "[경상칼럼] 대구 경제, 한 해를 돌아보고 새로운 도약을 준비할 때",
+    "summary": "대구 건설수주는 40.5% 증가했으나, 이는 수주 실적일 뿐 실제 공사 완료와 경기 회복으로 이어지지 않고 있다. 생산과 수출 증가에도 시민 소비가 부진해 지역경제 회복이 미흡한 상황이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-09T21:01:30+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32336,22 +32352,6 @@
     "publisher": "mediapen.com",
     "title_clean": "CJ대한통운 건설부문, ‘BS 복합방수공법’으로 첫 건설신기술 획득",
     "summary": "CJ대한통운 건설부문이 현대엔지니어링, LIP솔루션과 공동으로 개발한 'BS 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다. 이는 건설부문이 처음으로 얻은 건설신기술 인증으로, 기술 경쟁력 강화 및 사업 확대의 발판이 될 것으로 기대된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T14:09:24+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "㈜비아이엠팩토리, '제11회 서울특별시 건설상' 기술혁신 분야 우수상 ... - enetnews.co.kr",
-    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57201",
-    "description": "서울시는 비아이엠팩토리가 서울시립도서관 건립 설계용역의 BIM 설계와 공공사업 담당자 BIM 교육에 참여해 서울시의 BIM 활용 기반을 넓히고, 건설산업의 디지털 전환과 스마트건설기술 확산에 기여했다고...",
-    "published_at": "2026-12-07T13:58:00+09:00",
-    "cluster_id": "861b",
-    "publisher": "enetnews.co.kr",
-    "title_clean": "㈜비아이엠팩토리, '제11회 서울특별시 건설상' 기술혁신 분야 우수상 ...",
-    "summary": "비아이엠팩토리가 서울시 건설상 기술혁신 분야 우수상을 수상했으며, BIM 설계와 공공사업 담당자 교육을 통해 건설산업의 디지털 전환과 스마트건설기술 확산에 기여했다.",
     "sentiment": "positive",
     "collected_at": "2026-12-07T14:09:24+09:00",
     "importance": 2
