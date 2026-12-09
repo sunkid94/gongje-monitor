@@ -6069,6 +6069,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "롯데건설, 전주에 1억원 기부 - kfenews.co.kr",
+    "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669717",
+    "description": "전주시는 9일 전주시장실에서 조지훈 전주시장과 서인석 롯데건설(주) 전주전시컨벤션센터 현장소장, 전북사회복지공동모금회 및 전주시주거복지센터 관계자 등이 참석한 가운데 '주거취약계층 주거환경 개선사업 후원금...",
+    "published_at": "2026-12-09T20:36:00+09:00",
+    "cluster_id": "4092",
+    "publisher": "kfenews.co.kr",
+    "title_clean": "롯데건설, 전주에 1억원 기부",
+    "summary": "롯데건설이 전주시의 주거취약계층 주거환경 개선사업을 위해 1억원을 기부했다. 건설사의 사회공헌 활동 사례로 보도된 기사이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-09T20:41:12+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -22048,22 +22064,6 @@
     "publisher": "fntimes.com",
     "title_clean": "빅테크 요구 설계 담은 삼성중공업…美 텍사스 FDC 수주 문턱",
     "summary": "삼samsung중공업이 미국 텍사스주 부유식 데이터센터(FDC) 수주를 앞두고 있으며, 빅테크 기업의 요구사항을 설계 단계부터 반영하고 있다. 선박 건조 역량을 AI 인프라 사업으로 확대하는 전략이나, 최종 발주 여부는 현지 상황에 따라 불확실한 상태다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-02T11:36:42+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현대산업개발, 용산정비창 이어 한강변까지 정비사업 확대 - fntimes.com",
-    "link": "https://www.fntimes.com/html/view.php?ud=202612021117452248048b718333_18",
-    "description": "IPARK현대산업개발(대표이사 강민석)이 서울 용산정비창 전면1구역에 이어 남산과 한강변을 잇는 정비사업 수주에 나섰다. 용산역 일대에서 추진해 온 복합개발사업에 신규 정비사업을 더해 아이파크 주거벨트를...",
-    "published_at": "2026-12-02T11:26:00+09:00",
-    "cluster_id": "da0e",
-    "publisher": "fntimes.com",
-    "title_clean": "IPARK현대산업개발, 용산정비창 이어 한강변까지 정비사업 확대",
-    "summary": "IPARK현대산업개발이 용산정비창 사업에 이어 남산-한강변을 연결하는 신규 정비사업을 수주하며 용산 일대 복합개발 프로젝트를 확대하고 있다. 아이파크 주거벨트 구축을 통해 대규모 건설사업을 추진 중이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-02T11:36:42+09:00",
     "importance": 2
