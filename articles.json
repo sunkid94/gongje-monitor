@@ -6052,6 +6052,22 @@
     "importance": 6
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "대우건설, 해외 일감 반토막…아시아 수주액 '-192만달러' - asiatoday.co.kr",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010003709",
+    "description": "아시아투데이 이수일 기자 = 대우건설 해외 일감이 5년 새 반토막 수준으로 줄었다. 한때 3조원을 웃돌았던 중동 계약잔액이 2000억원대로 쪼그라든 데다 지난해 1조원 넘는 일감을 확보한 아시아에서도 올해...",
+    "published_at": "2026-12-10T08:34:00+09:00",
+    "cluster_id": "ce2e",
+    "publisher": "asiatoday.co.kr",
+    "title_clean": "대우건설, 해외 일감 반토막…아시아 수주액 '-192만달러'",
+    "summary": "대우건설의 해외 수주 실적이 급격히 악화되고 있다. 중동 계약잔액은 3조원대에서 2000억원대로 감소했고, 아시아 지역도 작년 1조원에서 올해 마이너스 수주로 돌아섰다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-10T08:41:15+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -22034,22 +22050,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-02T13:56:19+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "목동2단지 재건축, 단지 컨셉 '아르카디아 목동2' 공개 - housingherald.co.kr",
-    "link": "https://www.housingherald.co.kr/news/articleView.html?idxno=63628",
-    "description": "현재 △삼성물산 △현대건설 △롯데건설 △GS건설 4개 대형 건설사가 시공권에 적극적인 관심을 드러내 보이며 프리미엄 설계안을 마련하고 있는 것으로 전해지고 있으며, 현대건설·롯데건설·GS건설은 이미 홍보관을...",
-    "published_at": "2026-12-02T13:42:00+09:00",
-    "cluster_id": "0e18",
-    "publisher": "housingherald.co.kr",
-    "title_clean": "목동2단지 재건축, 단지 컨셉 '아르카디아 목동2' 공개",
-    "summary": "목동2단지 재건축 프로젝트에 삼성물산, 현대건설, 롯데건설, GS건설 등 4개 대형 건설사가 시공권 수주를 위해 경쟁 중이며, 각사가 프리미엄 설계안과 홍보관을 준비하고 있다. 대형 재건축 프로젝트로 건설사들의 수주 기회가 확대되는 상황이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-02T13:56:19+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설 노동",
