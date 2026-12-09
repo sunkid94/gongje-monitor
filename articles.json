@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[여기는 포항] ‘포항 바이오매스 화력발전소’ 백지화 촉구 외 - news.kbs.co.kr",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734440&ref=A",
+    "description": "포항공단 전체 공장 가동률은 89.7%에 장기적인 건설경기 침체로 휴업 상태인 10개 공장 가운데 절반이 철근과 봉형강 업체였습니다. 지난 10월 말 기준 산단 고용 인원은 모두 만3천369명으로 한달 전보다 20명 늘었습니다....",
+    "published_at": "2026-12-09T19:30:00+09:00",
+    "cluster_id": "3be4",
+    "publisher": "news.kbs.co.kr",
+    "title_clean": "[여기는 포항] ‘포항 바이오매스 화력발전소’ 백지화 촉구 외",
+    "summary": "포항공단의 공장 가동률은 89.7%로 유지되고 있으나, 장기적인 건설경기 침체로 10개 공장이 휴업 중이며 그 절반이 철근·봉형강 업체입니다. 10월 말 기준 산단 고용 인원은 1만3천369명으로 소폭 증가했습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-09T19:55:40+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-07T14:09:24+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "천안시, 동절기 건설공사 21일부터 중지…내년 2월 말까지 - 신아일보",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRajVoWFduWllNWHphTDF0N1lPVGszRWJ5VDZ5MmRpNjJ4Y1ZMQjUtNEMxakswWUVGRXZJcDc4cnJfWWp0Zjk0Tjg2SHdpVlQ3U21KNzVRdGlLdG5sa2NZWVBHLWpzTU1PYVlGenZ5RGM?oc=5",
-    "description": "충남 천안시가 겨울철 기온 저하와 강설·결빙에 따른 부실시공과 현장 안전사고를 막기 위해 시 발주 건설공사를 일시 중단한다.천안시는 오는 21일부터 내년 2월 2",
-    "published_at": "2026-12-07T13:54:02+09:00",
-    "cluster_id": "532b",
-    "publisher": "신아일보",
-    "title_clean": "천안시, 동절기 건설공사 21일부터 중지…내년 2월 말까지",
-    "summary": "천안시가 겨울철 부실시공과 안전사고 예방을 위해 21일부터 내년 2월 말까지 시 발주 건설공사를 일시 중단한다. 이는 저온·강설·결빙 등 악천후 조건에서의 시공 품질 관리 조치이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-07T14:09:24+09:00",
-    "importance": 4
   }
 ]
