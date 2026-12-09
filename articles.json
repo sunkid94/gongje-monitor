@@ -22052,6 +22052,38 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "전선·케이블값 38.4% 급등…건설공사비 상승 이끌었다 - electimes.com",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375903",
+    "description": "건설경기 침체에도 올해 1~9월 건설공사비가 전년 동기보다 4.5% 올랐다. 인공지능(AI) 데이터센터 건설과 전력망 확충으로 구리 수요가 늘어난 가운데 주요 광산의 공급 차질까지 겹치면서 전선·케이블이 공사비를...",
+    "published_at": "2026-12-10T08:42:00+09:00",
+    "cluster_id": "6e69",
+    "publisher": "electimes.com",
+    "title_clean": "전선·케이블값 38.4% 급등…건설공사비 상승 이끌었다",
+    "summary": "올해 1~9월 건설공사비가 4.5% 상승했으며, AI 데이터센터 건설과 전력망 확충으로 인한 구리 수요 증가와 광산 공급 차질로 전선·케이블 가격이 38.4% 급등했다. 이는 건설경기 침체 속에서도 자재비 상승이 공사비 상승을 주도하고 있음을 보여준다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-10T08:51:19+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "건설노동자 자녀 20명 등록금 전액 지원…학기마다 보조금 50만원 별도 - dailian.co.kr",
+    "link": "https://www.dailian.co.kr/news/view/1725463/?sc=Naver",
+    "description": "건설노동자 자녀 20명이 대학 등록금 전액과 학기마다 학습보조금 50만원을 지원받는 장학생 선발 신청이 오는 14일 시작된다. 건설근로자공제회와 협성문화재단은 건설노동자의 대학생 자녀 학업을 지원하기 위해...",
+    "published_at": "2026-12-10T08:46:00+09:00",
+    "cluster_id": "4056",
+    "publisher": "dailian.co.kr",
+    "title_clean": "건설노동자 자녀 20명 등록금 전액 지원…학기마다 보조금 50만원 별도",
+    "summary": "건설근로자공제회와 협성문화재단이 건설노동자 자녀 20명에게 대학 등록금 전액과 학기마다 50만원의 학습보조금을 지원하는 장학생 선발 신청을 개시한다. 건설업 종사자의 사회적 처우 개선 및 인력 확보 차원의 복지 지원 사업이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-10T08:51:19+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32322,37 +32354,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-07T14:49:20+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "부산교통공사, 시민참여단과 겨울철 도시철도 안전점검 - 한국철도일보",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZWFMU1VpSUIzUFgxM1BOYnd2akV0eEdiYlN6SENSczZKSVZIQWo5RjM2ODlhQ081dWxhN3A5X3dna0pBSTBVYmxaTzdCY1hOZkxOcnR6b0pldm9FNkhYWHFRMkpsRFBkNklwcHh5LVk?oc=5",
-    "description": "[한국철도일보 박지현 기자] 부산교통공사는 지난 4일 시민참여단과 함께 도시철도 시설 전반에 대한 합동안전점검을 실시한 데 이어 오늘(7일) 김태호 사장이 노포변전소를 찾아 현장 안전점검을 진행했다.공사는 '재난 및 안전관리 기본법'에 따라 매월 '안전점검의 날'을 운영하며 재난 취약",
-    "published_at": "2026-12-07T14:31:39+09:00",
-    "cluster_id": "1f0a",
-    "publisher": "한국철도일보",
-    "title_clean": "부산교통공사, 시민참여단과 겨울철 도시철도 안전점검",
-    "summary": "부산교통공사가 시민참여단과 함께 도시철도 시설에 대한 겨울철 안전점검을 실시했으며, 사장이 직접 노포변전소 현장점검을 진행했다. 공사는 '안전점검의 날'을 통해 정기적으로 재난 취약 시설을 점검하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-07T14:49:20+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "현대엔지니어링, 'BS복합방수공법' 신기술 인증...차세대 방수 기술 고도... - popcornnews.net",
-    "link": "http://www.popcornnews.net/news/articleView.html?idxno=143068",
-    "description": "현대엔지니어링은 LIP솔루션, CJ대한통운 건설부문과 공동 개발한 'BS(Building Science) 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다고 7일 밝혔다. 'BS 복합방수공법'은 ▲기능성 코팅재 ▲고내구성 방수시트...",
-    "published_at": "2026-12-07T14:34:00+09:00",
-    "cluster_id": "a246",
-    "publisher": "popcornnews.net",
-    "title_clean": "현대엔지니어링, 'BS복합방수공법' 신기술 인증...차세대 방수 기술 고도...",
-    "summary": "현대엔지니어링이 LIP솔루션, CJ대한통운과 공동 개발한 'BS 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다. 기능성 코팅재와 고내구성 방수시트 등으로 구성된 차세대 방수 기술로, 건설업계의 기술 고도화를 지원한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T14:39:50+09:00",
-    "importance": 2
   }
 ]
