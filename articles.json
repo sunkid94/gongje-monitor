@@ -6052,6 +6052,22 @@
     "importance": 6
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "'수주 30조' 삼성물산 건설… 하이테크 키운 최영재 앞세워 내실경영 - ajunews.com",
+    "link": "https://www.ajunews.com/view/20261207165351486",
+    "description": "대만고속철도 건설 현장에서 실무 경험을 쌓았으며 감사팀과 미래전략실 경영진단팀, 삼성중공업 원가관리그룹장 등을 거쳤다. 삼성그룹 내 건설·플랜트 사업을 조율하는 업무에도 참여했다. 미래전략실 해체 이후...",
+    "published_at": "2026-12-10T07:54:00+09:00",
+    "cluster_id": "14e1",
+    "publisher": "ajunews.com",
+    "title_clean": "'수주 30조' 삼성물산 건설… 하이테크 키운 최영재 앞세워 내실경영",
+    "summary": "삼성물산 건설이 최영재 신임 리더십 체제로 전환하며 내실경영을 추진하고 있다. 대만고속철도, 삼성중공업 등에서의 풍부한 현장 및 경영진단 경험을 바탕으로 건설·플랜트 사업의 효율화를 도모하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-10T08:01:18+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "신세계건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22034,22 +22050,6 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-02T13:16:46+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "포스코이앤씨",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "포스코 차기회장 선임 막 오른다 - naeil.com",
-    "link": "https://www.naeil.com/news/read/610850?ref=naver",
-    "description": "포스코이앤씨 건설현장에서는 지난해 1월부터 올해 9월까지 안전사고가 잇따랐다. 다만 노사 갈등은 업계 전반의 현상이고 복합적 요인이 작용한 만큼 회장 개인의 리더십 문제로만 볼 수 없다는 반론도 있다. 재계...",
-    "published_at": "2026-12-02T13:02:00+09:00",
-    "cluster_id": "2125",
-    "publisher": "naeil.com",
-    "title_clean": "포스코 차기회장 선임 막 오른다",
-    "summary": "포스코이앤씨 건설현장에서 지난해 1월부터 올해 9월까지 안전사고가 반복되었다. 노사갈등은 업계 전반의 복합적 현상이라는 반론이 있지만, 차기 회장 선임을 앞두고 리더십 문제가 쟁점으로 부상하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-02T13:16:46+09:00",
-    "importance": 4
   },
   {
     "keyword": "건설경기",
