@@ -22018,6 +22018,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "\"혁신·개척으로 제주경제 활력 높여야\" - jemin.com",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=851198",
+    "description": "대출 연체율과 보증사고율은 높은 수준을 유지하고 부동산·건설경기도 회복 기미를 보이지 않고 있다. 관광객 소비지출 감소와 내수 침체, 인건비·물류비 부담도 기업의 어려움을 가중시키고 있다고 설명했다....",
+    "published_at": "2026-12-10T20:26:00+09:00",
+    "cluster_id": "31e9",
+    "publisher": "jemin.com",
+    "title_clean": "\"혁신·개척으로 제주경제 활력 높여야\"",
+    "summary": "제주 지역의 경제 활력 제고가 필요한 상황으로, 높은 대출 연체율과 보증사고율, 부동산·건설경기 부진이 지속되고 있다. 관광객 감소, 내수 침체, 인건비·물류비 상승 등이 건설업을 포함한 기업들의 경영난을 심화시키고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-10T20:30:17+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "호반그룹, '성과·전문성' 중심 임원 인사…미래 성장 실행력 강화 - bzeronews.com",
+    "link": "https://www.bzeronews.com/news/articleView.html?idxno=826647",
+    "description": "책임경영과 현장 중심의 사업관리 역량을 강화해 건설경기 불확실성에 대응한다는 구상이다.대한전선에는 전무 1명을 비롯해 상무보 4명과 이사 4명 등 모두 9명의 승진자가 배출됐다. 국내외 전력망 확충과 글로벌...",
+    "published_at": "2026-12-10T20:22:00+09:00",
+    "cluster_id": "5835",
+    "publisher": "bzeronews.com",
+    "title_clean": "호반그룹, '성과·전문성' 중심 임원 인사…미래 성장 실행력 강화",
+    "summary": "호반그룹이 건설경기 불확실성에 대응하기 위해 성과와 전문성 중심의 임원 인사를 단행했다. 책임경영과 현장 중심의 사업관리 역량을 강화하여 미래 성장 실행력을 확보하려는 전략으로 보인다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-10T20:30:17+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32320,37 +32352,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-08T08:59:37+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "서울시, 건설현장 안전관리 AI로 강화…KISA·국토안전관리원과 맞손 - mt.co.kr",
-    "link": "https://www.mt.co.kr/estate/2026/12/08/2026120806483939755",
-    "description": "이를 통해 건설현장 안전사고 예방을 지원하고 국내 지능형 CCTV 기술 경쟁력과 관련 산업의 발전을 꾀할 계획이다. 지능형 CCTV는 AI를 기반으로 영상 속 사람과 사물의 움직임을 분석하고 특정 상황을 자동으로...",
-    "published_at": "2026-12-08T08:49:00+09:00",
-    "cluster_id": "8610",
-    "publisher": "mt.co.kr",
-    "title_clean": "서울시, 건설현장 안전관리 AI로 강화…KISA·국토안전관리원과 맞손",
-    "summary": "서울시가 KISA, 국토안전관리원과 협력하여 AI 기반 지능형 CCTV를 건설현장에 도입해 안전사고 예방을 강화한다. 이는 건설현장 안전관리 고도화와 국내 지능형 CCTV 산업 발전을 동시에 추진하는 사업이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-08T08:59:37+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "경기국제공항 건설 논의 구체화…입지 선정은 미정 - 디스커버리뉴스(DISCOVERYNEWS)",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZZ0tnNkZUcGk5V1JrckZkaEdxSjdFUVBlMHhhLXg2YzRaWW9xc2xjNXItaE1MV2tOV2l1M2U4Y1hEYmh6VTFJalY3N1AyVnBDVVV5eFFTanFxXzlJSkxUWTNpRVJqWk9MSDlzdnZvYTB0Zw?oc=5",
-    "description": "경기국제공항 건설사업이 정부의 중장기 공항개발계획안에 검토과제로 반영되면서 사업 추진을 위한 정책적 검토 기준이 구체화됐다. 다만 공항 신설이 확정된 것은 아니어서 향후 항공수요 분석과 입지 타당성, 지역사회 합의 등이 사업 추진의 주요 변수가 될 전망이다.8일 경기도에 따르면 국토교통부는 지난 7일 세종국책연구단지에서 공청회를 열고 향후 5년간의 공항개발 정책 방향을 담은 제7차 공항개발종합계획안(2026~2030년)을 공개했다.이번 계획안에는 기존 경기남부 민간공항 대신 경기국제공항이라는 명칭이 처음 명시됐다. 검토 항목에는 수",
-    "published_at": "2026-12-08T08:20:46+09:00",
-    "cluster_id": "5293",
-    "publisher": "디스커버리뉴스(DISCOVERYNEWS)",
-    "title_clean": "경기국제공항 건설 논의 구체화…입지 선정은 미정",
-    "summary": "국토교통부가 2026~2030년 공항개발종합계획안에 경기국제공항을 검토과제로 반영하면서 건설사업 추진이 구체화되고 있다. 다만 항공수요 분석, 입지 타당성, 지역사회 합의 등이 사업 확정의 주요 변수로 남아있어 아직 확정 단계는 아니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T08:39:28+09:00",
-    "importance": 2
   }
 ]
