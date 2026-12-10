@@ -22035,6 +22035,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "“건설공사 하자 배상금, 하도급사에 무조건 전가 못해” - 대한전문건설신문",
+    "link": "https://www.koscaj.com/news/articleView.html?idxno=327935",
+    "description": "원도급 종합건설사가 건축물 하자소송에서 인정된 하자보수비를 근거로 하도급 전문건설사에 손해배상을 청구하려면 해당 하자가 실제 해당 업체의 시공 공구와 공종에서 발생했다는 점을 구체적으로 입증해야 한다는 법원 판단이 나왔다.부산지방법원 제6민사부는 원도급사 ㄱ사가 철근콘크리트공사를 하도급받은 ㄴ사와 ㄷ사를 상대로 각각 제기한 손해배상 청구소송에서 원고의 청구를 모두 기각했다. 두 사건은 현재 원고가 항소해 항소심이 진행 중이다.사건은 지방의 한 주상복합건물에서 발생한 하자에서 시작됐다. 건물은 아파트 929세대와 오피스텔, 상가로 구",
+    "published_at": "2026-12-11T07:00:00+09:00",
+    "cluster_id": "b683",
+    "publisher": "대한전문건설신문",
+    "title_clean": "“건설공사 하자 배상금, 하도급사에 무조건 전가 못해”",
+    "summary": "법원이 원도급사의 하도급사에 대한 손해배상 청구를 기각하며, 하자 발생 공구와 공종을 구체적으로 입증하지 못하면 무조건 배상금을 전가할 수 없다는 판단을 내렸다. 이는 하도급사의 책임을 명확히 하고 과도한 구상금 청구를 제한하는 법적 판례를 확립한 것이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-11T07:02:19+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32335,22 +32351,6 @@
     "title_clean": "\"이웃의 아픔을 외면하지 말라\"",
     "summary": "전태일의 평화시장 복귀 결단을 다룬 역사적 기사로, 건설노동자의 노동 현장 경험과 사회적 책임감을 중심으로 전개됩니다. 건설업계 현안이나 경제 지표와 직접적인 연관성이 없는 인물 중심의 역사 기록물입니다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-08T11:15:12+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "서울시–KISA–국토안전관리원, 건설안전 특화 지능형 CCTV 성능 높인다 - 아시아뉴스통신",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adzRfaGxSUGtxb3dxak5TZnVYZzQ1WHNIZUhwN3Z5OS1CcGtqSnlRSFlmTGlINVlHQmFqdEhZNXFidnVHdmdaWlgzT0tVcnBUcGJ1T3JpNkF6RWVy?oc=5",
-    "description": "협약식 사진./사진제공=서울시 [아시아뉴스통신=전채현 기자] 서울시는 한국인터넷진흥원(KISA) 서울청사에서 한국인터넷진흥원, 국토안전관리원과 ‘건설안전 지능형 CCTV 도입 및 성능향상을 위한 업무협약’ 을 체결했다고 7일 밝혔다.이날 협약식에는 김용학 서울시 건설기술정책관, 오진영 한국인..",
-    "published_at": "2026-12-08T10:42:12+09:00",
-    "cluster_id": "59bf",
-    "publisher": "아시아뉴스통신",
-    "title_clean": "서울시–KISA–국토안전관리원, 건설안전 특화 지능형 CCTV 성능 높인다",
-    "summary": "서울시, KISA, 국토안전관리원이 건설안전 지능형 CCTV의 성능향상을 위한 업무협약을 체결했다. 이는 건설현장의 안전관리 고도화를 목표로 한 협력 사업이다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-08T11:15:12+09:00",
     "importance": 2
   }
