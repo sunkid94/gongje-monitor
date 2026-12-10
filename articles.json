@@ -22035,6 +22035,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "광주대표도서관 붕괴 1년…멈춰선 공사, 안전대책 실효성 도마 - 광주타임즈",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMzNDMFdlY2tRb3dqSkg5cnI2RUJ0WllqV25RWWF3NnhjNlNXQ252MnlDT18tam1fWTM3eVRDT1hwTVJmUUdtVTI4ZE5ncl95VmVob0NBbFV3TTI1Mm81SmN1NndVT2h4Snc?oc=5",
+    "description": "[광주타임즈] 광주대표도서관 붕괴 사고가 발생한 지 1년이 가까워졌지만 사고 현장은 여전히 공사 재개 여부조차 불투명한 상태다.전남광주통합특별시가 공공 발주 건설현장에 대한 안전점검을 강화하고 재발 방지 대책을 마련했지만 불법 하도급과 저가 입찰, 무리한 공사 기간 등 건설현장 전반의 구조적 문제는 여전하다는 지적도 나온다.■ 멈춰선 대표도서관 공사, 재개·해체 여부 언제쯤10일 전남광주시에 따르면 광주대표도서관 건립공사는 지난해 사고 이후 작업이 중단된 채 정밀 안전진단 절차를 밟고 있다.전남광주시는 지난 8월 시공사인 구일종합건",
+    "published_at": "2026-12-10T17:45:29+09:00",
+    "cluster_id": "4426",
+    "publisher": "광주타임즈",
+    "title_clean": "광주대표도서관 붕괴 1년…멈춰선 공사, 안전대책 실효성 도마",
+    "summary": "광주대표도서관 붕괴 사고 1년 경과 후에도 현장 공사가 중단된 상태로 재개 여부가 불투명하다. 당국이 안전점검을 강화했으나 불법 하도급, 저가 입찰, 무리한 공기 등 건설현장의 구조적 문제는 여전히 해결되지 않고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-11T00:25:55+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32335,22 +32351,6 @@
     "title_clean": "서울시, 건설안전 특화 지능형 CCTV 성능 강화",
     "summary": "서울시가 한국인터넷진흥원, 국토안전관리원과 함께 건설안전 지능형 CCTV 도입 및 성능향상을 위한 업무협약을 체결했다. 이는 건설현장의 안전 관리 체계를 고도화하려는 정부의 적극적인 움직임이다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-08T10:50:30+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "반도건설, 협력사·외국인 근로자 안전교육 강화…현장 소통 체계화 - 컨슈머타임스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tT2V1YnNpbnFyMHRZVEZXQnhIRjdMaTgxWXQ3YmIzckRDY3ZucXV1aVNDQVFnLWNDbUJCMXBCYkFXRlBjQnJIYmZoWVhvYzFoZ0NTNzhreXlHY1BUYWRSRUlNa1JkYzJLNnc?oc=5",
-    "description": "컨슈머타임스=정용규 기자 | 반도건설이 협력사 임직원을 대상으로 외국인 근로자 간담회와 안전문화체험교육을 실시했다고 8일 밝혔다.건설 현장은 시공사와 협력사가 협업하며 공정을 진행하는 구조여서 협력사 역량이 시공 품질과 안전관리에 직접적인 영향을 미친다. 다만 상당수 협력사가 중소 규모로 운영돼 자체적인 안전관리 시스템 구축과 교육 추진에 어려움을 겪고 있다.반도건설은 최근 고양 장항 현장에서 외국인 근로자 간담회를 열었다. 국내 건설 현장에서 외국인 근로자 비중이 커지면서 이들과의 소통이 현장 안전사고 예방의 주요 과제로 떠오르고",
-    "published_at": "2026-12-08T10:29:20+09:00",
-    "cluster_id": "48b5",
-    "publisher": "컨슈머타임스",
-    "title_clean": "반도건설, 협력사·외국인 근로자 안전교육 강화…현장 소통 체계화",
-    "summary": "반도건설이 협력사 임직원 대상으로 외국인 근로자 간담회와 안전문화체험교육을 실시하며 현장 소통을 체계화하고 있다. 건설 현장의 협력사 역량이 안전관리에 직접 영향을 미치는 만큼, 중소 규모 협력사의 자체 안전관리 시스템 구축을 지원하는 움직임이다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-08T10:50:30+09:00",
     "importance": 2
   }
