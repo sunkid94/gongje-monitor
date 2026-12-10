@@ -22035,6 +22035,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "SH, 건설 현장 8곳·노후 임대주택 겨울철 안전점검…한파·폭설 피해 예방 - 뉴스로드",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVHRkSkFuclZ1bEVvaUdPbmRxa3cxZmI1NWlYdzl2cE4wMFpJT21KQWVKalV1ZWFGYjJWcGhJZkliUHZXd002R3RrOHR1UjE1V1cyNTA3WHNPSXU1ai00MFBqNU1TQVBkODZN0gFvQVVfeXFMTjU2cm5QZHBpMGJ5NXRxcy1wamZjOEoyQ1BJZGhaNnlLdUN6Q1J3Y1NJbk1jMVZCOEtQTExUbm1LYmlnWHdDLXNNUDMyYnMwNjFmSVNEdGhVaWwzV0djcUlVVTN1RXZzenFuX1NvZ1I4?oc=5",
+    "description": "[뉴스로드] 서울주택도시개발공사(SH, 사장 황상하)가 겨울철 한파와 폭설에 따른 안전사고를 예방하기 위해 건설 현장과 노후 임대주택에 대한 안전점검을 실시했다. 건설 노동자의 작업 환경과 시공 품질을 살피는 한편, 고령자와 장애인 등 취약계층이 거주하는 임대주택의 동파·화재 위험도 집중 점검했다.SH는 지난 3일과 8일, 10일 사흘에 걸쳐 건설 현장 8곳과 준공 후 20년 이상 된 노후 임대주택 단지를 대상으로 겨울철 안전점검을 진행했다고 10일 밝혔다.SH 관계자는 \"이번 점검은 동절기 건설 현장의 시공 품질과 노동자 안전을",
+    "published_at": "2026-12-10T18:17:59+09:00",
+    "cluster_id": "a670",
+    "publisher": "뉴스로드",
+    "title_clean": "SH, 건설 현장 8곳·노후 임대주택 겨울철 안전점검…한파·폭설 피해 예방",
+    "summary": "서울주택도시개발공사(SH)가 겨울철 안전사고 예방을 위해 건설 현장 8곳과 노후 임대주택에 대한 안전점검을 실시했다. 건설 노동자의 작업 환경과 시공 품질, 취약계층 거주 주택의 동파·화재 위험 등을 중점 점검했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-11T04:49:37+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32337,21 +32353,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-08T10:54:58+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[이슈 추적] 부전~마산 민자사업, 설계.시공.감리책임은 없는가. - 국토일보",
-    "link": "http://www.ikld.kr/news/articleView.html?idxno=345596",
-    "description": "국토교통부 건설사고조사위원회가 사고 원인과 재발 방지 대책을 발표했지만, 이제 지역 주민과 국민이 묻는 것은 따로 있다. 복구된 터널과 주변 지반은 앞으로 수십 년 동안 안심하고 이용할 수 있을 만큼 안전한가?...",
-    "published_at": "2026-12-08T10:44:00+09:00",
-    "cluster_id": "20dd",
-    "publisher": "국토일보",
-    "title_clean": "[이슈 추적] 부전~마산 민자사업, 설계.시공.감리책임은 없는가.",
-    "summary": "부전~마산 민자사업 터널 사고와 관련해 국토교통부의 조사 결과 발표 후에도 설계·시공·감리 책임에 대한 의문이 제기되고 있다. 복구된 터널의 장기적 안전성과 지반 안정성에 대해 주민과 국민의 우려가 지속되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T10:50:30+09:00",
-    "importance": 4
   }
 ]
