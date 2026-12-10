@@ -6001,6 +6001,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "한수원, 체코원전 시공사 재선정 설명회…'협상 결렬' 대우건설 포함 6개사 참여 - 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45WEhkc2FXaUJQdFBUbTBlajRtS0ZlT2E2akFsZk5ONVhDb2lzVzN4SzVSYTl5bGtYeldZZ0Q4NmVIZHcyZ1JJMHhxOGNFUURYSUp2Tw?oc=5",
+    "description": "세 차례 사전설명회 거쳐 제한경쟁입찰…APR1000 설계·공사 범위 공유<br />10월 대우건설 컨소 협상 결렬…한수원 \"기존 컨소 참여 배제 안 해\" 한국수력원자력이 체코 두코바니 원전 신규 시공사 선정 절차에 본격 착수했다.한수원은 10일 방사선보건원에서 두코바니 원전 신규 시공사",
+    "published_at": "2026-12-10T16:36:04+09:00",
+    "cluster_id": "113c",
+    "publisher": "뉴스1",
+    "title_clean": "한수원, 체코원전 시공사 재선정 설명회…'협상 결렬' 대우건설 포함 6개사 참여",
+    "summary": "한수원이 체코 두코바니 원전 신규 시공사 선정을 위한 제한경쟁입찰을 추진 중이며, 대우건설을 포함한 6개사가 참여한다. 기존 협상 결렬사도 새로운 기회를 얻게 되어 건설업계에 대형 프로젝트 수주 기회를 제공한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-10T17:00:41+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21985,19 +22001,19 @@
     "importance": 2
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "롯데건설, 겨울철 한랭질환 예방 총력…취약 현장 57곳 특별점검 - ziksir.com",
-    "link": "https://www.ziksir.com/news/articleView.html?idxno=155598",
-    "description": "롯데건설이 근로자들의 한랭 질환을 예방하기 위해 경기도 시흥시에 위치한 신안산선 복선전철 공사 현장에서 방한 물품을 전달하고 있다. [롯데건설]  롯데건설이 겨울철 건설 현장 근로자의 한랭질환과 안전사고를...",
-    "published_at": "2026-12-03T10:34:00+09:00",
-    "cluster_id": "4b50",
-    "publisher": "ziksir.com",
-    "title_clean": "롯데건설, 겨울철 한랭질환 예방 총력…취약 현장 57곳 특별점검",
-    "summary": "롯데건설이 겨울철 한랭질환 예방을 위해 취약 현장 57곳을 특별점검하고 방한 물품을 지급하는 등 근로자 안전 관리에 나서고 있다. 건설 현장의 안전 문화 개선과 근로자 복지 강화를 위한 자발적 노력을 기울이고 있다.",
+    "title": "건설경기 한파에도 이웃사랑…대전 전문건설업계 5000만원 기탁 - cctoday.co.kr",
+    "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241935",
+    "description": "특히 이번 나눔은 건설경기 위축으로 회원사들의 경영 여건이 녹록지 않은 상황에서도 지역사회와의 상생을 위해 전문건설인들이 뜻을 모았다는 점에서 의미를 더했다.각 자치구도 지역 전문건설업계의 나눔에 감사의...",
+    "published_at": "2026-12-10T16:54:00+09:00",
+    "cluster_id": "0524",
+    "publisher": "cctoday.co.kr",
+    "title_clean": "건설경기 한파에도 이웃사랑…대전 전문건설업계 5000만원 기탁",
+    "summary": "대전 전문건설업계가 건설경기 위축 속에서도 5000만원을 기탁하며 지역사회 나눔을 실천했다. 경영 여건이 어려운 상황에서도 상생을 추구하는 업계의 사회적 책임 활동을 보여주는 사례다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-03T10:39:29+09:00",
+    "collected_at": "2026-12-10T17:00:41+09:00",
     "importance": 2
   },
   {
@@ -32335,21 +32351,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-07T19:50:39+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "김상훈 의원 “건설현장 임시소방시설 설치ㆍ관리 비용, 발주자가 부담해야” - FPN-소방방재신문",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oU1FKdDVOS0tWRzZNdm52VkU5cG5NckVoQk82Y3VBbldZX2JVUjBvMnRXWnJ5b2JhajVyY2o2X2k4WGdUQ0E?oc=5",
-    "description": "국민의힘 김상훈 의원[FPN 박준호 기자] = 건설현장 임시소방시설의 설치ㆍ관리에 필요한 비용을 공사금액에 의무적으로 계상하도록 하는 내용의 법률",
-    "published_at": "2026-12-07T13:43:00+09:00",
-    "cluster_id": "f4dc",
-    "publisher": "",
-    "title_clean": "김상훈 의원 “건설현장 임시소방시설 설치ㆍ관리 비용, 발주자가 부담해야” - FPN-소방방재신문",
-    "summary": "김상훈 의원이 건설현장 임시소방시설의 설치·관리 비용을 발주자가 의무적으로 공사금액에 계상하도록 하는 법률을 발의했다. 현재 시공사가 부담하는 비용을 발주자에게 전가하는 내용으로, 건설업계의 비용 부담 완화를 목표로 한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-07T19:50:39+09:00",
-    "importance": 2
   }
 ]
