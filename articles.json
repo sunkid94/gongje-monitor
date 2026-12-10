@@ -6035,6 +6035,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "롯데건설, PF 부담 8500억원 줄였지만…영업현금 8155억원 빠져나갔다 - wolyo.co.kr",
+    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321956",
+    "description": "롯데건설이 프로젝트파이낸싱(PF) 우발채무를 줄이고 영업이익을 늘리며 재무구조 개선에 속도를 내고 있다. 그러나 공사 현장에서 실제로 벌어들이는 현금보다 빠져나가는 돈이 많은 상황이 이어지고 차입금도...",
+    "published_at": "2026-12-11T02:00:00+09:00",
+    "cluster_id": "ddad",
+    "publisher": "wolyo.co.kr",
+    "title_clean": "롯데건설, PF 부담 8500억원 줄였지만…영업현금 8155억원 빠져나갔다",
+    "summary": "롯데건설이 PF 우발채무 8500억원을 감소시키고 영업이익을 개선하는 등 재무구조 개선을 추진 중이다. 그러나 영업현금흐름은 8155억원 적자를 기록하고 차입금이 증가하는 등 현금 상황은 악화되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-11T02:05:01+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -22016,22 +22032,6 @@
     "summary": "롯데건설이 고용노동부의 한파 안전 대책기간에 맞춰 동절기 현장 근로자의 한랭질환 예방을 위한 집중 관리를 실시하고 있다. 11월 15일부터 3월까지 겨울철 노동자 안전 확보를 위한 대책을 추진 중이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-03T13:39:59+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "원안위원장, 원전 주기기 제작 현장 점검…품질관리 당부 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261203_0003893704",
-    "description": "원안위는 최 위원장이 3일 경남 창원시 소재 두산에너빌리티를 방문해 현재 건설 중인 신한울 3·4호기에 공급될 주요 기기의 제작 현황을 점검했다고 밝혔다. 두산에너빌리티는 신한울 3·4호기의 원자로와 증기발생기 등...",
-    "published_at": "2026-12-03T13:30:00+09:00",
-    "cluster_id": "bfd2",
-    "publisher": "newsis.com",
-    "title_clean": "원안위원장, 원전 주기기 제작 현장 점검…품질관리 당부",
-    "summary": "원안위원장이 두산에너빌리티의 신한울 3·4호기 주기기 제작 현장을 방문하여 품질관리를 점검했다. 원전 건설 사업의 정상적인 진행 상황을 확인하고 품질 관리 강화를 당부했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T13:34:51+09:00",
     "importance": 2
   },
   {
