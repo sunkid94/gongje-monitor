@@ -22035,6 +22035,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "제34회 경주전문건설협의회 정기총회 및 송년의 밤 성료 - 경북신문",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiU2xQWEVqYXhEYWFQOGtGd0V3TWZyQ3ZPZUM5M1VLbG5DY3N5T1VNT1ByZ0ZPSmsybm1hdjQ3b20waEItWmpsdXlmMTR4V2wxOV94LXZhRE4?oc=5",
+    "description": "​대한전문건설협회 경북도회 경주시협의회(회장 최태복)는 지난 9일 오후 경주 더케이호텔에서 ‘제34회 경주전문건설협의회 정기총회 및 송년의 밤’ 행사를 성황리에 개최했다...",
+    "published_at": "2026-12-10T13:58:18+00:00",
+    "cluster_id": "5de8",
+    "publisher": "경북신문",
+    "title_clean": "제34회 경주전문건설협의회 정기총회 및 송년의 밤 성료",
+    "summary": "대한전문건설협회 경북도회 경주시협의회가 제34회 정기총회 및 송년의 밤 행사를 개최했다. 업계 종사자들의 네트워킹과 단합을 도모하는 행사로, 건설업계의 협력 체계 강화를 위한 정기적인 모임이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-11T02:09:45+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32337,21 +32353,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T10:50:30+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "산청군, 지역 건설경기 살리겠다…군수 서한문 발송 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261208_0003899942",
-    "description": "이번 조치는 최근 건설경기 부진과 연말 발주량 감소가 예상되는 가운데 지난해 극한호우 피해 개선복구사업 등 대규모 공공 건설공사에 지역업체 참여를 확대하기 위해 마련됐다. 특히 하도급계약 체결 시 지역...",
-    "published_at": "2026-12-08T10:37:00+09:00",
-    "cluster_id": "74cb",
-    "publisher": "newsis.com",
-    "title_clean": "산청군, 지역 건설경기 살리겠다…군수 서한문 발송",
-    "summary": "산청군이 건설경기 부진 속에서 지역 건설업체의 참여 확대를 위해 군수 서한문을 발송했다. 극한호우 피해 복구사업 등 대규모 공공공사에서 하도급계약 시 지역업체 우대 정책을 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T10:50:30+09:00",
-    "importance": 3
   }
 ]
