@@ -22035,6 +22035,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "GTX-D 추진 가시화… GS·대우 등 대형사 참여 검토 본격화 - MTN 머니투데이방송",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iS0xCX04wcm9CbzVmc0pJU2ZDZmhVUEM0YzM5QzRnd2ZuNU5peldUT1lTSHB3YTdMNGhGT0MyMHVEQ0RRV1ljYVhRS1J3Z2xOWDVQTmRGNFVQMG1MU3VJ?oc=5",
+    "description": "국토교통부가 ‘제5차 국가철도망 구축계획’을 통해 수도권광역급행철도(GTX)-D·E·F노선 구축 추진 의지를 밝힌 가운데 3개 노선 중 사업성이 가장 나을 것으로 보이는 GTX-D노선을 두고 건설사·엔지니어링사·금융사들이 일제히 사업 참여 검토를 진행하고 있다. 발주…",
+    "published_at": "2026-12-11T05:00:30+09:00",
+    "cluster_id": "e10c",
+    "publisher": "MTN 머니투데이방송",
+    "title_clean": "GTX-D 추진 가시화… GS·대우 등 대형사 참여 검토 본격화",
+    "summary": "국토교통부가 GTX-D·E·F 노선 구축을 추진하는 가운데, 사업성이 가장 우수한 GTX-D 노선에 GS, 대우 등 대형 건설사들이 참여를 검토하고 있다. 이는 건설업계에 대규모 철도 인프라 프로젝트 수주 기회를 제공한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-11T05:29:45+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32337,21 +32353,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T11:10:08+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "반도건설, 외국인 근로자 소통 강화…협력사 안전교육 실시 - news.tf.co.kr",
-    "link": "https://news.tf.co.kr/read/economy/2398149.htm",
-    "description": "실시간 통역 스마트 안경 활용해 현장 의견 청취 반도건설이 건설현장 안전사고 예방을 위해 외국인 근로자와의 소통을 강화하고 협력사 임직원을 대상으로 체험형 안전교육을 실시했다. 반도건설은 최근 경기 고양 장항...",
-    "published_at": "2026-12-08T10:51:00+09:00",
-    "cluster_id": "d041",
-    "publisher": "news.tf.co.kr",
-    "title_clean": "반도건설, 외국인 근로자 소통 강화…협력사 안전교육 실시",
-    "summary": "반도건설이 건설현장 안전사고 예방을 위해 실시간 통역 스마트 안경을 활용하여 외국인 근로자와의 소통을 강화하고 있다. 협력사 임직원 대상 체험형 안전교육을 실시하는 등 현장 안전 문화 개선에 적극 나서고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T10:54:58+09:00",
-    "importance": 3
   }
 ]
