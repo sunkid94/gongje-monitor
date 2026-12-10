@@ -22035,6 +22035,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "K원전 수주 쏟아지는데 … 건설인력 태부족 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnRUdtYTMwSjhSMXh4bnJfWXY2SzkwZ1ViMFZVS2VBUnZfbll6cEVLVVhkMkNYU2RxMEdtSVVYd2hncTFlQ0hrRVRWQlF5eGhLZ1lnaA?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnRUdtYTMwSjhSMXh4bnJfWXY2SzkwZ1ViMFZVS2VBUnZfbll6cEVLVVhkMkNYU2RxMEdtSVVYd2hncTFlQ0hrRVRWQlF5eGhLZ1lnaA?oc=5\" target=\"_blank\">K원전 수주 쏟아지는데 … 건설인력 태부족</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+    "published_at": "2026-12-10T17:38:41+09:00",
+    "cluster_id": "092e",
+    "publisher": "매일경제",
+    "title_clean": "K원전 수주 쏟아지는데 … 건설인력 태부족",
+    "summary": "K원전 수주가 증가하면서 긍정적인 신호가 나타나고 있으나, 건설 프로젝트 수행에 필요한 인력 부족이 심각한 상황이다. 업계의 성장 기회가 있지만 실제 사업 추진에 제약이 될 수 있는 과제를 안고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-11T02:00:01+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32337,21 +32353,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T10:50:30+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "시엑스알(SEEXR), 건설안전 디지털 전환 추진… AI 위험성평가 솔루션 현... - edu.donga.com",
-    "link": "https://edu.donga.com/news/articleView.html?idxno=114312",
-    "description": "인공지능(AI) 기술을 활용한 건설안전 관리의 중요성이 높아지는 가운데 시엑스알(SEEXR)이 작업자 참여형 AI 위험성평가 솔루션을 개발하며 건설현장 안전관리의 디지털 전환에 나서고 있다. 시엑스알은 서울대학교...",
-    "published_at": "2026-12-08T10:40:00+09:00",
-    "cluster_id": "3f55",
-    "publisher": "edu.donga.com",
-    "title_clean": "시엑스알(SEEXR), 건설안전 디지털 전환 추진… AI 위험성평가 솔루션 현...",
-    "summary": "시엑스알이 AI 기술을 활용한 작업자 참여형 위험성평가 솔루션을 개발하여 건설현장의 디지털 안전관리 전환을 주도하고 있다. 이는 건설안전 관리 고도화와 산업의 혁신을 통해 건설업계의 안전성 강화에 기여할 수 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T10:50:30+09:00",
-    "importance": 2
   }
 ]
