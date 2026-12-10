@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "화성 푸르미르호텔 용도변경 인허가 승인...\"호텔 유지·요양원 신축 검... - newspim.com",
+    "link": "https://www.newspim.com/news/view/20261210001368",
+    "description": "[사진=단국상의원] 앞서 푸르미르호텔의 1순위 우선수익권자인 건설공제조합은 지난해 단국상의원과 매매 계약을 체결하고 명의상 소유자인 우리자산신탁을 통해 지난해 10월 요양원 용도변경 인허가를 신청했다. 그러나...",
+    "published_at": "2026-12-10T19:20:00+09:00",
+    "cluster_id": "b960",
+    "publisher": "newspim.com",
+    "title_clean": "화성 푸르미르호텔 용도변경 인허가 승인...\"호텔 유지·요양원 신축 검...",
+    "summary": "화성 푸르미르호텔의 요양원 용도변경 건축허가가 최종 승인되었다. 건설공제조합이 단국상의원에 매각한 후 진행한 용도변경이 행정심판을 거쳐 인허가 반려 처분이 취소되었으며, 단국상의원은 호텔 존치 요청을 수용해 호텔 일부층만 요양원으로 전환하는 방향으로 사업 계획을 변경했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-10T19:24:22+09:00",
+    "event_label": "건설공제조합 푸르미르호텔 용도변경 건축허가 최종 승인",
+    "importance": 5
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -32335,21 +32352,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T06:54:27+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "중대재해 건설",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51b0JIS2htT20xTVJER2d0RG1pejhncDgxdnhXNEdzT2NnNWkyemRuQlcxelJrUkpENVVpRXh0MlBVUnItRmE1SGdYMVNkelk2MkczMHE5Vno3bHMybDJtR1Z2VENtY01aSFlfZHlRNVluSWxLNnlQOHc4Yw?oc=5",
-    "description": "[디지털투데이 김주훈 에디터] 주택·토목 건설 기업 태영건설(009410)이 새만금 신항 진입도로 등 개설공사 현장에서 사망자 1명이 발생한 중대재해가 일어났다고 7일 공시했다.발생 재해 내용은 기존 가교 보수를 위한 하부 비계 설치 중 바다로 추락한 사고로, 구명조끼를 착용한 상태였다고 기재됐다. 부상자는 0명으로 보고됐다.중대재해 발생일자는 2026년 12월 7일이며, 고용노동부 보고일자도 2026년 12월 7일로 명시됐다. 조치사항 및 향후대책으로는 경찰과 고용노동부의 현장확인 및 재발방지대책 수립 예정이라고 기재됐다.기타 투",
-    "published_at": "2026-12-07T18:11:06+09:00",
-    "cluster_id": "8657",
-    "publisher": "디지털투데이",
-    "title_clean": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망",
-    "summary": "태영건설의 새만금 신항 진입도로 공사현장에서 가교 보수 중 근로자 1명이 바다로 추락하여 사망하는 중대재해가 발생했다. 현재 경찰과 고용노동부가 현장확인 및 재발방지대책을 추진 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T06:29:43+09:00",
-    "importance": 4
   }
 ]
