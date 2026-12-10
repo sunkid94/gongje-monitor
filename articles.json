@@ -22001,6 +22001,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "국가철도공단, 노사 공동 법률교육 및 1:1 무료 상담 실시 - 건설이코노미뉴스",
+    "link": "https://www.cenews.kr/news/articleView.html?idxno=50933",
+    "description": "[건설이코노미뉴스] 국가철도공단은 임직원의 권익을 보호하고 안심하며 근무할 수 있는 조직문화를 조성하기 위해 노사 공동 ‘법률교육 및 1:1 무료 법률상담’을 실시했다고 10일 밝혔다.공단은 지난해부터 임직원의 다양한 법률적 고충을 해소하기 위해 법률 지원 프로그램을 운영하며 반기별로 법률교육, 분기별로 1:1 법률상담을 진행하고 있다.특히 이번 교육은 공단 법률고문 변호사를 초청해 업무 중 발생할 수 있는 부당한 요구와 위법행위로부터 임직원을 보호하기 위한 대응 방안을 공유하기 위해 마련됐다.주요 악성민원 사례를 중심으로 폭언 ·",
+    "published_at": "2026-12-10T16:38:05+09:00",
+    "cluster_id": "c814",
+    "publisher": "건설이코노미뉴스",
+    "title_clean": "국가철도공단, 노사 공동 법률교육 및 1:1 무료 상담 실시",
+    "summary": "국가철도공단이 임직원 권익 보호를 위해 노사 공동으로 법률교육과 1:1 무료 법률상담을 실시했다. 반기별 법률교육과 분기별 상담을 통해 업무 중 부당한 요구·위법행위 대응방안과 일상의 법률적 고민 해소를 지원한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-10T16:40:29+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32333,22 +32349,6 @@
     "title_clean": "현대건설, 1.1조 규모 마천5구역 재개발사업 수주…“디에이치 위상 강화”",
     "summary": "현대건설이 서울 송파구 마천5구역 재개발사업을 수주하며 약 1조1148억원 규모의 공사를 수행하게 됐다. 마천4구역에 이어 5구역까지 수주하며 하이엔드 주거 브랜드 '디에이치'의 사업 확대를 추진한다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-07T18:29:50+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "국가철도공단, 2027년 철도건설 안전점검수행기관 126곳 확정 - 한국철도일보",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0dkFxVGlvcTVaVHFGbERxcEFiNzVFTTQtVDFMX1hTSE1EWk5rNTJ4eFlWc1BiUGRvd0szeDBkV0xoTzNQQkoyclQzX2xHV3BJNDhRblJTZ1RTMWcxOGZ4VFZXa2ZoMnJneGZUV2h4aEc?oc=5",
-    "description": "[한국철도일보 박지현 기자] 국가철도공단은 철도건설 현장의 잠재 위험요인을 조기에 발견하고 안전사고를 예방하기 위해 2027년도 안전점검 수행기관 명부 구성을 완료했다.이번에 구성된 수행기관은 건축 분야 79개, 토목 분야 47개 등 모두 126개다.공단은 2027년 한 해 동안 공사",
-    "published_at": "2026-12-07T18:21:36+09:00",
-    "cluster_id": "937d",
-    "publisher": "한국철도일보",
-    "title_clean": "국가철도공단, 2027년 철도건설 안전점검수행기관 126곳 확정",
-    "summary": "국가철도공단이 2027년 철도건설 현장의 안전을 강화하기 위해 건축 79개, 토목 47개 등 총 126개의 안전점검 수행기관을 확정했다. 이는 철도건설 현장의 잠재 위험요인을 조기 발견하고 안전사고를 예방하기 위한 조치다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-07T18:29:50+09:00",
     "importance": 2
   }
