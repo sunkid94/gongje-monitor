@@ -6001,6 +6001,22 @@
     "importance": 5
   },
   {
+    "keyword": "신세계건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "'3조 투자' 광주신세계, 특별시 '엇박자' 행정에 8천억 부담 - mdilbo.com",
+    "link": "http://www.mdilbo.com/detail/DDAuq0/761319",
+    "description": "당초 사전심의 이후 착공까지 약 2개월을 예상하고 신세계건설이 사무실을 계약한 것으로 알려졌지만, 후속 행정절차가 길어질 경우 사무실 임대료 등 간접비 부담이 커질 수 있기 때문이다. 광주신세계는 이미 광천터미널...",
+    "published_at": "2026-12-10T18:36:00+09:00",
+    "cluster_id": "be06",
+    "publisher": "mdilbo.com",
+    "title_clean": "'3조 투자' 광주신세계, 특별시 '엇박자' 행정에 8천억 부담",
+    "summary": "광주신세계 3조 원 규모 프로젝트에서 행정절차 지연으로 인한 8천억 원대 간접비 부담이 발생하고 있다. 사전심의 후 예상된 2개월의 착공 기간이 초과되면서 사무실 임대료 등 비용이 증가하는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-10T18:40:09+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21983,22 +21999,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-03T11:49:35+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "롯데건설 한파경보 땐 오전 9시 전 작업 금지…겨울철 근로자 보호 총력 - 아주경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lNk5qVFpkY3NPWHI5LS1QTnptOVFSUVR6bEtJY2pvRjRucHMzVTFrX3BUYXJfVjVRSVA4U0dCeVpQLTV4bFhUZTl2bDY1cDNjb0szUU1UM3JKQdIBWEFVX3lxTFBFTnNPbUo5YVZqSFNRQ2EtMUdMTGpMZ1VQeW4wTlpOeVRQVm5lMmQ1eHZ5aE1iQV8zRVZKT2RCX2V5dHhweHlna0RvNkZNOEkxTmxLTFVHZ18?oc=5",
-    "description": "롯데건설이 고용노동부의 한파 안전 대책기간에 맞춰 동절기 현장 근로자의 한랭질환 예방을 위한 집중 관리에 들어갔다. 한파 안전 대책기간은 11월 15일부터 내년 ...",
-    "published_at": "2026-12-03T10:52:13+09:00",
-    "cluster_id": "5e27",
-    "publisher": "아주경제",
-    "title_clean": "롯데건설 한파경보 땐 오전 9시 전 작업 금지…겨울철 근로자 보호 총력",
-    "summary": "롯데건설이 11월 15일부터 겨울철 한파 안전 대책기간을 운영하며 한파경보 발령 시 오전 9시 전 작업 금지 등 근로자 한랭질환 예방에 나선다. 고용노동부 대책에 맞춰 현장 근로자 보호를 위한 집중 관리체계를 구축한 것이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-03T11:39:13+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설현장 안전",
