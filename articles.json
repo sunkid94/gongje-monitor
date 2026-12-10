@@ -22035,6 +22035,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "美 신규 실업수당 청구 19만3000건…고용 감소에도 노동시장 안정적 - newspim.com",
+    "link": "https://www.newspim.com/news/view/20261210001509",
+    "description": "미국 건설 노동자 [사진=로이터 뉴스핌] 다만 경제 전문가들은 은퇴 인구 증가세 가속화와 도널드 트럼프 행정부의 이민 단속 강화에 따른 노동 공급 제약 등을 고려할 때 최근의 고용 감소를 노동시장 악화의 신호로...",
+    "published_at": "2026-12-10T23:24:00+09:00",
+    "cluster_id": "6874",
+    "publisher": "newspim.com",
+    "title_clean": "美 신규 실업수당 청구 19만3000건…고용 감소에도 노동시장 안정적",
+    "summary": "미국의 신규 실업수당 청구가 19만3000건으로 노동시장이 현재는 안정적이나, 은퇴 인구 증가와 이민 단속으로 인한 노동 공급 제약이 향후 고용 감소 신호로 작용할 수 있다는 우려가 제기되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-10T23:30:07+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32336,22 +32352,6 @@
     "summary": "GS건설이 여의도 삼익·은하 재건축 2곳과 중랑구 사가정역 도심복합사업을 포함해 총 3개 프로젝트를 연달아 수주했다. 대형 건설사의 수주 실적 증가로 건설업계에 긍정적 신호를 보내고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-08T10:40:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "포커스에이아이, 'SCX2026'서 AI 안전 카메라 'PNN-CAM' 시연 - mt.co.kr",
-    "link": "https://www.mt.co.kr/stock/2026/12/08/2026120810203980473",
-    "description": "포커스에이아이가 '2026 스마트건설·안전·AI 엑스포(SCX2026)'에서 AI(인공지능) 안전 카메라 'PNN-CAM'을 선보였다. 포커스에이아이는 국토교통부가 주최한 SCX2026의 스마트건설 얼라이언스 특별관 내 삼성물산 구역에...",
-    "published_at": "2026-12-08T10:25:00+09:00",
-    "cluster_id": "5420",
-    "publisher": "mt.co.kr",
-    "title_clean": "포커스에이아이, 'SCX2026'서 AI 안전 카메라 'PNN-CAM' 시연",
-    "summary": "포커스에이아이가 SCX2026 전시회에서 AI 기반 안전 카메라 'PNN-CAM'을 선보였다. 스마트건설 기술 혁신으로 건설현장의 안전 관리 고도화를 추진하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T10:30:07+09:00",
     "importance": 2
   }
 ]
