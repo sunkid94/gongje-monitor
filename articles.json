@@ -22001,6 +22001,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[심층분석] 고가주택, 고액대출, 다주택자…내년 주담대 더 까다로워진... - tfmedia.co.kr",
+    "link": "https://www.tfmedia.co.kr/news/article.html?no=209649",
+    "description": "지방은 미분양 누적과 건설경기 부진이 이어지고 있는 만큼 현행 대출 규제 수준을 유지한다는 방침이다. 이에 따라 지방 비규제지역 주담대에는 내년 6월 말까지 현행 2단계 스트레스 DSR을 적용한다. 지난해 7월 3단계...",
+    "published_at": "2026-12-10T18:58:00+09:00",
+    "cluster_id": "71a7",
+    "publisher": "tfmedia.co.kr",
+    "title_clean": "[심층분석] 고가주택, 고액대출, 다주택자…내년 주담대 더 까다로워진...",
+    "summary": "내년 주담대 규제가 강화되면서 고가주택과 고액대출, 다주택자에 대한 대출 심사가 더욱 까다로워질 예정이다. 지방은 미분양과 건설경기 부진을 고려해 현행 규제 수준을 유지하되, 비규제지역에는 2단계 스트레스 DSR이 계속 적용된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-10T19:10:29+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "두산건설, 정비사업 수주 5.9조…창사 이래 최대 - 뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTUU4ellUdVg1VDJiaEZNUnhCcGJzQnh5OGY2MlBoYXJDQ285d3pla1pYamh1Z2JzQXhzM19uTjZtNVFJR0tRQ2hLVklYcHJ2WjRRNGNhcWFoUHpQVFphYtIBeEFVX3lxTE42dlAtNVJJeTI2OEtDMjQzSWhPR0JXUklEX3ZJeWhqUDJlNDF1XzdWenR0UTJwaWU5VXQwbDdvQlFobHZ5RlVlaFdmTmRoZXBRN1FLNURIN09KZWJmd2xJTXhEdDZhX3RBd2RpZExwZFRQYlFWdzVXXw?oc=5",
+    "description": "[서울=뉴시스]이종성 기자 = 두산건설이 올해 5조8000억원대 시공권을 확보하며 연간 목표인 6조원 달성을 눈앞에 뒀다. 수도권과 부산의 정비사업을 중심으로 일감을 늘리면서 시공사 선정 기준으로 창사 이래 최대 실적을 냈다.10일 두산건설에 따르면 올해 17개 사업장에서 총 5조8678억원 규모의 시공권을 확보했다. 연초 목표로 잡은 6조원의 97.8%를..",
+    "published_at": "2026-12-10T16:53:09+09:00",
+    "cluster_id": "195e",
+    "publisher": "뉴시스",
+    "title_clean": "두산건설, 정비사업 수주 5.9조…창사 이래 최대",
+    "summary": "두산건설이 올해 5조8678억원의 시공권을 확보하며 창사 이래 최대 실적을 달성했다. 수도권과 부산의 정비사업을 중심으로 연간 목표 6조원의 97.8%를 달성했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-10T19:10:29+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32319,37 +32351,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-08T06:29:43+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "서울시-KISA-국토안전관리원, 건설안전 CCTV 위해 맞손 - edaily.co.kr",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=01341526645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "description": "이를 통해 건설현장 안전사고 예방을 지원하고 지능형 CCTV 기술 경쟁력과 관련 산업의 발전을 함께 도모하겠다는 게 이들의 계획이다. 3개 기관은 △건설현장 특성을 반영한 AI 학습데이터 구축 △건설안전 분야 필수...",
-    "published_at": "2026-12-08T06:02:00+09:00",
-    "cluster_id": "c268",
-    "publisher": "edaily.co.kr",
-    "title_clean": "서울시-KISA-국토안전관리원, 건설안전 CCTV 위해 맞손",
-    "summary": "서울시, KISA, 국토안전관리원이 건설현장 안전사고 예방을 위해 지능형 CCTV 기술 개발에 협력한다. AI 학습데이터 구축 및 건설안전 분야 표준 개발을 추진하여 산업 발전을 도모할 계획이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-08T06:09:40+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설현장 안전관리 사각지대 줄인다…서울시, AI CCTV 성능 강화 - dailian.co.kr",
-    "link": "https://www.dailian.co.kr/news/view/1724256/?sc=Naver",
-    "description": "이를 통해 건설현장 안전사고 예방을 지원하고 국내 지능형 CCTV 기술 경쟁력과 관련 산업의 발전을 함께 도모한다. 지능형 CCTV는 인공지능(AI)으로 영상 속 사람·사물의 움직임과 특정 상황을 자동으로 분석해 사람의...",
-    "published_at": "2026-12-08T06:01:00+09:00",
-    "cluster_id": "9597",
-    "publisher": "dailian.co.kr",
-    "title_clean": "건설현장 안전관리 사각지대 줄인다…서울시, AI CCTV 성능 강화",
-    "summary": "서울시가 AI CCTV 성능을 강화하여 건설현장의 안전관리 사각지대를 줄이는 사업을 추진한다. 이는 건설현장 안전사고 예방과 함께 국내 지능형 CCTV 기술 경쟁력 강화를 목표로 한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-08T06:05:06+09:00",
-    "importance": 3
   }
 ]
