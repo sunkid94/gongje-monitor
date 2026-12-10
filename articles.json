@@ -22035,6 +22035,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "현대건설, 아파트 조경으로 산업부·국토부 장관상 수상 - 한국건설신문",
+    "link": "http://www.kscnews.co.kr/news/articleView.html?idxno=37804",
+    "description": "현대건설이 아파트 단지에 자연과 예술적 요소를 결합한 조경으로 국내 두 시상식에서 장관상을 받았다. 힐스테이트 이천역의 '시그니처 라운지 가든'은 산업통상부장관상을, 힐스테이트 레이크 송도 4차는 국토교통부장관상을 각각 수상했다.현대건설은 10일 '2026 우수디자인 상품선정(Good Design Korea)'에서 조경 작품 3개가 우수디자인 상품으로 선정됐다고 밝혔다. 산업통상부가 주최하고 한국디자인진흥원이 주관하는 이 제도는 상품의 외관과 기능 등을 평가해 디자인 우수성을 인정받은 제품에 GD(Good Design) 마크를 부여",
+    "published_at": "2026-12-10T13:45:00+09:00",
+    "cluster_id": "6195",
+    "publisher": "한국건설신문",
+    "title_clean": "현대건설, 아파트 조경으로 산업부·국토부 장관상 수상",
+    "summary": "현대건설이 힐스테이트 이천역과 힐스테이트 레이크 송도 4차의 조경 작품으로 산업통상부장관상과 국토교통부장관상을 수상했다. 2026 우수디자인 상품선정에서 조경 작품 3개가 우수디자인 상품으로 선정되며 디자인 경쟁력을 인정받았다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-11T00:46:07+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32335,22 +32351,6 @@
     "title_clean": "반도건설, 협력사 및 외국인 근로자 소통강화… 현장 안전문화 확산",
     "summary": "반도건설이 협력사 및 외국인 근로자를 대상으로 안전문화체험교육과 간담회를 실시하며 현장 안전관리 수준 향상에 주력하고 있다. 외국인 근로자와의 소통 강화를 통해 현장 안전사고 예방에 중점을 두고 있으며, ESG 활동을 지속 확대하고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-08T10:50:30+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "서울시, 건설안전 특화 지능형 CCTV 성능 강화 - 기계설비신문",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWlRSTFNoQV9vMEhyVG0xWWc1eTJCVWJwTDhOX2wtX0xpWnhBWURxZk1rLThlTnVuQXhzWlI4TlItbm9LY1Jja3h1YmtONF85akczZ2h2emdzWXpRNEh1Qk5rSnFvYzRzWFZvOQ?oc=5",
-    "description": "서울시는 지난 7일 한국인터넷진흥원(KISA) 서울청사에서 한국인터넷진흥원, 국토안전관리원과 ‘건설안전 지능형 CCTV 도입 및 성능향상을 위한 업무협약’을 체결",
-    "published_at": "2026-12-08T10:35:03+09:00",
-    "cluster_id": "997b",
-    "publisher": "기계설비신문",
-    "title_clean": "서울시, 건설안전 특화 지능형 CCTV 성능 강화",
-    "summary": "서울시가 한국인터넷진흥원, 국토안전관리원과 함께 건설안전 지능형 CCTV 도입 및 성능향상을 위한 업무협약을 체결했다. 이는 건설현장의 안전 관리 체계를 고도화하려는 정부의 적극적인 움직임이다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-08T10:50:30+09:00",
     "importance": 2
   }
