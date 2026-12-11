@@ -22089,6 +22089,22 @@
     "keyword": "모듈러 건설",
     "category": "신기술",
     "is_company": false,
+    "title": "대우건설-이온, 모듈러 데이터센터 사업 협력 MOU - 시장경제신문",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aN1h3QVhiNEhJQnVuT21XVnJnd3c3c3d2Z0IybkNGXzBJOFI1TDlCWWlwSENkMUVvWU5kLTdyT2pvc0lxMENXUmUyNXdCQmVOQW9xR3NXMzE2Y0lnWVhqUk1aTDRHSThOWUlBcUdRYjE?oc=5",
+    "description": "[시장경제신문 = 양병철 기자] 대우건설은 지난 10일 서울 을지로 본사에서 데이터센터 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 협력을 위한 업무협",
+    "published_at": "2026-12-11T16:07:29+09:00",
+    "cluster_id": "b40b",
+    "publisher": "시장경제신문",
+    "title_clean": "대우건설-이온, 모듈러 데이터센터 사업 협력 MOU",
+    "summary": "대우건설이 데이터센터 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 협력 MOU를 체결했다. 이는 성장 중인 데이터센터 시장으로의 사업 확대를 의미한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-11T18:50:26+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "모듈러 건설",
+    "category": "신기술",
+    "is_company": false,
     "title": "[심층분석] 대우건설, AI 데이터센터 시장서 ‘모듈러 전략’ 가동…건설 넘어 전력·냉각 인프라 사업으로 확장 - 뉴스밸류",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HM3ExRlNKcFBSbzFnMVJMbnpUdDhvWWQwOU9rc3JzUnNSdXM5Z0tRbG9HSnRqN2EtUUFYY2hkSVVYOURMV29YcWRCeTh4UFlGMDFvdTVhVll6NU53ZHh6RnE5MkFOWGlqdWc?oc=5",
     "description": "대우건설이 AI 데이터센터 시장에서 사업 영역을 기존 건축·시공 중심에서 전력·냉각 인프라의 모듈화와 개발·투자 영역으로 확대한다. 데이터센터 전력·냉각 설비 전",
@@ -32340,21 +32356,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-08T19:41:26+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "서울시, AI 지능형 CCTV로 건설현장 안전관리 강화 - 한국시민기자협회 뉴스포털1",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lcE94ZnBrUmVBMkRCUkgyeFlGX19sRTNtNXgwYWw4Z0hQdGFsYkJxRk5rV1c1SExLd1I4Ml85ZWFEVDFiX3FxOUNRYVE1cllxdUM4ZjlUaDFvQU5lWVZwSHh2REE1YzdEN2doUURlRk5ObXlM0gF3QVVfeXFMT09RQmFIUVVpRkdhQk5lbWJJaF81TW1oMkpVTllzWGZlZmk2Mmd5MVlWcmEyMnl5LWd1cjBNRFAzLVpBMUYyeWpZRHRqanVDUHlsRXpzS2NQVUxQQUlGMUUwdWRERTNEM095bFFSMjFiR2wtYk1UNXM?oc=5",
-    "description": "서울시가 인공지능(AI)을 활용한 지능형 CCTV를 건설현장에 확대 도입해 안전관리 강화에 나선다. 현장에서 발생할 수 있는 위험상황을 신속하게 감지하고 사고 예방에 필요한 대응이 이뤄지도록 관련 기술과 성능평가 체계를 마련한다는 계획이다.서울시는 한국인터넷진흥원(KISA), 국토안전",
-    "published_at": "2026-12-08T11:45:25+09:00",
-    "cluster_id": "275f",
-    "publisher": "한국시민기자협회 뉴스포털1",
-    "title_clean": "서울시, AI 지능형 CCTV로 건설현장 안전관리 강화",
-    "summary": "서울시가 AI 기반 지능형 CCTV를 건설현장에 확대 도입하여 안전관리를 강화한다. 현장의 위험상황을 사전에 감지하고 사고 예방을 위한 기술과 성능평가 체계를 마련할 예정이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T19:31:19+09:00",
-    "importance": 4
   }
 ]
