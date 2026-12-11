@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[D-BIZ 지역뉴스] 민형배 시장, 대표도서관 붕괴사고 1주기 추모·유가족 위로 재발 방지와 공공건설 현장 안전관리 책임체계 강화 약속 - 데일리비즈온",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96bmFTc2V2UE5fOVRnR2toZkFtbjFyZnZ6dGVOV2MyeWY3RWZlb29Pbi1UanBsRVBma0JOR1V0Y083WG05aEdMZEdsbWgyLU4zMEVlQk1fdi1rLVlmQU9YMWFHN1lZRlFTUnBOQg?oc=5",
+    "description": "[데일리비즈온 윤진성 기자] 전남광주통합특별시는 ‘광주대표도서관 붕괴사고 1주기’를 맞아 희생자의 명복을 빌고 유가족들을 위로하며, 재발 방지를 위해 공공건설현장",
+    "published_at": "2026-12-11T19:25:53+09:00",
+    "cluster_id": "7b22",
+    "publisher": "데일리비즈온",
+    "title_clean": "[D-BIZ 지역뉴스] 민형배 시장, 대표도서관 붕괴사고 1주기 추모·유가족 위로 재발 방지와 공공건설 현장 안전관리 책임체계 강화 약속",
+    "summary": "광주대표도서관 붕괴사고 1주기를 맞아 민형배 시장이 희생자 추모 및 유가족 위로를 진행했으며, 재발 방지를 위해 공공건설 현장 안전관리 책임체계 강화를 약속했다. 건설 현장 안전에 대한 정부의 감시 강화 및 규제 강화 움직임으로 해석된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-11T19:40:24+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-08T20:11:20+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "안양시·대한주택건설협회 경기도회, 주거취약계층 10가구 3천만원 집수리 지원 완료 - NSP통신",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ODZqaEFRYW0xUnVPay1aeHJkNHJXR1doeWRBYTU4aGxucjAwcHZpemxmelNSdGZBVFFEeWdkRW1uSjRfZmpfQUxNUm1waW1LbHFqbVd5NThJQm9fUFViUg?oc=5",
-    "description": "경기 안양시(시장 최대호)와 대한주택건설협회 경기도회(회장 지재기)는 2026년 주거취약계층 집수리 지원사업을 마무리하고 8일 오후 1시30분 만안구의 한 지원 가구를 방문해 개선된 주거환경을 살펴본 뒤 후원 물품을 전달했다. 주거취약계층 집수리 지원사업은 안양시와 대한주택건설협회 경기도회가 2023년 4월에 협약을 맺고 추진한 사업으로 주거환경 개선이 필요한 저소득 주거취약계층의 생활환경을 개선하고 안전하고 쾌적한 주거 공간을 제공하기 위해 매년 실시하고 있다.",
-    "published_at": "2026-12-08T20:03:05+09:00",
-    "cluster_id": "0e2e",
-    "publisher": "NSP통신",
-    "title_clean": "안양시·대한주택건설협회 경기도회, 주거취약계층 10가구 3천만원 집수리 지원 완료",
-    "summary": "안양시와 대한주택건설협회 경기도회가 2023년부터 협약해 진행 중인 주거취약계층 집수리 지원사업의 2026년 사업을 완료했다. 저소득층 10가구에 3천만원을 지원해 주거환경을 개선하고 후원 물품을 전달했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-08T20:11:20+09:00",
-    "importance": 2
   }
 ]
