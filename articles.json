@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "태영건설, 새만금 신항 공사현장서 근로자 추락 사망…전 토목현장 공사중지 - https://www.ppss.kr/",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YNHp2ODFUT1d3UGZwbGI1RE43ZXc3czMwUGtXck1ERjVoLUpRcUZWa0JoaXFTLTA4NXBHcTZVbk8wN3pfYzhiRnMtUjVfa2x0VTl3MG5vMTBwdGZtRlh0RVhzbjc?oc=5",
+    "description": "(PPSS 이진화 기자) 태영건설이 시공하는 새만금 신항 진입도로 개설공사 현장에서 근로자가 바다로 추락해 사망하는 중대재해가 발생했다. 태영건설은 사고 발생 이",
+    "published_at": "2026-12-11T14:14:51+09:00",
+    "cluster_id": "d5ca",
+    "publisher": "https://www.ppss.kr/",
+    "title_clean": "태영건설, 새만금 신항 공사현장서 근로자 추락 사망…전 토목현장 공사중지",
+    "summary": "태영건설이 시공 중인 새만금 신항 진입도로 개설공사 현장에서 근로자가 바다로 추락해 사망하는 중대재해가 발생했다. 사고 이후 태영건설의 전 토목현장 공사가 중지된 상태다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-12T02:29:53+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "모듈러 건설",
     "category": "신기술",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T22:10:57+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "올 울산 지역 하도급률 37.02% 목표 초과 달성 - ulsanpress.net",
-    "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588527",
-    "description": "그러나 내년에는 중동 분쟁 장기화와 금리·환율 변동, 원자재 가격 상승 등 대내외 불확실성이 지속되는 가운데 주요 대형 투자사업 마무리에 따른 건설물량 감소로 지역 건설경기 위축이 우려된다. 이에 울산시는...",
-    "published_at": "2026-12-08T21:42:00+09:00",
-    "cluster_id": "d430",
-    "publisher": "ulsanpress.net",
-    "title_clean": "올 울산 지역 하도급률 37.02% 목표 초과 달성",
-    "summary": "울산 지역이 올해 하도급률 37.02% 목표를 초과 달성했으나, 내년에는 중동 분쟁, 금리·환율 변동, 원자재 가격 상승 등으로 건설경기 위축이 우려된다. 대형 투자사업 마무리에 따른 건설물량 감소가 주요 위험 요인이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T21:51:28+09:00",
-    "importance": 4
   }
 ]
