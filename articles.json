@@ -6089,6 +6089,22 @@
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
+    "title": "대우건설, 전력·냉각 전문기업 이온과 모듈러 AI 데이터센터 진출…PC·... - megaeconomy.co.kr",
+    "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591395180046",
+    "description": "대우건설(대표이사 이강석)이 인공지능(AI) 데이터센터의 핵심 설비인 전력·냉각 분야 전문기업과 손잡고 모듈러 데이터센터 시장 공략에 나선다. 현장 시공과 공장 설비 제작을 병행하는 표준화 모델을 구축해 AI 인프라...",
+    "published_at": "2026-12-11T14:42:00+09:00",
+    "cluster_id": "8caf",
+    "publisher": "megaeconomy.co.kr",
+    "title_clean": "대우건설, 전력·냉각 전문기업 이온과 모듈러 AI 데이터센터 진출…PC·...",
+    "summary": "대우건설이 전력·냉각 전문기업 이온과 협력하여 모듈러 AI 데이터센터 시장에 진출한다. 표준화된 공장 제작 모델을 통해 현장 시공 효율성을 높이고 AI 인프라 구축 사업을 확대할 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-11T14:49:54+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
     "title": "대우건설, 이온과 모듈러 데이터센터 사업 맞손…AI 인프라 시장 공략 - mk.co.kr",
     "link": "https://www.mk.co.kr/article/12231893",
     "description": "전력·냉각 설비 기술 및 표준모델 공동 개발 공장 제작·현장 시공 병행해 공사 기간 단축 국내외 사업 공동 발굴 및 수주 협력 추진 대우건설이 모듈러 공법을 활용한 데이터센터 사업 확대에 나선다. 인공지능(AI) 산업...",
@@ -22070,20 +22086,20 @@
     "importance": 4
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "한국형 연구로 수출 10년, 요르단에 전력반도체 생산기술 공급 - energy-news.co.kr",
-    "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230316",
-    "description": "연구원과 대우건설 컨소시엄이 지난 2010년 건설사업을 수주, 2016년 준공한 국내 최초의 연구용원자로 수출 사례다. 현재 방사성동위원소 생산과 중성자방사화분석, 원자력 전문인력 교육훈련 등 다양한 분야에 활용되고...",
-    "published_at": "2026-12-03T18:58:00+09:00",
-    "cluster_id": "cd2a",
-    "publisher": "",
-    "title_clean": "한국형 연구로 수출 10년, 요르단에 전력반도체 생산기술 공급 - energy-news.co.kr",
-    "summary": "한국 연구원과 대우건설 컨소시엄이 2010년 요르단 연구용원자로 건설사업을 수주하여 2016년 준공했다. 국내 최초의 연구용원자로 수출 사례로, 방사성동위원소 생산 및 원자력 인력 교육 등 다양한 분야에 활용 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-03T19:05:46+09:00",
-    "importance": 2
+    "title": "“건설경기 살아난다 누가 그래?”…이자도 못 갚는 건설사 4년 새 3배 ... - mk.co.kr",
+    "link": "https://www.mk.co.kr/article/12231904",
+    "description": "한계기업 62곳서 173곳으로 증가 시행사 평균 자기자본비율 3.2% 건산연 “건설금융 역할 분담 재설계” 건설경기 침체가 장기화하면서 영업이익으로 이자비용조차 감당하지 못하는 건설기업이 4년 새 3배 가까이...",
+    "published_at": "2026-12-11T14:44:00+09:00",
+    "cluster_id": "6f7d",
+    "publisher": "mk.co.kr",
+    "title_clean": "“건설경기 살아난다 누가 그래?”…이자도 못 갚는 건설사 4년 새 3배 ...",
+    "summary": "건설경기 침체가 지속되면서 이자비용도 감당하지 못하는 한계기업이 4년 새 3배 증가했다. 시행사의 평균 자기자본비율이 3.2%에 불과해 건설업계의 재정 악화가 심각한 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-11T14:49:54+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설 노동",
@@ -32340,21 +32356,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T17:01:32+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대구경북 수출·생산 ‘훈풍’에도 소비는 꽁꽁 - kbmaeil.com",
-    "link": "https://www.kbmaeil.com/article/20261208500247",
-    "description": "대구는 건설경기 침체가 지속되고 경북은 취업자 수가 크게 줄어드는 등 주요 경제지표 개선에도 지역민의 체감경기 회복은 더딘 모습이다. 8일 한국은행 대구경북본부가 발표한 ‘최근 대구·경북 지역...",
-    "published_at": "2026-12-08T16:40:00+09:00",
-    "cluster_id": "a553",
-    "publisher": "kbmaeil.com",
-    "title_clean": "대구경북 수출·생산 ‘훈풍’에도 소비는 꽁꽁",
-    "summary": "대구경북 지역의 수출과 생산은 증가세를 보이고 있으나, 건설경기 침체와 취업자 수 감소로 인해 소비 회복은 부진한 상태이다. 주요 경제지표 개선에도 지역민의 체감경기 회복은 더디게 진행 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T16:51:45+09:00",
-    "importance": 4
   }
 ]
