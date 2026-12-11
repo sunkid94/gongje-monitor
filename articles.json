@@ -22103,6 +22103,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "태영건설, 5년간 현장 사망자만 7명…2021년 특별감독 경고 '되풀이' - 비즈니스플러스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00UVdLejBkbVlGbHhHRzRLMV9zbk5mVFltUnZYVjYtcVdxM3pHYXFHY3Z3R0VVVEtOeUo1QmktMjJXUGszdTllZEtpSEJyZXVSekxMU2c0TTJOeWxDTWZLUm9FMFZMdllLTkI0UGVlYw?oc=5",
+    "description": "건설현장에서 노동자 사망사고가 되풀이되는 태영건설이 과거 특별감독에서 지적받은 안전관리 문제를 해소했는지 다시 시험대에 올랐다. 올해 11월 초부터 12월 초까지 33일 동안 세 곳에서 노동자 3명이 숨졌고, 최근 5년간 확인된 사망자는 7명으로 늘었다.사고 유형과 현장은 달랐지만, 재발방지 약속 뒤에도 사망사고가 이어졌다는 점에서 본사 차원의 안전보건 관리체계가 현장까지 작동하고 있는지 점검이 필요하다는 지적이 나온다.11일 태영건설이 지난 2025년 1월 제출한 증권신고서에 따르면 사망자는 2020년 1명, 2021년 4명, 2",
+    "published_at": "2026-12-11T12:10:05+09:00",
+    "cluster_id": "bc9c",
+    "publisher": "비즈니스플러스",
+    "title_clean": "태영건설, 5년간 현장 사망자만 7명…2021년 특별감독 경고 '되풀이'",
+    "summary": "태영건설에서 최근 5년간 7명의 노동자 사망사고가 발생했으며, 2021년 특별감독 경고 이후에도 안전관리 문제가 반복되고 있다. 올해 11월~12월 33일간 3개 현장에서 3명이 사망하는 등 본사 차원의 안전보건 관리체계 개선이 필요한 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-11T15:54:53+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32340,22 +32356,6 @@
     "summary": "현대건설이 압구정 재건축 사업에서의 브랜드 경쟁력을 바탕으로 수도권 정비사업 시장으로 사업을 확대하고 있다. 압구정 2·3·5구역과 송파 마천5구역 수주를 통해 올해 도시정비사업 누적 수주액을 크게 늘리며 수주 16조원 시대에 접근 중이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-08T17:42:11+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 신기술",
-    "category": "신기술",
-    "is_company": false,
-    "title": "국가철도공단, 건설·교통 신기술 전시회 8일 개최 - BBS불교방송",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ySTNCNW54c2ZsRjEwM0l6dXJISUZaZTFmM19ycjhsU0puZGRwVDJWeUlRT3V0OGFHVWNtaFYwYy14MmY2ZGt1UURVVTFpQ1JhR01tUFBwWGNpLW5JTklsdzJ4ZGdvalREQ3VB?oc=5",
-    "description": "국가철도공단이 8일 대전 본사에서 철도 분야 신기술의 현장 적용과 중소기업 판로 확대를 위한 ‘2026 건설·교통 신기술 전시회’를 개최했습니다.올해로 3회째를 맞은 이번 전시회에는 토목과 건축, 전기, 신호, 통신 분야 등 23개 중소기업이 참여해 모두 27개 전시 부스에서 우수 기",
-    "published_at": "2026-12-08T17:15:22+09:00",
-    "cluster_id": "1970",
-    "publisher": "BBS불교방송",
-    "title_clean": "국가철도공단, 건설·교통 신기술 전시회 8일 개최",
-    "summary": "국가철도공단이 대전 본사에서 철도 분야 신기술 전시회를 개최하여 23개 중소기업이 27개 부스에서 우수 기술을 선보였습니다. 건설·토목·전기·신호·통신 등 다양한 분야의 신기술 현장 적용과 중소기업의 판로 확대를 목표로 하는 행사입니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T17:31:24+09:00",
     "importance": 2
   }
 ]
