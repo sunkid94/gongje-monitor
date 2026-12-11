@@ -22089,6 +22089,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[아유경제_부동산] 경기도-GH, 2027년부터 건설기계 임대료ㆍ자재 납품대금 직접 지급 - 아유경제",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1dTJEVnZDbVE5cnBGdENsSVZ0dXZHTnlqSy14Q3F4cWpVQWNuWVdfZFlmNjVGVXlkU2NpbzAtQzhTenB6OE83a2N3UUQzQW03azlWZ2NhbkJWaWZZMXBFVlp5UGx1aFhhR3c?oc=5",
+    "description": "[아유경제=조명의 기자] 경기도와 경기주택도시공사(GH)는 2027년 1월부터 건설기계 임대료와 건설자재 납품대금을 발주처가 직접 지급하는 제도를 시행한다고 이달",
+    "published_at": "2026-12-11T14:20:40+09:00",
+    "cluster_id": "3b93",
+    "publisher": "아유경제",
+    "title_clean": "[아유경제_부동산] 경기도-GH, 2027년부터 건설기계 임대료ㆍ자재 납품대금 직접 지급",
+    "summary": "경기도와 GH가 2027년 1월부터 건설기계 임대료와 건설자재 납품대금을 발주처가 직접 지급하는 제도를 시행한다. 이는 하청업체의 대금 미지급 위험을 줄이고 자금 흐름을 개선하는 조치다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-12T03:44:33+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "건설업 일자리 11만개 증발…경기침체에 AI 전환까지, 신입ㆍ중장년 모두 '한파' - https://www.ppss.kr/",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiQXlrOUlDcnd2alJsbnB3QWFJcFR1a0MyRV9BWTNNMW9oV1hDSEVDNXlNcTBPMUwya2c2UTV5aTRGZE13NkpFZzZrdzI2cWxIWWJGNlRQQzU3dGxSMUVwSy01N3Q?oc=5",
     "description": "(PPSS=강태혁 기자) 지난해 국내 일자리가 전년 대비 24만개 증가했으나 건설업은 통계 작성 이래 최대 감소 폭을 기록했다. 건설경기 침체로 고용시장이 위축된",
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-08T22:26:13+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "‘전북형 건설 산업 활성화 계획’ 첫 적용 - news.kbs.co.kr",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733494&ref=A",
-    "description": "건설경기 침체에 대응하기 위해 마련된 '전북형 지역건설 산업 활성화 계획'이 민간 개발사업에 처음 적용됩니다. 전북도와 임실군, 선유건설 주식회사는 임실에 들어설 2백17가구 규모의 민간임대아파트 건설에 도내...",
-    "published_at": "2026-12-08T21:52:00+09:00",
-    "cluster_id": "0f59",
-    "publisher": "news.kbs.co.kr",
-    "title_clean": "‘전북형 건설 산업 활성화 계획’ 첫 적용",
-    "summary": "전북도가 건설경기 침체 대응을 위해 마련한 '전북형 지역건설 산업 활성화 계획'이 민간 개발사업에 처음 적용된다. 임실군의 217가구 규모 민간임대아파트 건설사업에 도내 중소건설사 우대 발주 등의 지원 정책이 실시될 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T22:10:57+09:00",
-    "importance": 2
   }
 ]
