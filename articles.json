@@ -6086,6 +6086,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "울산시·조선 3사, AI 기반 자율 작업 기술 개발 - ubc.co.kr",
+    "link": "https://www.ubc.co.kr/news/28784/",
+    "description": "울산시는 오늘 유니스트에서 HD현대중공업과 삼성중공업, HJ중공업, 한국전자통신연구원과 업무협약을 맺고 조선 현장의 제조 데이터와 숙련공의 기술 노하우를 통합·표준화하기로 했습니다. 오는 2030년까지 315억여...",
+    "published_at": "2026-12-11T21:04:00+09:00",
+    "cluster_id": "7031",
+    "publisher": "ubc.co.kr",
+    "title_clean": "울산시·조선 3사, AI 기반 자율 작업 기술 개발",
+    "summary": "울산시와 조선 3사(HD현대중공업, 삼성중공업, HJ중공업)가 한국전자통신연구원과 함께 AI 기반 자율 작업 기술 개발에 나선다. 조선 현장의 제조 데이터와 숙련공 기술을 통합·표준화하여 2030년까지 디지털 혁신을 추진할 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-11T21:10:31+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22068,22 +22084,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-04T11:41:05+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "롯데건설, 1.1조 수혈 나흘 만에 서초 후분양 ‘승부수’ - 뉴스프리존",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LNVpvV2d3aG51WVBZWXhUSjV4ZEtOYVBqWnVhaHhXTnpFVkFwTjVZZEZmQ2xEVlJMVHcxdDJLMHZ4eVFMMk5KZnZNcExzSVRJWC1ySXpYUlFka1lfU0hnRHhTeFpEZUdUYXRpZjF5WGlrQ0nSAXdBVV95cUxOVElTNGlsZVdUS09EV3ZmdDNsX0JrSnpheTFfZllzdUpzUDV0WkhIWXNwVG9TRzRnWGl1T25FTHozZFU0QXlib01RUE43ZXpwbVBhV3V3d1d1cFNXbHVWU1RoamdTSEt2bjBnQTQ2anhlWm13VTY0Yw?oc=5",
-    "description": "롯데건설이 금융권에서 1조1000억원의 유동성을 조달한 지 나흘 만에 서울 서초구 후분양 단지의 분양 일정에 돌입했다. 장부상 영업이익은 크게 늘었지만 실제 회사 통장으로 들어오는 현금은 오히려 빠져나가는(영업활동현금흐름 순유출) 상황이 이어지는 가운데, 준공 후 분양 일정이 도래한",
-    "published_at": "2026-12-04T11:24:27+09:00",
-    "cluster_id": "b5ba",
-    "publisher": "뉴스프리존",
-    "title_clean": "롯데건설, 1.1조 수혈 나흘 만에 서초 후분양 ‘승부수’",
-    "summary": "롯데건설이 1.1조원의 유동성을 확보한 직후 서초구 후분양 사업에 착수했다. 영업이익은 증가했으나 실제 현금흐름은 악화되는 상황 속에서 준공 후 분양을 진행 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-04T11:41:05+09:00",
-    "importance": 4
   },
   {
     "keyword": "건설 노동",
