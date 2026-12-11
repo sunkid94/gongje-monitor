@@ -22089,6 +22089,22 @@
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
+    "title": "부산항만공사, 한랭질환 예방 위해 항만·건설현장 집중점검 - 중도일보",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aX1BqOEcwaXRoei1QaXk3RFAxSTkzeEVNVmpkdzZaTkpzVmNad3dldDZtOExvcERzQnFrSlIzUUh4U3QwQnItNzRJNV9LbWVlWjhGcFdUcXQxMXdhVnV2WlJqcw?oc=5",
+    "description": "부산항만공사(BPA)가 겨울철 야외 작업이 많은 항만과 건설현장 근로자들의 한랭질환 예방을 위해 방한용품 지원과 안전관리 강화에 나섰다. 공사는 11일 부산항 현장 근로자 약 21..",
+    "published_at": "2026-12-11T21:09:03+09:00",
+    "cluster_id": "9764",
+    "publisher": "중도일보",
+    "title_clean": "부산항만공사, 한랭질환 예방 위해 항만·건설현장 집중점검",
+    "summary": "부산항만공사가 겨울철 항만·건설현장 근로자들의 한랭질환 예방을 위해 방한용품 지원 및 안전관리를 강화하고 있다. 현장 근로자 약 21명을 대상으로 집중점검에 나섰다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-12T00:44:31+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "전남광주특별시, 대표도서관 붕괴 1주기…공공건설 안전관리 전면 강화 - m-i.kr",
     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030157",
     "description": "사고 재발 방지를 위한 공공건설현장 안전관리체계도 강화한다. 시공사가 책임지고 건설사업관리단이 확인하며 발주청이 검증하는 단계별 책임체계를 구축하는 것이 핵심이다. 시공사에는 하도급업체의 부실시공에 따른...",
@@ -32340,21 +32356,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-08T21:26:28+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "市, 지역하도급률 '37.02%' 목표치 초과 달성 - ujeil.com",
-    "link": "http://www.ujeil.com/news/articleView.html?idxno=396646",
-    "description": "다만 내년에는 중동 분쟁 장기화, 금리·환율 변동, 원자재 가격 상승 등 대내외 불확실성이 지속되고, 주요 대형 투자사업 마무리에 따른 건설 물량 감소도 예상돼 지역 건설경기 위축이 우려된다. 이에 따라 울산시는...",
-    "published_at": "2026-12-08T21:02:00+09:00",
-    "cluster_id": "e0f4",
-    "publisher": "ujeil.com",
-    "title_clean": "市, 지역하도급률 '37.02%' 목표치 초과 달성",
-    "summary": "울산시가 지역하도급률 37.02% 목표를 초과 달성했으나, 내년에는 중동 분쟁, 금리·환율 변동, 원자재 가격 상승 등으로 건설경기 위축이 우려된다. 주요 대형 투자사업 마무리에 따른 건설 물량 감소도 예상되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T21:11:26+09:00",
-    "importance": 4
   }
 ]
