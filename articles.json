@@ -22086,6 +22086,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "10월 민간 건설수주 117% 급증…상도·압구정 인허가, 안산 토목 발주 - greened.kr",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=357262",
+    "description": "AI 이미지 10월 민간 건설수주가 1년 전보다 117.2% 늘었다. 수주 증가를 이끈 서울 상도·압구정 정비사업은 인허가를 밟고 있고, 경기 안산 데이터센터는 수주가 잡힌 달에 토목 하도급 계약까지 이어졌다....",
+    "published_at": "2026-12-12T00:51:00+09:00",
+    "cluster_id": "edb5",
+    "publisher": "greened.kr",
+    "title_clean": "10월 민간 건설수주 117% 급증…상도·압구정 인허가, 안산 토목 발주",
+    "summary": "10월 민간 건설수주가 전년 대비 117.2% 급증했으며, 서울 상도·압구정 정비사업과 경기 안산 데이터센터 프로젝트가 주요 수주 증가 요인이다. 대형 프로젝트들이 인허가 및 하도급 계약 단계로 진행되고 있어 건설 시장의 활기를 보여주고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-12T00:59:41+09:00",
+    "importance": 3
+  },
+  {
+    "keyword": "모듈러 건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "AI 데이터센터 공기 단축 경쟁…전력·냉각 설비도 ‘공장 제작’ - 녹색경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Q1BpMEFKM3FaQW9VbmNqZF9zTFRqaW1SZThmSmIzZnRmQTlQb0NGbW02c3BIaFl4SG15U1Z5emdrQmhMVy1WalpVbURDODMzeVhraHNUalAtLXA5VEVmWGxZRHJndjJs?oc=5",
+    "description": "[녹색경제신문 = 문홍주 기자]인공지능(AI) 데이터센터에 들어갈 전력·냉각 설비를 공장에서 미리 조립하는 모듈러 사업이 확대되고 있다. 현장에서 기초와 골조를 시공하는 동안 공장에서는 설비를 제작하는 방식이다.대우건설은 지난 10일 전력·냉각 설비 전문기업 이온과 업무협약을 맺었다고 밝혔다. 대우건설이 검토하는 방식은 공장에서 만든 콘크리트 부재로 현장에서 골조를 조립하고, 전력·냉각 설비는 철제 받침대에 미리 조립한 ‘스키드’ 단위로 들여오는 것이다.설비를 도로로 운송할 수 있는 크기로 나누면 대형 장비를 한꺼번에 반입하는 부담",
+    "published_at": "2026-12-12T00:51:50+09:00",
+    "cluster_id": "1d98",
+    "publisher": "녹색경제신문",
+    "title_clean": "AI 데이터센터 공기 단축 경쟁…전력·냉각 설비도 ‘공장 제작’",
+    "summary": "AI 데이터센터 건설에서 전력·냉각 설비를 공장에서 미리 조립하는 모듈러 방식이 확대되고 있다. 대우건설이 이온과 협약을 맺고 콘크리트 부재는 현장 조립, 설비는 스키드 단위로 사전 제작해 공기를 단축하는 방식을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-12T00:59:41+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32323,38 +32355,6 @@
     "summary": "건설업계가 올해 하도급률 37% 목표 달성했으나, 이는 샤힌 프로젝트 등 초대형 민간투자사업에 의존한 것으로 내년 지역 건설경기는 여전히 불확실성이 높다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-08T21:51:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "10월 대구·경북 제조업 생산·수출 증가 - idaegu.co.kr",
-    "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567736",
-    "description": "대구의 건설경기 부진과 경북의 고용시장 위축도 지속되는 등 경제 부문별로 뚜렷한 온도차를 보였다. 8일 한국은행 대구경북본부의 '최근 대구·경북지역 실물경제 동향'에 따르면 지난 10월 대구와 경북의...",
-    "published_at": "2026-12-08T21:34:00+09:00",
-    "cluster_id": "d442",
-    "publisher": "idaegu.co.kr",
-    "title_clean": "10월 대구·경북 제조업 생산·수출 증가",
-    "summary": "10월 대구·경북 지역의 제조업 생산과 수출이 증가했으나, 대구 건설경기 부진과 경북 고용시장 위축이 지속되고 있다. 지역 경제가 부문별로 뚜렷한 온도차를 보이고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-08T21:40:56+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "“국가 메가프로젝트 이끄는 기계설비산업” 2027년 청사진 확정 - 기계설비신문",
-    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53169",
-    "description": "대한기계설비산업연구원(이사장 허용주)은 8일 서울 강남구 소재 기계설비건설회관에서 ‘2026년도 제2차 이사회’<사진>를 열고 ‘2027회계연도 사업계획 및 수입·지출 예산안’을 의결했다.연구원은 2027년 운영방향을 국가 메가프로젝트를 선도하는 기계설비산업 역할 강화로 정했다. 반도체, AI 데이터센터(AIDC), 피지컬 AI 등 국가 메가프로젝트가 본격화하고 AIDC 특별법 시행이 예정되면서, 냉각·공조·클린룸 등 첨단시설의 핵심인 기계설비의 역할이 커지고 있다는 판단에서다.이를 위해 연구원은 △기계설비법 제도 고도화 선도 △회",
-    "published_at": "2026-12-08T21:23:40+09:00",
-    "cluster_id": "55db",
-    "publisher": "기계설비신문",
-    "title_clean": "“국가 메가프로젝트 이끄는 기계설비산업” 2027년 청사진 확정",
-    "summary": "대한기machinery설비산업연구원이 2027년 사업계획에서 반도체, AI 데이터센터, 피지컬 AI 등 국가 메가프로젝트를 선도하는 기계설비산업 역할 강화를 주요 목표로 설정했다. 기계설비법 제도 고도화, 발주제도 개선, 전문인력 양성, 데이터센터 모듈러 기술개발 등을 통해 새로운 시장 창출과 해외 진출 기반을 마련할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T21:26:28+09:00",
     "importance": 2
   }
 ]
