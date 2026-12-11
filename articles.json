@@ -22086,6 +22086,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "광주 대표도서관 붕괴 1주기 추모식 거행 - kjmbc.co.kr",
+    "link": "https://kjmbc.co.kr/NewsArticle/1549927",
+    "description": "노동자 4명이 숨진 광주 대표도서관 붕괴 참사 1주기를 맞아 유가족과 건설 노동자 등 50여 명이 참석한 가운데 추모식이 열렸습니다. 추모식에 참석한 유가족들은 참사 이후 1년이 지나도록 명확한 책임 규명과 공식 사과...",
+    "published_at": "2026-12-11T20:40:00+09:00",
+    "cluster_id": "0a2d",
+    "publisher": "kjmbc.co.kr",
+    "title_clean": "광주 대표도서관 붕괴 1주기 추모식 거행",
+    "summary": "광주 대표도서관 붕괴 참사 1주기 추모식이 거행되었으며, 사망한 노동자 4명의 유가족들이 명확한 책임 규명과 공식 사과를 촉구했습니다. 건설 안전 문제와 책임 소재에 대한 미해결 과제가 지속되고 있습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-11T20:50:31+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32339,22 +32355,6 @@
     "summary": "국가철도공단이 2027년 철도건설 현장 안전점검 수행기관 126곳을 명부에 등재했으며, 올해도 전국 39개 현장에 대한 안전점검 기관 지정을 완료했다. 건설현장의 잠재적 위험요인 제거를 통해 법정 점검이 차질 없이 진행되도록 조치하고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-08T20:56:31+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "화성특례시의회, 시민 중심 건축환경 조성·제도 개선 모색 - hansbiz.co.kr",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891847",
-    "description": "시의회는 지난 7일 오후 5시 호텔 푸르미르에서 열린 '2026 송년 건축사랑 전시회 및 회장 이·취임식'에 참석해 어려운 건설경기 속에서도 지역 건축문화 발전을 위해 노력해 온 건축사들을 격려했다. 이날 행사에는 이계철...",
-    "published_at": "2026-12-08T20:42:00+09:00",
-    "cluster_id": "7937",
-    "publisher": "hansbiz.co.kr",
-    "title_clean": "화성특례시의회, 시민 중심 건축환경 조성·제도 개선 모색",
-    "summary": "화성특례시의회가 건축사들의 지역 건축문화 발전 노력을 격려하고 시민 중심의 건축환경 조성 및 제도 개선을 모색하고 있다. 어려운 건설경기 속에서 업계 현안을 함께 논의하는 소통의 자리를 마련했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-08T20:51:21+09:00",
     "importance": 2
   }
 ]
