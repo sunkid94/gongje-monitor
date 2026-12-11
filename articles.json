@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "모듈러 건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "[심층분석] 대우건설, AI 데이터센터 시장서 ‘모듈러 전략’ 가동…건설 넘어 전력·냉각 인프라 사업으로 확장 - 뉴스밸류",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HM3ExRlNKcFBSbzFnMVJMbnpUdDhvWWQwOU9rc3JzUnNSdXM5Z0tRbG9HSnRqN2EtUUFYY2hkSVVYOURMV29YcWRCeTh4UFlGMDFvdTVhVll6NU53ZHh6RnE5MkFOWGlqdWc?oc=5",
+    "description": "대우건설이 AI 데이터센터 시장에서 사업 영역을 기존 건축·시공 중심에서 전력·냉각 인프라의 모듈화와 개발·투자 영역으로 확대한다. 데이터센터 전력·냉각 설비 전",
+    "published_at": "2026-12-11T10:10:00+09:00",
+    "cluster_id": "0389",
+    "publisher": "뉴스밸류",
+    "title_clean": "[심층분석] 대우건설, AI 데이터센터 시장서 ‘모듈러 전략’ 가동…건설 넘어 전력·냉각 인프라 사업으로 확장",
+    "summary": "대우건설이 AI 데이터센터 시장에서 기존 건축·시공 중심 사업을 넘어 전력·냉각 인프라의 모듈화, 개발·투자 사업으로 영역을 확대하고 있다. 이는 고부가가치 데이터센터 시장 진출을 통한 사업 다각화 전략으로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-11T18:40:14+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-08T19:31:19+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "안성시, 관내 건설업계 실무 교육 마쳐···공공 발주 공사 입찰 제도 ... - enewstoday.co.kr",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502224",
-    "description": "안성시는 건설 관련 제도와 기준 변화에 맞춰 지역 건설업계에 필요한 교육과 정보를 제공할 계획이다. 아울러 건설현장 안전 확보와 공공공사 품질 관리를 위한 교육 및 소통도 이어갈 방침이다.",
-    "published_at": "2026-12-08T19:20:00+09:00",
-    "cluster_id": "52da",
-    "publisher": "enewstoday.co.kr",
-    "title_clean": "안성시, 관내 건설업계 실무 교육 마쳐···공공 발주 공사 입찰 제도 ...",
-    "summary": "안성시가 지역 건설업계를 대상으로 건설 제도 변화에 대한 실무 교육을 실시하고, 공공공사 품질 관리 및 안전 확보를 위한 지속적인 교육과 소통을 계획하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-08T19:26:22+09:00",
-    "importance": 2
   }
 ]
