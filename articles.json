@@ -5457,21 +5457,20 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, 美 뱅크오브호프와 맞손… 해외 건설보증 지원 강화 - mt.co.kr",
-    "link": "https://www.mt.co.kr/estate/2026/11/12/2026111216432359836",
-    "description": "건설공제조합이 미국에 진출하는 국내 건설사의 보증 업무를 지원하기 위해 현지 금융기관과 협력한다. 건설공제조합은 미국 한인은행 뱅크오브호프와 미국 진출 국내 건설기업의 해외 건설보증 지원을 위한...",
-    "published_at": "2026-11-12T17:03:00+09:00",
-    "cluster_id": "a351",
-    "publisher": "mt.co.kr",
-    "title_clean": "건설공제조합, 美 뱅크오브호프와 맞손… 해외 건설보증 지원 강화",
-    "summary": "건설공제조합이 미국 한인은행 뱅크오브호프와 업무협약을 체결해 미국 진출 국내 건설사의 해외 건설보증 지원을 강화한다. 복보증 발급 등 현지 금융기관 연계 보증 서비스를 확대할 계획이며, 현재 30개 이상 글로벌 은행과 협력해 연 1조7000억원 규모의 해외보증을 공급 중이다.",
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "목동8단지 재건축, 대우건설 시공사 선정…1조1000억원 규모 - 디벨로퍼뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWbmRhOFdZZ2dnN2pEVGpSWG1NblB2d1ZSb0ItbXFQbDdCcDVQRzhBZUFTX1ZLNmtycGJ3aDI4ODZ1LUZpV2c5YjhsdlNCYVU3aVhrdjh3bGlQeDhnQktnT1QzRGlFTkFx?oc=5",
+    "description": "[디벨로퍼뉴스 = 최중현 기자]서울 양천구 목동신시가지8단지 재건축사업의 시공자로 대우건설이 선정됐다. 대우건설은 조합원 분담금 최대 6년 납부 유예와 물가 상승",
+    "published_at": "2026-12-12T17:11:14+09:00",
+    "cluster_id": "398c",
+    "publisher": "디벨로퍼뉴스",
+    "title_clean": "목동8단지 재건축, 대우건설 시공사 선정…1조1000억원 규모",
+    "summary": "서울 양천구 목동신시가지8단지 재건축사업에서 대우건설이 시공사로 선정됐다. 1조1000억원 규모의 대형 프로젝트로, 조합원 분담금 납부 유예 등의 조건이 포함됐다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-12T17:16:24+09:00",
-    "event_label": "건설공제조합 뱅크오브호프와 해외 건설보증 지원 업무협약 체결",
-    "importance": 5
+    "collected_at": "2026-12-12T17:28:09+09:00",
+    "importance": 2
   },
   {
     "keyword": "대우건설",
@@ -21455,22 +21454,6 @@
     "summary": "롯데건설이 광주 중앙공원 1지구 민간공원 특례사업의 주주권 소송에서 대법원 최종 승소했다. 4년간의 지분 분쟁이 마무리되면서 내년 8월 준공을 목표로 사업을 추진할 수 있게 되었다.",
     "sentiment": "positive",
     "collected_at": "2026-12-04T15:16:36+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "서부발전, 오만 1조3000억 가스복합발전소 착공…2029년 상업운전 - segye.com",
-    "link": "https://www.segye.com/newsView/20261204504475?OutUrl=naver",
-    "description": "1조여원 금융조달 완료…수출입은행 4000억 지원 877㎿급 발전소 건설…2029년부터 20년간 운영 두산에너빌리티도 참여…국내 기업 해외 진출 뒷받침 한국서부발전이 오만에서 추진하는 1조3000억원 규모의...",
-    "published_at": "2026-12-04T14:58:00+09:00",
-    "cluster_id": "090d",
-    "publisher": "segye.com",
-    "title_clean": "서부발전, 오만 1조3000억 가스복합발전소 착공…2029년 상업운전",
-    "summary": "한국서부발전이 오만에서 877㎿급 가스복합발전소 1조3000억원 규모 프로젝트를 착공하며 2029년부터 20년간 운영할 예정이다. 수출입은행 4000억원 지원과 두산에너빌리티 참여로 국내 건설·기계설비 기업의 해외 진출을 뒷받침하는 호재다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-04T15:11:20+09:00",
     "importance": 2
   },
   {
