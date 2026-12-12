@@ -5372,23 +5372,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "[더벨][기계설비건설공제조합 30주년] 금융 안전판으로 출발…조합원 1... - thebell.co.kr",
-    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611101356488360103837",
-    "description": "기계설비건설공제조합이 창립 30주년을 맞았다. 1996년 설비공사업계의 안정적인 성장을 뒷받침할 금융지원 수단으로 출발한 조합은 지난 30년간 보증과 융자, 공제사업을 확대하며 기계설비산업의 금융 안전판 역할을...",
-    "published_at": "2026-11-13T08:02:00+09:00",
-    "cluster_id": "f9e2",
-    "publisher": "thebell.co.kr",
-    "title_clean": "[더벨][기계설비건설공제조합 30주년] 금융 안전판으로 출발…조합원 1...",
-    "summary": "기계설비건설공제조합이 창립 30주년을 맞았다. 1996년 설립 이후 보증·융자·공제사업을 확대하며 기계설비산업의 금융 안전판 역할을 해왔다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-13T08:14:28+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년",
-    "importance": 5
-  },
-  {
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
@@ -21387,6 +21370,22 @@
     "sentiment": "negative",
     "collected_at": "2026-12-04T15:52:28+09:00",
     "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "대전도시공사, 'AI 안전비서'로 공공기관 혁신성과 경진대회 우수상 - shinailbo.co.kr",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094199",
+    "description": "대전도시공사가 인공지능(AI) 기술을 접목한 소규모 건설현장 안전관리 지원사업으로 잇따라 대외 수상 실적을 거두고 있다. 대전도시공사는 지난 10일 아주대학교 연암관 대강당에서 개최된 한국행정학회 '2026년...",
+    "published_at": "2026-12-13T08:48:00+09:00",
+    "cluster_id": "8b3b",
+    "publisher": "shinailbo.co.kr",
+    "title_clean": "대전도시공사, 'AI 안전비서'로 공공기관 혁신성과 경진대회 우수상",
+    "summary": "대전도시공사가 AI 기술을 활용한 소규모 건설현장 안전관리 지원사업으로 공공기관 혁신성과 경진대회에서 우수상을 수상했다. 건설현장의 안전관리 고도화와 기술 혁신 사례를 제시하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-13T08:58:02+09:00",
+    "importance": 2
   },
   {
     "keyword": "국토교통부 건설",
