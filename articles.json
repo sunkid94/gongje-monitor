@@ -5729,23 +5729,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, 美 현지 건설보증 지원 확대 - 국토일보",
-    "link": "http://www.ikld.kr/news/articleView.html?idxno=344047",
-    "description": "이석용 건설공제조합 이사장(오른쪽 다섯 번째)이 지난 4일 열린 업무협약식에서 뱅크오브호프 케빈킴 행장(오른쪽 여섯 번째) 및 임직원들과 기념촬영을 하고 있다.(사진제공 : 건설공제조합) 건설공제조합이 국내...",
-    "published_at": "2026-11-12T14:44:00+09:00",
-    "cluster_id": "def1",
-    "publisher": "국토일보",
-    "title_clean": "건설공제조합, 美 현지 건설보증 지원 확대",
-    "summary": "건설공제조합이 미국 최대 한인은행인 뱅크오브호프와 업무협약을 체결하여 국내 건설사의 미국 진출 지원을 확대한다. 복보증 발급 등 원스톱 금융지원체계를 구축하여 현지 수주 활동을 뒷받침할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-12T14:54:33+09:00",
-    "event_label": "건설공제조합, 뱅크오브호프와 해외 건설보증 지원 업무협약 체결",
-    "importance": 5
-  },
-  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21744,6 +21727,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-04T14:06:35+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "완주군, 건설경기 한파 뚫고 '농촌주택개량' 4동 연내 준공 결실 - domin.co.kr",
+    "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578636",
+    "description": "배형곤 완주군 건축과장은 \"건설 경기 침체와 비용 부담이라는 이중고 속에서도 행정과 건축주가 긴밀히 소통하며 협력한 덕분에 연내 준공이라는 값진 성과를 거뒀다\"며 \"앞으로도 현장의 애로사항을 세심히 살피는...",
+    "published_at": "2026-12-12T14:52:00+09:00",
+    "cluster_id": "dd21",
+    "publisher": "domin.co.kr",
+    "title_clean": "완주군, 건설경기 한파 뚫고 '농촌주택개량' 4동 연내 준공 결실",
+    "summary": "완주군이 건설경기 침체 속에서도 농촌주택개량 사업 4동을 연내 준공했다. 행정과 건축주의 긴밀한 소통으로 어려운 여건을 극복한 사례로, 지자체 주도의 소규모 건설 프로젝트 완료 성과를 보도했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-12T14:58:38+09:00",
+    "importance": 3
   },
   {
     "keyword": "건설현장 안전",
