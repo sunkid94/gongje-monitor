@@ -5389,6 +5389,22 @@
     "importance": 5
   },
   {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "광양제철소, 포스코그룹 2027년 조직개편·임원인사 단행 - sports.donga.com",
+    "link": "https://sports.donga.com/region/article/all/20261213/135188618/1",
+    "description": "현장 안전 관리의 공백을 막기 위해 포스코, 포스코인터내셔널, 포스코이앤씨, 포스코퓨처엠 등 그룹사의 안전 조직을 그대로 유지하고 담당 임원도 전원 유임했다. 디지털 및 에너지 전환 조직은 한층 강화했다....",
+    "published_at": "2026-12-13T08:04:00+09:00",
+    "cluster_id": "37cb",
+    "publisher": "sports.donga.com",
+    "title_clean": "광양제철소, 포스코그룹 2027년 조직개편·임원인사 단행",
+    "summary": "포스코그룹이 2027년 조직개편을 단행하며 현장 안전 조직은 유지하고 디지털·에너지 전환 조직을 강화한다. 안전 담당 임원 전원 유임으로 현장 관리 공백을 방지할 계획이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-13T08:08:01+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21373,19 +21389,19 @@
     "importance": 4
   },
   {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "한국 조선, 11월 수주 62% 감소…중국이 세계 물량 81% 확보 - hansbiz.co.kr",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890568",
-    "description": "삼성중공업이 건조한 LNG선. 연합뉴스 | 서울=한스경제 김창수 기자 | 국내 조선업계 11월 선박 수주량이 지난해 같은 달보다 약 62% 감소했다. 중국은 전년 동월과 비슷한 물량을 수주하며 세계 시장에서...",
-    "published_at": "2026-12-04T15:30:00+09:00",
-    "cluster_id": "15c1",
-    "publisher": "hansbiz.co.kr",
-    "title_clean": "한국 조선, 11월 수주 62% 감소…중국이 세계 물량 81% 확보",
-    "summary": "한국 조선업계의 11월 선박 수주량이 전년 동월 대비 62% 감소했으며, 중국이 세계 시장의 81%를 차지하고 있다. 국내 조선업계가 수주 경쟁에서 중국에 크게 밀리고 있는 상황이다.",
+    "title": "경상권 건설현장 15곳서 불법하도급 28건 적발 - 유스연합",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NNXlxYVBQNHAzOC1aTDJ3U2ZOQTctVF9DSGt4aHhTMDJlalVnYWtrVFBtYjMwSUEyOWtPRnFmQVdmM2dhMFRRLXpfd1V2RTRreS1r?oc=5",
+    "description": "[화담일보=이상헌기자] 국토교통부는 지난 12월 1일 경상권 민간 건설현장 89곳을 집중점검한 결과, 15개 현장에서 18개 업체의 불법하도급 28건을 적발했다고 발표했다.건설현장의 불법하도급 실태와 정부의 집중단속을 표현한 개념 이미지. (기사 이해를 돕기 위한 생성형 AI 이미지)건설업 등록이 없는 업체에 공사를 맡긴 사례가 21건으로 가장 많았다. 해",
+    "published_at": "2026-12-12T15:26:32+09:00",
+    "cluster_id": "b284",
+    "publisher": "유스연합",
+    "title_clean": "경상권 건설현장 15곳서 불법하도급 28건 적발",
+    "summary": "국토교통부가 경상권 건설현장 89곳을 점검하여 15개 현장에서 18개 업체의 불법하도급 28건을 적발했다. 건설업 미등록 업체에 공사를 맡긴 사례가 21건으로 대다수를 차지하며, 정부의 불법하도급 단속이 강화되고 있다.",
     "sentiment": "negative",
-    "collected_at": "2026-12-04T15:36:36+09:00",
+    "collected_at": "2026-12-13T08:08:01+09:00",
     "importance": 4
   },
   {
