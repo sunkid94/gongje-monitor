@@ -22069,6 +22069,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "전남 동부권 광양 신축 아파트도 1순위 청약 0.19대 1 - jnilbo.com",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092595",
+    "description": "전남도는 광양만권 철강산업이 건설경기 침체, 미국의 고율 관세, 수입산 저가 철강 유입, 산업용 전기요금 인상 등 이른바 '4중고'로 구조적 위기 단계에 들어섰다고 분석했다. 광양상공회의소가 5~6월 지역 기업...",
+    "published_at": "2026-12-12T09:33:00+09:00",
+    "cluster_id": "59d9",
+    "publisher": "jnilbo.com",
+    "title_clean": "전남 동부권 광양 신축 아파트도 1순위 청약 0.19대 1",
+    "summary": "전남 광양만권 철강산업이 건설경기 침체, 고율 관세, 저가 수입품, 전기요금 인상 등 4중고로 구조적 위기에 직면했다. 광양의 신축 아파트도 1순위 청약에서 0.19대 1의 저조한 경쟁률을 기록하며 지역 경기 부진을 반영하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-12T09:39:12+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32336,22 +32352,6 @@
     "publisher": "donga.com",
     "title_clean": "“근로자-중장비 10m내 좁혀지면 ‘안전삐삐’가 위험 알려줘”",
     "summary": "DL이앤씨가 AI와 스마트기술을 활용한 건설현장 안전관리 시스템을 선보였다. 근로자와 중장비 간 거리를 감지하는 '안전삐삐' 등의 기술로 사고를 사전 예방하고 본사 통합 상황실에서 실시간 대응이 가능하다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T00:40:40+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "“AI로 설계 12주→4주 단축, 건설현장 안전에 시간 더 쓸 수있어” - donga.com",
-    "link": "https://www.donga.com/news/Economy/article/all/20261208/135164587/2",
-    "description": "김 파트너는 AI 에이전트 활용이 건설 현장의 안전 개선으로도 이어진다고 강조했다. 김 파트너는 “적정한 공기를 확보하는 것이 안전에 중요한 요소”라며 “AI가 작업 계획과 위험성 평가를 지원하고 위험 요인을...",
-    "published_at": "2026-12-09T00:31:00+09:00",
-    "cluster_id": "46cd",
-    "publisher": "donga.com",
-    "title_clean": "“AI로 설계 12주→4주 단축, 건설현장 안전에 시간 더 쓸 수있어”",
-    "summary": "AI 에이전트를 활용하여 건설 설계 기간을 12주에서 4주로 단축할 수 있으며, 이를 통해 확보된 시간을 현장 안전 관리에 집중할 수 있다. AI가 작업 계획 수립과 위험성 평가를 지원함으로써 건설 현장의 안전 개선에 기여한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-09T00:40:40+09:00",
     "importance": 2
