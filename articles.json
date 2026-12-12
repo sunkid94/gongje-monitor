@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[캠코 공매] 차주 서울 역삼동 '오피스텔' 등 압류재산 매각 - shinailbo.co.kr",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094157",
+    "description": "새로 추가된 물건으로는 전문건설공제조합 '출자증권' 1건이 있다. 매각 예정가가 감정가의 90%인 물건은 △경북 영천시 문외동 '숙박시설' △서울 강남구 삼성동 '판매시설' △서울 강남구 역삼동 '오피스텔' 등 214건이...",
+    "published_at": "2026-12-12T09:50:00+09:00",
+    "cluster_id": "c510",
+    "publisher": "shinailbo.co.kr",
+    "title_clean": "[캠코 공매] 차주 서울 역삼동 '오피스텔' 등 압류재산 매각",
+    "summary": "캠코가 14~16일 온비드에서 서울 역삼동 오피스텔 등 압류재산 819건(3,153억원)을 공매한다. 감정가의 90%부터 40% 수준까지 다양한 가격대의 부동산과 동산을 처분할 예정이며, 새로 추가된 전문건설공제조합 출자증권도 포함된다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-12T09:59:19+09:00",
+    "event_label": "전문건설공제조합 출자증권 공매 대상 포함",
+    "importance": 5
+  },
+  {
     "keyword": "전문건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32338,22 +32355,6 @@
     "summary": "사닥다리종합건설이 김포 신축현장에서 연말 안전데이를 개최하여 한 해 안전활동을 점검하고 동절기 작업에 대비했다. 심폐소생술, 자동심장충격기 사용법 등 비상대응 훈련을 실시하며 '중대재해 제로' 달성을 이어가고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-09T02:36:21+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "“근로자-중장비 10m내 좁혀지면 ‘안전삐삐’가 위험 알려줘” - donga.com",
-    "link": "https://www.donga.com/news/Economy/article/all/20261208/135164604/2",
-    "description": "동시에 본사 통합 상황실에 보고돼 즉각적인 대응이 가능하죠.” 8일 ‘2026 동아 건설·부동산 정책포럼’에서 ‘인공지능(AI)과 스마트기술로 만드는 건설현장안전관리’를 주제로 발표한 송영록 DL이앤씨 주택BIM...",
-    "published_at": "2026-12-09T00:31:00+09:00",
-    "cluster_id": "7652",
-    "publisher": "donga.com",
-    "title_clean": "“근로자-중장비 10m내 좁혀지면 ‘안전삐삐’가 위험 알려줘”",
-    "summary": "DL이앤씨가 AI와 스마트기술을 활용한 건설현장 안전관리 시스템을 선보였다. 근로자와 중장비 간 거리를 감지하는 '안전삐삐' 등의 기술로 사고를 사전 예방하고 본사 통합 상황실에서 실시간 대응이 가능하다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T00:40:40+09:00",
     "importance": 2
   }
 ]
