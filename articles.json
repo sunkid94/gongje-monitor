@@ -5406,23 +5406,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "“공사비 못 받아 폐업 위기”…상대는 건설협회 경남회장사 - news.kbs.co.kr",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8711292&ref=A",
-    "description": "시행사인 경남개발공사와 건설공제조합 책임이라는 겁니다. [D 건설 대표/대한건설협회 경남도회장 : \"(경남)개발공사 및 건설공제조합과 기성 문제로 지금 인해 서울 법원에 소송 중에 있고 소송이 55억 원가량 부당한...",
-    "published_at": "2026-11-12T19:14:00+09:00",
-    "cluster_id": "f293",
-    "publisher": "news.kbs.co.kr",
-    "title_clean": "“공사비 못 받아 폐업 위기”…상대는 건설협회 경남회장사",
-    "summary": "대한건설협회 경남도회장을 맡은 건설사 대표가 경남개발공사와 건설공제조합을 상대로 55억 원대 기성(기초공사금) 미지급 문제로 서울 법원에 소송을 제기했다. 공사비 미수로 인한 폐업 위기를 겪고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-12T19:36:58+09:00",
-    "event_label": "건설공제조합 기성금 미지급 분쟁 및 소송 발생",
-    "importance": 7
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21420,6 +21403,22 @@
     "summary": "롯데건설이 광주 중앙공원 1지구 민간공원 특례사업의 주주권 소송에서 대법원 최종 승소했다. 4년간의 지분 분쟁이 마무리되면서 내년 8월 준공을 목표로 사업을 추진할 수 있게 되었다.",
     "sentiment": "positive",
     "collected_at": "2026-12-04T15:16:36+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "철도 승강기 유지관리 해법, 거창에서 찾는다…승강기밸리 주목 - kukinews.com",
+    "link": "https://www.kukinews.com/article/view/kuk202612120036?mtm_campaign=naver",
+    "description": "앞서 거창군은 건설경기 침체와 지역 승강기 업체들의 수주·매출 감소, 투자 둔화 등에 대응하기 위해 2026년 9월 산·학·연·관 전문가가 참여하는 거창승강기밸리 TF를 가동했다. 기업 유치와 연구개발, 인력 양성, 시험...",
+    "published_at": "2026-12-12T19:52:00+09:00",
+    "cluster_id": "2138",
+    "publisher": "kukinews.com",
+    "title_clean": "철도 승강기 유지관리 해법, 거창에서 찾는다…승강기밸리 주목",
+    "summary": "거창군이 건설경기 침체로 어려움을 겪는 지역 승강기 업체들을 지원하기 위해 2026년 9월 거창승강기밸리 TF를 출범시켰다. 기업 유치, R&D, 인력 양성 등을 통해 철도 승강기 유지관리 산업 발전을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-12T19:58:03+09:00",
     "importance": 2
   },
   {
