@@ -5746,40 +5746,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설공제조합, 창립 30주년 맞아 AI 혁신 선언 - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=503284",
-    "description": "기계설비건설공제조합이 12일 웨스틴조선서울 그랜드볼룸에서 창립 30주년 기념식을 갖고 있다. 기계설비건설공제조합. 기계설비건설공제조합이 창립 30주년을 맞아 인공지능(AI)과 디지털 금융을 중심으로 한 새로운...",
-    "published_at": "2026-11-12T14:30:00+09:00",
-    "cluster_id": "b8f8",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "기계설비건설공제조합, 창립 30주년 맞아 AI 혁신 선언",
-    "summary": "기계설비건설공제조합이 창립 30주년을 맞아 'AI 혁신으로 여는 100년의 미래'를 비전으로 선포했다. 디지털 금융서비스 확대와 AI 기반 업무 혁신을 추진하며, 지난 30년간 조합원을 3,221개사에서 1만54개사로 확대하고 자산총계를 1조5495억 원으로 증가시켰다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-12T14:45:24+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념식 개최 및 AI·디지털 혁신 선언",
-    "importance": 5
-  },
-  {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설공제조합, 창립 30주년… 디지털 금융혁신 본격화 - 국토일보",
-    "link": "http://www.ikld.kr/news/articleView.html?idxno=344046",
-    "description": "최운구 기계설비건설공제조합 이사장 직무대행이 기념사를 하고 있다.사진=김현재 기자 khj@ikld.kr 기계설비건설공제조합(이사장 직무대행 최운구)이 창립 30주년을 맞아 인공지능(AI) 기반 업무혁신과 재무건전성...",
-    "published_at": "2026-11-12T14:22:00+09:00",
-    "cluster_id": "c4a6",
-    "publisher": "국토일보",
-    "title_clean": "기계설비건설공제조합, 창립 30주년… 디지털 금융혁신 본격화",
-    "summary": "기계설비건설공제조합이 창립 30주년을 맞아 조합원 1만여 개사, 자산 1조5천억원 규모로 성장했음을 기념했다. AI 기반 업무혁신과 재무건전성 강화를 바탕으로 미래 100년 비전을 선포하고 중기경영계획 'Change & Innovation 2027'을 추진할 방침이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-12T14:35:24+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념식 개최 및 미래 100년 비전 선포",
-    "importance": 5
-  },
-  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21777,6 +21743,22 @@
     "summary": "서부발전이 오만에서 1조 3000억 원 규모의 발전소 사업을 착공하며 두산에너빌리티가 핵심 설비를 공급한다. 중소기업의 동반 진출을 지원하여 건설·기계설비 업계에 수주 기회를 제공한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-04T14:06:35+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "모듈러 건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "대우건설-이온, ‘모듈러 데이터센터’ MOU...사업화 협력체계 구축 - 팝콘뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rMDFTNGFKVWhfVXlSaTloS2gwSy1YNVF3UjNHNHpGSS13cHBBdk5hUEJydTkxNzV6Y0ZXSmkzWThveWRLMzZGTngyTWJqeVdjQzdSOGlJNk01ZnMzZWZhakdJaHRwOEIxMVVUMUFn0gFyQVVfeXFMTnBpRXBSSEd4dXVWTFFTbGREM1FtUFZWNmNKT3hzN3BiNjlDa3doY211eldiLW80NjNNWjBYbUFyNzdzakR2ajN2Vm9EaHM1RGpQaVFHcWlWMDZCUU9acXU1MVdaZ3F1ZUcxS0NoSENqN2Fn?oc=5",
+    "description": "(팝콘뉴스=김은교 기자) 대우건설이 AI 데이터센터 전력·냉각 설비 전문기업과 손잡고 모듈러 데이터센터 사업 확대에 나선다.대우건설은 지난 10일 서울 을지로 본사에서 전력·냉각 설비 전문기업 ‘이온’과 모듈러 데이터센터 사업 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 이를 계기로 대우건설 ‘데이터센터 개발·설계·시공’ 역량과, 이온 ‘전력·냉각 인프라 및 모듈 제작 기술’을 결합, 사업화 협력체계를 구축한다는 방침이다. 협약에 따라 양사는 국내외 사업 환경에 맞춘 모듈러 데이터센터 기술과 표준모델을 공동 개발하게 된다.",
+    "published_at": "2026-12-12T10:45:21+09:00",
+    "cluster_id": "2278",
+    "publisher": "팝콘뉴스",
+    "title_clean": "대우건설-이온, ‘모듈러 데이터센터’ MOU...사업화 협력체계 구축",
+    "summary": "대우건설이 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 협력을 위한 MOU를 체결했다. 양사는 데이터센터 개발·설계·시공 역량과 전력·냉각 인프라 기술을 결합하여 국내외 사업 환경에 맞춘 모듈러 데이터센터를 공동 개발할 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-12T14:48:50+09:00",
     "importance": 2
   },
   {
