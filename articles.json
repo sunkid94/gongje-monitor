@@ -5712,21 +5712,20 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "30살 먹은 기계설비건설공제조합, '혁신으로 여는 100년 미래' 선포 - econovill.com",
-    "link": "https://www.econovill.com/news/articleView.html?idxno=757014",
-    "description": "기계설비건설공제조합의 새로운 미래비전 '신뢰의 도약, AI 혁신으로 여는 100년의 미래'가 선포됐다. 기계설비건설공제조합은 12일 웨스틴 조선 서울 그랜드볼룸에서 '신뢰를 쌓은 30년, 혁신으로 여는 미래'를...",
-    "published_at": "2026-11-12T14:52:00+09:00",
-    "cluster_id": "ac9c",
-    "publisher": "econovill.com",
-    "title_clean": "30살 먹은 기계설비건설공제조합, '혁신으로 여는 100년 미래' 선포",
-    "summary": "기계설비건설공제조합이 창립 30주년을 맞아 '신뢰의 도약, AI 혁신으로 여는 100년의 미래'라는 새로운 비전을 선포했다. 중기경영계획 'Change & Innovation 2027'을 통해 AI·디지털 혁신과 금융서비스 고도화에 집중하겠다고 밝혔다.",
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "아파트 노후화에 커지는 전문관리 역할…장기수선·예방점검 중요성 부... - etoday.co.kr",
+    "link": "https://www.etoday.co.kr/news/view/2659789",
+    "description": "GS건설은 시공 담당자가 입주 단지를 직접 방문하는 선제 점검을 확대하고 있으며 포스코이앤씨는 드론과 AI를 활용해 외벽의 미세 균열을 점검하는 기술을 현장에 적용하고 있다. 이 같은 변화는 입주 이후의 관리...",
+    "published_at": "2026-12-12T15:02:00+09:00",
+    "cluster_id": "b978",
+    "publisher": "etoday.co.kr",
+    "title_clean": "아파트 노후화에 커지는 전문관리 역할…장기수선·예방점검 중요성 부...",
+    "summary": "아파트 노후화에 따른 전문관리 수요 증가로 건설사들이 선제 점검, 드론·AI 기술 활용 등 사후관리 서비스를 확대하고 있다. 장기수선과 예방점검의 중요성이 대두되면서 건설업계의 새로운 사업 영역이 형성되고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-11-12T15:05:24+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념식 개최 및 'AI 혁신으로 여는 100년 미래' 비전 선포",
-    "importance": 5
+    "collected_at": "2026-12-12T15:08:26+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21710,22 +21709,6 @@
     "summary": "경기 광명 하안주공 9개 단지 재건축 프로젝트에서 IPARK현대산업개발, 한화건설, DL이앤씨 등이 시공사로 확정되어 총 8천 가구 규모의 대형 수주가 진행 중이다. 건설사들의 대형 프로젝트 수주로 인한 건설 시장 활성화를 보여주는 사례다.",
     "sentiment": "positive",
     "collected_at": "2026-12-04T14:31:29+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "서부발전, 1조 3000억 원 오만 발전소 착공... 중소기업 동반 진출 지원 - ohmynews.com",
-    "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291269&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-    "description": "두산에너빌리티는 중국 셉코쓰리와 발전소 설계·조달·시공을 맡고 증기터빈과 발전기 등 핵심 설비를 공급한다. 발전소는 오만 국가 가스배관망을 통해 연료를 공급받는다. 연료비 변동분은 전력판매대금에 반영되며...",
-    "published_at": "2026-12-04T14:01:00+09:00",
-    "cluster_id": "b969",
-    "publisher": "ohmynews.com",
-    "title_clean": "서부발전, 1조 3000억 원 오만 발전소 착공... 중소기업 동반 진출 지원",
-    "summary": "서부발전이 오만에서 1조 3000억 원 규모의 발전소 사업을 착공하며 두산에너빌리티가 핵심 설비를 공급한다. 중소기업의 동반 진출을 지원하여 건설·기계설비 업계에 수주 기회를 제공한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-04T14:06:35+09:00",
     "importance": 2
   },
   {
