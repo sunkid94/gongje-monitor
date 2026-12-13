@@ -21304,6 +21304,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "올해 건설업 폐업 신고 5000건 육박, 20년만에 최다 전망 - donga.com",
+    "link": "https://www.donga.com/news/Economy/article/all/20261213/135191824/2",
+    "description": "13일 국토교통부 건설산업지식정보시스템(KISCON)에 따르면 올해 1월 1일부터 이달 13일까지 전국 건설업 폐업 신고(변경·정정·철회 포함)는 4940건으로 지난해 같은 기간(3319건)보다 48.8% 늘었다. 같은 기간 기준...",
+    "published_at": "2026-12-14T00:31:00+09:00",
+    "cluster_id": "4851",
+    "publisher": "donga.com",
+    "title_clean": "올해 건설업 폐업 신고 5000건 육박, 20년만에 최다 전망",
+    "summary": "올해 건설업 폐업 신고가 4940건으로 지난해 같은 기간 대비 48.8% 증가하여 20년만에 최다를 기록할 전망이다. 이는 건설업계의 경영 악화와 구조적 위기를 반영하는 지표다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-14T00:38:31+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32293,22 +32309,6 @@
     "summary": "국토교통부가 교량, 건축, 도로, 철도 등 7개 분야의 건설기준을 디지털화 완료했으며, AI 기반 설계기준 검색과 적합성 검토 기능을 제공할 예정이다. 내년 상반기 공개 예정이며 시범운영 후 무료로 제공되어 설계·시공 자동화의 기반이 마련된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-09T06:30:12+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "메트로신문 12월 9일자 한줄뉴스 - metroseoul.co.kr",
-    "link": "https://www.metroseoul.co.kr/article/20261208501136",
-    "description": "▲건설경기 침체 속에서도 올해 공사비가 4.5% 오른 것으로 나타났다. 전쟁에 따른 원자재 공급 차질과 인공지능(AI) 투자 확대로 전선·케이블, 경유 등 핵심 자재 가격이 뛴 영향이다. 내년 이후 데이터센터와 공공주택...",
-    "published_at": "2026-12-09T06:02:00+09:00",
-    "cluster_id": "8540",
-    "publisher": "metroseoul.co.kr",
-    "title_clean": "메트로신문 12월 9일자 한줄뉴스",
-    "summary": "건설경기 침체 속에서도 올해 공사비가 4.5% 상승했으며, 이는 전쟁으로 인한 원자재 공급 차질과 AI 투자 확대로 인한 전선·케이블, 경유 등 핵심 자재 가격 인상이 주요 원인이다. 내년 이후 데이터센터와 공공주택 사업 확대가 예상되고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-09T06:11:04+09:00",
     "importance": 2
   }
 ]
