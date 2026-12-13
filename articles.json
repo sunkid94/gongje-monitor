@@ -21338,6 +21338,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "연구조직 합친 현대건설·현대엔지니어링, 수전해부터 데이터센터까지 - datanews.co.kr",
+    "link": "http://www.datanews.co.kr/news/article.html?no=148116",
+    "description": "통합 연구원은 에너지·미래 주거·스마트건설·인프라 등 4개 분야를 중심으로 연구를 진행한다. 에너지 분야에서는 현대엔지니어링이 재생에너지 발전량 변동에 대응하는 하이브리드 수전해 플랜트 국책과제에...",
+    "published_at": "2026-12-14T08:46:00+09:00",
+    "cluster_id": "7a0f",
+    "publisher": "datanews.co.kr",
+    "title_clean": "연구조직 합친 현대건설·현대엔지니어링, 수전해부터 데이터센터까지",
+    "summary": "현대건설과 현대엔지니어링이 연구조직을 통합하여 에너지, 미래 주거, 스마트건설, 인프라 등 4개 분야 연구를 추진한다. 수전해 플랜트, 데이터센터 등 미래 성장동력 사업 기술 개발에 집중한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T08:48:27+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32296,21 +32312,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-09T12:12:54+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "현대백화점그룹, 의식주 전반으로 사업 확장···계열사별 성장전략 다... - polinews.co.kr",
-    "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750318",
-    "description": "건설경기 침체에 따른 빌트인 가구 공급 감소 등이 실적에 영향을 미친 것으로 풀이된다. 유통망과 계열사 사업 연결이 성장 과제 현대백화점그룹의 사업 포트폴리오에서 주목되는 부분은 계열사별 사업 역량과 기존...",
-    "published_at": "2026-12-09T11:53:00+09:00",
-    "cluster_id": "bcd4",
-    "publisher": "polinews.co.kr",
-    "title_clean": "현대백화점그룹, 의식주 전반으로 사업 확장···계열사별 성장전략 다...",
-    "summary": "현대백화점그룹이 의식주 전반으로 사업을 확장하며 계열사별 성장전략을 추진 중입니다. 건설경기 침체로 인한 빌트인 가구 공급 감소가 실적에 부정적 영향을 미치고 있으며, 유통망과 계열사 연결을 통한 성장이 과제입니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-09T12:01:26+09:00",
-    "importance": 4
   }
 ]
