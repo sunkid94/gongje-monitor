@@ -3,6 +3,23 @@
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
+    "title": "부산시회 \"부산도시공사 직접발주 재개\" - 기계설비신문",
+    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53246",
+    "description": "대한기계설비건설협회 부산시회(회장 엄세현·사진)는 부산도시공사가 추진 중인 ‘직장어린이집 건립 사업에서 ’기계설비공사’의 직접발주를 이끌어 냈다고 11일 밝혔다.이번 사업은 지난 4월 부산시회와 부산도시공사간의 ‘지역건설산업 상생협력 간담회’에서 건의한 상생협력 방안을 구체화하는 후속 조치로, 부산도시공사에서 ‘직장어린이집 건립사업’의 기계설비공사를 직접발주 시범사업으로 추진한다.과거 부산도시공사에서 기계설비공사 직접발주를 시범적으로 시행한 후 업체 간 분쟁 문제로 철회한 바 있다. 이에 부산시회는 이번 시범사업의 규모는 소액이지만",
+    "published_at": "2026-12-14T08:08:37+09:00",
+    "cluster_id": "bc65",
+    "publisher": "기계설비신문",
+    "title_clean": "부산시회 \"부산도시공사 직접발주 재개\"",
+    "summary": "대한기계설비건설협회 부산시회가 부산도시공사로부터 직장어린이집 건립사업의 기계설비공사 직접발주를 이끌어냈다. 과거 분쟁으로 중단되었던 직접발주를 시범사업으로 재개하며, 향후 공동주택까지 확대를 목표로 하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T08:10:07+09:00",
+    "event_label": "대한기계설비건설협회 부산도시공사 기계설비공사 직접발주 재개",
+    "importance": 5
+  },
+  {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
     "title": "대한기계설비건설협회 울산·경남도회, 창원대에 발전기금 - 경남신문",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tT1g3WGJTQ3Z2Ni1FQWxFZG50czBEcUVyTWFrT05kZWFOVlNscmVqd2J0V092YS11TjJJNW5pdWdJN20yOEhUWjJyd1c0STRKb0h6VHdYTkZBdw?oc=5",
     "description": "대한기계설비건설협회 울산·경남도회는 지난 8일 국립창원대학교에서 대학발전기금 기탁식·장학금 수여식을 열고 건축학부 건축공학전공 학생 5명에게 장학금을 전달...",
@@ -32294,21 +32311,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-09T11:36:42+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "(사)대한전문건설협회 창녕군운영위, 어려운 이웃에게 따뜻한 온정 나눔... - pennmike.com",
-    "link": "https://www.pennmike.com/news/articleView.html?idxno=133886",
-    "description": "집중호우 등에 의한 재난 사고 발생시, 묻지도 따지지도 않고 중장비 건설기계 장비를 동원해 신속한 수습을 통해 군민들의 피해와 불편을 최소화해 온 지역 전문건설협회가 어려운 건설경기에도 불구하고 취약계층들에게...",
-    "published_at": "2026-12-09T11:18:00+09:00",
-    "cluster_id": "2491",
-    "publisher": "pennmike.com",
-    "title_clean": "(사)대한전문건설협회 창녕군운영위, 어려운 이웃에게 따뜻한 온정 나눔...",
-    "summary": "대한전문건설협회 창녕군운영위가 재난 복구 활동과 사회공헌 활동을 펼치고 있다. 어려운 경기 속에서도 취약계층 지원을 통해 지역사회에 기여하는 건설업계의 모습을 보여준다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T11:26:58+09:00",
-    "importance": 2
   }
 ]
