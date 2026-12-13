@@ -5321,23 +5321,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설공제조합 ‘창립 30주년’ 기념식 - naeil.com",
-    "link": "https://www.naeil.com/news/read/608707?ref=naver",
-    "description": "기계설비건설공제조합은 12일 웨스틴 조선 서울 그랜드볼룸에서 ‘창립 30주년 기념식’을 개최했다. 1996년 5월 당시 3221개사로 출범한 조합은 지난해 말 기준 조합원 1만54개사, 자산총계 1조5495억원 규모로...",
-    "published_at": "2026-11-13T13:04:00+09:00",
-    "cluster_id": "1ab7",
-    "publisher": "naeil.com",
-    "title_clean": "기계설비건설공제조합 ‘창립 30주년’ 기념식",
-    "summary": "기계설비건설공제조합이 12일 서울에서 창립 30주년 기념식을 개최했다. 1996년 출범 당시 3221개사에서 지난해 말 1만54개사, 자산총계 1조5495억원 규모로 성장했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-13T13:16:55+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념식",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21335,6 +21318,22 @@
     "summary": "롯데건설이 서초동에 위치한 '서초 롯데캐슬 아트팰리스'를 사이버 견본주택 개관과 함께 분양에 들어갔다. 준공 후분양 방식으로 진행되는 프로젝트이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-04T16:42:26+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "현대건설, 불가리아 원전 추가 설계 수주…본계약 체결 - 스페셜경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43MEVpNERlYmYyVWROT1ZwX3VYNjRZX1ZxclhwU1RvQ0ZvUkJMdF9ET2hLc0JaTlNMenFIMWRVbGlTSzhCZ0cxNHhYY2JDZ1BlMk1TZkk5Mm56Wm5fZDJ6OFVSV2t0d1p0UDJ5TA?oc=5",
+    "description": "스페셜경제=최진형 기자 | 현대건설이 불가리아 코즐로두이 원전 7·8호기의 본공사 계약을 위한 기술 설계에 돌입한다. 미국 웨스팅하우스와 공동으로 건설 계획을 구",
+    "published_at": "2026-12-13T11:49:28+09:00",
+    "cluster_id": "6956",
+    "publisher": "스페셜경제",
+    "title_clean": "현대건설, 불가리아 원전 추가 설계 수주…본계약 체결",
+    "summary": "현대건설이 미국 웨스팅하우스와 공동으로 불가리아 코즐로두이 원전 7·8호기 건설을 추진하며 본공사 계약을 위한 기술 설계 수주를 확정했다. 대규모 원전 프로젝트 수주로 건설사의 해외 대형 수주 실적 증가를 의미한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-13T13:28:07+09:00",
     "importance": 2
   },
   {
