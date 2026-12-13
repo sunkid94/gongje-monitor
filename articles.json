@@ -5355,23 +5355,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비공제조합 창립 30주년…'혁신으로 여는 100년 미래' 선포 - mbn.mk.co.kr",
-    "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5230624",
-    "description": "기계설비건설공제조합이 어제(12일) 웨스틴 조선 서울 그랜드볼룸에서 '창립 30주년 기념식'을 개최했습니다. '신뢰를 쌓은 30년, 혁신으로 여는 미래'를 슬로건으로 열린 기념식에는 김성환 국토교통부...",
-    "published_at": "2026-11-13T09:22:00+09:00",
-    "cluster_id": "3409",
-    "publisher": "mbn.mk.co.kr",
-    "title_clean": "기계설비공제조합 창립 30주년…'혁신으로 여는 100년 미래' 선포",
-    "summary": "기계설비건설공제조합이 창립 30주년 기념식을 개최하며 '신뢰를 쌓은 30년, 혁신으로 여는 미래'를 슬로건으로 업계 발전을 다짐했습니다. 국토교통부 등 주요 인사가 참석해 조합의 역할을 인정하고 향후 100년 미래 비전을 제시했습니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-13T09:36:39+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념식 개최",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21369,6 +21352,22 @@
     "summary": "12월 4일자 입찰 정보로 대우건설의 서제주ESS 리튬배터리 부속품 구매 입찰(12월 15일 마감)과 화천군 가축분뇨 공공처리시설 바이오가스화 실험기자재 구입 입찰이 공고되었다. 건설 및 기계설비 관련 수주 기회가 지속적으로 발생하고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-04T15:52:28+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건협 경기도회, 경기건설 비전연구 스터디 개최 - 대한경제",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiZ05lSXVMLW04ZU53N0tjUTNNN3ByRzZVWVJlNE0xYk1mUERRT1hFbjI1UmMxV3JURTlXcHZma05pdXVTMnBmUFp6NExTcHVmMGFKVURKNEUzblZBRHBKWE5ob013VnlULWRBeXplZ0hIY3c?oc=5",
+    "description": "[대한경제=정석한 기자]대한건설협회 경기도회(회장 황근순)는 지난 11일 회원사 대표 40여 명이 참석한 가운데 ‘제34차 경기건설 비전연구 스터디’를 개최했다. 이날 스터디에서는 ‘2027 한국경제 대전망’을 주제로 ㈜씨엔티산업개발의 오철 대표이사(경제학박사)가 발 ...",
+    "published_at": "2026-12-13T09:44:40+09:00",
+    "cluster_id": "cfb0",
+    "publisher": "대한경제",
+    "title_clean": "건협 경기도회, 경기건설 비전연구 스터디 개최",
+    "summary": "대한건설협회 경기도회가 회원사 40여 명을 대상으로 '2027 한국경제 대전망'을 주제로 경기건설 비전연구 스터디를 개최했다. 경제 전망에 대한 정보 공유 및 업계 역량 강화를 위한 정기 행사이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-13T09:53:04+09:00",
     "importance": 2
   },
   {
