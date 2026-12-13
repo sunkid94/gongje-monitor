@@ -21304,6 +21304,38 @@
     "importance": 5
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "올해 건설사 폐업 5000곳…건설경기 부진에 역대 최악 - womennews.co.kr",
+    "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285639",
+    "description": "14일 국토교통부 건설산업지식정보시스템에 따르면 올 들어 이달 13일까지 폐업 신고(변경·정정·철회 포함)한 건설사는 4940곳으로 집계됐다. 이는 이 시스템에 기록된 2005년 한해 동안 2375건이 신고된 이후 역대...",
+    "published_at": "2026-12-14T07:37:00+09:00",
+    "cluster_id": "da19",
+    "publisher": "womennews.co.kr",
+    "title_clean": "올해 건설사 폐업 5000곳…건설경기 부진에 역대 최악",
+    "summary": "올해 건설사 폐업이 5000곳에 육박하며 역대 최악 수준을 기록했다. 건설경기 부진으로 인한 산업 위기가 심화되고 있는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-14T07:48:30+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[부산 브리핑 모음(12월14일)] 부산 기장군, 자체 생산한 미역 종자 754틀... - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612120017446970013",
+    "description": "◆ 부산항만공사, 혹한기 대비 항만·건설현장 안전점검 현장 근로자 2100명 방한용품 지원…34개 건설현장 특별점검 부산항만공사(BPA)는 겨울철 한파에 따른 산업재해 예방을 위해 부산항 주요 운영시설과 건설현장을...",
+    "published_at": "2026-12-14T07:40:00+09:00",
+    "cluster_id": "5aff",
+    "publisher": "대한경제",
+    "title_clean": "[부산 브리핑 모음(12월14일)] 부산 기장군, 자체 생산한 미역 종자 754틀...",
+    "summary": "부산항만공사가 겨울철 한파에 대비해 항만과 건설현장의 안전점검을 강화하고 있으며, 근로자 2100명에게 방한용품을 지원하고 34개 건설현장에 대한 특별점검을 실시 중이다. 부산 기장군은 자체 생산한 미역 종자 754틀을 보유하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-14T07:48:30+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32277,38 +32309,6 @@
     "summary": "대한전문건설협회 창녕군운영위원회가 어려운 건설경기 속에서도 사랑의 김장 나눔 활동을 실천했다. 군수는 업계의 사회공헌 활동에 감사를 표했다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-09T10:31:57+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "2천년 전 로마 검투사들은 어디서 훈련했을까…유적 복원·공개 - yna.co.kr",
-    "link": "https://www.yna.co.kr/view/AKR20261209058300009?input=1195m",
-    "description": "이 유적은 지난 1937년 건설 노동자들이 새 주택을 짓던 중 우연히 훈련소 경기장 벽을 발견할 때까지 땅속에 묻혀 있었다. 발견 후 약 20여년 뒤에 추가 발굴 작업이 이뤄졌으나 훈련소 부지의 북쪽 부분만 볼 수 있고...",
-    "published_at": "2026-12-09T10:20:00+09:00",
-    "cluster_id": "ba40",
-    "publisher": "yna.co.kr",
-    "title_clean": "2천년 전 로마 검투사들은 어디서 훈련했을까…유적 복원·공개",
-    "summary": "2천년 전 로마 검투사 훈련소 유적이 1937년 발견된 후 복원되어 공개된다. 역사유산 발굴 및 복원 프로젝트로, 건설업과 직접적인 연관성이 없는 고고학 뉴스이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-09T10:31:57+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "건설업 임금체불 연간 4000억원대...LH의 체불 예방 노력과 남은 과제는 - updownnews.co.kr",
-    "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319948",
-    "description": "이런 가운데 전자적 대금지급시스템을 통한 발주자 직접지급을 의무화하고 적용 대상을 일정 규모 이상의 민간공사까지 확대하는 개정 건설산업기본법이 내년 1월 시행을 앞두고 있다. LH가 추진하는 새로운...",
-    "published_at": "2026-12-09T09:58:00+09:00",
-    "cluster_id": "96ca",
-    "publisher": "updownnews.co.kr",
-    "title_clean": "건설업 임금체불 연간 4000억원대...LH의 체불 예방 노력과 남은 과제는",
-    "summary": "건설업 임금체불이 연간 4000억원대에 달하는 가운데, 내년 1월부터 전자적 대금지급시스템을 통한 발주자 직접지급을 의무화하고 민간공사까지 확대하는 건설산업기본법 개정안이 시행된다. LH가 추진하는 체불 예방 노력이 업계 개선에 기여할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T10:11:54+09:00",
     "importance": 2
   }
 ]
