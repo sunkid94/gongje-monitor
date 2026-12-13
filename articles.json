@@ -5287,6 +5287,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "울산시·조선 3사, 피지컬 AI로 고난도 공정 자동화…316억 원 투입 - viva100.com",
+    "link": "https://www.viva100.com/article/20261213500537",
+    "description": "울산시와 ETRI, HD현대중공업, 삼성중공업, HJ중공업은 지난 11일 울산과학기술원(UNIST) 파이오니어 캠퍼스에서 이 같은 내용의 업무협약을 맺었다. ETRI는 기술개발과 기술지원을, 조선 3사는 현장 데이터와 실증 공간...",
+    "published_at": "2026-12-13T16:56:00+09:00",
+    "cluster_id": "fb78",
+    "publisher": "viva100.com",
+    "title_clean": "울산시·조선 3사, 피지컬 AI로 고난도 공정 자동화…316억 원 투입",
+    "summary": "울산시와 ETRI, 조선 3사(HD현대중공업, 삼성중공업, HJ중공업)가 피지컬 AI 기술을 활용한 조선업 고난도 공정 자동화에 316억 원을 투입하기로 협약했다. 이를 통해 조선업의 자동화 수준을 높이고 생산성 향상을 도모한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-13T16:58:16+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21268,22 +21284,6 @@
     "summary": "세계 선박 발주량이 전년 대비 60% 증가했으나, 중국이 수주 증가분을 독식하면서 한국의 수주 점유율은 14%로 하락했다. 중국의 수주량이 한국의 3.6배에서 5.5배로 급증하며 한국 조선업계의 경쟁력 약화가 심화되고 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-04T19:30:52+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "11월 세계 선박 발주량 22% 감소…중국 81%·한국 14% 수주 - popcornnews.net",
-    "link": "http://www.popcornnews.net/news/articleView.html?idxno=142904",
-    "description": "4일 삼성중공업이 제공한 영국 조선·해운 시황 전문기관 클락슨리서치 자료에 따르면 지난 11월 전 세계 선박 수주량은 602만 CGT(표준선 환산톤수), 216척으로 집계됐다. 전월 641만 CGT보다 6%, 지난해 같은 기간...",
-    "published_at": "2026-12-04T18:24:00+09:00",
-    "cluster_id": "5960",
-    "publisher": "popcornnews.net",
-    "title_clean": "11월 세계 선박 발주량 22% 감소…중국 81%·한국 14% 수주",
-    "summary": "11월 전 세계 선박 발주량이 전월 대비 6% 감소한 602만 CGT로 집계되었다. 중국이 81%, 한국이 14%의 수주를 차지하며 한국 조선업계의 수주 비중이 감소 추세를 보이고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-04T18:32:01+09:00",
     "importance": 4
   },
   {
