@@ -21304,6 +21304,38 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "속초 중앙동 재개발, HUG 보증심사 통과 - donga.com",
+    "link": "https://www.donga.com/news/Society/article/all/20261213/135191740/2",
+    "description": "지방 건설경기 침체로 정비사업 자금 마련이 쉽지 않은 상황에서 이번 심사를 통과하면서 사업이 주민 이주 준비 단계로 진전됐다. 이 사업은 노후 주택이 밀집한 중앙동 일대의 주거환경을 개선하기 위해 추진됐다....",
+    "published_at": "2026-12-14T04:32:00+09:00",
+    "cluster_id": "e101",
+    "publisher": "donga.com",
+    "title_clean": "속초 중앙동 재개발, HUG 보증심사 통과",
+    "summary": "속초 중앙동 재개발사업이 HUG 보증심사를 통과하면서 주민 이주 준비 단계로 진전됐다. 지방 건설경기 침체 속에서 자금 조달 경로 확보로 사업 추진에 탄력이 붙을 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T04:38:30+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "민형배 시장, 대표도서관 붕괴사고 1주기 추모·안전관리 강화 약속 - pointdaily.co.kr",
+    "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329764",
+    "description": "/사진=전남광주통합특별시 제공  전남광주통합특별시가 광주대표도서관 붕괴사고 1주기를 맞아 희생자를 추모하고 공공건설현장 안전관리 강화 대책을 내놨다. 전남광주통합특별시는 광주대표도서관 붕괴사고 1주기를...",
+    "published_at": "2026-12-14T04:30:00+09:00",
+    "cluster_id": "2b41",
+    "publisher": "pointdaily.co.kr",
+    "title_clean": "민형배 시장, 대표도서관 붕괴사고 1주기 추모·안전관리 강화 약속",
+    "summary": "전남광주통합특별시가 광주대표도서관 붕괴사고 1주기를 맞아 희생자 추도 및 공공건설현장 안전관리 강화 대책을 발표했다. 건설 안전 관리 강화는 향후 건설업계에 규제 강화로 작용할 가능성이 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-14T04:38:30+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32277,38 +32309,6 @@
     "summary": "국내 건설사들이 BIM, AI, 디지털트윈 등 스마트건설 기술을 적극 도입하고 있으며, 이를 통해 공사 기간 단축과 원가 절감을 추진 중이다. 삼성SDS, 현대건설 등 대형 건설사들이 AI 기반 건설기준 검토 등 디지털 혁신으로 안전관리와 효율성을 강화하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-09T06:50:29+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "16년 김기문 회장 체제 마감...850만 中企 수장 ‘중통령’ 선거전 본격... - biz.chosun.com",
-    "link": "https://biz.chosun.com/industry/business-venture/2026/12/09/DUAL7AYIAFBC5DSI6T4CWTE2DY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "description": "건설경기 변동과 원자재 가격 상승, 공공조달 시장의 제도적 변화 등 중소 건설자재 업체들이 직면한 경영환경에 대한 현장 대응력이 강점으로 꼽힌다. 이재광 부회장은 중앙회장 선거에 여러 차례 도전한 경험과 중앙회...",
-    "published_at": "2026-12-09T06:27:00+09:00",
-    "cluster_id": "1dee",
-    "publisher": "biz.chosun.com",
-    "title_clean": "16년 김기문 회장 체제 마감...850만 中企 수장 ‘중통령’ 선거전 본격...",
-    "summary": "기계설비건설공제조합의 16년 김기문 회장 체제가 마감되고 새로운 회장 선거가 본격화된다. 중소 건설자재 업체들은 건설경기 변동, 원자재 가격, 공공조달 제도 변화 등 경영환경 변화에 현장 대응력으로 대처하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-09T06:40:32+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "교량·도로 등 7개 분야 건설기준 디지털화 완료…내년 상반기 공개 - 뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tV2hWdzNiWm0tclRTbU5jZGNwTl9IX050R0IwOTBiS0J4dWJWLXd5czdlc0hCZkszcDNwaUZzTFNtSVpCODNHbUtDdy1PUjF3bklHb2I2OWM3UTQ?oc=5",
-    "description": "AI로 설계기준 검색·적합성 검토…설계·시공 자동화 기반 마련<br />국토부, 10일 성과발표회…시범운영 거쳐 무료 제공 국토교통부가 교량·건축·도로·철도 등 7개 주요 시설물 분야의 건설기준 디지털화를 마쳤다. 기존 문서 형태의 건설기준을 컴퓨터와 인공지능(AI)이 인식할 수 있는",
-    "published_at": "2026-12-09T06:00:00+09:00",
-    "cluster_id": "4e4c",
-    "publisher": "뉴스1",
-    "title_clean": "교량·도로 등 7개 분야 건설기준 디지털화 완료…내년 상반기 공개",
-    "summary": "국토교통부가 교량, 건축, 도로, 철도 등 7개 분야의 건설기준을 디지털화 완료했으며, AI 기반 설계기준 검색과 적합성 검토 기능을 제공할 예정이다. 내년 상반기 공개 예정이며 시범운영 후 무료로 제공되어 설계·시공 자동화의 기반이 마련된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T06:30:12+09:00",
     "importance": 2
   }
 ]
