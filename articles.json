@@ -5304,6 +5304,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "용인시, 내년 3월까지 ‘미세먼지 계절관리제’…드론 띄워 먼지 사업장... - view.asiae.co.kr",
+    "link": "https://view.asiae.co.kr/article/2026121407193061885",
+    "description": "지역 내 대형·특별관리 공사장 14곳(대우건설·삼성물산·SK에코플랜트·GS건설·포스코이앤씨 등)과도 자발적 저감 협약을 맺었다. 참여 건설사들은 내년 3월까지 공사장 주변 살수차를 운영하고 노후 건설기계 사용을...",
+    "published_at": "2026-12-14T07:19:00+09:00",
+    "cluster_id": "1e20",
+    "publisher": "view.asiae.co.kr",
+    "title_clean": "용인시, 내년 3월까지 ‘미세먼지 계절관리제’…드론 띄워 먼지 사업장...",
+    "summary": "용인시가 내년 3월까지 미세먼지 계절관리제를 시행하며, 대우건설·삼성물산·SK에코플랜트·GS건설·포스코이앤씨 등 14개 대형공사장과 자발적 저감 협약을 체결했다. 참여 건설사들은 살수차 운영과 노후 건설기계 사용 제한 등 환경규제 준수에 나선다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-14T07:23:30+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21285,22 +21301,6 @@
     "summary": "여의도 재건축 17곳 중 7곳의 시공사가 선정되었으며, 현대건설과 대우건설이 각각 2곳씩 수주했다. 주말에 삼익·은하 아파트의 시공사도 결정될 예정으로 재건축 사업이 본격화되고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-05T07:09:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "목동7단지로 돌아온 삼성···현대와 맞대결 성사되나 - 시사저널e",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4waGdnUWppNHpuY05aTnFHZWh5N2E3ODNBdUZEUjJuWHdFMXJUSHpFcE1XbjBneTJDTURQdTNKRFMzc3c2dkdRRjhZaTBTZk5uSlBSSzBFOEE2ZHJUNG5mWTRZMjdVZDBBNmdrMTNRdTBRd9IBdkFVX3lxTE90b3p2MjRoU1ZnMHozVkdJVjJrbTNtVWh1b1lHYXFybm1fU0F2TG5pV0xjSHhzemlCUzNiTDdHOXA3U3loUHhqR094OFdwZmFVRmRUV0ZwRW1EcUtZb1VFRjN6dVZNaVF5TnlyS21RQWFoM2FtSUE?oc=5",
-    "description": "[시사저널e=길해성 기자] 서울 목동7단지 재건축 수주전에 삼성물산이 다시 모습을 드러내면서 현대건설과의 경쟁 가능성이 커졌다.그동안 목동 재건축 시장에선 건설사",
-    "published_at": "2026-12-04T15:29:40+09:00",
-    "cluster_id": "b0c0",
-    "publisher": "시사저널e",
-    "title_clean": "목동7단지로 돌아온 삼성···현대와 맞대결 성사되나",
-    "summary": "삼성물산이 서울 목동7단지 재건축 수주전에 참여하면서 현대건설과의 경쟁이 본격화될 전망이다. 목동 재건축 시장에서의 건설사 간 경합은 수주 기회 창출로 이어질 가능성이 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-05T06:39:47+09:00",
     "importance": 2
   },
   {
