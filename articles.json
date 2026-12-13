@@ -5304,23 +5304,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "[더벨][기계설비건설공제조합 30주년] 'AI 혁신으로 여는 100년' 미래 비... - thebell.co.kr",
-    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611120954384040102320",
-    "description": "기계설비건설공제조합이 창립 30주년을 맞아 인공지능(AI) 기반 혁신을 축으로 한 새로운 100년 청사진을 제시했다. 조합원 금융기관이라는 본연의 역할은 유지하되 자산운용의 안정성과 효율성을 높이고 디지털...",
-    "published_at": "2026-11-13T13:28:00+09:00",
-    "cluster_id": "f892",
-    "publisher": "thebell.co.kr",
-    "title_clean": "[더벨][기계설비건설공제조합 30주년] 'AI 혁신으로 여는 100년' 미래 비...",
-    "summary": "기계설비건설공제조합이 창립 30주년을 맞아 AI 기반 혁신을 중심으로 한 새로운 100년 비전을 제시했다. 조합원 금융기관으로서의 본역은 유지하면서 자산운용의 안정성과 효율성을 높이고 디지털 혁신을 추진할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-13T13:41:03+09:00",
-    "event_label": "기계설비건설공제조합 창립 30주년 기념 AI 혁신 100년 청사진 발표",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21318,6 +21301,38 @@
     "summary": "롯데건설이 서초동에 위치한 '서초 롯데캐슬 아트팰리스'를 사이버 견본주택 개관과 함께 분양에 들어갔다. 준공 후분양 방식으로 진행되는 프로젝트이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-04T16:42:26+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "임광현 \"골목상권 돈 돌아야…내년 예산 825조 상반기 중 조기집행\" - nocutnews.co.kr",
+    "link": "https://www.nocutnews.co.kr/news/6620896?utm_source=naver&utm_medium=article&utm_campaign=20261213134049",
+    "description": "핵심요약①온누리·지역사랑상품권, 농축수산물 할인권 확대공급 ②관광 통한 내수 활성화…지역 특색 맞는 여행 육성 ③건설경기 활성화…철도, 고속도로, 공적주택 등 투자 청와대 임광현 대통령비서실장은 13일...",
+    "published_at": "2026-12-13T13:41:00+09:00",
+    "cluster_id": "3512",
+    "publisher": "nocutnews.co.kr",
+    "title_clean": "임광현 \"골목상권 돈 돌아야…내년 예산 825조 상반기 중 조기집행\"",
+    "summary": "정부가 내년 예산 825조원을 상반기 중 조기집행하며 골목상권 활성화와 관광 내수 진작에 나선다. 철도, 고속도로, 공적주택 등 건설 인프라 투자를 확대해 건설경기 활성화를 추진한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-13T13:48:13+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "속초시 중앙동 재개발, 내년 2월 주민 이주 - ajunews.com",
+    "link": "https://www.ajunews.com/view/20261213133258183",
+    "description": "지방 건설경기 침체로 정비사업 자금 마련이 어려운 가운데 심사를 통과하면서 사업은 이주 준비 단계로 넘어갔다. 조합은 2027년 2월부터 주민 이주를 본격적으로 추진할 계획이다. 이주가 마무리되면 기존 건축물을...",
+    "published_at": "2026-12-13T13:38:00+09:00",
+    "cluster_id": "9679",
+    "publisher": "ajunews.com",
+    "title_clean": "속초시 중앙동 재개발, 내년 2월 주민 이주",
+    "summary": "속초시 중앙동 재개발 정비사업이 심사를 통과하여 이주 준비 단계로 진입했으며, 조합은 2027년 2월부터 주민 이주를 본격 추진할 계획이다. 지방 건설경기 침체 속에서도 사업이 진행되고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-13T13:48:13+09:00",
     "importance": 2
   },
   {
