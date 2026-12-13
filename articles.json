@@ -21338,6 +21338,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "한국CM협회, '2027년도 CM능력평가·공시' 설명회 개최 - 국토일보",
+    "link": "http://www.ikld.kr/news/articleView.html?idxno=345856",
+    "description": "CM협회는 건설산업기본법 제23조의 2의 규정에 의한 건설사업관리(CM)능력평가·공시 업무를 국토교통부장관으로부터 위탁받아(국토교통부 고시 제2008-785호(2008.12.29)) 2003년도부터 매년 시행하고 있다....",
+    "published_at": "2026-12-14T08:54:00+09:00",
+    "cluster_id": "4ab6",
+    "publisher": "국토일보",
+    "title_clean": "한국CM협회, '2027년도 CM능력평가·공시' 설명회 개최",
+    "summary": "한국CM협회가 2027년도 건설사업관리(CM) 능력평가·공시 설명회를 개최한다. 협회는 2003년부터 국토교통부로부터 위탁받아 매년 CM능력평가·공시 업무를 시행하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-14T08:58:32+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32293,22 +32309,6 @@
     "publisher": "etnews.com",
     "title_clean": "2025년 전국 매출액 1000대 기업, 전남광주 24개…16개 시·도 중 9위",
     "summary": "2025년 전국 매출액 1000대 기업에 전남·광주 지역 24개 기업이 포함되어 16개 시도 중 9위를 차지했다. 대광건영은 수도권 아파트 분양 실적으로 매출 51.2% 증가하며 순위를 대폭 상승시켰고, 포스코플로우 등 지역 기업들이 매출액 순위에 진입했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T12:12:54+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "“드론·라이다로 발파암 크기 90% 이상 정밀 분석”… 부산항만공사, ... - sports.donga.com",
-    "link": "https://sports.donga.com/region/article/all/20261209/135167789/1",
-    "description": "항만토목 및 스마트건설 전문가는 “수작업과 2D 사진 판독에 의존하던 기존 발파 골재 검측 방식에 드론 라이다 스캔과 AI 딥러닝 추론을 결합해 90% 이상의 정확도를 확보한 것은 항만 건설 공정의 디지털 전환과 중장비...",
-    "published_at": "2026-12-09T12:02:00+09:00",
-    "cluster_id": "ecef",
-    "publisher": "sports.donga.com",
-    "title_clean": "“드론·라이다로 발파암 크기 90% 이상 정밀 분석”… 부산항만공사, ...",
-    "summary": "부산항만공사가 드론·라이다 기술과 AI 딥러닝을 활용해 발파 골재 검측 정확도를 90% 이상으로 향상시켰다. 기존 수작업 중심의 검측 방식을 디지털화하여 항만 건설 공정의 효율성과 생산성을 개선하는 사례다.",
     "sentiment": "positive",
     "collected_at": "2026-12-09T12:12:54+09:00",
     "importance": 2
