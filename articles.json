@@ -5338,6 +5338,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "첫 삽도 뜨기 전에 예산 50% 초과…현대건설, 불가리아 원전 '복병' - greened.kr",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=357283",
+    "description": "한국수력원자력은 지난해 6월 원전 건설 주계약을 체결했지만 지난 10월 대우건설·두산에너빌리티 컨소시엄과의 시공계약 협상이 결렬됐다. 추가 비용 부담과 공사비 정산 방식, 업무 범위 등을 둘러싼 이견을 좁히지...",
+    "published_at": "2026-12-13T11:04:00+09:00",
+    "cluster_id": "bd88",
+    "publisher": "greened.kr",
+    "title_clean": "첫 삽도 뜨기 전에 예산 50% 초과…현대건설, 불가리아 원전 '복병'",
+    "summary": "한국수력원자력이 불가리아 원전 건설 사업에서 대우건설·두산에너빌리티 컨소시엄과의 시공계약 협상이 결렬됐다. 추가 비용 부담과 공사비 정산 방식 등의 이견으로 계약 체결 전부터 예산이 50% 초과되는 등 대형 건설 프로젝트의 위험성이 드러났다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-13T11:08:10+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21317,22 +21333,6 @@
     "publisher": "newspim.com",
     "title_clean": "韓 조선, 11월 수주 점유율 14%…中 81%로 1위",
     "summary": "11월 전 세계 선박 수주에서 한국 조선업체의 점유율이 14%를 기록했으나, 중국이 81%로 1위를 차지하며 시장 점유율 격차가 벌어지고 있다. 클락슨리서치 집계에 따르면 전 세계 선박 수주량은 602만CGT(216척)로 전월 대비 6% 증가했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-04T16:12:26+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "K조선, 11월 수주 전년比 62% 감소…중국은 점유율 80% 돌파 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261204_0003896401",
-    "description": "대한 건조 계약을 체결하며 올해 연간 수주 목표(233억1000만 달러)의 99.2%를 달성했다. 한화오션과 삼성중공업도 잇따라 다양한 선종의 선박 건조 계약을 체결하며 연말까지 수주 흐름을 이어가고 있다.",
-    "published_at": "2026-12-04T15:55:00+09:00",
-    "cluster_id": "f12d",
-    "publisher": "newsis.com",
-    "title_clean": "K조선, 11월 수주 전년比 62% 감소…중국은 점유율 80% 돌파",
-    "summary": "K조선의 11월 수주가 전년 대비 62% 감소하며 부진을 보였으나, 개별 조선사들은 연말까지 수주 계약을 지속하고 있다. 한편 중국 조선소의 시장 점유율이 80%를 넘어서며 한국 조선업의 국제 경쟁력 약화가 심화되고 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-04T16:12:26+09:00",
     "importance": 4
