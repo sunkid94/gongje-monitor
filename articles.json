@@ -5304,6 +5304,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "준공 후 분양 단지… 내년 2월 입주 예정 - chosun.com",
+    "link": "https://www.chosun.com/economy/real_estate/2026/12/14/UBSV75GVGVGD3FAK4Q5PXZR23E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "description": "서초 롯데캐슬 아트팰리스 롯데건설이 서울 서초구 서초동 1448번지 일원에 들어서는 ‘서초 롯데캐슬 아트팰리스’ 분양에 나선다. 분양가 상한제가 적용돼 주변 시세보다 저렴하게 분양가가 책정됐고, 준공 후 분양...",
+    "published_at": "2026-12-14T00:36:00+09:00",
+    "cluster_id": "9bd4",
+    "publisher": "chosun.com",
+    "title_clean": "준공 후 분양 단지… 내년 2월 입주 예정",
+    "summary": "롯데건설이 서초동에 '서초 롯데캐슬 아트팰리스' 분양을 시작하며, 분양가 상한제가 적용되어 시세보다 저렴하게 책정됐다. 내년 2월 입주 예정인 준공 후 분양 단지다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-14T00:48:35+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21286,22 +21302,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-04T20:10:26+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "서부발전, 1조 3000억 규모 오만 발전사업 금융조달 마치고 착공 - busan.com",
-    "link": "https://www.busan.com/view/busan/view.php?code=2026120419302883216",
-    "description": "두산에너빌리티는 중국 셉코쓰리와 발전소 설계·구매·시공을 맡고 핵심 발전설비인 증기터빈과 발전기 등을 공급한다. 이날 행사에 참석한 국내 중소기업 대표들은 오만 전력산업 관계자들과 만나 현지 사업 참여...",
-    "published_at": "2026-12-04T19:52:00+09:00",
-    "cluster_id": "38e5",
-    "publisher": "busan.com",
-    "title_clean": "서부발전, 1조 3000억 규모 오만 발전사업 금융조달 마치고 착공",
-    "summary": "서부발전이 1조 3000억 규모의 오만 발전사업 금융조달을 완료하고 착공했다. 두산에너빌리티가 발전소 설계·구매·시공을 담당하고 증기터빈·발전기 등 핵심설비를 공급하며, 국내 중소기업들도 현지 사업 참여 기회를 모색하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-04T20:00:11+09:00",
-    "importance": 2
   },
   {
     "keyword": "국토교통부 건설",
