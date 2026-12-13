@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "대한기계설비건설협회 울산·경남도회, 창원대에 발전기금 - 경남신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tT1g3WGJTQ3Z2Ni1FQWxFZG50czBEcUVyTWFrT05kZWFOVlNscmVqd2J0V092YS11TjJJNW5pdWdJN20yOEhUWjJyd1c0STRKb0h6VHdYTkZBdw?oc=5",
+    "description": "대한기계설비건설협회 울산·경남도회는 지난 8일 국립창원대학교에서 대학발전기금 기탁식·장학금 수여식을 열고 건축학부 건축공학전공 학생 5명에게 장학금을 전달...",
+    "published_at": "2026-12-13T17:21:33+09:00",
+    "cluster_id": "e66e",
+    "publisher": "경남신문",
+    "title_clean": "대한기계설비건설협회 울산·경남도회, 창원대에 발전기금",
+    "summary": "대한기계설비건설협회 울산·경남도회가 창원대학교에 발전기금을 기탁하고 건축공학전공 학생 5명에게 장학금을 전달했다. 협회의 사회공헌 활동과 인재양성 지원을 담은 기사다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-13T17:28:23+09:00",
+    "event_label": "대한기계설비건설협회 울산·경남도회 창원대학교 발전기금 기탁 및 장학금 수여",
+    "importance": 5
+  },
+  {
     "keyword": "건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -21287,6 +21304,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경기도일자리재단, 반도체 팹 건설 용접·전기 인력 키운다…3개 기관 협약 - 패트론타임스",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4M2FGNzNrX29nMzZGeVJuT2RORVMxdGZQbDdrbDBkLWM0T2xxZUpuVlBPd3pMaVF1dGZ2U3VUV1FiZjRwUXJlamN1TGs0eXdXbVRv?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4M2FGNzNrX29nMzZGeVJuT2RORVMxdGZQbDdrbDBkLWM0T2xxZUpuVlBPd3pMaVF1dGZ2U3VUV1FiZjRwUXJlamN1TGs0eXdXbVRv?oc=5\" target=\"_blank\">경기도일자리재단, 반도체 팹 건설 용접·전기 인력 키운다…3개 기관 협약</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">패트론타임스</font>",
+    "published_at": "2026-12-13T15:07:42+09:00",
+    "cluster_id": "a2a9",
+    "publisher": "패트론타임스",
+    "title_clean": "경기도일자리재단, 반도체 팹 건설 용접·전기 인력 키운다…3개 기관 협약",
+    "summary": "경기도일자리재단이 반도체 팹 건설에 필요한 용접·전기 기술 인력 양성을 위해 3개 기관과 협약을 체결했다. 반도체 산업 확대에 따른 건설 수요 증가에 대응하기 위한 인력 육성 사업이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-13T17:28:23+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32275,38 +32308,6 @@
     "title_clean": "건설 한파에도 영업익 55% 늘린 노루페인트…다음 과제는 산업용 도료",
     "summary": "노루페인트가 건설 경기 부진 속에서도 영업익을 55% 증가시켰으나, 원재료 가격 상승, 환율 변동, 건설경기 둔화 등으로 인해 4분기 수익성 전망이 불확실한 상황이다. 차입금이 9개월 새 두 배 이상 증가하며 재무 부담이 커지고 있다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-09T06:05:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "“AI가 철근 배치 적정성까지 확인”…국토부, 디지털 건설기준 구축 - biz.heraldcorp.com",
-    "link": "https://biz.heraldcorp.com/article/10962741?ref=naver",
-    "description": "내년 상반기까지 시범운영을 거쳐 일반에 무료로 공개할 계획으로, 설계 검토 자동화와 건설현장 안전성 향상에 기여할 것으로 기대된다. 국토교통부는 한국건설기술연구원과 함께 오는 10일 서울 서초구 양재...",
-    "published_at": "2026-12-09T06:01:00+09:00",
-    "cluster_id": "b70b",
-    "publisher": "biz.heraldcorp.com",
-    "title_clean": "“AI가 철근 배치 적정성까지 확인”…국토부, 디지털 건설기준 구축",
-    "summary": "국토교통부가 AI 기술을 활용한 디지털 건설기준을 구축 중으로, 철근 배치 적정성 등을 자동으로 확인할 수 있다. 내년 상반기 시범운영 후 무료 공개할 예정이며, 설계 검토 자동화와 현장 안전성 향상에 기여할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T06:05:28+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "교량·도로 등 7개 분야 건설기준, 인공지능이 읽게 바꿨다 - nocutnews.co.kr",
-    "link": "https://www.nocutnews.co.kr/news/6618837?utm_source=naver&utm_medium=article&utm_campaign=20261209060057",
-    "description": "국토부는 설계·검토·시공 업무의 효율이 높아지고 설계도서를 작성·검토하면서 생길 수 있는 오류나 누락이 줄어 건설현장 안전성 향상에도 도움이 될 것으로 기대했다. 디지털화된 건설기준은 내년 상반기까지...",
-    "published_at": "2026-12-09T06:01:00+09:00",
-    "cluster_id": "c546",
-    "publisher": "nocutnews.co.kr",
-    "title_clean": "교량·도로 등 7개 분야 건설기준, 인공지능이 읽게 바꿨다",
-    "summary": "국토부가 교량, 도로 등 7개 건설 분야의 기준을 AI가 읽을 수 있는 디지털 형식으로 전환한다. 이를 통해 설계·검토·시공 효율성을 높이고 오류·누락을 줄여 건설현장 안전성을 개선할 계획이다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-09T06:05:28+09:00",
     "importance": 2
   }
