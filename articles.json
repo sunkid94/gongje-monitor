@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "삼부토건, 건설공제조합 출자증권 74억2,271만원어치 처분… 자기자본의 18.96% - CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHb0J4SUFvUkdhSXJpUzhtOWdXN2hyekJCZTFRbnhXODloV2pVSzJOc0pFMXhydjVVZnU0dzU2SVhkLXZwQnBXcnNIUkl1Mjd5ZFZsdENTRnNzMDJv?oc=5",
+    "description": "유가증권시장 상장사 삼부토건이 건설공제조합 출자증권 4,700주를 처분하기로 했다고 12월 14일 공시했다.",
+    "published_at": "2026-12-14T10:21:13+00:00",
+    "cluster_id": "5cc7",
+    "publisher": "CEO Economy",
+    "title_clean": "삼부토건, 건설공제조합 출자증권 74억2,271만원어치 처분… 자기자본의 18.96%",
+    "summary": "삼부토건이 건설공제조합 출자증권 4,700주(74억2,271만원)를 처분하기로 공시했다. 이는 자기자본의 18.96%에 해당하는 규모의 자산 처분이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-15T05:15:54+09:00",
+    "event_label": "건설공제조합 회원사 자산 처분",
+    "importance": 7
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32315,22 +32332,6 @@
     "title_clean": "SH, 한파 앞두고 건설현장·노후 임대주택 안전 점검",
     "summary": "서울주택도시개발공사(SH)가 한파 대비 건설현장과 노후 임대주택에 대한 안전점검을 실시했다. 황상하 사장이 직접 현장을 방문하여 위험 요인을 파악하고 즉시 개선하겠다고 밝혔다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-10T15:41:32+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설근로자공제회·전북개발공사 건설노동자 권익 보호 맞손 - 전북제일신문",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZUUUzV1d4U05GdDZFTk15SGJaNHh1V0tmT1U3bURxLWxucXQ0VXhfdWJvTmhfLTdSWWVLODNWanZYX1dtdm1FSDJOZ1dueERNYV96VUh2OEtwdzgyV1RTd2psMjhSTURaNGc?oc=5",
-    "description": "건설근로자공제회 광주지사는 10일 전북개발공사와 전북개발공사 사옥에서 건설노동자 권익 보호와 복지 증진을 위한 업무협약을 체결했다.이번 협약은 전북개발공사가 발주",
-    "published_at": "2026-12-10T15:19:36+09:00",
-    "cluster_id": "a74a",
-    "publisher": "전북제일신문",
-    "title_clean": "건설근로자공제회·전북개발공사 건설노동자 권익 보호 맞손",
-    "summary": "건설근로자공제회 광주지사와 전북개발공사가 건설노동자 권익 보호와 복지 증진을 위한 업무협약을 체결했다. 이는 건설노동자의 복지 개선과 권익 보호를 강화하는 협력 관계 구축을 의미한다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-10T15:41:32+09:00",
     "importance": 2
   }
