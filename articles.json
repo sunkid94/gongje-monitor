@@ -5389,6 +5389,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "10대 건설사 브랜드에 청약 수요 집중…경쟁률 3배 차이 - lawissue.co.kr",
+    "link": "https://www.lawissue.co.kr/view.php?ud=20261214114623520067191f6c6e_12",
+    "description": "대우건설은 부산 사하구 괴정3구역을 재건축한 ‘괴정역 푸르지오 더 센트럴’을 분양할 예정이다. 총 757가구 중 전용 59㎡ 228가구를 일반분양한다. 현대건설은 서울 서초구에서 반포주공1단지 1·2·4주구를...",
+    "published_at": "2026-12-14T11:48:00+09:00",
+    "cluster_id": "fa81",
+    "publisher": "lawissue.co.kr",
+    "title_clean": "10대 건설사 브랜드에 청약 수요 집중…경쟁률 3배 차이",
+    "summary": "10대 건설사의 프리미엄 브랜드에 청약 수요가 집중되면서 경쟁률 편차가 3배에 달한다. 대우건설의 괴정역 푸르지오, 현대건설의 반포주공 등 주요 프로젝트가 분양을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T11:54:53+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21373,19 +21389,19 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설 신기술",
+    "category": "신기술",
     "is_company": false,
-    "title": "[더벨][동아지질 성장전략 해부] \"수주 연속성에 방점, 현지 파트너·엔... - thebell.co.kr",
-    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021659446800102634",
-    "description": "대우건설과 공동으로 LTA의 '크로스아일랜드(CRL) CR 108공구'를 수주했다. 확보한 지분율은 30%, 계약 규모는 2668억원이다. 현지 건설사 워헙과도 'CRL CR 106공구'를 따냈다. 동아지질이 지분 38%(2737억원)를 보유하는 구조다....",
-    "published_at": "2026-12-07T07:02:00+09:00",
-    "cluster_id": "3676",
-    "publisher": "thebell.co.kr",
-    "title_clean": "[더벨][동아지질 성장전략 해부] \"수주 연속성에 방점, 현지 파트너·엔...",
-    "summary": "동아지질이 대우건설, 현지 건설사와 함께 싱가포르 CRL 프로젝트 공구 2건을 수주했으며, 총 계약규모는 약 5,400억원 수준이다. 현지 파트너십을 통해 해외 대형 프로젝트의 수주 연속성을 확보하고 있다.",
+    "title": "구미천연가스발전소, 토목건축기술대상 최우수상 수상 - 한국건설신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IeGplVnQ4NHNRczdvNTlVTVZIUGJIZ21VMGZCZExXS1RZWUhGM0NkLXk2VHcwV0FzYjN6dDN4cTJBTEt6SXJrWjQ5bHNvdlFZeHNmZGZvdUNwelRUZGFXMjY2TXctYUdlQUhB?oc=5",
+    "description": "서부발전이 지난 11일 서울 중구에서 열린 제22회 대한민국 토목건축기술대상 시상식에서 구미천연가스발전소 건설사업으로 토목시설물 분야 최우수상을 받았다고 14일 밝혔다.대한민국 토목건축기술대상은 대한토목학회와 대한건축학회 등이 공동 주최하는 상으로, 최근 3년간 준공된 시설물을 대상으로 설계·디자인의 혁신성, 시공기술의 우수성 등을 종합적으로 평가해 시상한다.구미천연가스발전소는 정부의 탄소중립 정책에 따라 석탄화력발전을 상대적으로 탄소 배출량이 적은 천연가스발전으로 대체한 국내 연료전환 1호 발전소다.설비용량은 500MW로, 지난",
+    "published_at": "2026-12-14T11:46:26+09:00",
+    "cluster_id": "261c",
+    "publisher": "한국건설신문",
+    "title_clean": "구미천연가스발전소, 토목건축기술대상 최우수상 수상",
+    "summary": "서부발전이 구미천연가스발전소 건설사업으로 제22회 대한민국 토목건축기술대상 토목시설물 분야 최우수상을 수상했다. 본 발전소는 정부의 탄소중립 정책에 따른 연료전환 1호 발전소로 설비용량은 500MW이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-07T07:08:26+09:00",
+    "collected_at": "2026-12-14T11:54:53+09:00",
     "importance": 2
   },
   {
@@ -32299,21 +32315,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-09T15:10:59+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "한미글로벌, 2027 인사 키워드는 '하이테크·원전'…SMR 전담 조직 신설 - ebn.co.kr",
-    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734292",
-    "description": "국내 건설경기 침체에도 대형 프로젝트를 확보한 국내사업부와 하이테크사업부의 책임자를 부사장으로 승진시키는 한편 원전 신사업을 담당해 온 임시 조직을 정규팀으로 격상했다. 기존 사업의 수주 기반을...",
-    "published_at": "2026-12-09T15:04:00+09:00",
-    "cluster_id": "566a",
-    "publisher": "ebn.co.kr",
-    "title_clean": "한미글로벌, 2027 인사 키워드는 '하이테크·원전'…SMR 전담 조직 신설",
-    "summary": "한미글로벌이 2027년 인사 개편을 통해 국내사업부와 하이테크사업부 책임자를 부사장으로 승진시키고, 원전 신사업 담당 임시 조직을 정규팀으로 격상했다. 이는 대형 프로젝트 수주와 원전·SMR 등 미래 사업 강화를 위한 조직 개편이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T15:10:59+09:00",
-    "importance": 2
   }
 ]
