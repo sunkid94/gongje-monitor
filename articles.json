@@ -5644,6 +5644,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…올해 7.8조원 기록 - sentv.co.kr",
+    "link": "https://www.sentv.co.kr/article/view/sentv202612140231",
+    "description": "대우건설이 서울 양천구 목동8단지와 신월시영아파트 재건축사업 시공권을 동시에 확보하며 올해 도시정비사업 수주액 7조7774억원을 기록했다. 이는 대우건설의 역대 최대 도시정비사업 수주 실적이다. 대우건설은...",
+    "published_at": "2026-12-14T23:34:00+09:00",
+    "cluster_id": "20ab",
+    "publisher": "sentv.co.kr",
+    "title_clean": "대우건설, 목동8단지·신월시영 재건축 동시 수주…올해 7.8조원 기록",
+    "summary": "대우건설이 목동8단지와 신월시영아파트 재건축사업 시공권을 동시 수주하며 올해 도시정비사업 수주액 7조7774억원을 기록했다. 이는 대우건설의 역대 최대 도시정비사업 수주 실적으로, 건설업계의 대형 프로젝트 수주 사례를 보여준다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T23:40:28+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21626,22 +21642,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-08T16:41:46+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "건설업계, 마천5구역 재개발사업 시공자 선정·‘제26회 자연환경대상’ 우수상 수상 - 여성소비자신문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiNFRSX1RhRXF3R25nLXRYOUNVVjlSMmplODhiLXlFaTdUOHNMN3dnWjB1VHMwSjlDc3NXcGJrZkdNVmNTUGdRcFZ5YWxyRlFjVnJnTlJVVm11OVVSTEgwWC1kSWVYUVE?oc=5",
-    "description": "[여성소비자신문 최문정 기자] 현대건설은 마천5구역 재개발사업 시공자로 최종 선정된 한편 롯데건설은 ‘원주 롯데캐슬 시그니처’ 단지 조경으로 ‘제26회 자연환경대",
-    "published_at": "2026-12-08T10:27:34+09:00",
-    "cluster_id": "ef07",
-    "publisher": "여성소비자신문",
-    "title_clean": "건설업계, 마천5구역 재개발사업 시공자 선정·‘제26회 자연환경대상’ 우수상 수상",
-    "summary": "현대건설이 마천5구역 재개발사업 시공자로 최종 선정되었고, 롯데건설은 원주 롯데캐슬 시그니처 단지 조경으로 자연환경대상 우수상을 수상했다. 건설업계의 신규 수주 성과와 환경 분야 성과를 보도하는 기사다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-08T16:41:46+09:00",
-    "importance": 2
   },
   {
     "keyword": "스마트건설",
