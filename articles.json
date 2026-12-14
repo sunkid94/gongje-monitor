@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "전북교육청-대한기계설비건설협회 전북도회, 취약계층 학생 60가구 가스시설 개선 지원 - 전북교육신문",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3VDVwUjNyNUVUYV9lS1BSNW9QLUNMTFJuSFRMTVljLUlreEwzdDlhXzBoX05LODZKbHh6V1hidXZma21uNHdra0hJS1VaMWU3d1hJOWM2OHlYVm5GUnFMQQ?oc=5",
+    "description": "전북교육청이 지역사회와 협력해 취약계층 학생 가정의 가스 안전사고 예방과 주거환경 개선에 나선다. 전북교육청은 14일 도교육청에서 대한기계설비건설협회 전북특별자치도회와 ‘취약계층 가스시설 지원사업’ 기증서 전달식을 개최했다. 이번 사업은 경제적 어려움으로 노후 가스시설을 교체하기 힘든 ...",
+    "published_at": "2026-12-15T01:11:20+09:00",
+    "cluster_id": "0990",
+    "publisher": "전북교육신문",
+    "title_clean": "전북교육청-대한기계설비건설협회 전북도회, 취약계층 학생 60가구 가스시설 개선 지원",
+    "summary": "전북교육청과 대한기계설비건설협회 전북도회가 협력하여 취약계층 학생 60가구의 노후 가스시설 개선 사업을 추진한다. 가스 안전사고 예방과 주거환경 개선을 목표로 기증서 전달식을 개최했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-15T01:50:56+09:00",
+    "event_label": "대한기계설비건설협회 취약계층 가스시설 개선 지원사업 추진",
+    "importance": 5
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32315,21 +32332,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-10T15:32:29+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "SH, 12월 세 차례 걸쳐 건설현장 8곳·노후 임대주택 동절기 안전점검 실시 - 청년투데이",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14Njh3QjVXeFBUN21heG14enB4TTlTVkhMM3QzcnlLMlh3R082MkZuVHJoYUZQSVFSaXBzVlZEYmdrRTVTc3RLQUszWmFTZUJ3d1RReC1lZjljV3hzdGY4YnNCQWw2ZGdqZHc?oc=5",
-    "description": "[청년투데이=장효남 기자] 서울주택도시개발공사(SH, 사장 황상하)가 겨울철 한파와 폭설, 결빙에 따른 안전사고와 주거 불편을 막기 위해 황상하 사장이 12월 3일과 8일, 10일 세 차례에 걸쳐 주요 건설현장 8곳과 노후 임대주택 단지를 직접 점검했다고 10일 밝혔다.이번 현장 점검은 겨울철 저온 환경에서 발생할 수 있는 시공 품질 저하와 근로자 안전사고를 줄이는 동시에, 임대주택의 난방·급수 중단이나 동파, 화재 등으로 이어질 수 있는 입주민 피해를 사전에 차단하기 위해 추진됐다.언론 보도에 자주 등장하는 단순 의전성 순방을 넘",
-    "published_at": "2026-12-10T15:10:25+09:00",
-    "cluster_id": "d0fb",
-    "publisher": "청년투데이",
-    "title_clean": "SH, 12월 세 차례 걸쳐 건설현장 8곳·노후 임대주택 동절기 안전점검 실시",
-    "summary": "서울주택도시개발공사(SH)가 겨울철 안전사고 예방을 위해 12월에 건설현장 8곳과 노후 임대주택을 3차례에 걸쳐 점검했다. 저온 환경에서의 시공 품질 저하, 근로자 안전사고, 주거 피해(난방·급수 중단, 동파, 화재 등)를 사전에 차단하기 위한 조치다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-10T15:32:29+09:00",
-    "importance": 2
   }
 ]
