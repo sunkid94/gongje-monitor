@@ -21627,6 +21627,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "국토부, '가덕도신공항' 설계부터 건설 안전·품질 챙긴다 - www.skedaily.com",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmVXhhcjBNX1BDQzdkZ0F0YVdCN1gxNjhHU1A3ZVJQSFhGOW85MGZueTBabjNxUFpwNnJjdFlXbnlZQlpnTDFtbVIzRUszRnZnWURQRWVNS1NDc2hCSUJ2bjB0bzJZaHB1VWc?oc=5",
+    "description": "가덕도신공항이 안전하게 건설될 수 있도록 설계 단계부터 전문기관의 기술지원을 받는다. 국토교통부는 가덕도신공항건설공단과 국토안전관리원이 12월 15일 안전·품질",
+    "published_at": "2026-12-14T17:16:00+09:00",
+    "cluster_id": "4bb7",
+    "publisher": "www.skedaily.com",
+    "title_clean": "국토부, '가덕도신공항' 설계부터 건설 안전·품질 챙긴다",
+    "summary": "국토교통부가 가덕도신공항 건설의 안전성과 품질 확보를 위해 설계 단계부터 전문기관의 기술지원을 받기로 결정했다. 국토안전관리원과 가덕도신공항건설공단이 협력하여 체계적인 안전·품질 관리 체계를 구축할 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T21:11:20+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32313,21 +32329,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-10T14:13:30+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "재개발·재건축·데이터센터 효과에 건설수주 75%↑…체감경기는 '냉랭... - news1.kr",
-    "link": "https://www.news1.kr/realestate/general/6382640",
-    "description": "CBSI는 건설기업이 체감하는 경기 상황을 수치화한 지표로, 기준선인 100을 밑돌면 현재 건설경기를 비관적으로 보는 기업이 더 많다는 의미다. 부문별로는 신규수주지수가 62.7로 전월 대비 7.5포인트(p) 떨어져...",
-    "published_at": "2026-12-10T14:00:00+09:00",
-    "cluster_id": "9f20",
-    "publisher": "news1.kr",
-    "title_clean": "재개발·재건축·데이터센터 효과에 건설수주 75%↑…체감경기는 '냉랭...",
-    "summary": "건설수주가 75% 증가하며 재개발·재건축·데이터센터 사업이 호황을 보이고 있으나, 건설기업들의 체감경기지수(CBSI)는 100 이하로 하락하며 경기 전망이 부정적인 상태다. 신규수주지수도 62.7로 전월 대비 하락해 호황 수주량과 체감 경기의 괴리가 심화되고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-10T14:13:30+09:00",
-    "importance": 2
   }
 ]
