@@ -21627,6 +21627,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대전시, '271억 원 특교세 확보' 도로·복합센터 조기 발주 청신호 - breaknews.com",
+    "link": "http://www.breaknews.com/1259895",
+    "description": "전년 대비 93.4% 급증한 성과, 시 본청 17개·자치구 40개 등 총 57개 사업 추진 복합문화체육센터·지하차도 진입차단시설 등 투입, 조기 발주로 지역 건설경기 부양...",
+    "published_at": "2026-12-14T21:18:00+09:00",
+    "cluster_id": "8e8d",
+    "publisher": "breaknews.com",
+    "title_clean": "대전시, '271억 원 특교세 확보' 도로·복합센터 조기 발주 청신호",
+    "summary": "대전시가 전년 대비 93.4% 증가한 271억 원의 특교세를 확보하여 57개 사업을 추진한다. 복합문화체육센터, 지하차도 등 대규모 프로젝트를 조기 발주하여 건설경기 부양을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T21:30:51+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "태영건설, 성동구 현장 사망사고 중대재해 미해당…고용부 조사 종결 - 한스경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MajNRYTVScFIxSXppY0hLd0ZKaFFXSHZGbHI3N0tGaWdhZ01NenN1eU1XLVVCb1hnMWxjV0NZSmNhZ3VLbzhkUWZBTHVaZ0hCWndlTXdZd0Y5cXQxZ1VSTjJRdGRxRkh6ZDFMWtIBb0FVX3lxTE1hdDBMVU9xNzRIa2NCUnhIYklhWlB6TWZjMmlIdzNra1FNMzlqbEhtODcwb1puT1MtZUVIOXdzbTdzeU82OEZvbHlfWWhMY2YzQURPUWUtd21DOHVlUWE0QkRKdTNCSXQxTlp5bEg4MA?oc=5",
+    "description": "| 서울=한스경제 박정현 기자 | 태영건설이 서울 성동구 청년주택 개발사업 현장에서 발생한 근로자 사망사고와 관련해 중대재해 조사에서 제외됐다. 고용노동부가 사고 원인을 근로자의 개인 지병으로 추정하고 중대재해에 해당하지 않는 것으로 판단하면서다.태영건설은 14일 정정공시를 통해 지난달 4일 공시한 중대재해 발생 건의 조사 결과를 반영했다고 밝혔다.앞서 태영건설은 서울 성동구 용답동 청년주택 개발사업 현장에서 근로자 1명이 사망했다고 공시했다. 해당 근로자는 세대 내부 보일러실 벽체 도장 준비작업을 하던 중 원인을 알 수 없는 심정",
+    "published_at": "2026-12-14T18:59:16+09:00",
+    "cluster_id": "13ff",
+    "publisher": "한스경제",
+    "title_clean": "태영건설, 성동구 현장 사망사고 중대재해 미해당…고용부 조사 종결",
+    "summary": "태영건설의 성동구 청년주택 현장 근로자 사망사고가 고용노동부 조사 결과 중대재해에 미해당 판정을 받았다. 사고 원인을 근로자의 개인 지병으로 추정하면서 회사는 중대재해 공시를 정정 공고했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T21:30:51+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32297,37 +32329,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-10T14:43:39+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "태영건설 새만금 사망사고…작업중지 요청·안전조치 놓고 노조·원청 ... - megaeconomy.co.kr",
-    "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588568285285",
-    "description": "새만금 건설현장 근로자 추락 사망사고를 두고 전국플랜트건설노동조합과 시공사인 태영건설이 서로 다른 설명을 내놨다. 노조는 기상 악화에도 근로자들의 작업 중단 요구가 받아들여지지 않았고 현장 안전조치도...",
-    "published_at": "2026-12-10T14:22:00+09:00",
-    "cluster_id": "7e03",
-    "publisher": "megaeconomy.co.kr",
-    "title_clean": "태영건설 새만금 사망사고…작업중지 요청·안전조치 놓고 노조·원청 ...",
-    "summary": "새만금 건설현장에서 근로자 추락 사망사고 발생. 노조는 기상 악화 중 작업 중단 요청이 거부되고 안전조치가 부족했다고 주장하는 반면, 시공사 태영건설은 다른 입장을 제시하며 책임 소재를 놓고 갈등 중.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-10T14:31:39+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설수주 75% 늘었지만…건설업 고용 30개월째 감소 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261210_0003903588",
-    "description": "다만 공공수주가 감소하고, 건설업 취업자도 30개월 연속 줄어드는 등 수주 증가가 건설경기 전반의 회복으로 이어지지는 못하고 있다. 건설기업의 체감경기를 나타내는 지수도 두 달 연속 하락했다. 10일...",
-    "published_at": "2026-12-10T14:04:00+09:00",
-    "cluster_id": "b5ee",
-    "publisher": "newsis.com",
-    "title_clean": "건설수주 75% 늘었지만…건설업 고용 30개월째 감소",
-    "summary": "건설수주는 75% 증가했으나 공공수주는 감소하고 건설업 취업자는 30개월 연속으로 줄어들고 있다. 건설기업의 체감경기 지수도 두 달 연속 하락하면서 수주 증가가 실질적인 경기 회복으로 이어지지 못하고 있는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-10T14:13:30+09:00",
-    "importance": 4
   }
 ]
