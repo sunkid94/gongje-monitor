@@ -21338,6 +21338,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대전시, 하반기 특별교부세 271억원 확보…현안·재난 안전 투입 - news1.kr",
+    "link": "https://www.news1.kr/local/daejeon-chungnam/6385452",
+    "description": "대전시 관계자는 \"확보한 특별교부세를 2027년 추가경정예산에 신속히 반영하고 공사 발주 및 집행 시기를 최대한 앞당겨 지역 건설경기 활성화에 기여할 예정\"이라고 말했다.",
+    "published_at": "2026-12-14T08:56:00+09:00",
+    "cluster_id": "76b3",
+    "publisher": "news1.kr",
+    "title_clean": "대전시, 하반기 특별교부세 271억원 확보…현안·재난 안전 투입",
+    "summary": "대전시가 하반기 특별교부세 271억원을 확보하여 현안과 재난 안전에 투입할 계획이다. 2027년 추가경정예산에 반영하고 공사 발주 및 집행을 앞당겨 지역 건설경기 활성화에 기여하겠다고 밝혔다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T09:08:25+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32296,21 +32312,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-09T12:42:22+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "2025년 전국 매출액 1000대 기업, 전남광주 24개…16개 시·도 중 9위 - etnews.com",
-    "link": "https://www.etnews.com/20261209000214",
-    "description": "광주 소재 아파트 건설사인 대광건영도 민간 주택 건설경기 침체에도 수도권 아파트 분양 실적에 힘입어 매출이 51.2% 증가하며 1041위에서 716위로 올라섰다. 광양 소재 해상 운송기업인 포스코플로우)는 철강...",
-    "published_at": "2026-12-09T12:04:00+09:00",
-    "cluster_id": "dec7",
-    "publisher": "etnews.com",
-    "title_clean": "2025년 전국 매출액 1000대 기업, 전남광주 24개…16개 시·도 중 9위",
-    "summary": "2025년 전국 매출액 1000대 기업에 전남·광주 지역 24개 기업이 포함되어 16개 시도 중 9위를 차지했다. 대광건영은 수도권 아파트 분양 실적으로 매출 51.2% 증가하며 순위를 대폭 상승시켰고, 포스코플로우 등 지역 기업들이 매출액 순위에 진입했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-09T12:12:54+09:00",
-    "importance": 2
   }
 ]
