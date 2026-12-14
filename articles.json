@@ -5610,6 +5610,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산퓨얼셀",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "두산퓨얼셀, 428억원 규모 PAFC 연료전지 CSA 공급 계약 - 데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KMWs4MWhjMm1iWkt2b0RMLVR5WTJQU2VJWEJyVnJPblprVlJEVVVXUUJpTXJJY09EMURtWlFkZ2xSeUtwa0xwYVQ2RzFRRTExVFdRZ0xsaUhGYm51ZFNScjJwdnp5ektSa3lZdlRqbEJmVlk?oc=5",
+    "description": "두산퓨얼셀은 14일 HyAxiom, Inc와 428억원 규모의 공급계약을 체결했다고 공시했다. 계약 내용은 PAFC 연료전지 CSA 공급 계약이다.계약기간은 2026년 12월 14일부터 2027년 12월 31일까지 총 공급기간은 382일이다. 이번에 체결한 공급계약 금액은 최근 매출액",
+    "published_at": "2026-12-14T09:59:34+09:00",
+    "cluster_id": "0984",
+    "publisher": "데이터투자",
+    "title_clean": "두산퓨얼셀, 428억원 규모 PAFC 연료전지 CSA 공급 계약",
+    "summary": "두산퓨얼셀이 HyAxiom, Inc와 428억원 규모의 PAFC 연료전지 CSA 공급계약을 체결했다. 2026년 12월부터 2027년 12월까지 약 382일간 공급하는 계약으로, 신재생에너지 관련 기계설비 분야의 수주 증가를 의미한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T18:31:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21594,19 +21610,19 @@
     "importance": 2
   },
   {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
+    "keyword": "스마트건설",
+    "category": "신기술",
     "is_company": false,
-    "title": "케이티이, 코스닥 상장 간담회 개최 - hansbiz.co.kr",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891623",
-    "description": "국내 주요 조선소인 한화오션·HD현대중공업·삼성중공업을 비롯해 글로벌 선사들을 고객으로 두고 있다. 회사 측은 축적된 공급 실적이 신규 수주를 뒷받침하는 동시에 유지보수·부품 교체·성능 개량 등 장비...",
-    "published_at": "2026-12-08T14:28:00+09:00",
-    "cluster_id": "7040",
-    "publisher": "hansbiz.co.kr",
-    "title_clean": "케이티이, 코스닥 상장 간담회 개최",
-    "summary": "케이티이가 코스닥 상장 간담회를 개최했으며, 한화오션·HD현대중공업·삼성중공업 등 국내 주요 조선소와 글로벌 선사들을 주요 고객으로 보유하고 있다. 축적된 공급 실적을 바탕으로 신규 수주와 유지보수·부품 교체·성능 개량 등 사후 서비스 사업을 추진 중이다.",
+    "title": "기업혁신대상 산업부장관상에 IPARK현대산업개발[뉴스+현장] - wowtv.co.kr",
+    "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140127&t=NNv",
+    "description": "경영혁신 부문에서는 디지털 전환(DX)을 핵심 전략으로 삼아 AI·BIM·드론·로보틱스 등 스마트건설 기술의 현장 적용을 확대했으며, 주거상품에도 안면인식 기반 비접촉 출입 시스템, AI 월패드, 디지털 헬스케어 등...",
+    "published_at": "2026-12-14T18:19:00+09:00",
+    "cluster_id": "813f",
+    "publisher": "wowtv.co.kr",
+    "title_clean": "기업혁신대상 산업부장관상에 IPARK현대산업개발[뉴스+현장]",
+    "summary": "현대산업개발이 디지털 전환을 중심으로 AI, BIM, 드론, 로보틱스 등 스마트건설 기술을 현장에 적용하여 기업혁신대상 산업부장관상을 수상했다. 안면인식 출입 시스템, AI 월패드 등 혁신 기술을 주거상품에 도입하며 경영혁신을 추진하고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-08T14:35:57+09:00",
+    "collected_at": "2026-12-14T18:31:09+09:00",
     "importance": 2
   },
   {
@@ -32311,22 +32327,6 @@
     "summary": "건설근로자공제회와 협성문화재단이 건설노동자 자녀의 대학등록금을 전액 지원하는 '2027년 협성장학생' 사업을 추진한다. 2011년부터 지속된 협력 프로그램으로 건설업 종사자 복지 지원을 강화하는 사업이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-10T13:13:30+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[아유경제_가로주택정비] 명당골2구역 가로주택정비, 시공자 찾기 재도... - areyou.co.kr",
-    "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100229",
-    "description": "일반경쟁입찰 방식으로 진행되는 이번 입찰에 참여를 원하는 업체는 ▲「건설산업기본법」 제2조제7호에 따른 건설업자 또는 공고에 명시된 「주택법」 제7조에 따라 건설업자로 보는 등록사업자 ▲입찰보증금 10억...",
-    "published_at": "2026-12-10T11:58:00+09:00",
-    "cluster_id": "a7ec",
-    "publisher": "areyou.co.kr",
-    "title_clean": "[아유경제_가로주택정비] 명당골2구역 가로주택정비, 시공자 찾기 재도...",
-    "summary": "명당골2구역 가로주택정비사업의 시공자를 모집하기 위해 일반경쟁입찰을 재진행한다. 건설업자 자격을 갖춘 업체들이 10억 원의 입찰보증금을 납부하고 참여할 수 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-10T12:12:42+09:00",
     "importance": 2
   }
 ]
