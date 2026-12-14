@@ -21613,6 +21613,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "LH 사장 \"빚내서 집 살 상황 아냐…주택공급 속도\" - yonhapnewstv.co.kr",
+    "link": "http://www.yonhapnewstv.co.kr/news/MYH2026121420172994K",
+    "description": "공사비 상승과 건설경기 침체로 착공이 지연되면서 주택 공급 부족에 대한 우려는 여전합니다. LH는 '협조장려금' 등의 유인책을 활용해 신규 택지 보상 기간을 단축하고, 매입임대주택 공급에도 속도를 낼 방침입니다....",
+    "published_at": "2026-12-14T20:18:00+09:00",
+    "cluster_id": "1a12",
+    "publisher": "yonhapnewstv.co.kr",
+    "title_clean": "LH 사장 \"빚내서 집 살 상황 아냐…주택공급 속도\"",
+    "summary": "LH가 공사비 상승과 건설경기 침체로 인한 주택 공급 부족 문제를 해결하기 위해 협조장려금 등의 유인책으로 택지 보상 기간을 단축하고 매입임대주택 공급을 가속화할 계획입니다. 이는 건설업계의 착공 지연 문제 해결을 위한 공공기관의 주도적 노력을 의미합니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-14T20:25:31+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "착공은 반등했지만 허가는 급감…대전·충남 건설경기 불안 여전 - cctoday.co.kr",
     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242100",
     "description": "4%↑ 세종 건축지표 개선…지역별 온도차 뚜렷 [충청투데이 ] 대전과 충남의 건축착공 지표가 개선됐지만, 향후 건설경기를 가늠할 수 있는 건축허가면적은 큰 폭으로 감소하면서 지역 건설업계의 신규 공사 물량...",
@@ -32312,21 +32328,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-10T13:53:38+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "올 10월 건설수주, 민간 호조로 75%↑... 체감경기 지수는 부진 - getnews.co.kr",
-    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890233",
-    "description": "건설경기 동행지표인 건설기성은 12조3000억원으로 지난해 같은 달 보다 21.9% 올랐다. 발주 부문별로는 공공기성(2조4000억원)이 26.3%, 민간(9조9000억원)은 20.9% 증가했다. 공종별로는 토목기성이 35.6...",
-    "published_at": "2026-12-10T13:36:00+09:00",
-    "cluster_id": "43a6",
-    "publisher": "getnews.co.kr",
-    "title_clean": "올 10월 건설수주, 민간 호조로 75%↑... 체감경기 지수는 부진",
-    "summary": "10월 건설기성이 지난해 대비 21.9% 증가하며 호조를 보였고, 특히 민간기성이 20.9% 증가로 민간 부문의 견조한 수요를 반영했다. 다만 체감경기 지수는 부진을 나타내며 업계 현장의 체감과는 괴리를 보이고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-10T13:43:31+09:00",
-    "importance": 2
   }
 ]
