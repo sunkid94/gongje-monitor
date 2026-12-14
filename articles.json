@@ -21695,6 +21695,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "국가철도공단, 철도건설 설계 오류 줄인다…‘디지털 안전관리’ 강화 - 공뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tM1BwV2dXZno5TFBqTXI3cmZab2xxM1EyZ1RNV3A5dmJhOVpsRVJfR0ZlV1hlNk04ZUdDMzg4UTBkWkxYeTNpMW5vS1lBVDF0d0FKRVZXNjl3QWRGZVVETEtsb3BwZUZfb0NCdQ?oc=5",
+    "description": "국가철도공단이 철도건설 현장의 설계 오류와 시공 과정에서 발생할 수 있는 위험을 줄이기 위해 디지털 기반의 건설정보 관리체계를 강화한다.국가철도공단은 14일 영국",
+    "published_at": "2026-12-14T20:40:23+09:00",
+    "cluster_id": "a440",
+    "publisher": "공뉴스",
+    "title_clean": "국가철도공단, 철도건설 설계 오류 줄인다…‘디지털 안전관리’ 강화",
+    "summary": "국가철도공단이 철도건설 현장의 설계 오류와 시공 위험을 줄이기 위해 디지털 기반 건설정보 관리체계를 강화한다. 이는 건설 품질 관리 고도화로 안전성 향상을 목표로 한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-15T02:50:38+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32314,22 +32330,6 @@
     "publisher": "국토교통신문",
     "title_clean": "건설기준 7개 분야 디지털화",
     "summary": "국토교통부가 교량·건축·도로·철도·터널·공동구·설비 등 7개 분야의 건설기준을 디지털 데이터로 전환하여 2027년 상반기까지 시범운영한다. 설계 단계에서 철근 배치, 콘크리트 강도 등을 자동으로 검토할 수 있게 되어 설계 효율성이 대폭 향상될 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-10T15:32:29+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대전시, 한파 부는 지역 건설경기 회복 시동 건다 - 투데이플러스",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wMjYzYVd2YnFVVW9jMHhzTmJCVTlGOVRJaW9LNXRiRnFzMm16cmU2TnlISFloNzBOR1dFdWxKS3JWeG96a1JadEQtUmltUDkzYmZQeXdienI0dHZJRTJ3R1VhcFZ3UktZ?oc=5",
-    "description": "대전시는 10일 시청 도시국 회의실에서 도시정책 유관 협회장 간담회를 개최했다.이날 회의에는 도시국 소속 국·과장 6명과 대한건설협회 대전시회를 비롯해 대한주택건",
-    "published_at": "2026-12-10T08:26:35+09:00",
-    "cluster_id": "2f0a",
-    "publisher": "투데이플러스",
-    "title_clean": "대전시, 한파 부는 지역 건설경기 회복 시동 건다",
-    "summary": "대전시가 건설경기 회복을 위해 도시정책 유관 협회장들과 간담회를 개최했다. 건설협회 등 주요 단체들과 협력하여 지역 건설경기 활성화 방안을 논의하는 것으로 보인다.",
     "sentiment": "positive",
     "collected_at": "2026-12-10T15:32:29+09:00",
     "importance": 2
