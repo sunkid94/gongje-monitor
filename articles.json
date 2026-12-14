@@ -21712,6 +21712,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대보건설, 공채 18기 신입사원 19명 배출 - 핀포인트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEcU9maXRqeGtGbVFvajNNMnJLU2hZbk4tUjB2LXdvOXRETzNMOU5kOXpOYmduVEQ0SU5vYUk1UGp3QU5SLWJRV3l0MHQwZzVPOVp5Ui1SMlhiTWR4SVJSRzZtVFJ4UHNEbWV6SDRJZ1VqYTDSAXdBVV95cUxQei1pX1oyemhqX1NFYTdwZ3NoTG1taHVuay15d2JpQ0RyUXBJZ3hlalJLeVMtb1ZnVXBFdHZfYUdVbndNZHZXRHowLTI4RUUtNlYxY25lRVVPYXozbGFoWWoxUV9BLTEwUEpnUlo3cHJSOVJKY2Izcw?oc=5",
+    "description": "대보건설이 공개채용을 통해 선발한 신입사원 19명을 현장에 배치하며 인재 확보에 나섰다. 건설경기 침체에도 정기적인 공채를 이어가며 청년 일자리 창출과 인력 기반 강화에 힘을 싣고 있다.대보건설은 지난 11일 경기도 용인 KB증권 연수원에서 공채 18기 신입사원 수료식을 개최했다고 14일 밝혔다.이번에 교육을 마친 신입사원은 건축 6명, 토목 8명, 경영관리 4명, 안전보건 1명 등 총 19명이다. 이들은 2주간의 입문교육을 마치고 14일부터 각 현장과 부서에 배치돼 업무를 시작한다.수료식에는 최등규 대보그룹 회장도 참석해 신입사원",
+    "published_at": "2026-12-14T16:12:33+09:00",
+    "cluster_id": "d476",
+    "publisher": "핀포인트뉴스",
+    "title_clean": "대보건설, 공채 18기 신입사원 19명 배출",
+    "summary": "대보건설이 공개채용을 통해 신입사원 19명(건축 6명, 토목 8명, 경영관리 4명, 안전보건 1명)을 선발해 현장에 배치했다. 건설경기 침체 속에서도 정기적인 공채를 지속하며 청년 일자리 창출과 인력 기반 강화에 주력하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-15T06:50:18+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32318,21 +32334,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-10T15:46:34+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 PF",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "4년간 PF 대책 쏟아졌는데 건설 돈줄은 그대로…건산연 “제도 신설 말고 역할 분담부터” - 매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHWWlpODBPNW5fejlWbkp5UjhSWVAyWXNPQW1wV2l0bkRham1Pc0ZQc2Y5dEV2NEt0WDA3Uk9OUHNKdjd5LXc?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHWWlpODBPNW5fejlWbkp5UjhSWVAyWXNPQW1wV2l0bkRham1Pc0ZQc2Y5dEV2NEt0WDA3Uk9OUHNKdjd5LXc?oc=5\" target=\"_blank\">4년간 PF 대책 쏟아졌는데 건설 돈줄은 그대로…건산연 “제도 신설 말고 역할 분담부터”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-    "published_at": "2026-12-10T13:20:06+09:00",
-    "cluster_id": "a2fc",
-    "publisher": "매일경제",
-    "title_clean": "4년간 PF 대책 쏟아졌는데 건설 돈줄은 그대로…건산연 “제도 신설 말고 역할 분담부터”",
-    "summary": "정부가 4년간 추진한 PF 대책에도 불구하고 건설업계의 자금 조달 환경이 개선되지 않고 있다. 건설산업연구원은 새로운 제도 신설보다 금융기관과 정부 간 역할 분담이 선행되어야 한다고 지적했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-10T15:46:34+09:00",
-    "importance": 4
   }
 ]
