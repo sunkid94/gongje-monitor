@@ -21848,6 +21848,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "부산시회, 정성국 국회의원과 지역 건설현안 논의 - 대한전문건설신문",
+    "link": "https://www.koscaj.com/news/articleView.html?idxno=327999",
+    "description": "대한전문건설협회 부산시회(회장 김형겸)는 지난 12일 국민의힘 정성국 국회의원(부산 부산진구갑), 박희용 부산시의원과 정책간담회를 갖고 건설산업의 발전 방향과 지역경제 활성화 방안을 논의했다.정성국 의원 지역사무실에서 열린 이날 간담회에는 시회에서 김형겸 회장과 심수율·윤영갑 부회장, 서영철 감사 등이 참석했다. 김형겸 회장은 “경기침체의 장기화로 지역 전문건설업계의 어려움이 가중되고 있다”며 “공정하고 합리적인 건설환경 조성을 위한 직접시공 중심의 건설산업 생산체계 원상회복이 필요하다”고 건의했다.아울러 “전문공사 발주 활성화,",
+    "published_at": "2026-12-15T15:50:38+09:00",
+    "cluster_id": "fb4b",
+    "publisher": "대한전문건설신문",
+    "title_clean": "부산시회, 정성국 국회의원과 지역 건설현안 논의",
+    "summary": "대한전문건설협회 부산시회가 정성국 국회의원과 정책간담회를 개최하여 경기침체로 인한 업계 어려움을 호소하고 직접시공 중심의 건설산업 체계 원상회복, 전문공사 발주 활성화, 지역 국책사업 참여 확대 등을 건의했다. 정성국 의원은 건설경기 회복과 업계 발전을 위해 함께 노력하겠다고 응답했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-15T15:54:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32325,22 +32341,6 @@
     "summary": "HS화성 안전팀 지민주 팀장이 건설현장 안전관리 업무로 고용노동부 장관 표창을 수상했다. 지 팀장은 3년간 중대재해 없는 현장 조성과 산업재해 예방에 기여하며 현장 중심의 안전보건 관리체계를 정착시켰다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-11T05:04:41+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "SH, 건설 현장 8곳·노후 임대주택 겨울철 안전점검…한파·폭설 피해 예방 - 뉴스로드",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVHRkSkFuclZ1bEVvaUdPbmRxa3cxZmI1NWlYdzl2cE4wMFpJT21KQWVKalV1ZWFGYjJWcGhJZkliUHZXd002R3RrOHR1UjE1V1cyNTA3WHNPSXU1ai00MFBqNU1TQVBkODZN0gFvQVVfeXFMTjU2cm5QZHBpMGJ5NXRxcy1wamZjOEoyQ1BJZGhaNnlLdUN6Q1J3Y1NJbk1jMVZCOEtQTExUbm1LYmlnWHdDLXNNUDMyYnMwNjFmSVNEdGhVaWwzV0djcUlVVTN1RXZzenFuX1NvZ1I4?oc=5",
-    "description": "[뉴스로드] 서울주택도시개발공사(SH, 사장 황상하)가 겨울철 한파와 폭설에 따른 안전사고를 예방하기 위해 건설 현장과 노후 임대주택에 대한 안전점검을 실시했다. 건설 노동자의 작업 환경과 시공 품질을 살피는 한편, 고령자와 장애인 등 취약계층이 거주하는 임대주택의 동파·화재 위험도 집중 점검했다.SH는 지난 3일과 8일, 10일 사흘에 걸쳐 건설 현장 8곳과 준공 후 20년 이상 된 노후 임대주택 단지를 대상으로 겨울철 안전점검을 진행했다고 10일 밝혔다.SH 관계자는 \"이번 점검은 동절기 건설 현장의 시공 품질과 노동자 안전을",
-    "published_at": "2026-12-10T18:17:59+09:00",
-    "cluster_id": "a670",
-    "publisher": "뉴스로드",
-    "title_clean": "SH, 건설 현장 8곳·노후 임대주택 겨울철 안전점검…한파·폭설 피해 예방",
-    "summary": "서울주택도시개발공사(SH)가 겨울철 안전사고 예방을 위해 건설 현장 8곳과 노후 임대주택에 대한 안전점검을 실시했다. 건설 노동자의 작업 환경과 시공 품질, 취약계층 거주 주택의 동파·화재 위험 등을 중점 점검했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-11T04:49:37+09:00",
     "importance": 2
   }
 ]
