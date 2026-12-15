@@ -22086,6 +22086,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "경기도교육청, 학교 신축현장 스마트 안전장비 활용률 68.3%… 사고 예방 효과 검증 추진 - 로이슈",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRQzAwbmxwTnBTNXJqRTVJTXBsdm41TTZTUWtobGFKSXJJb3ZUdVNKU2dPSEY0SjNqYTVCOTE4dFdGNEdZcXowMWR0T3B0SEFfNFUtVHNHYmRtdWJfMUc5V2JVQ3RZT28tclJQaFFjWUhhamI4UTNJWFZR?oc=5",
+    "description": "경기도교육청이 학교 건설현장의 공정별 위험요인에 대응할 수 있도록 첨단기술을 접목한 예방 중심의 안전관리 기반을 확충하고 있다.경기도교육청은 지난 7~11월 도내 학교 신축공사 현장 41곳을 대상으로 장비 선정부터 도입 비용 확보까지 맞춤형 컨설팅을 실시한 결과 스마트 안전장비 활용 현",
+    "published_at": "2026-12-15T16:02:49+09:00",
+    "cluster_id": "b203",
+    "publisher": "로이슈",
+    "title_clean": "경기도교육청, 학교 신축현장 스마트 안전장비 활용률 68.3%… 사고 예방 효과 검증 추진",
+    "summary": "경기도교육청이 학교 신축현장 41곳에 스마트 안전장비를 도입하여 68.3%의 활용률을 달성했다. 첨단기술을 활용한 예방 중심의 안전관리 기반을 확충하고 사고 예방 효과를 검증 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-15T22:16:41+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-11T12:29:53+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "모듈러 건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[건설업계 브리핑] 현대건설·대우건설·SP삼화·IPARK현산·반도건설·삼표·LH - 데일리한국",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IVW02a2FWM1BNcWhGOVd3aTFTLW9FMlRtbHNfQnYwVjRyanpkNmd4akFYMnlIZFJIT3A1SjBKSzh1dTFfdjN1dmdCY2daXzRnbFJTbEp5QzFSTkNGRFBoZ0NOLTlVVjNzVkFaM3RTWdIBc0FVX3lxTE5YdVRfS2VyWEdXVTZBS1VIamlYN0pWMGFxRFJFcVRid3BFWlNncEdHMk9TeElNQ01jT01ScV9zUFMyLW9XbGRldWlPT3JCV1JRQjNoS2Ftck9peVd1ZWNSd1FCQzFSZ3dHRE80OTdqajRCak0?oc=5",
-    "description": "[데일리한국 김하수 기자]◇현대건설, 잠실 장미아파트 수주 도전장...도열행사 진행현대건설이 서울 송파구 신천동 일대 잠실 장미아파트 재건축사업 수주 의지를 강하게 표명했다.11일 현대건설에 따르면 임직원 100여명은 이날 오전 서울 송파구 잠실 장미 1·2·3차아파트 일대에서 출근길 주민들에게 인사를 건넸다. 이날 예정된 시공사 선정 입찰공고를 앞두고 사업 수주 의지를 적극적으로 알리기 위해서다. 서울 송파구 신천동 7번지 일대에 위치한 장미아파트는 재건축을 통해 최고 49층, 5129가구 규모의 대단지로 탈바꿈할 예정이다. ◇대",
-    "published_at": "2026-12-11T12:13:00+09:00",
-    "cluster_id": "7e82",
-    "publisher": "데일리한국",
-    "title_clean": "[건설업계 브리핑] 현대건설·대우건설·SP삼화·IPARK현산·반도건설·삼표·LH",
-    "summary": "현대건설이 서울 송파구 잠실 장미아파트 재건축사업 수주를 위해 임직원 100여명이 참여한 도열행사를 진행하며 수주 의지를 표명했다. 해당 사업은 49층 5,129가구 규모의 대단지 재건축으로 예정되어 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-11T12:25:02+09:00",
-    "importance": 2
   }
 ]
