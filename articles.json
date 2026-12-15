@@ -5831,6 +5831,22 @@
     "importance": 5
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "현대건설, 1조6389억원 규모 목동4단지 재건축 우선협상대상자 선정 - ekn.kr",
+    "link": "https://www.ekn.kr/web/view.php?key=20261215023053429",
+    "description": "지난 9월 30일 열린 1차 현장설명회에는 현대건설과 포스코이앤씨, HDC현대산업개발, 제일건설 등 4개 건설사가 참석했으나 지난달 16일 본입찰에는 현대건설만 응찰하면서 유찰됐다. 같은 달 26일 열린 2차...",
+    "published_at": "2026-12-15T14:32:00+09:00",
+    "cluster_id": "5f8a",
+    "publisher": "ekn.kr",
+    "title_clean": "현대건설, 1조6389억원 규모 목동4단지 재건축 우선협상대상자 선정",
+    "summary": "현대건설이 1조6389억원 규모의 목동4단지 재건축 사업의 우선협상대상자로 선정되었다. 초도 입찰에서 유찰된 후 2차 입찰을 통해 선정된 것으로, 건설사의 수주 성과이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-15T14:41:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
@@ -21815,19 +21831,19 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "‘분당 1호’ 재건축 시공권 입찰 '목련마을' 현설에 5개건설사 참석 [기... - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026120914284630461",
-    "description": "경기 분당 목련마을6·S3구역 시공사 선정 현장설명회.경기 성남시 분당 목련마을6·S3구역 시공사 선정 현장설명회에 GS건설과 대우건설 등 5개사가 참석했다. 분당 재건축 사업장 가운데 처음으로 시공사 선정에...",
-    "published_at": "2026-12-09T14:32:00+09:00",
-    "cluster_id": "7324",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "‘분당 1호’ 재건축 시공권 입찰 '목련마을' 현설에 5개건설사 참석 [기...",
-    "summary": "경기 성남시 분당 목련마을6·S3구역 시공사 선정 현장설명회에 GS건설, 대우건설 등 5개 건설사가 참석했다. 분당 재건축 사업 중 처음으로 시공사 선정 절차를 진행하는 대형 프로젝트다.",
+    "title": "세이지, 한국건설기술연구원장상 수상…AI 안전 모니터링 솔루션으로 중소 현장 안전관리 확대 - 스페셜타임스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NRFpFVVV3M1B6VWZvTGtvd2NEUlMxVjdERTFMbzRiaU9UckdncjZpYTBUeGZ3Q2dvZl9POVZONU4zNFZHZHctZlZUSHpONDVnQ3N2ZkJSZ0k3S1ViNXphRkVnclVNa0wzZEpiWkZaUU5pRU0?oc=5",
+    "description": "피지컬 AI 기업 세이지(SAIGE, 대표 박종우·홍영석)가 한국첨단안전산업협회가 주관하는 ‘2026 첨단안전산업 제품 및 기술 대상’에서 한국건설기술연구원장상을 받았다고 15일 밝혔다.‘첨단안전산업 제품 및 기술 대상’은 국내 첨단안전산업 제품과 기술의 개발·보급을 장려하고 안전산업",
+    "published_at": "2026-12-15T14:29:28+09:00",
+    "cluster_id": "43a4",
+    "publisher": "스페셜타임스",
+    "title_clean": "세이지, 한국건설기술연구원장상 수상…AI 안전 모니터링 솔루션으로 중소 현장 안전관리 확대",
+    "summary": "AI 기반 안전 모니터링 솔루션 기업 세이지가 한국첨단안전산업협회 주최 '2026 첨단안전산업 제품 및 기술 대상'에서 한국건설기술연구원장상을 수상했다. 이는 건설 현장의 AI 기반 안전관리 기술이 인정받은 사례로, 중소 건설 현장의 안전관리 확대에 기여할 것으로 예상된다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-09T14:41:31+09:00",
+    "collected_at": "2026-12-15T14:41:15+09:00",
     "importance": 2
   },
   {
@@ -32324,22 +32340,6 @@
     "summary": "대구시의회 고병수 의원이 건설현장 안전관리 강화와 영세 지역업체 수주 기회 확대를 위한 조례 개정안을 발의했다. 이는 중대재해 감소와 지역건설산업 활성화를 목표로 한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-10T19:50:50+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "네팔 빙하 관측 나선 K-스타트업, 연구·협력 함께할 파트너 모집 - mt.co.kr",
-    "link": "https://www.mt.co.kr/future/2026/12/10/2026121011142174486",
-    "description": "앞서 엔젤스윙은 지난해 국토교통부 주관 '2025 스마트건설 챌린지'에서 안전 관리 부문 혁신상을 받았다. 산불 연기 탐지 기능으로 건설 현장의 화재 대응을 강화하는 등 적용 범위를 넓혀왔다. 박 대표는 \"엔젤스윙이...",
-    "published_at": "2026-12-10T19:30:00+09:00",
-    "cluster_id": "a9fa",
-    "publisher": "mt.co.kr",
-    "title_clean": "네팔 빙하 관측 나선 K-스타트업, 연구·협력 함께할 파트너 모집",
-    "summary": "K-스타트업 엔젤스윙이 드론 기술을 활용한 네팔 빙하 관측 프로젝트를 추진 중이며, 연구·협력 파트너를 모집하고 있다. 국토교통부 스마트건설 챌린지에서 수상한 기술력을 바탕으로 산불 연기 탐지 등 건설 현장 안전 관리 솔루션을 확대 적용 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-10T19:40:34+09:00",
     "importance": 2
   }
 ]
