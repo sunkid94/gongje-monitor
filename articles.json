@@ -22069,6 +22069,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "경기도교육청, 스마트 안전장비 도입 학교 신축 건설 현장 안전관리 혁... - m-i.kr",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2031468",
+    "description": "김재수 경기도교육청 학교설립과장은 \"건설현장의 안전은 근로자의 생명과 건강을 지키는 것은 물론 학생들의 안정적인 교육환경 조성을 위한 필수 요소\"라며 \"첨단기술을 활용한 예방 중심의 안전관리 체계를 강화해...",
+    "published_at": "2026-12-16T07:40:00+09:00",
+    "cluster_id": "0e2a",
+    "publisher": "",
+    "title_clean": "경기도교육청, 스마트 안전장비 도입 학교 신축 건설 현장 안전관리 혁... - m-i.kr",
+    "summary": "경기도교육청이 학교 신축 건설현장에 스마트 안전장비를 도입하여 예방 중심의 안전관리 체계를 강화하고 있습니다. 첨단기술을 활용한 안전관리로 근로자 보호와 교육환경 조성을 동시에 추진 중입니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-16T07:46:04+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32336,22 +32352,6 @@
     "publisher": "breaknews.com",
     "title_clean": "대구 중구, 민간건설현장 지역업체 하도급 참여 확대 모색",
     "summary": "대구 중구가 고금리와 건설경기 침체로 어려움을 겪는 지역 건설업체의 수주 기회 확대를 위해 민간건설현장의 하도급 참여 확대를 모색하는 간담회를 개최했다. 이는 지역 건설산업에 활력을 불어넣기 위한 시책이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-11T13:30:18+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "모듈러 건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "대우건설, 이온과 손잡고 ‘공장 제작형’ AI 데이터센터 모듈러 사업 시동 - 센머니",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaa3BMY2RUUUVCSnIzR1c1bkVBZGRhaUpNM0RqMXBRcGpRSkpwaTZHZUIzRGxRS0VoRzQyY2VvdDg5cVdXMU5kd0VTVTRqR20tYTloWkthcWI1SXRYNXVROExDanFkODlCd0lQNw?oc=5",
-    "description": "[센머니=현요셉 기자] 인공지능(AI) 데이터센터 경쟁이 전력과 냉각 인프라를 얼마나 빠르고 안정적으로 구축하느냐의 문제로 옮겨가고 있다. 대우건설이 전력·냉각 설비 전문기업 이온(EON)과 협력해 핵심 설비를 공장에서 미리 제작하는 모듈러 데이터센터 사업에 착수한다.대우건설은 지난 10일 서울 을지로 본사에서 이온과 모듈러 데이터센터 사업 협력을 위한 업무협약(MOU)을 체결했다. 대우건설의 데이터센터 개발·설계·시공 역량에 이온의 전력·냉각 인프라 및 모듈 제작 기술을 결합해 관련 기술을 개발하고 사업화 체계를 마련하는 것이 협",
-    "published_at": "2026-12-11T12:00:00+09:00",
-    "cluster_id": "9826",
-    "publisher": "센머니",
-    "title_clean": "대우건설, 이온과 손잡고 ‘공장 제작형’ AI 데이터센터 모듈러 사업 시동",
-    "summary": "대우건설이 전력·냉각 설비 전문기업 이온과 협력하여 모듈러 데이터센터 사업을 시작한다. 공장 제작형 모듈을 통해 AI 데이터센터의 전력·냉각 인프라 구축 시간을 단축하고 경쟁력을 강화하는 사업이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-11T13:30:18+09:00",
     "importance": 2
