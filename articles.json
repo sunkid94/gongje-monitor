@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "벼랑 끝 전문건설업 '폐업 도미노' 속수무책 - kado.net",
+    "link": "https://www.kado.net/news/articleView.html?idxno=2091737",
+    "description": "건설경기 침체 속에서도 매년 증가해 온 도내 전문건설업체 수마저 올해 처음 감소세로 돌아섰다. 강원도가 지역업체 수주 확대를 위해 추진한 공공발주기관과의 상생협약(본지 9월 17일자 4면 등)도 지연되면서...",
+    "published_at": "2026-12-16T00:08:00+09:00",
+    "cluster_id": "a677",
+    "publisher": "kado.net",
+    "title_clean": "벼랑 끝 전문건설업 '폐업 도미노' 속수무책",
+    "summary": "건설경기 침체로 강원도 전문건설업체 수가 사상 처음 감소세를 보이고 있다. 도청이 추진한 공공발주기관과의 상생협약도 지연되면서 업계의 어려움이 가중되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-16T00:16:45+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-11T12:50:19+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "경기도·GH, 내년 1월부터 건설기계·자재 대금 직접 지급…체불 사각지대 없앤다 - 이로운넷",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fOE9TYm5IV3pyeDVWdFp2MXJnWWJnd1lvQlU2MnVJR1BZbUk0WjVwRnp3bkh5N1hhNHdXdDVmYjN1LUdteDgyMzhCREhtVnU1cDB3MnlwZ2gyT3VQVUcwNGM3amExUQ?oc=5",
-    "description": "이로운넷 = 최용섭 기자경기도와 경기주택도시공사가 공공 건설현장의 대금 체불을 근절하기 위해 발주기관 직접지급 대상을 대폭 확대한다.도와 경기주택도시공사는 내년 1월 1일부터 굴착기 등 건설기계 임대료와 건설자재 납품대금을 발주처가 전자대금시스템을 통해 직접 지급하는 제도를 시행한다고",
-    "published_at": "2026-12-11T12:40:05+09:00",
-    "cluster_id": "915a",
-    "publisher": "이로운넷",
-    "title_clean": "경기도·GH, 내년 1월부터 건설기계·자재 대금 직접 지급…체불 사각지대 없앤다",
-    "summary": "경기도와 경기주택도시공사가 내년 1월부터 건설기계 임대료와 자재 납품대금을 발주처가 직접 지급하는 제도를 시행한다. 이는 공공 건설현장의 대금 체불 문제를 근절하고 건설업체의 자금 애로를 해소하기 위한 조치다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-11T12:50:19+09:00",
-    "importance": 2
   }
 ]
