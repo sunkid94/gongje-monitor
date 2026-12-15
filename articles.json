@@ -6069,6 +6069,22 @@
     "importance": 7
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "'삼성·SK 투자' 아모지, 싱가포르서 '암모니아 발전' 실증...2028년 가동... - thetracker.co.kr",
+    "link": "https://thetracker.co.kr/View.aspx?No=4360249",
+    "description": "지난해 1월에는 삼성중공업, 한화투자증권 등으로부터 자금을 유치했다. 또 올해 4월에는 GS건설과 합작투자(Joint Venture·JV) 계약을 맺었다. 이번 합작투자 계약은 GS건설의 국내외 다수 플랜트 설계·조달·시공...",
+    "published_at": "2026-12-16T07:43:00+09:00",
+    "cluster_id": "2a30",
+    "publisher": "thetracker.co.kr",
+    "title_clean": "'삼성·SK 투자' 아모지, 싱가포르서 '암모니아 발전' 실증...2028년 가동...",
+    "summary": "아모지가 싱가포르에서 암모니아 발전 실증 프로젝트를 2028년에 시작한다. 삼성·SK 등으로부터 투자를 유치했고 GS건설과 합작투자 계약을 체결해 플랜트 설계·조달·시공을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-16T08:01:02+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22053,19 +22069,19 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설 신기술",
+    "category": "신기술",
     "is_company": false,
-    "title": "[단독] 부산항만공사 드론·AI 발파측량, 가덕도신공항 적용 목표…정확... - kukinews.com",
-    "link": "https://www.kukinews.com/article/view/kuk202612090259?mtm_campaign=naver",
-    "description": "가덕도신공항 부지조성공사는 현대건설이 빠진 뒤 대우건설 컨소시엄이 맡아 지난달 실시설계에 들어갔다. 현재 쟁점은 물가 상승분 반영이다. 2035년 개항이라는 빠듯한 일정 속에서 발파 정밀도를 높이는 이 기술이...",
-    "published_at": "2026-12-09T22:24:00+09:00",
-    "cluster_id": "83d7",
-    "publisher": "kukinews.com",
-    "title_clean": "[단독] 부산항만공사 드론·AI 발파측량, 가덕도신공항 적용 목표…정확...",
-    "summary": "가덕도신공airport 부지조성공사에서 대우건설 컨소시엄이 드론·AI 발파측량 기술 적용을 추진하여 발파 정밀도를 높이고 2035년 개항 일정을 맞추려 하고 있다. 현재 물가 상승분 반영이 주요 쟁점으로 대두되고 있다.",
+    "title": "[보령소식] 보령댐 전망타워 준공…내륙관광 새 명소 탄생 외 - daily.hankooki.com",
+    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435842",
+    "description": "이번 평가는 도내 15개 시·군을 대상으로 도로정비 실적과 시설물 안전관리, 건설신기술 도입 등을 종합적으로 심사했다. 보령시는 한내대교 내진성능 보강공사에 '교량의 상부구조물 동시인상공법'을 적용해 교량의...",
+    "published_at": "2026-12-16T07:56:00+09:00",
+    "cluster_id": "a309",
+    "publisher": "daily.hankooki.com",
+    "title_clean": "[보령소식] 보령댐 전망타워 준공…내륙관광 새 명소 탄생 외",
+    "summary": "보령시가 도로정비 실적과 시설물 안전관리 평가에서 우수한 성적을 거두었으며, 한내대교 보강공사에 신기술인 '교량 상부구조물 동시인상공법'을 적용했다. 보령댐 전망타워 준공 등 지역 인프라 사업이 활발히 진행 중이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-09T22:30:51+09:00",
+    "collected_at": "2026-12-16T08:01:02+09:00",
     "importance": 2
   },
   {
@@ -32338,22 +32354,6 @@
     "summary": "대구 중구가 침체된 건설경기 속에서 지역 건설업체의 경쟁력 강화를 위해 민간건설사와의 상생협력 기반 마련에 나섰다. 구청이 주도적으로 지역업체와 대형 민간건설사업장을 연결하는 협력 방안을 모색하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-11T13:39:56+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대구 중구, 민간건설현장 지역업체 하도급 참여 확대 모색 - breaknews.com",
-    "link": "http://www.breaknews.com/1259029",
-    "description": "이번 간담회는 고금리와 건설경기 침체로 어려움을 겪고 있는 지역 건설업체에 더 많은 수주 기회를 제공하고, 지역 건설산업에 활력을 불어넣기 위해 마련됐다....",
-    "published_at": "2026-12-11T13:20:00+09:00",
-    "cluster_id": "f11c",
-    "publisher": "breaknews.com",
-    "title_clean": "대구 중구, 민간건설현장 지역업체 하도급 참여 확대 모색",
-    "summary": "대구 중구가 고금리와 건설경기 침체로 어려움을 겪는 지역 건설업체의 수주 기회 확대를 위해 민간건설현장의 하도급 참여 확대를 모색하는 간담회를 개최했다. 이는 지역 건설산업에 활력을 불어넣기 위한 시책이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-11T13:30:18+09:00",
     "importance": 2
   }
 ]
