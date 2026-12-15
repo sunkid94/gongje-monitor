@@ -6052,6 +6052,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "K조선 수주액 HD현대·삼성重·한화오션 순… 고부가 선종이 성적 갈랐... - dt.co.kr",
+    "link": "https://www.dt.co.kr/article/12100815?ref=naver",
+    "description": "국내 조선 빅3(HD현대중공업, 한화오션, 삼성중공업)가 호황을 맞아 수주 목표를 채울 것으로 전망하는 가운데, 올해 연말까지 추가 수주가 없다면 삼성중공업의 누적 수주액이 한화오션의 누적 수주액을 앞지를...",
+    "published_at": "2026-12-15T18:36:00+09:00",
+    "cluster_id": "f1c7",
+    "publisher": "dt.co.kr",
+    "title_clean": "K조선 수주액 HD현대·삼성重·한화오션 순… 고부가 선종이 성적 갈랐...",
+    "summary": "국내 조선 빅3가 호황을 맞아 수주 목표 달성을 전망하고 있으며, 고부가 선종 수주 실적이 각사의 성과를 좌우하는 것으로 분석된다. 현재까지 HD현대중공업, 삼성중공업, 한화오션 순으로 수주액이 집계되고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-15T18:52:13+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22036,20 +22052,20 @@
     "importance": 2
   },
   {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
+    "keyword": "스마트건설",
+    "category": "신기술",
     "is_company": false,
-    "title": "롯데건설, 내년 주요 11곳 준공…공사비 9000억 회수 가능성은 - bloter.net",
-    "link": "https://www.bloter.net/news/articleView.html?idxno=680867",
-    "description": "롯데건설이 내년 대규모 사업장 준공을 계기로 현금창출력 회복에 나선다. 내년 준공 예정인 주요 사업장 11곳의 공사미수금과 미청구공사는 9000억원에 육박한다. 롯데건설은 주요 주택사업장의 양호한 분양 실적을...",
-    "published_at": "2026-12-09T17:40:00+09:00",
-    "cluster_id": "6a29",
-    "publisher": "bloter.net",
-    "title_clean": "롯데건설, 내년 주요 11곳 준공…공사비 9000억 회수 가능성은",
-    "summary": "롯데건설이 내년 11곳 주요 사업장 준공을 통해 약 9000억원의 공사미수금과 미청구공사를 회수할 계획이다. 주택사업장의 양호한 분양 실적을 바탕으로 현금창출력 회복에 나선다.",
+    "title": "기업혁신대상 23개사 시상… BGF리테일 대통령상·다수는 AI 전환 - biztribune.co.kr",
+    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364443",
+    "description": "AI·드론·로보틱스 등 스마트건설 기술의 현장 적용도 확대했다. 이근우 제주항공 준법경영팀장(사진 오른쪽에서 세번째)이 12월 14일 대한상공회의소와 산업통상부 주관으로 대한상공회의소 국제회의장에서 열린...",
+    "published_at": "2026-12-15T18:40:00+09:00",
+    "cluster_id": "9970",
+    "publisher": "biztribune.co.kr",
+    "title_clean": "기업혁신대상 23개사 시상… BGF리테일 대통령상·다수는 AI 전환",
+    "summary": "정부가 주관한 기업혁신대상에서 BGF리테일이 대통령상을 수상했으며, AI·드론·로보틱스 등 스마트건설 기술의 현장 적용이 확대되고 있다. 건설업계에서 AI 전환과 혁신 기술 도입이 활발히 추진 중이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-09T17:51:15+09:00",
-    "importance": 3
+    "collected_at": "2026-12-15T18:52:13+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설경기",
@@ -32336,22 +32352,6 @@
     "title_clean": "[부안군] ㈜메이저스마트건설 황일호 대표, 고향사랑기부금 500만 원 기탁",
     "summary": "메이저스마트건설 황일호 대표가 부안군에 고향사랑기부금 500만 원을 기탁했으며, 지난해 250만 원에 이어 2년간 총 750만 원을 기부했다. 재생에너지 융복합지원사업 참여를 통해 지역 에너지 비용 절감과 지역 발전에 기여하고 있다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-11T11:35:26+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "모듈러 건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[굿모닝! 11일 건설업계 소식] 대우건설·DL이앤씨·중흥그룹·부영그룹·SM그룹·LH - 굿모닝경제",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QZFRkSS1udGN4WGEwUzZMdmdka01ZY0FDbF8zSmtWTEJ4LV9xYkpZUU50YkNXeWpMUnlLMjNvZVB1T0RlLUtRMVdFY1g1U1dndVZzdy1RVW95Q2ZlM2dUVzVHa0s1WnROSzl5SA?oc=5",
-    "description": "대우건설은 데이터센터 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 협력을 위한 업무협약을 체결했다. 양사는 모듈러 데이터센터 기술과 표준모델을 공동 개",
-    "published_at": "2026-12-11T11:03:29+09:00",
-    "cluster_id": "4854",
-    "publisher": "굿모닝경제",
-    "title_clean": "[굿모닝! 11일 건설업계 소식] 대우건설·DL이앤씨·중흥그룹·부영그룹·SM그룹·LH",
-    "summary": "대우건설이 데이터센터 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 협력을 위한 업무협약을 체결했다. 양사는 모듈러 데이터센터 기술과 표준모델을 공동 개발하여 새로운 사업 기회를 모색하고 있다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-11T11:35:26+09:00",
     "importance": 2
   }
