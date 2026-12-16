@@ -22120,6 +22120,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "공공 건설현장 안전평가 개선…미흡 비중 17.7%p↓ - issuenbiz.com",
+    "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82725",
+    "description": "/사진=연합뉴스  공공 건설현장의 안전관리 수준이 전반적으로 개선됐다. 올해 안전관리 평가에서 '미흡' 이하 등급을 받은 참여자 비중은 23.0%로 전년보다 17.7%포인트 하락했다. 전체 평균 점수도 71.94점으로 1년 새 3....",
+    "published_at": "2026-12-16T13:18:00+09:00",
+    "cluster_id": "69ee",
+    "publisher": "issuenbiz.com",
+    "title_clean": "공공 건설현장 안전평가 개선…미흡 비중 17.7%p↓",
+    "summary": "공공 건설현장의 안전관리 수준이 전년 대비 크게 개선되어 '미흡' 이하 등급 비중이 23.0%로 17.7%포인트 하락했다. 전체 평균 점수도 71.94점으로 상승하며 안전관리 실적이 향상되었다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-16T13:26:32+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "보령시, 최대 숙원사업인‘보령~대전 고속도로’도로정책심의위원회 통과 제3차 고속도로 건설계획 반영 청신호 - 투데이플러스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTWNlbXdQdzFZTHkxUHdwZEt3YUVnZ1lOaHhwT0JDN0ZiYTExOW1tNWpjaXBLMDFfaWszNXJUdVRTSWFSM2JUbnkzamE5SW1Hb18xMTdpRlcwVW1CSlBxUG01T1VEUHFZ?oc=5",
+    "description": "충청남도 보령시의 최대 숙원사업이자 서해안과 충청 내륙을 잇는 동·서축 간선교통망인 ‘보령~대전 고속도로’가 국토교통부 도로정책심의위원회 심의를 통과하면서 ‘제3",
+    "published_at": "2026-12-16T11:38:04+09:00",
+    "cluster_id": "2dd4",
+    "publisher": "투데이플러스",
+    "title_clean": "보령시, 최대 숙원사업인‘보령~대전 고속도로’도로정책심의위원회 통과 제3차 고속도로 건설계획 반영 청신호",
+    "summary": "보령시의 숙원사업인 '보령~대전 고속도로'가 국토교통부 도로정책심의위원회 심의를 통과하여 제3차 고속도로 건설계획에 반영될 예정이다. 이는 서해안과 충청 내륙을 연결하는 동·서축 간선교통망 구축으로 지역 발전을 도모하는 사업이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-16T13:26:32+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32326,37 +32358,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-12T00:44:31+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "전남광주특별시, 대표도서관 붕괴 1주기…공공건설 안전관리 전면 강화 - m-i.kr",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030157",
-    "description": "사고 재발 방지를 위한 공공건설현장 안전관리체계도 강화한다. 시공사가 책임지고 건설사업관리단이 확인하며 발주청이 검증하는 단계별 책임체계를 구축하는 것이 핵심이다. 시공사에는 하도급업체의 부실시공에 따른...",
-    "published_at": "2026-12-12T00:32:00+09:00",
-    "cluster_id": "7bf2",
-    "publisher": "",
-    "title_clean": "전남광주특별시, 대표도서관 붕괴 1주기…공공건설 안전관리 전면 강화 - m-i.kr",
-    "summary": "전남광주특별시가 대표도서관 붕괴 사고 1주기를 맞아 공공건설 안전관리를 전면 강화한다. 시공사-건설사업관리단-발주청의 단계별 책임체계를 구축하고 하도급업체 부실시공에 대한 감시를 강화하는 방향으로 추진 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-12T00:40:03+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "광주대표도서관 붕괴 1주기… 전남광주, 공공건설 안전 책임 강화 - 천지일보",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSV9ZdnFQRE92SV9KMFpxQjFIOTFNWXdaS1FtWkRaSWFOeTlGZFNfNjJBc01DRWZZbWpLeWRIajExblI2aTE4WXNzTkZFS0Q3c1B2Tkt1RE9rTWFRSEJjMFk0ajRUNjdGMnc?oc=5",
-    "description": "[천지일보 광주=이미애 기자] 광주대표도서관 붕괴사고 현장에 흰 국화가 한 송이씩 놓였다. 노동자 4명이 일터에서 목숨을 잃은 지 1년. 11일 추모객들은 고개를 숙여 희생자들을 기렸다.민형배 전남광주통합특별시장은 추모사에서 “일을 마치고 무사히 가족의 품으로 돌아가셨어야 할 분들이다",
-    "published_at": "2026-12-11T23:41:22+09:00",
-    "cluster_id": "0efe",
-    "publisher": "천지일보",
-    "title_clean": "광주대표도서관 붕괴 1주기… 전남광주, 공공건설 안전 책임 강화",
-    "summary": "광주대표도서관 붕괴사고 1주기를 맞아 추모행사가 열렸다. 사고로 노동자 4명이 사망했으며, 전남광주통합특별시장은 공공건설 안전 책임 강화를 강조했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-12T00:34:51+09:00",
-    "importance": 4
   }
 ]
