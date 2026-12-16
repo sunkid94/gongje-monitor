@@ -22273,6 +22273,38 @@
     "importance": 4
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "경북 '광역.생활 교통망' 대폭 확충...국가계획 22개 반영 - tbc.co.kr",
+    "link": "https://www.tbc.co.kr/news/view?pno=20261216171145AE00273&id=214656",
+    "description": "[기자] 2030년까지 국토교통부 건설계획에 반영된 경북 지역 고속도로는 모두 7곳입니다. 신설되는 고속도로는 영덕∼울진 63km와 경주~포항 31.2km, 경산∼울산 50.5km 등 3개 노선입니다. 영덕∼울진 구간은 3조7천여 억...",
+    "published_at": "2026-12-16T21:20:00+09:00",
+    "cluster_id": "e66a",
+    "publisher": "tbc.co.kr",
+    "title_clean": "경북 '광역.생활 교통망' 대폭 확충...국가계획 22개 반영",
+    "summary": "경북지역 2030년까지 고속도로 7개 노선이 국토교통부 건설계획에 반영되며, 영덕~울진, 경주~포항, 경산~울산 등 3개 신규 노선이 추진된다. 영덕~울진 구간은 3조7천억 규모로 건설시장 확대가 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-16T21:25:05+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "서울시의원 18명, 제18회 '우수의정대상' 수상…현장 중심 의정활동 성... - ngonews.kr",
+    "link": "https://www.ngonews.kr/news/articleView.html?idxno=246248",
+    "description": "교통안전과 지역 생활환경 개선 교통위원회 김회근 의원(더불어민주당·광진1)은 교통 및 건설현장 안전관리 개선과 지역 발전을 위한 활동으로 수상했다. 김 의원은 서울교통공사의 계약·입찰 기준 정비와 안전시설 설치...",
+    "published_at": "2026-12-16T21:16:00+09:00",
+    "cluster_id": "a9b0",
+    "publisher": "ngonews.kr",
+    "title_clean": "서울시의원 18명, 제18회 '우수의정대상' 수상…현장 중심 의정활동 성...",
+    "summary": "서울시의원 18명이 제18회 우수의정대상을 수상했으며, 교통위원회 김회근 의원은 교통 및 건설현장 안전관리 개선 활동으로 수상했다. 서울교통공사 계약·입찰 기준 정비와 안전시설 설치 등을 추진했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-16T21:25:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32334,38 +32366,6 @@
     "summary": "LX하우시스가 열전도율을 개선하면서 두께를 10% 줄인 페놀폼(PF) 단열재 신제품 '단열재 프리미엄'을 출시했다. 고성능과 경량화를 동시에 구현한 제품으로 건설 현장의 시공 효율성 향상을 기대할 수 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T10:49:19+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "수주 75% 늘었는데 일자리는 줄었다… 건설업 고용 한파 30개월째 - kmaeil.com",
-    "link": "https://www.kmaeil.com/news/articleView.html?idxno=662009",
-    "description": "국토교통부 건설산업지식정보시스템에 따르면 올해 들어 지난 12일까지 건설업 폐업신고는 4940건으로 지난해 같은 기간(3317건)보다 48.9% 증가했다. 지난해 연간 폐업신고 건수인 3644건도 이미 넘어섰다. 공사비...",
-    "published_at": "2026-12-14T10:28:00+09:00",
-    "cluster_id": "d24f",
-    "publisher": "kmaeil.com",
-    "title_clean": "수주 75% 늘었는데 일자리는 줄었다… 건설업 고용 한파 30개월째",
-    "summary": "건설업 수주는 75% 증가했으나 고용은 30개월째 감소 추세를 보이고 있다. 올해 폐업신고가 지난해 연간 폐업건수를 이미 초과하며 건설업계의 구조적 위기가 심화되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-14T10:38:59+09:00",
-    "importance": 5
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대전시, 올해 특교세 466억원 확보했다…96개 사업 추진 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261214_0003907495",
-    "description": "대전시 관계자는 \"확보한 특별교부세를 내년 추가경정예산(추경)에 신속히 반영하고 사업별 사전 행정절차를 조속히 이행, 공사 발주 및 집행 시기를 최대한 앞당겨 지역 건설경기 활성화에 기여할 방침\"이라고...",
-    "published_at": "2026-12-14T10:33:00+09:00",
-    "cluster_id": "8570",
-    "publisher": "newsis.com",
-    "title_clean": "대전시, 올해 특교세 466억원 확보했다…96개 사업 추진",
-    "summary": "대전시가 올해 특별교부세 466억원을 확보하여 96개 사업을 추진한다. 시는 추경에 신속히 반영하고 공사 발주 시기를 앞당겨 지역 건설경기 활성화에 나설 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T10:38:59+09:00",
     "importance": 2
   }
 ]
