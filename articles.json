@@ -6290,6 +6290,22 @@
     "importance": 5
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "IPARK현대산업개발, 양천구 신월7동1구역 2579세대 재개발 9375억원 수주…누적 6조1612억원 - 데일리하우징",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yRksySHktbDFRMllsbnlQVVFqbGdrUjRqVjZUUEJ6a1FKVEZYQ29UVUhGb2Z0ZmRZcDN0MXkyeEltOWFFRV95Y0lxbUZfc2puUTJGb3hyemdtM21hS2pqVnFILVRqdnRlRzREcQ?oc=5",
+    "description": "IPARK현대산업개발이 서울 양천구 신월7동1구역 재개발사업 시공권을 확보했다. 공사비는 9375억원이다. 이번 수주로 회사의 올해 도시정비사업 누적 수주액은 6",
+    "published_at": "2026-12-16T16:19:38+09:00",
+    "cluster_id": "ac39",
+    "publisher": "데일리하우징",
+    "title_clean": "IPARK현대산업개발, 양천구 신월7동1구역 2579세대 재개발 9375억원 수주…누적 6조1612억원",
+    "summary": "IPARK현대산업개발이 서울 양천구 신월7동1구역 재개발사업 시공권을 확보하고 9375억원 규모의 계약을 체결했다. 올해 도시정비사업 누적 수주액이 6조1612억원에 도달하며 건설사의 수주 실적이 증가하는 추세를 보이고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T02:30:04+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22274,19 +22290,19 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설수주",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "산단은 첨단화하는데 새 아파트는 줄었다···서부산 배후 주거지 사하... - smartbizn.com",
-    "link": "https://www.smartbizn.com/news/articleView.html?idxno=162166",
-    "description": "대우건설은 이달 부산 사하구 괴정동 일원에서 '괴정역 푸르지오 더 센트럴'을 분양할 예정이다. 괴정3구역 주택재건축 정비사업으로 조성되는 단지로, 지하 2층~지상 26층, 7개 동, 총 757가구 규모다. 이 가운데...",
-    "published_at": "2026-12-10T16:44:00+09:00",
-    "cluster_id": "3cab",
-    "publisher": "smartbizn.com",
-    "title_clean": "산단은 첨단화하는데 새 아파트는 줄었다···서부산 배후 주거지 사하...",
-    "summary": "대우건설이 부산 사하구 괴정동에서 '괴정역 푸르지오 더 센트럴' 아파트 757가구를 분양한다. 산업단지 첨단화에도 불구하고 배후지역 신규 주택공급은 감소 추세를 보이고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-10T16:50:45+09:00",
+    "title": "대우건설, 목동 신시가지 재건축 첫 수주…신월시영 동시 수주로 2조4350억원 - 데일리하우징",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FY0VUQUtYVGwxYzFjSVA0QUFPRXhtbl8zMzlGZF9zaEVaRjFuZjMxSDJwdTB1cUxFRWpZN2hHRHFxOTVzSjhpWHBqZ3YzLWhscmFpaGRsbmE0NWdKRlo2dHJtbVIyNk5sVVJVUw?oc=5",
+    "description": "대우건설이 서울 양천구 목동8단지와 신월시영아파트 재건축 시공권을 동시에 확보했다. 두 사업의 공사비는 2조4350억원이다. 대우건설이 목동 신시가지 재건축 사업",
+    "published_at": "2026-12-16T15:09:00+09:00",
+    "cluster_id": "6f01",
+    "publisher": "데일리하우징",
+    "title_clean": "대우건설, 목동 신시가지 재건축 첫 수주…신월시영 동시 수주로 2조4350억원",
+    "summary": "대우건설이 서울 양천구 목동8단지와 신월시영아파트 재건축 사업의 시공권을 동시에 확보하며 총 2조4350억원 규모의 수주를 달성했다. 목동 신시가지 재건축 사업에서의 첫 수주로 건설사의 수주 실적 증대를 의미한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T02:30:04+09:00",
     "importance": 2
   },
   {
@@ -32350,22 +32366,6 @@
     "title_clean": "속초시 중앙동 재개발, HUG 보증심사 통과",
     "summary": "속초시 중앙동 재개발 사업이 HUG 보증심사를 통과하면서 주민 이주 단계로 진입했다. 지방 건설경기 침체 속에서도 자금 조달이 가능해지면서 정비사업 추진에 긍정적 신호를 보이고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-14T11:10:07+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "가덕도신공항, 설계 단계부터 안전성 검증 강화…국토안전관리원 기술... - etoday.co.kr",
-    "link": "https://www.etoday.co.kr/news/view/2660273",
-    "description": "안전관리원은 설계안전성에 대한 기술 자문과 건설현장 안전·품질 점검을 지원하고 사업 참여자들의 기술 역량을 높이기 위한 분야별 전문교육을 제공할 예정이다. 건설 과정에서 위험요인을 체계적으로 관리하기 위한...",
-    "published_at": "2026-12-14T11:02:00+09:00",
-    "cluster_id": "f87a",
-    "publisher": "etoday.co.kr",
-    "title_clean": "가덕도신공항, 설계 단계부터 안전성 검증 강화…국토안전관리원 기술...",
-    "summary": "국토안전관리원이 가덕도신공항 사업에서 설계 단계부터 안전성 검증을 강화하기로 했다. 기술 자문, 현장 점검, 전문교육 등을 통해 건설 과정의 위험요인을 체계적으로 관리할 예정이다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-14T11:10:07+09:00",
     "importance": 2
   }
