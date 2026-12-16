@@ -6103,6 +6103,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[뉴스줌인] 경쟁 안 하면 담합인가…재건축 단독 응찰로 본 건설시장의... - dailypop.kr",
+    "link": "http://www.dailypop.kr/news/articleView.html?idxno=105880",
+    "description": "업계에 따르면 공정위 중점조사기획단은 지난 14일 현대건설, 현대엔지니어링, GS건설, 대우건설, 롯데건설, DL이앤씨, 포스코이앤씨, IPARK현대산업개발, 코오롱글로벌 본사에서 도시정비사업 관련 자료를 확보했다....",
+    "published_at": "2026-12-16T11:50:00+09:00",
+    "cluster_id": "5839",
+    "publisher": "dailypop.kr",
+    "title_clean": "[뉴스줌인] 경쟁 안 하면 담합인가…재건축 단독 응찰로 본 건설시장의...",
+    "summary": "공정위가 현대건설 등 주요 건설사 9곳을 대상으로 도시정비사업 관련 담합 혐의 조사를 진행 중이다. 재건축 사업에서 단독 응찰 등의 경쟁 제한 행위가 적발되면서 건설업계의 투명성 강화 압력이 높아지고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-16T12:01:58+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22082,22 +22098,6 @@
     "publisher": "fieldnews.kr",
     "title_clean": "한국·체코, 두코바니 원전 사업 협력 재약속…한수원도 신규 시공사 선...",
     "summary": "한국과 체코가 두코바니 원전 사업 협력을 재약속하고, 한수원이 기존 시공사 계약 불발 후 신규 시공사 선정을 추진 중이다. 정부는 사업 일정에 영향이 없다는 입장으로, 대규모 원전 건설 프로젝트가 계속 진행될 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-10T10:52:57+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "한국·체코, 두코바니 원전 사업 정상화에 총력…1조 1,500억원 규모 산... - jemin.com",
-    "link": "https://www.jemin.com/news/articleView.html?idxno=851083",
-    "description": "특히 한수원과 대우건설·두산에너빌리티 컨소시엄 사이의 건설공사 계약 협의가 지난 10월 29일 종료됐으며, 11월 20일에는 기존 공동사업 협약도 효력을 마치면서 새로운 시공 체계를 마련해야 하는 상황에 놓였다. 이에...",
-    "published_at": "2026-12-10T10:40:00+09:00",
-    "cluster_id": "52d8",
-    "publisher": "jemin.com",
-    "title_clean": "한국·체코, 두코바니 원전 사업 정상화에 총력…1조 1,500억원 규모 산...",
-    "summary": "한국과 체코가 두코바니 원전 사업 정상화를 추진 중이며, 한수원과 대우건설·두산에너빌리티 컨소시엄 간 건설공사 계약 협의가 10월 29일 종료됐다. 1조 1,500억원 규모의 대형 프로젝트로 새로운 시공 체계 구축이 필요한 상황이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-10T10:52:57+09:00",
     "importance": 2
