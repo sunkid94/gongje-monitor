@@ -22290,6 +22290,22 @@
     "importance": 4
   },
   {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "'중대재해 제로' 태영건설, 3주 새 2명 사망…안전관리 도마 - 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvX0pDMFZCVjNMSGhkU1Mzd1hfN2J5bUpuVWxwUGpYWjhIWGJuNW1hMDdLeV9vSENrcnlSUHZ3SDdsSXJwNkkzZ01KNmJUMFBEcWN6MFBFVFFLU1k?oc=5",
+    "description": "1인당 안전교육 9→5시간·안전관리비 11.1% 감소<br />33일간 현장 사망자 3명…1명은 중대재해 대상 제외 '현장 중대재해 제로'를 내건 태영건설의 공사 현장 2곳에서 3주 사이 노동자 2명이 숨지는 사고가 발생했다. 직원 1인당 안전교육 시간이 줄고 안전관리비 집행액 …",
+    "published_at": "2026-12-17T05:30:00+09:00",
+    "cluster_id": "2c9f",
+    "publisher": "뉴스1",
+    "title_clean": "'중대재해 제로' 태영건설, 3주 새 2명 사망…안전관리 도마",
+    "summary": "태영건설이 '중대재해 제로'를 공언했음에도 불구하고 3주 사이 2명의 노동자가 사망하는 사고가 발생했다. 안전교육 시간 감소와 안전관리비 삭감으로 안전관리 체계가 약화된 것으로 지적되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-17T05:49:52+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32351,22 +32367,6 @@
     "summary": "장기수 천안시장이 성과 중심의 공정한 평가문화 개혁과 함께 지역 건설경기 활성화 대책을 내년 1월 1일부터 시행할 예정이다. 의례적 근무평정 관행을 개선하고 실질적 성과와 업무 역량 기반의 조직문화 정착을 추진한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T11:29:52+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "장기수 천안시장, 공직 평가문화 개선 주문… '성과 중심 인사' 강조 - newscj.com",
-    "link": "https://www.newscj.com/news/articleView.html?idxno=3457254",
-    "description": "지역 건설경기 활성화를 위한 실행 대책 마련도 주문했다. 장 시장은 아파트 건설 과정에서 지역 기업들이 참여할 수 있는 방안을 찾아야 한다며 현장의 의견을 반영한 구체적인 대책을 마련해 내년 1월 1일부터 시행할 수...",
-    "published_at": "2026-12-14T11:20:00+09:00",
-    "cluster_id": "4f3c",
-    "publisher": "newscj.com",
-    "title_clean": "장기수 천안시장, 공직 평가문화 개선 주문… '성과 중심 인사' 강조",
-    "summary": "천안시장이 공직 평가문화 개선과 성과 중심 인사를 주문하고, 지역 건설경기 활성화를 위해 아파트 건설 과정에서 지역 기업 참여 방안을 마련하도록 지시했다. 현장 의견을 반영한 구체적 대책을 2025년 1월부터 시행할 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T11:24:43+09:00",
     "importance": 2
   }
 ]
