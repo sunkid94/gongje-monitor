@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석 - 땅집고",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVlNrMm5hQXBhRWNqa2l1RlozYnVUNEs5VlJnZFR0TWFDNkdHbEVvcFIyd2h6VmpjUVpKUnlYNTZCNkY3SGZONWxiUVdtejE5YWNvWTZsQnczZmJIZ1dHREI2cGtvTkZZc3RXeEVtWHZfVnN0VlpHbFlxMjdnX03SAXNBVV95cUxObm5zLXpNSDNyNmFZSm9Uams5OE1ibzlLeFJPamFfTEJUOVpwcFBMb2pYcTMxallaX21QT3N3RzZGeFZ3dEl4Vkt0UG1ndmI4VjhmNHU4ejBraDRLSDFxUmk2UVNoMXZJd1lZTkxiai1yUEVj?oc=5",
+    "description": "[땅집고] 정부가 주택 공급 확대와 부동산 시장 안정에 속도를 내고 있지만, 청와대에서 국토교통 정책을 전담해 조율하는 국토교통비서관 자리는 5개월째 공석이다. 주택 공급과 부동산 세제, 전월세 시장 안정은 물론 건..",
+    "published_at": "2026-12-16T09:24:44+09:00",
+    "cluster_id": "e68f",
+    "publisher": "땅집고",
+    "title_clean": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
+    "summary": "정부가 주택 공급 확대를 추진 중이나 청와대 국토교통비서관 자리가 5개월째 공석으로 있어 정책 조율 및 추진력이 저하되고 있다. 주택 공급, 부동산 세제, 전월세 시장 안정 등 국토교통 정책의 일관된 추진이 지연될 우려가 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-16T22:45:03+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32350,22 +32366,6 @@
     "summary": "AI 기반 인테리어 기업 컨빌테크가 한국건설기술연구원의 스마트건설 창업 아이디어 공모전에서 원장상을 수상하고 스마트건설지원센터 보육기업으로 선정됐다. 이는 건설업계의 AI·디지털 기술 혁신 추진과 스타트업 생태계 조성 사례를 보여주는 사례다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T11:10:07+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대전시 특별교부세 466억 확보…전년比 93.4% '껑충' - bzeronews.com",
-    "link": "https://www.bzeronews.com/news/articleView.html?idxno=826751",
-    "description": "대전시가 올해 정부 특별교부세를 지난해보다 두 배 가까이 확보하면서 주민 숙원사업 해결과 지역 건설경기 회복에 힘을 싣게 됐다. 대전시는 지난 11일 행정안전부로부터 하반기 특별교부세 271억 원(57개 사업)의...",
-    "published_at": "2026-12-14T10:58:00+09:00",
-    "cluster_id": "8c4f",
-    "publisher": "bzeronews.com",
-    "title_clean": "대전시 특별교부세 466억 확보…전년比 93.4% '껑충'",
-    "summary": "대전시가 올해 특별교부세 466억 원을 확보하여 전년 대비 93.4% 증가했다. 하반기 271억 원이 행정안전부로부터 배정되어 지역 건설사업 추진과 건설경기 회복에 긍정적 영향을 미칠 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T11:04:24+09:00",
     "importance": 2
   }
 ]
