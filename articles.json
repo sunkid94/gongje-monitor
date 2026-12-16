@@ -22290,6 +22290,38 @@
     "importance": 4
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "내년에도 주택시장 위축…건설사 새 먹거리는 데이터센터 - 뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13QXVlaGlKbUx4d1o1NU01RDJBTW1Cb1VvQTRudzJMRlNGY0tkLWdMQmJlY3FBcldMbFJLMkpKS2F6bndzRUN2bXpBeWxNY0xweVdzTC1jeFZDTVZ3Tm1BZNIBeEFVX3lxTE5HN0dlTHppVEMtOW9rLUhvUHNDRGJZU2QwZVd2RmZraGpSYU9rLURiLUtwdk5CcnFTWHpRU00wY3p2a0w0TFJjSWpMdm5Icmt5Zmd2YnFhZUF2SGV6UGNQY05fc2paVWRMRk12Qk5sUk9xUGVXeHMyag?oc=5",
+    "description": "[서울=뉴시스]이연희 기자 = 부동산 업계에서 바라보는 주택시장의 전망은 내년에도 그리 밝지 않다. 이에 주요 건설사들은 AI·로봇·자율주행 등 차세대 산업의 핵심 인프라가 될 데이터센터를 새로운 먹거리로 보고 수주전에 집중하는 움직임을 보이고 있다. 17일 미래에셋증권 보고서에 따르면 11월까지 발표된 국내 AI 데이터센터의 합산 목표 용량은 2035년까..",
+    "published_at": "2026-12-17T05:30:00+09:00",
+    "cluster_id": "15c3",
+    "publisher": "뉴시스",
+    "title_clean": "내년에도 주택시장 위축…건설사 새 먹거리는 데이터센터",
+    "summary": "주택시장 침체로 건설사들이 AI 데이터센터를 새로운 사업 기회로 추진 중이다. 차세대 산업의 핵심 인프라인 데이터센터 수주전에 집중하면서 건설업계의 새로운 성장동력을 모색하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T05:40:00+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[종목 브리핑] 계룡건설산업, 수원당수 공공주택 3208억원 수주 - 비건뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iUTF5UlZzVWVlX0xDOHVZNEVTX0RsSFB5aGQyVERIQVhYWHBhaC01U2g2d2c1UGF6SWFxWHdMNTdHR0VlakpOaE5yNTBpekVFbHIxbk10Z196QnFqYjVMS1JVcEZ3dw?oc=5",
+    "description": "계룡건설산업(013580)은 한국토지주택공사(LH)와 수원 당수지구 공공주택 건설사업 계약을 체결했다고 16일 공시했다. 회사 몫 계약금액은 3208억228만6410원으로 총 계약금액 6290억2409만1000원의 51%에 해당한다. 계약 대상은 수원당수2 B-5·B-7BL과 수원당수 B-4BL의 통합형 민간참여 공공주택 건설사업이다. 경기도 수원시 권선",
+    "published_at": "2026-12-17T05:31:56+09:00",
+    "cluster_id": "830f",
+    "publisher": "비건뉴스",
+    "title_clean": "[종목 브리핑] 계룡건설산업, 수원당수 공공주택 3208억원 수주",
+    "summary": "계룡건설산업이 한국토지주택공사(LH)로부터 수원 당수지구 공공주택 건설사업으로 3208억원 규모의 수주계약을 체결했다. 이는 총 계약금액의 51%에 해당하는 규모로 공공주택 건설 사업 수주를 통한 매출 증대가 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T05:40:00+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32335,38 +32367,6 @@
     "summary": "천안시장이 공직 평가문화 개선과 성과 중심 인사를 주문하고, 지역 건설경기 활성화를 위해 아파트 건설 과정에서 지역 기업 참여 방안을 마련하도록 지시했다. 현장 의견을 반영한 구체적 대책을 2025년 1월부터 시행할 예정이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T11:24:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "장기수 천안시장 \"관행 아닌 성과중심 부서 평가문화 확립\" 주문 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261214_0003907646",
-    "description": "장 시장은 또 이 자리에서 침체된 지역 건설경기를 살리기 위한 구체적인 실행 대책 마련도 지시했다. 그는 \"건설경기가 침체된 상황에서 아파트 건설 과정에 지역 기업들이 참여할 수 있는 방법을 찾아야 한다\"며 \"현장의...",
-    "published_at": "2026-12-14T11:17:00+09:00",
-    "cluster_id": "70cc",
-    "publisher": "newsis.com",
-    "title_clean": "장기수 천안시장 \"관행 아닌 성과중심 부서 평가문화 확립\" 주문",
-    "summary": "천안시장이 부서 평가문화 개선과 함께 침체된 지역 건설경기 활성화를 위해 지역 기업의 아파트 건설 참여 방안 마련을 지시했다. 건설경기 부양을 위한 구체적 실행 대책을 주문한 상황이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T11:24:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "임광현 \"지역화폐·온누리상품권 확대 공급…3조5000억원 설 연휴 조기 ... - thepublic.kr",
-    "link": "https://www.thepublic.kr/news/articleView.html?idxno=331287",
-    "description": "건설경기 활성화와 일자리 창출을 위한 사회간접자본(SOC) 사업도 신속하게 추진한다. 임 실장은 \"건설·토목 예산이 많아야 서민 일자리도 늘어난다\"며 \"국가·광역철도와 GTX, 도시철도 사업을 속도감 있게 집행하고...",
-    "published_at": "2026-12-14T11:08:00+09:00",
-    "cluster_id": "2c16",
-    "publisher": "thepublic.kr",
-    "title_clean": "임광현 \"지역화폐·온누리상품권 확대 공급…3조5000억원 설 연휴 조기 ...",
-    "summary": "정부가 지역화폐와 온누리상품권 확대 공급으로 소비 진작을 추진하고, SOC 사업의 신속한 추진으로 건설·토목 예산을 확대하여 건설 경기 활성화와 일자리 창출을 도모하는 정책을 발표했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T11:15:19+09:00",
     "importance": 2
   }
 ]
