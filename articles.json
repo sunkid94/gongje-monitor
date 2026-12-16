@@ -6137,6 +6137,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "한전, 건식 바이오가스 실증 플랜트 준공…농·임업 부산물을 에너지로... - e-platform.net",
+    "link": "http://www.e-platform.net/news/articleView.html?idxno=107954",
+    "description": "한국전력(사장 김동철)이 지난 15일 나주 신사업기술연구소에서 기후테크 기업 그리네플, 롯데건설과 공동 구축한 국내 최초'건식 혐기소화 바이오가스 실증 플랜트'준공식을 개최했다. 이번 행사에는 김동철 사장과...",
+    "published_at": "2026-12-16T16:48:00+09:00",
+    "cluster_id": "4e96",
+    "publisher": "",
+    "title_clean": "한전, 건식 바이오가스 실증 플랜트 준공…농·임업 부산물을 에너지로... - e-platform.net",
+    "summary": "한국전력이 그리네플, 롯데건설과 함께 나주에 국내 최초 건식 혐기소화 바이오가스 실증 플랜트를 준공했다. 농·임업 부산물을 에너지로 활용하는 신재생에너지 사업으로, 건설·설비 부문의 새로운 프로젝트 기회를 창출할 수 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-16T16:56:13+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22121,20 +22137,20 @@
     "importance": 2
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "한수원, 체코 두코바니 원전사업 협력 확대·시공사 선정 착수 - hidomin.com",
-    "link": "https://www.hidomin.com/news/articleView.html?idxno=733239",
-    "description": "한수원은 지난해 6월 체코 발주사 EDU II와 주계약을 체결한 이후 한국전력기술, 두산에너빌리티 등 팀코리아 참여사와 분야별 계약을 체결하며 사업을 추진해 왔다. 이번 계약으로 종합설계와 원자로설비, 터빈발전기에...",
-    "published_at": "2026-12-10T15:28:00+09:00",
-    "cluster_id": "db39",
-    "publisher": "hidomin.com",
-    "title_clean": "한수원, 체코 두코바니 원전사업 협력 확대·시공사 선정 착수",
-    "summary": "한수원이 체코 두코바니 원전사업에서 종합설계, 원자로설비, 터빈발전기 등 주요 분야 시공사 선정을 착수하며 사업을 본격화하고 있다. 한국전력기술, 두산에너빌리티 등 팀코리아 참여사와 함께 해외 대형 원전 프로젝트를 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-10T15:41:32+09:00",
-    "importance": 2
+    "title": "공공 건설현장 안전관리 개선… '미흡' 이하 비율 17.7%p 감소 - 국토일보",
+    "link": "http://www.ikld.kr/news/articleView.html?idxno=346024",
+    "description": "건설현장의 안전관리 업무를 확인·지도하는 주체로서 관리 역량을 더욱 높일 필요가 있는 것으로 분석됐다. 평가 결과는 공공기관 경영평가에 반영되며 시공자의 경우 시공능력평가액 산정 시 신인도평가 항목으로...",
+    "published_at": "2026-12-16T16:50:00+09:00",
+    "cluster_id": "d5b5",
+    "publisher": "국토일보",
+    "title_clean": "공공 건설현장 안전관리 개선… '미흡' 이하 비율 17.7%p 감소",
+    "summary": "공공 건설현장의 안전관리 평가 결과 '미흡' 이하 비율이 17.7%p 감소하며 개선 추세를 보였다. 다만 관리 주체의 역량 강화 필요성이 지적되었으며, 평가 결과는 공공기관 경영평가와 시공자 신인도평가에 반영될 예정이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-16T16:56:13+09:00",
+    "importance": 3
   },
   {
     "keyword": "건설 노동",
@@ -32342,22 +32358,6 @@
     "summary": "광주대표도서관에서 열린 추모제에서 유족들이 사망자에 대한 답변을 받지 못한 채 추도식을 진행했다. 건설업계 안전 문제와 관련된 사건으로 보여지며, 노동계와 시민사회 관계자들이 참석했다.",
     "sentiment": "negative",
     "collected_at": "2026-12-13T18:48:26+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "\"행정통합 후 대규모 투자, 실질적 경제효과 이어져야\" - jndn.com",
-    "link": "http://www.jndn.com/article.php?aid=1797152680444885029",
-    "description": "광주 상당수 지역이 토지거래허가구역으로 지정되면서 토지와 주택 거래가 제한되고, 실거주 요건 등으로 아파트 거래도 쉽지 않아 미분양 해소와 건설경기 회복에 어려움이 있다는 지적이다. 지역경제 활성화를 위해...",
-    "published_at": "2026-12-13T18:08:00+09:00",
-    "cluster_id": "0161",
-    "publisher": "jndn.com",
-    "title_clean": "\"행정통합 후 대규모 투자, 실질적 경제효과 이어져야\"",
-    "summary": "광주 행정통합 후 토지거래허가구역 지정으로 인해 토지·주택 거래 제한과 실거주 요건이 강화되면서 미분양 해소와 건설경기 회복에 어려움이 발생하고 있다. 지역경제 활성화를 위한 규제 완화 필요성이 제기되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-13T18:13:18+09:00",
     "importance": 4
   }
 ]
