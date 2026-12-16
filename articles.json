@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "한국동서발전, 안전관리 수준평가 최하위 - 울산신문",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84a0VVZHotb3paYTJBN3ctNU94Q213R0kwTnl4NDJfX3pUc3IwRVI0ODZqcUZKX2ROZGRmck1LdlJaWXlpVjlEeE5NUGZzNzRxY09yaE5jMmJNSVhoLUVzU1lvWk5WT0NMWVFCMTZB0gFyQVVfeXFMTXRxSTU5ZWFGenRvaXI2VGcyRGpyLWlNcTRzSEFuRnY3dFdUQ3A4dEFYRkVHc293VUxzT3Y1dFE3SzJEVlFxWVdvRXpMMFRGX005MEVXMjBic3YtRU1ZbGtRdzEyRmRyZWlKTGdRazNSM2tR?oc=5",
+    "description": "전국 공공 건설현장의 안전관리 수준이 지난해보다 개선된 가운데 울산에 본사를 둔 한국동서발전은 정부의 안전관리 수준평가에서 최하위 등급을 받은 것으로 나타났다. 국토교통부가 16일 공개한 2026년 건설공사 참여자 안전관리 수준평가 결과에 따르면 한국동서발전은 발주청 부문에서 5개 평",
+    "published_at": "2026-12-16T20:10:00+09:00",
+    "cluster_id": "240d",
+    "publisher": "울산신문",
+    "title_clean": "한국동서발전, 안전관리 수준평가 최하위",
+    "summary": "한국동서발전이 국토교통부의 2026년 건설공사 참여자 안전관리 수준평가에서 발주청 부문 최하위 등급을 받았다. 전국 공공 건설현장의 안전관리 수준이 개선되는 추세 속에서 한국동서발전의 저조한 평가 결과는 건설업계의 안전관리 강화 필요성을 부각시킨다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-16T22:00:16+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32351,21 +32367,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-14T10:59:34+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "지방 주담대 '스트레스 DSR' 2단계 2027년 6월까지 연장 - dailypop.kr",
-    "link": "http://www.dailypop.kr/news/articleView.html?idxno=105706",
-    "description": "금융위는 지방 부동산·건설경기 여건과 가계부채 영향을 함께 따져 이같이 정했다고 설명했다. 지방 주택담보대출은 2025년 7월 3단계 스트레스 DSR이 시행될 때 3단계 적용이 유예돼 2단계를 적용받아 왔다....",
-    "published_at": "2026-12-14T10:56:00+09:00",
-    "cluster_id": "19f7",
-    "publisher": "dailypop.kr",
-    "title_clean": "지방 주담대 '스트레스 DSR' 2단계 2027년 6월까지 연장",
-    "summary": "금융위가 지방 주담대에 적용되는 '스트레스 DSR 2단계'를 2027년 6월까지 연장하기로 결정했다. 지방 부동산·건설경기 여건을 고려한 규제 유예 조치로, 가계부채 영향을 함께 평가한 결과다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T10:59:34+09:00",
-    "importance": 2
   }
 ]
