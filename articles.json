@@ -22256,6 +22256,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "관광경기 위축·고용 개선세 둔화…제주경제 찬바람 - jemin.com",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=852341",
+    "description": "건설 부문의 경우 10월 제주 건설수주액이 공공(348.2%)과 건축(152.6%) 부문에서 크게 증가했지만 민간 건설이 97.7%나 감소하면서 지난해 같은 기간보다 2.5% 감소했다. 산업활동을 보면 11월 제주 관광객 수는...",
+    "published_at": "2026-12-16T20:10:00+09:00",
+    "cluster_id": "18ed",
+    "publisher": "jemin.com",
+    "title_clean": "관광경기 위축·고용 개선세 둔화…제주경제 찬바람",
+    "summary": "제주경제가 관광경기 위축과 고용 개선세 둔화로 어려움을 겪고 있다. 건설 부문에서 공공과 건축 수주는 증가했으나 민간 건설이 급락하면서 전체적으로 부진을 보였다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-16T20:16:30+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32348,22 +32364,6 @@
     "title_clean": "두산건설, 천호8구역 재개발 수주…올해 누적 수주 6조 돌파",
     "summary": "두산건설이 서울 강동구 천호8구역 재개발 사업의 시공자로 선정되어 올해 누적 수주액이 6조 원을 돌파했다. 건설사의 수주 증가로 업계 수주 실적이 개선되는 긍정적인 신호다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-14T09:59:04+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한파 대비 안전점검, 실질적인 사고 예방으로 이어져야 - 한국안전신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zSVd6STZRekdiUkY4NlhRdVN1WlRVQWhXakhqcUIyOGhYZW9acHhORzg3c0J3cnZUSWxwNlJzdXlCNENhTjkyMUF4SzdsekNUQXVoN1FxOWlZVWo1bTVJZmNta19vYWhm?oc=5",
-    "description": "서울주택도시개발공사(SH)가 겨울철 안전사고 예방을 위해 지난 3일과 8일, 10일 세 차례에 걸쳐 건설 현장 8곳과 준공 후 20년 이상 된 노후 임대주택 단지",
-    "published_at": "2026-12-14T09:15:00+09:00",
-    "cluster_id": "d981",
-    "publisher": "한국안전신문",
-    "title_clean": "한파 대비 안전점검, 실질적인 사고 예방으로 이어져야",
-    "summary": "SH가 겨울철 안전사고 예방을 위해 건설 현장과 노후 임대주택에 대한 안전점검을 실시했다. 한파 대비 실질적인 사고 예방 조치가 필요함을 강조하고 있다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-14T09:59:04+09:00",
     "importance": 2
   }
