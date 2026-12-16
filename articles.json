@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[심층분석] HD건설기계, 북미 발전용 엔진 1조원 수주…AI 데이터센터 전력난이 바꾼 엔진산업 - 뉴스밸류",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FckVCX3htajlhaG9SMk42dzhTdnF6Q2ktc3lRVklQN05LQnhlSlFuQ0dhbURjOV9MQVJmcTctc05aVzA3ZU5DRmVqaFM4dkYwOTFqY1dzc2ZrQl9PcDlCb2dTemNPWjdOZWc?oc=5",
+    "description": "HD건설기계가 북미 발전용 엔진 시장에서 대형 공급계약을 잇달아 확보하면서 건설기계 중심의 사업구조를 전력 인프라 분야로 확장하고 있다. 인공지능(AI) 데이터센",
+    "published_at": "2026-12-16T10:00:00+09:00",
+    "cluster_id": "4cc7",
+    "publisher": "뉴스밸류",
+    "title_clean": "[심층분석] HD건설기계, 북미 발전용 엔진 1조원 수주…AI 데이터센터 전력난이 바꾼 엔진산업",
+    "summary": "HD건설기계가 AI 데이터센터의 전력 수요 증가에 따른 북미 발전용 엔진 시장의 성장으로 1조원대 대형 공급계약을 연속으로 수주하고 있다. 건설기계 중심의 기존 사업구조를 전력 인프라 분야로 다각화하며 새로운 성장동력을 확보하는 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T00:00:14+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32351,21 +32367,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-14T11:10:07+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "두산건설, 천호8구역 수주로 정비사업 6조원 돌파 - 한국주택경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10NGRfbTVxMHJ6SHU3dWhiTmkxOGVmX3FaU3NwRjV1M1pNX0lKRm5rUDlaQUhjakpxNDgtSmFHQjRSTE11T1J4US1PdERUTDg4MjRJUnlPUlQtekFoZ25VaGpYMFF2aFRF?oc=5",
-    "description": "두산건설이 서울 강동구 천호8구역 재개발사업 수주와 함께 정비사업부문 누적실적 6조원을 돌파했다.천호8구역 재개발조합(조합장 배원호)은 지난 12일 시공자 선정",
-    "published_at": "2026-12-14T10:22:40+09:00",
-    "cluster_id": "fb2c",
-    "publisher": "한국주택경제신문",
-    "title_clean": "두산건설, 천호8구역 수주로 정비사업 6조원 돌파",
-    "summary": "두산건설이 서울 강동구 천호8구역 재개발사업을 수주하며 정비사업부문 누적실적 6조원을 돌파했다. 건설업계의 주요 사업 수주 성과로, 정비사업 시장의 지속적 성장을 보여주는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T11:10:07+09:00",
-    "importance": 2
   }
 ]
