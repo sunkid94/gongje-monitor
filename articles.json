@@ -22290,6 +22290,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "시흥시, 지역 건설업계와 상생 방안 논의 - 수도권지역뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13NGpINFJWdGZ5aHdYZE9mLUJKTjdDVFYyOHh3RDRUanRnMVBualZnUGJuejhMM2QtaVlIcUc5ZkdSZEl3RDk3TDRBVENkNWN5YnpZVVdHb2xpbkFHM2JQSzh5V09PYjdB?oc=5",
+    "description": "시흥시(시장 임병택)는 지난 16일 시청 다슬방에서 대한건설협회 경기도회 시흥시협의회와 지역 건설산업 활성화 및 상생 발전을 위한 간담회를 열고, 침체한 건설경기 대응과 지역 업체 지원 방안에 대해 논의했다.이번 간담회는 최근 건설경기 침체로 어려움을 겪고 있는 지역 건설업계의 현장",
+    "published_at": "2026-12-17T07:42:58+09:00",
+    "cluster_id": "6a7d",
+    "publisher": "수도권지역뉴스",
+    "title_clean": "시흥시, 지역 건설업계와 상생 방안 논의",
+    "summary": "시흥시가 침체한 건설경기 극복을 위해 대한건설협회 경기도회 시흥시협의회와 간담회를 개최했다. 지역 건설산업 활성화 및 업체 지원 방안에 대해 논의하며 건설업계의 어려움 해결을 모색했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-17T07:59:43+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "밀양 건설현장 벌목사고…40대 작업자 사망 - 뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOOUtDbXpaRzQxQk5zU0tQVFd4ZVZibE5paXMwd1BnT0QzVjFBZjM2LTd2VkRuTXV6S3ZNV19nU25ueG05bWhycG9wNXJ6bzR4Q3pTR050MGFvclc1Slgzc9IBeEFVX3lxTE5tLTBiU0ZWTVlPTVFpeG1PcXFaa1lfR3pJS2ppVGNjcDlrVGxmcjlCZTJqcUxmYmhqYjlYYnB5dWxSWE03NS1lMGVpb2x4d2ZzVmRaUmI2WkZqSkdPRlFSblNiRnZoQnJfY1JuSGdLZ28wZE9mN21CUA?oc=5",
+    "description": "[밀양=뉴시스] 안지율 기자 = 경남 밀양의 한 창고 신축공사 현장에서 벌목작업을 하던 40대 작업자가 쓰러지는 나무에 맞아 숨지는 사고가 발생해 경찰이 정확한 사고 경위와 현장 안전관리 실태 조사에 나섰다.17일 경찰 등에 따르면 전날 오후 1시44분께 밀양시 상남면의 한 창고 신축공사 현장에서 벌목작업을 하던 40대 남성 A씨가 쓰러진 나무에 맞는 사고..",
+    "published_at": "2026-12-17T07:50:25+09:00",
+    "cluster_id": "b0ed",
+    "publisher": "뉴시스",
+    "title_clean": "밀양 건설현장 벌목사고…40대 작업자 사망",
+    "summary": "경남 밀양의 창고 신축공사 현장에서 벌목작업 중 40대 작업자가 쓰러진 나무에 맞아 사망했다. 경찰이 사고 경위와 현장 안전관리 실태를 조사 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-17T07:59:43+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32335,38 +32367,6 @@
     "summary": "귀뚜라미보일러가 14년 연속으로 '대한민국 100대 브랜드'에 선정되어 종합 40위를 기록했다. 보일러 산업은 에너지 절감 관심 증대와 스마트 난방 기술 수요 확대로 성장 기회를 맞이하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T12:49:57+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대보건설, 공채 18기 19명 수료…경쟁률 49 대 1 - 한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11MUYyeUNPMVlCcVJnWXlzbTY3TWNrUGU2WVVMdHFiWTRET3JCVG9naE5KOXc5X0Z0ZUNKdmw2eXVXNGNweE9iQk5rZWRZTHV4QTVJbnpTN2U3dw?oc=5",
-    "description": "대보건설, 공채 18기 19명 수료…경쟁률 49 대 1, 2주간 입문교육 마치고 현장 배치 최등규 회장 &ldquo;적극적으로 묻고 배우길&rdquo; 건설 경기 부진에도 공채 이어가",
-    "published_at": "2026-12-14T11:55:47+09:00",
-    "cluster_id": "9e81",
-    "publisher": "한국경제",
-    "title_clean": "대보건설, 공채 18기 19명 수료…경쟁률 49 대 1",
-    "summary": "대보건설이 공채 18기 신입사원 19명의 2주간 입문교육을 마치고 현장 배치를 완료했다. 49대 1의 높은 경쟁률을 기록했으며, 건설 경기 부진 속에서도 신규 인력 채용을 지속하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T12:04:40+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "두산건설, 강동 천호8구역 시공권 확보…올해 정비사업 수주 6조 넘어 - 위키리크스한국",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9acnZXRlZoSmJpakloMjBqMlRUd2REQ0ZfSEt4R1RWRjRWZDVsXy1NMVNyZ0pZc1VTNEYxM2dGcHBQZVBDSl9jbnN3QWN4dHJ5czJSNTNlRDIxdGtfM1lOR252MWIxeFYtZVhVcFZUWTE?oc=5",
-    "description": "두산건설이 서울 강동구 천호8구역 재개발사업 시공권을 따내면서 올해 도시정비사업 누적 수주액이 6조원을 넘어섰다. 창사 이래 가장 많은 정비사업 수주 실적이다.두산건설은 지난 12일 열린 천호8구역 재개발조합 시공사 선정 총회에서 시공자로 뽑혔다고 14일 밝혔다. 천호8구역 재개발은 강동구 천호동 166-4번지 일대에 지하 7층~지상 43층 아파트 2개동, 520가구와 근린생활시설을 짓는 사업이다. 공사비는 2301억원가량이다. 공사 기간은 착공 후 50개월이다. 두산건설은 지난 9월 열린 시공사 선정 2차 현장설명회에 혼자 참석했",
-    "published_at": "2026-12-14T10:28:00+09:00",
-    "cluster_id": "3111",
-    "publisher": "위키리크스한국",
-    "title_clean": "두산건설, 강동 천호8구역 시공권 확보…올해 정비사업 수주 6조 넘어",
-    "summary": "두산건설이 서울 강동구 천호8구역 재개발사업 시공권을 확보하여 올해 정비사업 수주액이 6조원을 돌파했다. 이는 창사 이래 최대 규모로, 공사비 2,301억원 규모의 아파트 2개동 520가구 사업이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T11:59:55+09:00",
     "importance": 2
   }
 ]
