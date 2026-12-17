@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "[인사] 국토교통부 - 대한전문건설신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWTlhQUExhTFNqYXZKRVNNUHZtRmVBRjRySEI4ZXB2ZzBTR2xGdW9TcXdQaWFxX3JwWFhFbHc1T2hzY21uenc2ZmI4c3FGYjEyUW1wbHYyWnA0Rnl4NjZWdU5aV3NXWU1p0gFsQVVfeXFMTkk3d0pDcG5IaXV5MjNoSGdlcGVqZVVjV1Q1UUI0WFo2eEhKYjNpeUhueWliem4walo0WHdLektSRkdvTTZDVFBMUFkwN1R2SnBuS3h1ckRmQlg4RUhlS1RJdXdhZ1huOEJQVDJM?oc=5",
+    "description": "◇과장급 전보=△녹색건축과장 김상민 △성평등정책담당관 김리숙 △자동차정책과장 유삼술",
+    "published_at": "2026-12-17T09:58:35+09:00",
+    "cluster_id": "ad5b",
+    "publisher": "대한전문건설신문",
+    "title_clean": "[인사] 국토교통부",
+    "summary": "국토교통부 과장급 인사이동으로 녹색건축과장, 성평등정책담당관, 자동차정책과장 등 3명의 전보가 단행되었다. 건설 관련 부서의 인사 변동이지만 구체적인 정책 방향 변화나 업계 영향은 명시되지 않았다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-17T23:00:51+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32351,21 +32367,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-15T14:52:12+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "가덕도신공항, 설계부터 안전·품질 확보 나선다 - 한국건설신문",
-    "link": "http://www.kscnews.co.kr/news/articleView.html?idxno=37819",
-    "description": "가덕도신공항이 설계 단계부터 전문기관의 기술지원을 받으며 안전한 건설을 추진한다.국토교통부는 이윤상 가덕도신공항건설공단 이사장과 박창근 국토안전관리원 원장, 김태오 국토교통부 가덕도신공항건립추진단장 등이 참석한 가운데 15일 공단 대회의실에서 신공항 건설의 안전·품질 확보를 위한 업무협약(MOU)을 체결했다고 밝혔다.부산광역시 강서구 가덕도 일원에 667만㎡ 규모로 조성되는 가덕도신공항은 육지를 깎고 연약지반이 있는 해역을 매립해 건설하는 대규모 해상 공항 사업이다. 매립 해역의 수심이 깊고 연약지반이 두꺼워 지반 개량 난이도가 높",
-    "published_at": "2026-12-15T14:32:07+09:00",
-    "cluster_id": "d95b",
-    "publisher": "한국건설신문",
-    "title_clean": "가덕도신공항, 설계부터 안전·품질 확보 나선다",
-    "summary": "가덕도신공항이 설계 단계부터 국토안전관리원의 기술지원을 받으며 안전·품질 확보에 나선다. 667만㎡ 규모의 대규모 해상공항 사업으로 연약지반 개량 등 기술적 난제를 전문기관 협력으로 극복하려는 움직임이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T14:44:10+09:00",
-    "importance": 2
   }
 ]
