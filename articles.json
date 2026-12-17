@@ -22290,6 +22290,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "발전용 엔진 수주 잇따르는 HD건설기계···제품군 확대로 성장 가속할까 - 시사저널e",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1taDJrWnJaeUFuRjVWZkdVcThaRk9pNWFXRnZsTUdmOXJWMHlPR2RzQ1hnbkpvbnNtSXExaWNvbXd1UEdWRnFrNE83MGtsY3V6Mm9VSHBDa3pselFkeUhKbjN2dF9zdTBQSUdMQnBPdmNIUdIBdkFVX3lxTFBYNDcwb2Nmc1dqbWkwNDBvQ20xRHJxcVA3N18xZzJHOUhrNVEwMUh3dHYxRWNVTy1ROGRUNnFTSmRxZGdoNTlZVmZrdXhsRGk2aUg3c3dyX3RzQjI2OTVHaGhmN1hRMlR2SHduNzYwbk1SdDJZZGc?oc=5",
+    "description": "[시사저널e=송준영 기자] HD건설기계가 북미 발전용 엔진 시장 공략에 속도를 내고 있다. 인공지능(AI) 데이터센터의 자체 발전설비 수요 증가에 힘입어 최근 석",
+    "published_at": "2026-12-17T15:57:54+09:00",
+    "cluster_id": "36a2",
+    "publisher": "시사저널e",
+    "title_clean": "발전용 엔진 수주 잇따르는 HD건설기계···제품군 확대로 성장 가속할까",
+    "summary": "HD건설기계가 AI 데이터센터의 자체 발전설비 수요 증가에 힘입어 북미 발전용 엔진 시장에서 수주를 잇따르고 있다. 제품군 확대를 통해 성장을 가속화할 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T17:00:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "스마트건설",
     "category": "신기술",
     "is_company": false,
@@ -32352,21 +32368,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-15T10:41:42+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "공사비 상승분 71%가 자재비…\"건설수요 회복 땐 더 뛴다\" - newspim.com",
-    "link": "https://www.newspim.com/news/view/20261215000293",
-    "description": "건설경기 침체에도 올해 들어 9월까지 공사비가 4.5% 상승했다. 공사 물량과 인력 수요가 줄어든 상황에서도 전선·케이블과 경유 등 자재 가격이 뛰면서 공사비를 밀어 올린 것으로 분석됐다. 서울 강동구 한 재건축...",
-    "published_at": "2026-12-15T10:26:00+09:00",
-    "cluster_id": "1051",
-    "publisher": "newspim.com",
-    "title_clean": "공사비 상승분 71%가 자재비…\"건설수요 회복 땐 더 뛴다\"",
-    "summary": "건설경기 침체에도 불구하고 올해 9월까지 공사비가 4.5% 상승했으며, 상승분의 71%가 전선·케이블·경유 등 자재비 인상에서 비롯됐다. 건설수요가 회복되면 공사비 상승이 더욱 가속화될 것으로 예측된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-15T10:36:52+09:00",
-    "importance": 5
   }
 ]
