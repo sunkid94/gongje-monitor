@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "경북도·포항시, 영일만대교 노선 국토부 안에 합의 - 시사일보",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CVm9BMzJoZzdjN0gwZVNsangyM0F5QzZHQTFtYko2Ym9rdlJoNmx4djNhNFdONHN2N21qTDFnUWNxWndoUm5fTm1rRmU?oc=5",
+    "description": "영일만대교 조감도. [경북도 제공] © 경북도와 포항시, 지역 정치권이 노선 갈등으로 장기간 표류했던 포항 영일만대교 건설과 관련해 일부 해상교량",
+    "published_at": "2026-12-17T10:15:00+09:00",
+    "cluster_id": "8e0c",
+    "publisher": "시사일보",
+    "title_clean": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+    "summary": "경북도와 포항시가 장기간 노선 갈등으로 표류했던 영일만대교 건설사업에 대해 국토부 안에 합의했다. 일부 해상교량 구간 노선이 조정되어 사업 추진이 탄력을 받을 전망이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T22:30:35+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32351,21 +32367,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-15T14:36:38+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "12월 전국 주택사업전망지수 10p 하락…수도권·지방 동반 악화 - newspim.com",
-    "link": "https://www.newspim.com/news/view/20261215000627",
-    "description": "건설경기 침체에도 자재 가격이 높은 수준을 유지하는 가운데 철근 생산라인 가동 중단과 레미콘 가동률 저하 등 공급 위축이 이어지면서 자재 확보에 대한 부담도 커진 것으로 분석됐다. [AI Q&A] Q. 12월 전국...",
-    "published_at": "2026-12-15T14:05:00+09:00",
-    "cluster_id": "5a7e",
-    "publisher": "newspim.com",
-    "title_clean": "12월 전국 주택사업전망지수 10p 하락…수도권·지방 동반 악화",
-    "summary": "12월 주택사업전망지수가 10포인트 하락하며 수도권과 지방이 동반 악화했다. 건설경기 침체 속에서도 자재 가격은 고수준을 유지하고 있으며, 철근 생산 중단과 레미콘 가동률 저하 등으로 자재 확보 부담이 증가하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-15T14:11:57+09:00",
-    "importance": 4
   }
 ]
