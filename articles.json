@@ -6290,6 +6290,22 @@
     "importance": 7
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "부산 대연3구역 1천839억 추가 공사비 갈등…입주 연기될까 - yna.co.kr",
+    "link": "https://www.yna.co.kr/view/AKR20261217039300051?input=1195m",
+    "description": "17일 대연3구역 재개발 조합과 시공사에 따르면 '대연 디아이엘' 시공사인 HDC현대산업개발과 롯데건설은 추가 공사비 1천839억원을 요구하며 최근 조합 측에 보낸 공문에서 '추가 공사비 관련 도급계약변경과...",
+    "published_at": "2026-12-17T09:30:00+09:00",
+    "cluster_id": "824f",
+    "publisher": "yna.co.kr",
+    "title_clean": "부산 대연3구역 1천839억 추가 공사비 갈등…입주 연기될까",
+    "summary": "부산 대연3구역 재개발 사업에서 시공사(HDC현대산업개발, 롯데건설)가 1천839억원의 추가 공사비를 요구하며 조합과 갈등 중이다. 추가 공사비 분담 문제로 인해 입주 일정이 연기될 가능성이 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-17T09:34:27+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22274,20 +22290,20 @@
     "importance": 2
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "첨단산업까지 손잡는 한·체코…'원전 신뢰'가 급선무 - newstomato.com",
-    "link": "http://www.newstomato.com/ReadNews.aspx?no=1323776&inflow=N",
-    "description": "한수원은 이날 삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 등 6개사를 대상으로 신규 시공사 선정을 위한 첫 사전설명회를 열었습니다. 체코 현지 설명회를 포함해 총 세 차례 설명회를 거친 뒤...",
-    "published_at": "2026-12-10T17:34:00+09:00",
-    "cluster_id": "5490",
-    "publisher": "newstomato.com",
-    "title_clean": "첨단산업까지 손잡는 한·체코…'원전 신뢰'가 급선무",
-    "summary": "한수원이 체코 원전 사업 수주를 위해 삼성물산, 현대건설 등 6개 대형 건설사를 대상으로 사전설명회를 개최했습니다. 한·체코 협력 확대에 따른 대규모 해외 원전 건설 프로젝트로 국내 건설업계에 수주 기회를 제공하고 있습니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-10T17:41:03+09:00",
-    "importance": 2
+    "title": "건설현장에 자리 잡은 AI CCTV, 조선업계선 '감시' 우려…왜? - newsdream.kr",
+    "link": "http://www.newsdream.kr/news/articleView.html?idxno=124570",
+    "description": "공공부문에서도 AI CCTV를 활용한 건설현장 안전관리 지원에 나서고 있다. 서울시는 지난 4월 중·소형 민간 건축공사장을 대상으로 CCTV에 AI 기술을 접목한 '시각지능 시스템' 지원사업을 추진한 바 있다. AI CCTV를...",
+    "published_at": "2026-12-17T09:30:00+09:00",
+    "cluster_id": "9d54",
+    "publisher": "newsdream.kr",
+    "title_clean": "건설현장에 자리 잡은 AI CCTV, 조선업계선 '감시' 우려…왜?",
+    "summary": "서울시 등 공공부문에서 건설현장 안전관리를 위해 AI CCTV 도입을 추진 중이다. 조선업계에서는 AI CCTV가 감시 수단으로 활용될 수 있다는 우려를 제기하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-17T09:34:27+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
@@ -32352,21 +32368,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-14T13:59:48+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대전시, 올해 특별교부세 466억 원…작년 대비 93.4%↑ - newstnt.com",
-    "link": "https://www.newstnt.com/news/articleView.html?idxno=733914",
-    "description": "특히 도로 개설과 공공시설 건립, 시설물 보수·보강 등 건설 관련 사업이 다수 포함된 만큼 신속한 예산 집행을 통해 지역 건설경기 활성화에도 기여한다는 방침이다.",
-    "published_at": "2026-12-14T13:56:00+09:00",
-    "cluster_id": "884f",
-    "publisher": "newstnt.com",
-    "title_clean": "대전시, 올해 특별교부세 466억 원…작년 대비 93.4%↑",
-    "summary": "대전시가 올해 특별교부세 466억 원을 확보해 전년 대비 93.4% 증액했다. 도로 개설, 공공시설 건립, 시설물 보수·보강 등 건설 관련 사업에 투자해 지역 건설경기 활성화를 도모한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T13:59:48+09:00",
-    "importance": 2
   }
 ]
