@@ -6256,6 +6256,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "대우건설, 수출용신형연구로 핵심 공정 완료…\"원자력 시공력 재입증\" - apnews.kr",
+    "link": "https://www.apnews.kr/news/articleView.html?idxno=3054295",
+    "description": "[사진 = 대우건설] 대우건설이 수출용신형연구로 원자로 건물 축조를 완료하며 고난도 원자력 시설 시공 역량을 다시 한번 입증했다. 상용 원전에서 연구용 원자로, 원전 해체 및 사용후핵연료 저장시설로 이어지는...",
+    "published_at": "2026-12-18T01:28:00+09:00",
+    "cluster_id": "2aca",
+    "publisher": "apnews.kr",
+    "title_clean": "대우건설, 수출용신형연구로 핵심 공정 완료…\"원자력 시공력 재입증\"",
+    "summary": "대우건설이 수출용 신형 연구로의 원자로 건물 축조를 완료하며 원자력 시설 시공 역량을 입증했다. 상용 원전에서 연구용 원자로, 원전 해체 및 사용후핵연료 저장시설 등 다양한 원자력 사업 분야로의 사업 범위 확대를 시사한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-18T01:36:27+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -22235,22 +22251,6 @@
     "publisher": "biz.chosun.com",
     "title_clean": "삼성重·HD현대重, 약 5조원 규모 호주 브라우즈 FPSO 수주 두고 ‘격돌...",
     "summary": "삼성중공업과 HD현대중공업이 호주 우드사이드의 약 5조원 규모 브라우즈 FPSO 수주를 놓고 일본 MODEC·SOFEC 컨소시엄과 경쟁 중이다. 대규모 해양플랜트 수주 기회로 국내 건설업계의 수익성 개선에 긍정적 영향을 미칠 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-11T15:30:23+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 모듈러 데이터센터 사업으로 보폭 확장 - aitimes.com",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218357",
-    "description": "대우건설이 모듈러 데이터센터 사업을 시작하며 데이터센터 시장에서 보폭을 넓힌다. 그동안 참여해 온 개발·시공을 넘어 전력·냉각 설비를 공장에서 미리 만들어 현장에서 조립하는 방식으로 사업 영역을...",
-    "published_at": "2026-12-11T15:18:00+09:00",
-    "cluster_id": "b4fd",
-    "publisher": "aitimes.com",
-    "title_clean": "대우건설, 모듈러 데이터센터 사업으로 보폭 확장",
-    "summary": "대우건설이 모듈러 데이터센터 사업을 신규 사업으로 추진하며 데이터센터 시장 진출을 확대한다. 기존 개발·시공 역할을 넘어 전력·냉각 설비를 공장에서 사전제작하여 현장 조립하는 방식으로 사업 영역을 확장한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-11T15:30:23+09:00",
     "importance": 3
