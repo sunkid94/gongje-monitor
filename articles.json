@@ -22290,6 +22290,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "기성금 회수 늦고···대출금리는 오르고···전문건설업계 자금조달 이중고 - 대한전문건설신문",
+    "link": "https://www.koscaj.com/news/articleView.html?idxno=328092",
+    "description": "건설경기 침체로 공사대금 회수와 자금조달에 어려움을 겪고 있는 건설업체들의 금융비용 부담이 가중될 전망이다. 은행권 기업대출 금리가 상승하는 가운데 건설업 대출잔액도 운전자금을 중심으로 다시 증가하고 있다.한국은행이 발표한 ‘2026년 10월 금융기관 가중평균금리’에 따르면 예금은행의 신규취급액 기준 대출금리는 연 4.64%로 전월보다 0.07%포인트(p) 상승했다. 기업대출 금리는 4.49%에서 4.55%로 올랐다. 대기업 대출금리가 4.37%에서 4.45%로 0.08%p, 중소기업 대출금리는 4.63%에서 4.65%로 0.02%",
+    "published_at": "2026-12-17T17:33:48+09:00",
+    "cluster_id": "4192",
+    "publisher": "대한전문건설신문",
+    "title_clean": "기성금 회수 늦고···대출금리는 오르고···전문건설업계 자금조달 이중고",
+    "summary": "건설경기 침체로 인해 공사대금 회수가 지연되는 가운데 은행권 기업대출 금리가 상승하면서 건설업계의 자금조달 비용 부담이 증가하고 있다. 건설업 대출잔액도 운전자금을 중심으로 다시 늘어나는 추세를 보이고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-17T17:36:06+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32349,22 +32365,6 @@
     "publisher": "kukinews.com",
     "title_clean": "제이씨에프테크놀러지, 日 돌봄시장 진출…LG CNS와 스마트 주거사업 추...",
     "summary": "제이씨에프테크놀러지와 LG CNS가 AI, IoT, 로봇, 헬스케어 기술을 활용한 AI 모듈러 홈 사업으로 일본 돌봄시장 진출을 추진한다. 스마트 주거공간 구축을 통해 건강·안전관리 서비스를 제공할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T11:12:15+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "[건설업계 동향] 현대건설ㆍIPARK현대산업개발ㆍ쌍용건설 (12.15) - weeklytoday.com",
-    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805537",
-    "description": "경영혁신 측면에서는 AI, 드론, 로보틱스 등 스마트건설 기술의 현장 적용을 늘렸다. 주거상품에는 안면인식 비접촉 출입, AI 월패드, 디지털 헬스케어를 접목했다. IPARK현대산업개발 관계자는 \"이번 수상은...",
-    "published_at": "2026-12-15T10:56:00+09:00",
-    "cluster_id": "b47d",
-    "publisher": "weeklytoday.com",
-    "title_clean": "[건설업계 동향] 현대건설ㆍIPARK현대산업개발ㆍ쌍용건설 (12.15)",
-    "summary": "현대건설·IPARK현대산업개발·쌍용건설이 AI, 드론, 로보틱스 등 스마트건설 기술을 현장에 적극 도입하고 있다. 주거상품에 안면인식 출입, AI 월패드, 디지털 헬스케어 등 혁신 기술을 접목하며 경영혁신을 추진 중이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-15T11:12:15+09:00",
     "importance": 2
