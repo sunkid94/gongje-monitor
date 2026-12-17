@@ -22256,6 +22256,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "■12월 18일 (금) 경제 캘린더 - ytn.co.kr",
+    "link": "https://www.ytn.co.kr/_ln/0102_202612180527161336",
+    "description": "■공공 건설현장 안전관리 점검…사망사고 재발 방지 논의 국토교통부가 오늘 국토관리청과 공공기관 등을 대상으로 건설 현장 안전관리 점검 회의를 엽니다. 올해 공공 건설현장에서 발생한 주요 사망사고 사례를...",
+    "published_at": "2026-12-18T05:27:00+09:00",
+    "cluster_id": "4eb1",
+    "publisher": "ytn.co.kr",
+    "title_clean": "■12월 18일 (금) 경제 캘린더",
+    "summary": "국토교통부가 공공 건설현장 안전관리 점검회의를 개최하여 올해 발생한 사망사고 사례를 검토하고 재발 방지 방안을 논의합니다. 건설현장의 안전 규제 강화 및 점검 강화로 이어질 가능성이 있습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-18T05:40:07+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32350,21 +32366,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-15T15:06:36+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "中산 철강 막았더니 車 타고 들어온다…K-철강의 새 복병 [비즈360] - biz.heraldcorp.com",
-    "link": "https://biz.heraldcorp.com/article/10969540?ref=naver",
-    "description": "건설경기 침체로 2020년부터 지난해까지 중국 내 철강 수요가 19% 줄어든 가운데 완성품 수출이 내수 부진을 보완한 셈이다. 우드맥킨지는 이를 자연스러운 경제 발전 과정으로 보면서도 직접수출보다 무역장벽의...",
-    "published_at": "2026-12-15T15:01:00+09:00",
-    "cluster_id": "5387",
-    "publisher": "biz.heraldcorp.com",
-    "title_clean": "中산 철강 막았더니 車 타고 들어온다…K-철강의 새 복병 [비즈360]",
-    "summary": "중국의 건설경기 침체로 내수 철강 수요가 19% 감소한 가운데, 중국이 완성품 수출을 확대하면서 K-철강 산업의 새로운 위협 요소로 부상하고 있다. 직접 수출뿐 아니라 무역장벽 우회 전략까지 추진되는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-15T15:06:36+09:00",
-    "importance": 4
   }
 ]
