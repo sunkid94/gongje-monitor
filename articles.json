@@ -6256,23 +6256,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "[동정] 박용모 대한기계설비건설협회 강원특별자치도회장 외 - kado.net",
-    "link": "https://www.kado.net/news/articleView.html?idxno=2085487",
-    "description": "박용모 대한기계설비건설협회 강원특별자치도회장은 18일 오후 6시 30분 속초 도천삼백식당에서 열리는 속초·고성·양양 회원사 간담회에 참석한다. 오성진 대한전문건설협회 강원특별자치도회장은 18일 오전 11시...",
-    "published_at": "2026-11-18T00:08:00+09:00",
-    "cluster_id": "302a",
-    "publisher": "kado.net",
-    "title_clean": "[동정] 박용모 대한기계설비건설협회 강원특별자치도회장 외",
-    "summary": "대한기계설비건설협회 강원특별자치도회장 박용모 등 건설업계 지도자들이 18일 각각 회원사 간담회, 협의회 회의, 지역 성금 전달 등의 활동을 추진한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-18T00:16:00+09:00",
-    "event_label": "대한기계설비건설협회 강원특별자치도회장 박용모 회원사 간담회 개최",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22270,6 +22253,22 @@
     "summary": "대우건설이 전력·냉각 설비 전문기업 이온과 협력하여 모듈러 AI 데이터센터 사업에 진출한다. 공장 사전제작 후 현장조립 방식으로 건설기간 단축과 품질 향상을 추구하며 AI 데이터센터 시장 공략을 본격화한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-11T15:10:01+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "원전 건설현장 안전지킴이로 나선 ‘누비독’ - 인사이트N파워",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkNRV25nby1XdC1SY1BuSUFZOUJSdUhKTFJxZl9DOHc2Z25acF9QWmVWVm9PaXNUUzJGUWRqZkQzSHp3SFVIMVVlQnRjV3Jya004WUFHWFEzVnFMTVlaUC15eElkUQ?oc=5",
+    "description": "원자력발전소 건설현장의 고위험 작업공간에 사람을 대신해 로봇이 먼저 투입된다. 인공지능(AI)과 로보틱스 기술을 활용해 사고 현장의 위험요인을 신속하게 파악하고 구조 과정에서 발생할 수 있는 2차 피해를 예방하기 위해서다.한국수력원자력은 지난 16일 경북 울진군 신한울 3·4호기 건설현장에서 AI 로보틱스 기술을 활용한 산업안전 사고대응훈련을 실시했다고 밝혔다. 한수원과 시공사, 협력사가 참여한 이번 훈련에서는 4족 보행로봇을 활용해 ▲사고 현장 파악과 구조 ▲응급처치 ▲환자 후송에 이르는 일련의 사고 대응 절차를 점검했다.한수원은",
+    "published_at": "2026-12-18T00:18:23+09:00",
+    "cluster_id": "1c0c",
+    "publisher": "인사이트N파워",
+    "title_clean": "원전 건설현장 안전지킴이로 나선 ‘누비독’",
+    "summary": "한국수력원자력이 울진 신한울 3·4호기 건설현장에서 AI 기반 4족 보행로봇을 활용한 산업안전 사고대응훈련을 실시했다. 고위험 작업공간에서 로봇을 먼저 투입해 사고 현장 파악, 구조, 응급처치, 환자 후송 등 일련의 절차를 점검함으로써 근로자 안전 강화와 2차 피해 예방을 목표로 하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-18T00:30:32+09:00",
     "importance": 2
   },
   {
