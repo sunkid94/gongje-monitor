@@ -6256,6 +6256,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "대우건설, 기장 연구용원자로 건물 축조 완료 - issuenbiz.com",
+    "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82794",
+    "description": "/사진=대우건설  대우건설이 부산 기장군에 건설 중인 수출용신형연구로의 원자로 건물 축조를 완료했다. 토목·건축 골조 공사를 사실상 마무리하고 기계·전기 설비 공사에 본격적으로 착수한다. 대우건설은 17일...",
+    "published_at": "2026-12-18T02:50:00+09:00",
+    "cluster_id": "a069",
+    "publisher": "issuenbiz.com",
+    "title_clean": "대우건설, 기장 연구용원자로 건물 축조 완료",
+    "summary": "대우건설이 부산 기장군의 수출용 신형연구로 원자로 건물 축조를 완료하고 기계·전기 설비 공사로 진행 중이다. 토목·건축 골조 공사를 마무리하고 프로젝트를 단계적으로 진전시키고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-18T02:55:13+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -22238,22 +22254,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-11T15:40:25+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "李대통령 \"두코바니 원전 사업, 차질 없을 것\"…체코 부총리 \"협업 만족... - mt.co.kr",
-    "link": "https://www.mt.co.kr/politics/2026/12/11/2026121115055223887",
-    "description": "최근 한수원이 공사비 산정 방식 등을 둘러싼 이견으로 시공사로 선정했던 대우건설·두산에너빌리티 컨소시엄과의 공동협력 협약을 종료하고 신규 시공사 선정에 나서면서 일각에선 사업 추진에 차질이 빚어지는 것...",
-    "published_at": "2026-12-11T15:20:00+09:00",
-    "cluster_id": "ecbd",
-    "publisher": "mt.co.kr",
-    "title_clean": "李대통령 \"두코바니 원전 사업, 차질 없을 것\"…체코 부총리 \"협업 만족...",
-    "summary": "한수원이 두코바니 원전 사업의 시공사 변경으로 일시적 차질 우려가 있으나, 李대통령과 체코 부총리가 사업 차질 없이 추진될 것임을 확인했다. 대우건설·두산에너빌리티 컨소시엄 대신 신규 시공사 선정 절차가 진행 중이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-11T15:30:23+09:00",
-    "importance": 2
   },
   {
     "keyword": "국토교통부 건설",
