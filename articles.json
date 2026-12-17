@@ -22290,6 +22290,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "임병택 시흥시장, 건설경기 침체에 지역업체 지원 강화…수주 확대·제... - fieldnews.kr",
+    "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33994",
+    "description": "임병택 시흥시장이 건설경기 침체로 어려움을 겪는 지역 건설업체들의 수주 기회를 넓히고 경영 부담을 덜기 위해 관련 조례 개정과 행정절차 개선 등 제도적 지원 방안을 검토하기로 했다. 시흥시는 지난 16일 시청...",
+    "published_at": "2026-12-17T10:46:00+09:00",
+    "cluster_id": "411b",
+    "publisher": "fieldnews.kr",
+    "title_clean": "임병택 시흥시장, 건설경기 침체에 지역업체 지원 강화…수주 확대·제...",
+    "summary": "임병택 시흥시장이 건설경기 침체로 어려움을 겪는 지역 건설업체 지원을 강화하기로 했다. 조례 개정과 행정절차 개선 등을 통해 수주 기회 확대와 경영 부담 경감을 추진할 방침이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T10:50:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32352,21 +32368,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한파·화재 막는다… 부산진해경자청, 대형 건축현장 안전망 집중 점검 - view.asiae.co.kr",
-    "link": "https://view.asiae.co.kr/article/2026121415034130561",
-    "description": "건설현장 안전사고는 사소한 관리 소홀에서 시작되는 경우가 적지 않다. 이번 점검에서 확인된 안전관리 서류 미흡과 자재 관리 문제도 현장에서는 가볍게 넘길 사안이 아니다. 지적 사항을 시정하는 데 그치지 않고 실제...",
-    "published_at": "2026-12-14T15:03:00+09:00",
-    "cluster_id": "747a",
-    "publisher": "view.asiae.co.kr",
-    "title_clean": "한파·화재 막는다… 부산진해경자청, 대형 건축현장 안전망 집중 점검",
-    "summary": "부산진해경자청이 겨울철 한파와 화재 예방을 위해 대형 건축현장의 안전망을 집중 점검하고 있다. 점검 결과 안전관리 서류 미흡과 자재 관리 문제 등이 적발되었으며, 단순 시정을 넘어 실질적 개선을 요구하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-14T15:12:19+09:00",
-    "importance": 4
   }
 ]
