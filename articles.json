@@ -6239,6 +6239,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "두산에너빌리티, 가스터빈 호조에 원전 수주 기대…내년 영업익 30.7% 증... - newsprime.co.kr",
+    "link": "http://www.newsprime.co.kr/news/article.html?no=759754",
+    "description": "유안타증권은 18일 두산에너빌리티(034020)에 대해 가스터빈과 원자력 등 고수익 사업 비중 확대에 따른 실적 개선이 기대되는 가운데 글로벌 원전 기자재 발주가 추가 성장동력으로 작용할 것이라며 투자의견 '매수...",
+    "published_at": "2026-12-18T08:44:00+09:00",
+    "cluster_id": "44bf",
+    "publisher": "newsprime.co.kr",
+    "title_clean": "두산에너빌리티, 가스터빈 호조에 원전 수주 기대…내년 영업익 30.7% 증...",
+    "summary": "두산에너빌리티가 가스터빈과 원전 사업 호조로 내년 영업익 30.7% 증가가 예상된다. 유안타증권은 글로벌 원전 기자재 발주 추가 성장으로 투자의견 '매수'를 제시했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-18T08:49:45+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22223,19 +22239,19 @@
     "importance": 2
   },
   {
-    "keyword": "포스코이앤씨",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "포스코그룹, 2027년 정기 임원인사…실무 임원 중심·안전담당 임원 유... - snmnews.com",
-    "link": "http://www.snmnews.com/news/articleView.html?idxno=578649",
-    "description": "안전 최우선 가치를 실현하고 현장 안전 관리체계에 있어 공백 없는 안전거버넌스를 통한 정책의 일관성, 연속성 및 전문성을 지속 축적한다는 전략하에 포스코, 포스코인터내셔널, 포스코이앤씨, 포스코퓨처엠을...",
-    "published_at": "2026-12-11T16:34:00+09:00",
-    "cluster_id": "716e",
-    "publisher": "snmnews.com",
-    "title_clean": "포스코그룹, 2027년 정기 임원인사…실무 임원 중심·안전담당 임원 유...",
-    "summary": "포스코그룹이 2027년 정기 임원인사를 통해 안전 최우선 가치를 실현하기 위해 현장 중심의 실무 임원을 중심으로 개편하고 안전담당 임원을 확대하는 안전거버넌스 강화 전략을 추진한다.",
+    "title": "승강기 90만대 시대…노후 승강기 더 많아진다 - electimes.com",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=376201",
+    "description": "승강기 설치 대 수 90만대라는 이정표에도 불구하고 건설경기 불황 등의 여파로 승강기 신규 설치 물량이 큰 폭으로 줄면서 노후 승강기 교체 분야가 주목을 받고 있다. 승강기안전공단 엘리데이터 등에 따르면 이달...",
+    "published_at": "2026-12-18T08:42:00+09:00",
+    "cluster_id": "b0d6",
+    "publisher": "electimes.com",
+    "title_clean": "승강기 90만대 시대…노후 승강기 더 많아진다",
+    "summary": "승강기 설치량이 90만대에 도달했으나 건설경기 불황으로 신규 설치 물량이 급감하고 있다. 이에 따라 노후 승강기 교체·유지보수 시장이 새로운 성장 동력으로 주목받고 있다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-11T16:40:14+09:00",
+    "collected_at": "2026-12-18T08:49:45+09:00",
     "importance": 2
   },
   {
@@ -32349,21 +32365,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-15T15:31:41+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "IPARK현대산업개발,디지털 기업혁신으로 산업부 장관상 - cnbnews.com",
-    "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028414",
-    "description": "경영혁신 부문에서는 AI·드론·로보틱스 등 스마트건설 기술의 현장 적용을 넓히고, 안면인식 비접촉 출입 시스템과 AI 월패드, 디지털 헬스케어 등을 주거상품에 접목했다. 임직원 AI 교육과 데이터 기반 현장 관리...",
-    "published_at": "2026-12-15T15:22:00+09:00",
-    "cluster_id": "111e",
-    "publisher": "cnbnews.com",
-    "title_clean": "IPARK현대산업개발,디지털 기업혁신으로 산업부 장관상",
-    "summary": "IPARK현대산업개발이 AI, 드론, 로보틱스 등 스마트건설 기술과 디지털 헬스케어를 현장에 적용하여 산업부 장관상을 수상했다. 건설업의 디지털 혁신 사례로 업계의 기술고도화와 경쟁력 강화를 보여주는 사례이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T15:31:41+09:00",
-    "importance": 2
   }
 ]
