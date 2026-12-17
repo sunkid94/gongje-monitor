@@ -22307,6 +22307,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건설산업 49조원 증발·일자리 16만개 감소…외환위기 여파 이후 최악의... - jemin.com",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=852486",
+    "description": "향후 건설경기의 회복 여부는 주택 공급 확대와 민간 건축 수요 개선, 사회간접자본 투자, 해외 프로젝트 확보 등에 달려 있다. 신규 수주가 실제 착공과 매출로 연결되기까지 일정한 시간이 필요한 산업 특성상...",
+    "published_at": "2026-12-17T12:48:00+09:00",
+    "cluster_id": "bab2",
+    "publisher": "jemin.com",
+    "title_clean": "건설산업 49조원 증발·일자리 16만개 감소…외환위기 여파 이후 최악의...",
+    "summary": "건설산업에서 49조원의 손실이 발생하고 16만개의 일자리가 감소했으며, 이는 외환위기 이후 최악의 상황입니다. 업계 회복은 주택공급, 민간건축 수요, SOC 투자, 해외프로젝트 확보 등에 달려있습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-17T13:00:14+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32353,21 +32369,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-14T17:37:44+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "윤종오 의원, 건설노동자 휴일·연차수당 보장법 발의 - 포인트데일리",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DTTVkRTJzcU5ydHpCVVBMR1lyNjlkajVISlh4NlZNSk5ZWGVWUDlYVkRiYmFDT3JPaDBOTW15NjR5OXFuU2ZHV2pmUDJLQXI3QUlvbzN4VUJqUDBWeWRNMm5rak1XUzEzcWtRVWx2SzLSAXRBVV95cUxNWE5sMnVfcGs0VDVSSDREYVZ2LXdCaUVSVlVBUE5NbC1wNEt5bDZuV2R1emlDNVUwM0JzLXRlMFFzTEZyLXBLY1ByMXV2ZElIY2ZxcDllN2hQZEpkZ0lZVEpLWXprTndybGhWSTZCSVZXMUVTaQ?oc=5",
-    "description": "[포인트데일리 성창훈 기자] 건설공사 도급금액에 건설노동자의 휴일·연차수당을 별도로 반영하고 실제 지급액에 따라 정산하도록 하는 법안이 발의됐다.진보당 원내대표인 윤종오 의원은 건설현장에서 법정수당이 누락되는 문제를 막기 위해 이 같은 내용을 담은 ‘건설산업기본법 일부개정법률안’을 대표발의했다고 14일 밝혔다.윤 의원은 이날 오전 국회 소통관에서 민주노총 전국건설노동조합과 공동 기자회견을 열고 개정안의 취지를 설명하며 조속한 국회 통과를 촉구했다.현행 근로기준법은 노동자의 유급휴일과 연차휴가, 휴일근로에 대한 가산임금 등을 보장하고",
-    "published_at": "2026-12-14T14:56:33+09:00",
-    "cluster_id": "2c74",
-    "publisher": "포인트데일리",
-    "title_clean": "윤종오 의원, 건설노동자 휴일·연차수당 보장법 발의",
-    "summary": "윤종오 의원이 건설공사 도급금액에 노동자의 휴일·연차수당을 별도로 반영하고 실제 지급액에 따라 정산하는 건설산업기본법 개정안을 발의했다. 건설현장의 법정수당 누락 문제를 해결하기 위한 조치로, 민주노총과 공동 기자회견을 열어 국회 통과를 촉구했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-14T17:37:44+09:00",
-    "importance": 4
   }
 ]
