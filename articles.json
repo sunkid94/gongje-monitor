@@ -22256,6 +22256,22 @@
     "importance": 4
   },
   {
+    "keyword": "모듈러 건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "[르포]20분에 한 가구 뚝딱…국내 최대 '모듈러 아파트' 현장 가보니 - 이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVTVKVGdMS3E3OWc2ZmpJQmpLSHRQbkRJVjJUelZoeHA4Z25UVVZ4N1pJVDN1VE1QVTl5TThnSGJOZ0hhWGpPZ2FKZm12cC0xY29NVk5OMjZ4MUNPQWlGa29YanhWT0xrTEVnMmctN1R6N09iTTFtNC1lUWF1WUc1TQ?oc=5",
+    "description": "17일 찾은 세종시 연동면 행정중심복합도시 5-1생활권 L5블록 공공주택 건설 현장. ‘삑삑’ 하는 경고음과 함께 20t이 넘는 철골 주택 모듈이 700t급 크레인에 매달려 올라갔다. 공장에서 제작한 모듈이 운송 차량에서 들어 올려져 건물에 안착하기까지 걸린 시간은 ...",
+    "published_at": "2026-12-18T05:08:02+09:00",
+    "cluster_id": "b897",
+    "publisher": "이데일리",
+    "title_clean": "[르포]20분에 한 가구 뚝딱…국내 최대 '모듈러 아파트' 현장 가보니",
+    "summary": "세종시 행정중심복합도시에서 국내 최대 규모의 모듈러 아파트 건설이 진행 중이며, 공장 제작 모듈을 크레인으로 조립하는 방식으로 20분에 한 가구씩 완성하고 있다. 모듈러 공법은 건설 기간 단축과 효율성 증대를 가능하게 하는 혁신적인 건설 방식이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-18T05:50:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32349,22 +32365,6 @@
     "summary": "합천군이 경남도의 '2026년 지역건설업체 하도급 수주지원 평가'에서 '우수' 등급으로 선정되어 2년 연속 수상했다. 지역건설업체의 하도급 수주 지원을 통해 건설업계 활성화에 기여하고 있음을 인정받았다.",
     "sentiment": "positive",
     "collected_at": "2026-12-15T15:11:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설근로자공제회, 퇴직공제 이행 우수 사업장·기관 65곳 포상 - biz.heraldcorp.com",
-    "link": "https://biz.heraldcorp.com/article/10969924?ref=naver",
-    "description": "장건 건설근로자공제회 이사장은 “어려운 건설경기 속에서도 퇴직공제제도를 성실히 이행해 주신 사업주와 관계기관 담당자분들께 감사드린다”며 “앞으로도 이행 우수사례를 적극 발굴·확산해 사업주의 자발적인...",
-    "published_at": "2026-12-15T15:01:00+09:00",
-    "cluster_id": "9d6f",
-    "publisher": "biz.heraldcorp.com",
-    "title_clean": "건설근로자공제회, 퇴직공제 이행 우수 사업장·기관 65곳 포상",
-    "summary": "건설근로자공제회가 퇴직공제제도를 성실히 이행한 사업장·기관 65곳을 포상했다. 어려운 건설경기 속에서도 제도 이행을 독려하고 우수사례를 확산하기 위한 조치다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T15:06:36+09:00",
     "importance": 2
   }
 ]
