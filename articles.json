@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "현대엔지니어링, 건설신기술 확보·안전경영 강화…에너지 사업 확대 - webeconomy.co.kr",
+    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420963",
+    "description": "복합방수공법 건설신기술 인증…국내외 60여개 현장 적용 현대엔지니어링은 LIP솔루션, CJ대한통운 건설부문과 공동 개발한 'BS(Building Science) 복합방수공법'이 국토교통부 건설신기술 인증을 획득했다고 밝혔다. 이...",
+    "published_at": "2026-12-17T20:26:00+09:00",
+    "cluster_id": "0a9b",
+    "publisher": "webeconomy.co.kr",
+    "title_clean": "현대엔지니어링, 건설신기술 확보·안전경영 강화…에너지 사업 확대",
+    "summary": "현대엔지니어링이 LIP솔루션, CJ대한통운과 공동 개발한 'BS 복합방수공법'으로 국토교통부 건설신기술 인증을 획득했으며, 국내외 60여 개 현장에 적용 중이다. 건설신기술 확보와 안전경영 강화를 통해 에너지 사업을 확대하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T20:40:27+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32351,21 +32367,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-15T13:52:11+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "충북개발공사, LH AI BIM 기술도입 추진 - sedaily.com",
-    "link": "https://www.sedaily.com/article/20126854?ref=naver",
-    "description": "설계 업무의 디지털 전환을 가속화하고 스마트건설 기술 경쟁력을 강화하겠다는 전략이다. 김희식 충북개발공사 본부장은 “첨단 기술을 적극 도입해 설계 품질과 업무 생산성을 높이고, 건설산업 전반의 AI 디지털...",
-    "published_at": "2026-12-15T13:46:00+09:00",
-    "cluster_id": "8a1d",
-    "publisher": "sedaily.com",
-    "title_clean": "충북개발공사, LH AI BIM 기술도입 추진",
-    "summary": "충북개발공사가 AI BIM 기술을 도입하여 설계 업무의 디지털 전환을 추진 중이다. 첨단 기술 도입을 통해 설계 품질 향상과 업무 생산성 증대, 건설산업의 스마트화를 목표로 하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T13:52:11+09:00",
-    "importance": 2
   }
 ]
