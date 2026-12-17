@@ -22273,6 +22273,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "파주시, 건설 현장과 손잡고 지역 경제 살린다 - 동방일보",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96MVR2RVdjR0k0SlZnQ05rc25lbUNGZHc5X0R0U2VYcU1FRVZaMmxPTzJvdGd0d3ZQdjlJUXZnRjEzLVhaUHpHLVFVMGN1WkUxQ2VVaVFNTEFBNGhCMjJnTDZ0WGdNaEVxRThyUmZXN1dBbUE?oc=5",
+    "description": "【동방일보】 이연우 기자 = 파주시는 지난 16일 관내 주택건설공사 사업지 사업주체 및 시공사와 ‘지역건설산업 활성화 및 지역경제 선순환의 기반 마련을 위한 업무협약’을 체결했다고 밝혔다.협약식에는 손배찬 파주시장을 비롯해 파주시 건축주택국장, 주택과장, 관내 주요 건설사업 현장의 사",
+    "published_at": "2026-12-17T21:39:58+09:00",
+    "cluster_id": "2f3d",
+    "publisher": "동방일보",
+    "title_clean": "파주시, 건설 현장과 손잡고 지역 경제 살린다",
+    "summary": "파주시가 관내 주택건설공사 사업주체 및 시공사와 지역건설산업 활성화를 위한 업무협약을 체결했다. 지역 건설업체의 수주 기회 확대와 지역경제 선순환 기반 마련을 목표로 한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T23:40:10+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32351,21 +32367,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-15T14:52:12+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "팔리지 않은 지방 새집 5만 가구…주택업체 연말 전망 ‘뚝’ - metroseoul.co.kr",
-    "link": "https://www.metroseoul.co.kr/article/20261215500625",
-    "description": "주산연은 건설경기 침체로 자재 수요가 줄었지만 가격은 여전히 1년 전보다 높은 수준이라고 설명했다. 자재 생산업체의 수익성이 악화되면서 철근 생산라인 가동 중단과 레미콘 가동률 저하 등 공급 위축도...",
-    "published_at": "2026-12-15T14:40:00+09:00",
-    "cluster_id": "c5ba",
-    "publisher": "metroseoul.co.kr",
-    "title_clean": "팔리지 않은 지방 새집 5만 가구…주택업체 연말 전망 ‘뚝’",
-    "summary": "지방 신규 주택 5만 가구가 미분양되면서 건설경기 침체가 심화되고 있습니다. 자재 수요 감소로 철근 생산 중단, 레미콘 가동률 저하 등 공급 위축이 발생하고 있으며, 자재 가격은 여전히 높은 수준을 유지하고 있습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-15T14:52:12+09:00",
-    "importance": 4
   }
 ]
