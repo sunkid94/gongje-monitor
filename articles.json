@@ -22273,6 +22273,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[공기업 마당] LH·인천공항공사·한국수자원공사·한국철도공사·대한... - m-i.kr",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2032586",
+    "description": "◇대한전문건설협회-양대 노총, 건설산업 노사 상생 협의체 구성 대한전문건설협회(이하 협회)는 17일 한국노총 한국건설산업노동조합연맹, 민주노총 전국건설노동조합과 함께 '건설산업 노사 상생협의체' 제1차 회의를...",
+    "published_at": "2026-12-17T22:32:00+09:00",
+    "cluster_id": "ec9e",
+    "publisher": "",
+    "title_clean": "[공기업 마당] LH·인천공항공사·한국수자원공사·한국철도공사·대한... - m-i.kr",
+    "summary": "대한전문건설협회가 한국노총과 민주노총 산하 건설노조와 함께 '건설산업 노사 상생협의체'를 구성하고 제1차 회의를 개최했다. 건설산업의 노사 갈등 해결과 상생을 위한 협력 체계를 마련한 것으로 보인다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-17T22:40:00+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경북 건설업, 해외 분쟁지역 재건시장서 새 활로 찾는다…2027년 해외진출 기반 구축 - 다경뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfR1dMSzUxTmVObzkxaWtfUVVRWm1yOWs3d0Vtc2xvcDIydjhpd0MwNlFudHYzZnQyRWRWN2xuVkRCLXY1?oc=5",
+    "description": "[다경뉴스=백두산 기자] 국내 건설경기 침체가 장기화하는 가운데 경북 건설업의 새로운 성장 동력으로 해외 분쟁지역 복구·재건시장이 주목받고 있다",
+    "published_at": "2026-12-17T16:21:00+09:00",
+    "cluster_id": "b905",
+    "publisher": "다경뉴스",
+    "title_clean": "경북 건설업, 해외 분쟁지역 재건시장서 새 활로 찾는다…2027년 해외진출 기반 구축",
+    "summary": "국내 건설경기 침체로 경북 건설업이 해외 분쟁지역 복구·재건시장을 새로운 성장 동력으로 추진 중이다. 2027년을 목표로 해외진출 기반 구축을 계획하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-17T22:40:00+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32334,38 +32366,6 @@
     "summary": "건설근로자공제회가 특성화고 연계 건설기능훈련 참여 학생 28명을 대상으로 수기 공모전을 개최한다. 이동형 농막주택과 한옥주택 시공 실습을 통해 건설기능훈련의 성과를 알리고 미래 건설인력 양성에 기여하는 사업이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-15T14:44:10+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "세이지, 한국건설기술연구원장상 수상…AI 안전 모니터링 솔루션으로 중소 현장 안전관리 확대 - 스페셜타임스",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NRFpFVVV3M1B6VWZvTGtvd2NEUlMxVjdERTFMbzRiaU9UckdncjZpYTBUeGZ3Q2dvZl9POVZONU4zNFZHZHctZlZUSHpONDVnQ3N2ZkJSZ0k3S1ViNXphRkVnclVNa0wzZEpiWkZaUU5pRU0?oc=5",
-    "description": "피지컬 AI 기업 세이지(SAIGE, 대표 박종우·홍영석)가 한국첨단안전산업협회가 주관하는 ‘2026 첨단안전산업 제품 및 기술 대상’에서 한국건설기술연구원장상을 받았다고 15일 밝혔다.‘첨단안전산업 제품 및 기술 대상’은 국내 첨단안전산업 제품과 기술의 개발·보급을 장려하고 안전산업",
-    "published_at": "2026-12-15T14:29:28+09:00",
-    "cluster_id": "43a4",
-    "publisher": "스페셜타임스",
-    "title_clean": "세이지, 한국건설기술연구원장상 수상…AI 안전 모니터링 솔루션으로 중소 현장 안전관리 확대",
-    "summary": "AI 기반 안전 모니터링 솔루션 기업 세이지가 한국첨단안전산업협회 주최 '2026 첨단안전산업 제품 및 기술 대상'에서 한국건설기술연구원장상을 수상했다. 이는 건설 현장의 AI 기반 안전관리 기술이 인정받은 사례로, 중소 건설 현장의 안전관리 확대에 기여할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T14:41:15+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "신세계百, 유통대상 안전 유공 부문 초대 수상...안전 인프라 투자 성과 - 팝콘뉴스",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90ajlrX0lkSzBTcUpXS2dTUXdnMVQ5clQ2UmpYRC1WcE1mRGR2UktVMk9iMXZaYV9zb2R5VC1aQ2xncDFmVW9BX2RFWXMtdWhXSHVpaHotWHMxTl9lelByUlYxd1NvUWJtbWhfR3M0UdIBckFVX3lxTFB3UVZTWFo4NFM5ZjVOa0M1NkJRNnBpQ0ZpV0tIZG93MFE4MHdvWWhBRFgzekhoRE5NdXFBRmVjSk04SFl1NER2X1ZfeEJjR0ptUU5iXzREQ2xfRXhCcjhPcGdLdkhRLWxLUjhyY3RQaGoxdw?oc=5",
-    "description": "(팝콘뉴스=김지수 기자) 신세계백화점이 고객과 임직원, 협력사의 안전을 위한 시설 투자와 예방 활동을 인정받았다. 배터리 안전 보관함을 전 점포에 도입하고 인공지능(AI) 기반 시설관리 시스템과 화재 예방 설비를 확충하는 등 사고 발생 이후 대응보다 사전 예방에 무게를 둔 안전관리 체계를 구축한 점이 평가받았다.신세계백화점은 15일 대한상공회의소에서 열린 ‘제31회 한국유통대상’에서 올해 신설된 ‘대규모점포 안전 유공’ 부문 초대 수상기업으로 선정돼 산업통상부 장관 표창을 받았다고 밝혔다.한국유통대상은 산업통상부가 주최하고 대한상공",
-    "published_at": "2026-12-15T13:53:25+09:00",
-    "cluster_id": "8794",
-    "publisher": "팝콘뉴스",
-    "title_clean": "신세계百, 유통대상 안전 유공 부문 초대 수상...안전 인프라 투자 성과",
-    "summary": "신세계백화점이 안전 시설 투자와 예방 활동으로 한국유통대상 '대규모점포 안전 유공' 부문 초대 수상사로 선정되었다. 배터리 보관함, AI 기반 시설관리 시스템, 화재 예방 설비 등 사전 예방 중심의 안전관리 체계 구축이 평가받았다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-15T14:36:38+09:00",
     "importance": 2
   }
 ]
