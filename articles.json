@@ -22188,6 +22188,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "아산시, 삼성 대규모 투자 효과 가시화로 주거·상권·고용시장 활기 - breaknews.com",
+    "link": "http://www.breaknews.com/1261853",
+    "description": "아산시는 삼성의 투자가 일시적인 건설경기 활성화에 그치지 않고 지역경제 전반의 지속적인 성장으로 이어질 수 있도록 상생 정책을 강화하고 있다....",
+    "published_at": "2026-12-19T08:18:00+09:00",
+    "cluster_id": "a1be",
+    "publisher": "breaknews.com",
+    "title_clean": "아산시, 삼성 대규모 투자 효과 가시화로 주거·상권·고용시장 활기",
+    "summary": "아산시가 삼성의 대규모 투자로 인한 건설경기 활성화를 바탕으로 지역경제 전반의 지속적 성장을 도모하고 있다. 주거, 상권, 고용시장 등 다양한 분야에서 긍정적 효과가 나타나고 있으며, 시가 상생 정책을 강화하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-19T08:31:23+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32346,21 +32362,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-16T13:01:57+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "공무원 1만명 세종행, 전세시장 영향은 [뉴스Q] - newsq.co.kr",
-    "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501356",
-    "description": "세종시는 중앙행정기관 이전과 함께 계획도시로 조성됐지만 최근 건설경기 침체와 주택 공급일정 지연 등으로 신규 입주 물량 확보에 어려움을 겪고 있다. 여기에 기존 주택의 임대시장 유입 규모와 전세에서 월세로의...",
-    "published_at": "2026-12-16T12:46:00+09:00",
-    "cluster_id": "8545",
-    "publisher": "newsq.co.kr",
-    "title_clean": "공무원 1만명 세종행, 전세시장 영향은 [뉴스Q]",
-    "summary": "세종시 공무원 1만명 이전에 따른 주택수요 증가가 예상되지만, 건설경기 침체와 주택공급 지연으로 신규 입주 물량 확보가 어려운 상황이다. 전세시장의 월세 전환 추세까지 겹쳐 건설업계의 수익성 악화가 우려된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T12:55:23+09:00",
-    "importance": 4
   }
 ]
