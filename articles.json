@@ -6205,23 +6205,6 @@
     "importance": 5
   },
   {
-    "keyword": "엔지니어링공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "강동구, 다자녀가정 후원 기업에 감사패 - siminilbo.co.kr",
-    "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160287735509280",
-    "description": "18일 구에 따르면 올해 후원에는 (주)농협사료, (주)세스코, (주)농협목우촌, 엔지니어링공제조합, (주)서울승합, 리플래시기술(주), 서울시자동차전문정비조합 카포스 강동구지회, 아름다운가게, 중앙보훈병원 간호사회...",
-    "published_at": "2026-11-18T19:09:00+09:00",
-    "cluster_id": "b4f6",
-    "publisher": "siminilbo.co.kr",
-    "title_clean": "강동구, 다자녀가정 후원 기업에 감사패",
-    "summary": "강동구가 다자녀가정 지원 사업에 참여한 23개 기업·단체에 감사패를 전달했다. 올해 42개 가정에 4460만원을 후원했으며, 2010년 이후 누적 지원액은 10억9200만원에 달한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-18T19:15:07+09:00",
-    "event_label": "엔지니어링공제조합 다자녀가정 지원 사업 참여",
-    "importance": 5
-  },
-  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -22219,6 +22202,22 @@
     "summary": "대우건설이 서울 양천구 목동8단지와 신월시영아파트 재건축정비사업 등 총 2조4350억원 규모의 사업을 하루 만에 수주했다. 이는 건설업계에 긍정적인 대형 수주 사례로 평가된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:02:05+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "건설근로자 장학금, 대학생 150명에 각 200만 원…공제회 직접 지급 첫 학기 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NbUdLZkZRU1NRUlFKSERoNEZ3TnQxUmVVZDNYMzZsNjVLSW1SZzdJN21yMlBTMmR1bDdaMmNrNE1xMmdHZ0I2VDQ3ZTFfVWI4RzJHd2l1UHRaanhMZHNEQVA0dDRvNHM?oc=5",
+    "description": "건설근로자공제회가 올해 2학기 건설 현장 노동자 가족을 위한 대학 장학생으로 150명을 선발했다. 재학 중인 현장 노동자 4명과 자녀 146명으로 나뉜다. 공제회는 18일 서울 명동에서 장학생 90여 명이 참석한 가운데 장학금 수여식을 열었다. 종전에는 한국장학재단에 기탁해 지원했지만 이번 학기에는 선발된 학생 명의의 계좌로 공제회가 직접 보내는 방식으로 바꿨다. 공제회는 모집 단계부터 장학금 전달 주체를 명확히 하고 학생 개인의 계좌로 지급한다고 설명해 왔다.신청 자격은 국내 대학 또는 전문대에 재학하는 현장 노동자와 그 자녀에게",
+    "published_at": "2026-12-18T19:13:00+09:00",
+    "cluster_id": "b48f",
+    "publisher": "제민일보",
+    "title_clean": "건설근로자 장학금, 대학생 150명에 각 200만 원…공제회 직접 지급 첫 학기",
+    "summary": "건설근로자공제회가 2학기 장학금 수여식을 개최하여 현장 노동자와 자녀 150명에게 각 200만 원씩 지급했다. 기존 한국장학재단 기탁 방식에서 공제회가 학생 개인 계좌로 직접 지급하는 방식으로 변경하여 투명성을 강화했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-18T19:37:14+09:00",
     "importance": 2
   },
   {
