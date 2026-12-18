@@ -6188,23 +6188,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "부산시, ‘노후 노유자 시설 그린리모델링 사업’ 5곳 완료… 탄소중립 활성화 - 서프라이즈뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUGsyQkZRZUV2UmY4U2lrZzAzeUlPVnVrWHcwMlcwbmZWcjl6VUo1UGdGOGxURVhhYlBuUW9FNHFtOUhBYUFvbC1JSVozTFhQOXZvUjdDMW9CaG5DZElkczc0ODBCZFpjcGZLZkxR?oc=5",
-    "description": "[서프라이즈뉴스] 부산시는 올해 추진한 ‘노후 노유자 시설 그린리모델링 시범사업’을 통해 부산지역 노후 사회복지시설 5곳에 열회수형 환기장치 6대를 설치했다고 밝혔다.이번 사업은 노인과 아동 등이 이용하는 노유자 시설을 대상으로 노후 건축물의 에너지 성능을 개선하고 쾌적한 실내 환경을 조성하는 한편 그린리모델링에 대한 시민 인식을 높여 녹색건축 활성화와 온실가스 감축에 기여하고자 지난해부터 추진하고 있다.시와 대한기계설비건설협회 부산시회가 함께하는 민관 협력 사업으로 시가 구군 추천과 현장 조사를 거쳐 최종 대상지를 선정하면 협회가",
-    "published_at": "2026-11-19T07:10:34+09:00",
-    "cluster_id": "3180",
-    "publisher": "서프라이즈뉴스",
-    "title_clean": "부산시, ‘노후 노유자 시설 그린리모델링 사업’ 5곳 완료… 탄소중립 활성화",
-    "summary": "부산시가 대한기계설비건설협회와 함께 노후 사회복지시설 5곳에 열회수형 환기장치 6대를 설치하는 그린리모델링 사업을 완료했다. 이는 에너지 성능 개선과 온실가스 감축을 통해 녹색건축 활성화를 추진하는 민관 협력 사업이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-19T07:30:23+09:00",
-    "event_label": "대한기계설비건설협회 노후 노유자 시설 그린리모델링 사업 완료",
-    "importance": 5
-  },
-  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -22203,6 +22186,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:02:05+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "김남국, 민주당 'K국민배당' 신중론… \"성장 과실 나누는 방법 검증해야... - thereport.co.kr",
+    "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94492",
+    "description": "김 의원은 코로나19 당시에는 초저금리와 대규모 유동성 공급, 국내 소비 집중 등 여러 요인이 소비 회복에 영향을 미쳤지만 현재는 환율 불안과 높은 가계부채, 원리금 상환 부담, 건설경기 침체 등이 복합적으로...",
+    "published_at": "2026-12-19T07:34:00+09:00",
+    "cluster_id": "1edb",
+    "publisher": "thereport.co.kr",
+    "title_clean": "김남국, 민주당 'K국민배당' 신중론… \"성장 과실 나누는 방법 검증해야...",
+    "summary": "김남국 의원이 민주당의 'K국민배당' 정책에 대해 신중론을 제기했으며, 현재의 환율 불안, 높은 가계부채, 원리금 상환 부담, 건설경기 침체 등 복합적인 경제 상황을 고려한 검증이 필요하다고 주장했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-19T07:41:25+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
