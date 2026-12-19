@@ -5593,6 +5593,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "韓은 수주 무산, 日은 2조원대 손실인데… 대형 크루즈선 양산 추진하는... - biz.chosun.com",
+    "link": "https://biz.chosun.com/industry/company/2026/12/20/ZVSDZ4JTJBDHTAUKO57OL753YQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "description": "앞서 삼성중공업은 2009년 미국 크루즈선사 유토피아가 추진한 11억달러 규모의 대형 크루즈선 건조 사업에서 단독 계약 대상자로 선정됐으나 선주가 자금을 조달하지 못해 무산됐다. 일본 미쓰비시중공업은 2011년...",
+    "published_at": "2026-12-20T06:01:00+09:00",
+    "cluster_id": "15c6",
+    "publisher": "biz.chosun.com",
+    "title_clean": "韓은 수주 무산, 日은 2조원대 손실인데… 대형 크루즈선 양산 추진하는...",
+    "summary": "한국 삼성중공업은 과거 대형 크루즈선 수주가 선주 자금 부족으로 무산된 반면, 일본 미쓰비시중공업은 수조 원대 손실을 입었음에도 크루즈선 양산을 추진 중이다. 한국 조선업계가 대형 크루즈선 사업의 리스크를 인식하고 있는 상황으로 보인다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T06:03:15+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21575,22 +21591,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-14T15:26:16+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현대산업개발, 신월7동1구역 재개발 수주…올해 정비사업 6조원 돌... - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513880",
-    "description": "IPARK현대산업개발 제공. IPARK현대산업개발이 서울 양천구 신월7동1구역 재개발사업을 수주하며 올해 도시정비사업 누적 수주액 6조원을 넘어섰다. 대형 정비사업 수주를 잇달아 확보한 가운데 연말까지 추가 수주를...",
-    "published_at": "2026-12-14T15:16:00+09:00",
-    "cluster_id": "d2d5",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "IPARK현대산업개발, 신월7동1구역 재개발 수주…올해 정비사업 6조원 돌...",
-    "summary": "IPARK현대산업개발이 서울 양천구 신월7동1구역 재개발사업을 수주하여 올해 도시정비사업 누적 수주액이 6조원을 초과했다. 대형 정비사업 수주를 지속적으로 확보하고 있으며 연말까지 추가 수주를 목표로 하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T15:26:16+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설현장 안전",
