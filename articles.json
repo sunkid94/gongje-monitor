@@ -5610,23 +5610,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, 용인 성가원서 ‘사랑의 김장 나눔’ 봉사 - 중앙뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ibVdVVFpDdVVVVXAta1R1WFZFd3BfVW5fdDY0WmNxWWhZMzh1UWNsbDVkbnprMXBRQ1NBc1lsdDN1V1RtbGFqb3ZIWHlEU2tmZXhPendIclZHdHRzNTJGSFhsTU54Qk5pdkxyd9IBcEFVX3lxTE1mMTd0SUZrNWZyNjh4alZKdWo0RzBvOGpxU0RST0R6V0NtWW1yRVV6eENnaFE1aGJ1Tm54Sy1wb0ZwcGx5UWRtaTFGWFM5Z0dhbHBQZ3YzQnQ1SEg4QjRyOVE4YTRNYzZFOWt3MU10MXQ?oc=5",
-    "description": "[중앙뉴스= 이성중 기자] 건설공제조합(이사장 이석용, 이하 조합))은 지난 16일 경기도 용인시 소재 장애인 거주시설인 사회복지법인 성가원을 찾아 ‘사랑의 김장 나눔’ 봉사활동을 실시했다고 19일 빍혔다.1984년 설립된 성가원은 현재 성인 지적장애인 34명이 생활하고 있는 시설로, 동절기를 앞두고 김장 수급과 월동 준비에 지역사회의 손길이 절실한 곳이다. 조합 임직원으로 구성된 ‘사랑나누리봉사단’은 취약계층의 따뜻한 겨울나기를 돕고 상생의 가치를 실천하기 위해 2009년부터 17년째 성가원과의 인연을 이어오고 있다.이날 봉사단은",
-    "published_at": "2026-11-19T15:37:03+09:00",
-    "cluster_id": "c339",
-    "publisher": "중앙뉴스",
-    "title_clean": "건설공제조합, 용인 성가원서 ‘사랑의 김장 나눔’ 봉사",
-    "summary": "건설공제조합이 경기도 용인시 장애인 거주시설 성가원을 방문하여 '사랑의 김장 나눔' 봉사활동을 실시했다. 조합 임직원 봉사단은 2009년부터 17년째 성가원과의 인연을 이어오며 취약계층의 겨울나기를 돕고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-19T21:56:36+09:00",
-    "event_label": "건설공제조합 사랑의 김장 나눔 봉사활동",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21624,6 +21607,22 @@
     "summary": "대우건설이 서울 양천구 목동8단지와 신월시영아파트 재건축 사업에서 총 2조4000억원 규모의 시공권을 수주했다. 서울 핵심 재건축 시장에서 대형 프로젝트를 연속 수주하며 건설사의 수주 경쟁력을 보여주고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[특별좌담] “목소리는 근거로, 근거는 정책으로…서울, 중장년 경력에... - biz.heraldcorp.com",
+    "link": "https://biz.heraldcorp.com/article/10974872?ref=naver",
+    "description": "반도체 건설현장 안전인력은 기업 요청으로 38시간 과정과 현장실습 3일을 운영했고, 채용기업이 직접 강의했다. 훈련을 먼저 만들고 취업처를 찾은 것이 아니라 채용할 자리가 먼저였다. 경력 위에 기술을 더한 사람들도...",
+    "published_at": "2026-12-19T21:58:00+09:00",
+    "cluster_id": "5d8c",
+    "publisher": "biz.heraldcorp.com",
+    "title_clean": "[특별좌담] “목소리는 근거로, 근거는 정책으로…서울, 중장년 경력에...",
+    "summary": "서울시가 반도체 건설현장 안전인력 양성을 위해 기업 수요 중심의 맞춤형 훈련 프로그램을 운영했다. 채용처를 먼저 확보한 후 38시간 과정과 현장실습으로 경력자에게 기술을 더해 즉시 활용 가능한 인력을 배출했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-19T22:08:42+09:00",
     "importance": 2
   },
   {
