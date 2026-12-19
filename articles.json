@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[캠코 공매] 차주 서울 압구정동 '아파트' 등 압류재산 매각 - shinailbo.co.kr",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096949",
+    "description": "매각 예정가가 감정가의 90%인 물건은 △서울 성동구 용답동 '오피스텔' △경남 함안군 군북면 소포리 '전' △전문건설공제조합 '출자증권' 등 4건이 있다. 감정가 80% 물건은 △경북 영천시 문외동 '숙박시설' △서울...",
+    "published_at": "2026-12-19T12:36:00+09:00",
+    "cluster_id": "bad4",
+    "publisher": "shinailbo.co.kr",
+    "title_clean": "[캠코 공매] 차주 서울 압구정동 '아파트' 등 압류재산 매각",
+    "summary": "캠코가 21~23일 온비드에서 서울 압구정동 아파트 등 압류재산 922건, 1136억원 규모를 공매한다. 감정가의 40~90% 수준으로 책정된 부동산 878건과 동산 44건이 대상이며, 24일 개찰 결과를 발표한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-19T12:39:26+09:00",
+    "event_label": "전문건설공제조합 출자증권 압류재산 공매 대상 포함",
+    "importance": 5
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5879,23 +5896,6 @@
     "sentiment": "neutral",
     "collected_at": "2026-11-19T13:00:38+09:00",
     "event_label": "건설공제조합 사랑의 김장 나눔 봉사활동 진행",
-    "importance": 5
-  },
-  {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, 성가원서 18년째 ‘사랑의 김장 나눔’… 800포기 전달 - 한국건설신문",
-    "link": "http://www.kscnews.co.kr/news/articleView.html?idxno=37661",
-    "description": "건설공제조합 사랑나누리봉사단이 16일 경기도 용인시에 위치한 사회복지법인 성가원을 찾아 소외된 이웃을 위한 ‘사랑의 김장 나눔’ 봉사활동을 펼쳤다.용인 성가원은 1984년 설립된 성인 지적 장애인 거주 시설로 현재 34명이 생활하고 있으며, 동절기를 앞두고 김장과 월동 준비에 지속적인 도움이 필요한 곳이다. 조합은 취약계층의 원활한 겨울나기를 돕고 상생의 가치를 실천하기 위해 2009년부터 매년 성가원을 방문해 김장 나눔을 이어오고 있다.이날 봉사단은 이른 아침부터 절임배추 800포기를 세척하고 물기를 뺀 뒤, 직접 양념을 버무려",
-    "published_at": "2026-11-19T10:29:00+09:00",
-    "cluster_id": "d1a5",
-    "publisher": "한국건설신문",
-    "title_clean": "건설공제조합, 성가원서 18년째 ‘사랑의 김장 나눔’… 800포기 전달",
-    "summary": "건설공제조합 사랑나누리봉사단이 경기 용인시 성가원을 방문하여 지적장애인 거주시설 입소자를 위해 김장 800포기를 담아 전달했다. 2009년부터 18년째 지속해온 이 나눔활동은 취약계층의 겨울나기를 돕고 상생의 가치를 실천하는 사회공헌 사업이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-19T12:30:17+09:00",
-    "event_label": "건설공제조합 성가원서 사랑의 김장 나눔 봉사(18년째)",
     "importance": 5
   },
   {
@@ -21899,6 +21899,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "경기도, 지역건설산업 활성화 총력… 대형건설사 26곳과 업무협약 - m-i.kr",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2033050",
+    "description": "도내에서 생산한 건설자재와 장비 사용, 지역 건설노동자 고용 확대에도 힘을 모으기로 했다. 경기도는 18일 경기도청 북부청사 상황실에서 손임성 경기도 행정2부지사와 대형건설사 26곳, 대한전문건설협회 경기도회...",
+    "published_at": "2026-12-19T12:32:00+09:00",
+    "cluster_id": "eebc",
+    "publisher": "",
+    "title_clean": "경기도, 지역건설산업 활성화 총력… 대형건설사 26곳과 업무협약 - m-i.kr",
+    "summary": "경기도가 대형건설사 26곳과 업무협약을 체결하여 도내 건설자재·장비 사용 확대와 지역 건설노동자 고용 확장을 추진한다. 지역건설산업 활성화를 위한 정부 차원의 적극적인 지원 정책이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-19T12:39:26+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경기도, 지역건설산업 활성화 총력… 대형건설사 26곳과 업무협약 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GbzhMWGdMSk5CZGNEakI5X1pPTmZYS0VEZUlpUUNYMU9xSXEzaGtQeVdpb1JnSXQ0VFhCYjM1Y3RBMlZsdFRkQmgxaEk5d2pUNzZud0hBbVp6dW1WNGM1b2R4Tmg?oc=5",
+    "description": "매일일보 = 강재규 기자 | 경기도 지역 중소 전문건설업체들의 체감 경기 상황이 여전히 깊은 침체에 빠진 가운데 경기도가 현대건설·대우건설·GS건설 등 대형건설사",
+    "published_at": "2026-12-19T12:31:15+09:00",
+    "cluster_id": "d6cb",
+    "publisher": "매일일보",
+    "title_clean": "경기도, 지역건설산업 활성화 총력… 대형건설사 26곳과 업무협약",
+    "summary": "경기도가 현대건설, 대우건설, GS건설 등 대형건설사 26곳과 업무협약을 체결하여 지역 건설산업 활성화에 나섰다. 중소 전문건설업체들의 경기 침체 상황 개선을 위한 정부 차원의 지원 노력이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-19T12:39:26+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32310,22 +32342,6 @@
     "publisher": "매일경제",
     "title_clean": "건설사 안전관리 ‘미흡’ 비중 절반 이하로…호반산업 시공사 유일 최고등급",
     "summary": "국토부 공공 건설공사 안전 평가 결과 안전관리 미흡 비중이 절반 이하로 개선되었으며, 호반산업이 시공사 중 유일하게 3년 연속 최고등급을 획득했다. 반면 LH와 서울시는 최하위 등급을 받아 발주처 간 안전관리 수준 편차가 여전한 것으로 나타났다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-16T13:01:57+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "공공 건설현장 안전관리 개선 속 서울시·LH ‘최하위’…호반산업 ‘매우 우수’ - 이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWX003SWxaS0doMU5qbE1CZ1FKYUd5RmJkY1M0X0E0Mk9GWUtvS3U4R0ZUNnR4TE1kaGVtM29jOFJZZzNOUW9JVW91b05tMXJlTXFuQw?oc=5",
-    "description": "국토부, 공공 건설공사 참여자 357곳 평가‘미흡’ 이하 40.7%→23.0%⋯서울시 2년 연속 최하위호반산업, 시공사 중 유일 ‘매우 우수’▲서울 서초구 한 아",
-    "published_at": "2026-12-16T11:00:00+09:00",
-    "cluster_id": "416c",
-    "publisher": "이투데이",
-    "title_clean": "공공 건설현장 안전관리 개선 속 서울시·LH ‘최하위’…호반산업 ‘매우 우수’",
-    "summary": "국토부가 공공 건설공사 참여 357곳을 평가한 결과, 안전관리 미흡 비율이 40.7%에서 23.0%으로 개선되었으나 서울시와 LH가 2년 연속 최하위를 기록했다. 호반산업은 시공사 중 유일하게 '매우 우수' 등급을 받으며 우수한 안전관리 성과를 입증했다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-16T13:01:57+09:00",
     "importance": 2
