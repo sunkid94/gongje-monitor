@@ -5797,6 +5797,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "집값 하락 속, 송파 7조 정비사업 대기…건설사 수익성 확보 고민 - kpinews.kr",
+    "link": "https://www.kpinews.kr/newsView/1065574704712588",
+    "description": "삼성물산과 GS건설, 롯데건설 등도 관심 업체로 거론되지만 실제 경쟁 성사 여부는 입찰 결과를 지켜봐야 한다. 예정 공사비 1조6642억 원 규모의 오금현대는 삼성물산의 단독 참여가 이어지고 있다. 지난달 25일 첫...",
+    "published_at": "2026-12-19T15:27:00+09:00",
+    "cluster_id": "693f",
+    "publisher": "kpinews.kr",
+    "title_clean": "집값 하락 속, 송파 7조 정비사업 대기…건설사 수익성 확보 고민",
+    "summary": "송파 7조 정비사업이 집값 하락 속에서 진행 중이며, 삼성물산·GS건설·롯데건설 등 대형 건설사들이 참여를 검토하고 있다. 오금현대 프로젝트(1조6642억 원)는 삼성물산의 단독 참여가 계속되고 있으나, 건설사들의 수익성 확보가 과제로 지적되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-19T15:39:28+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21779,22 +21795,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "양천 신월7동 1구역 재개발, IPARK현대산업개발 시공자 선정 - housingherald.co.kr",
-    "link": "https://www.housingherald.co.kr/news/articleView.html?idxno=63743",
-    "description": "서울 양천구 신월7동 1구역 재개발사업의 시공자로 IPARK현대산업개발이 선정됐다. 신월7동 1구역 재개발사업의 사업시행자인 코리아신탁은 지난 13일 구로구 동양미래대학교 8호관 1층 강당에서 제2회 토지등소유자...",
-    "published_at": "2026-12-14T15:06:00+09:00",
-    "cluster_id": "acbc",
-    "publisher": "housingherald.co.kr",
-    "title_clean": "양천 신월7동 1구역 재개발, IPARK현대산업개발 시공자 선정",
-    "summary": "서울 양천구 신월7동 1구역 재개발사업의 시공자로 IPARK현대산업개발이 선정되었다. 이는 건설사의 수주 기회 확대와 재개발 사업 진행으로 건설업계에 긍정적인 신호를 의미한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T15:12:19+09:00",
-    "importance": 3
   },
   {
     "keyword": "건설현장 안전",
