@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "광주 학동 참사가 남긴 질문…철거공사장 밖 시민은 어떻게 보호하나 - 세이프티퍼스트닷뉴스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YRjRReXRIdFJIV1BmSDVud2pZX1FydldRNGdPc0VsMy1wWllFY2hIUDFfdFlDejJMQ21DM0RKczBWM1dKQmtIOTBXUzhaOUFXZGpLNkxSR0pXUG8tVDZkbDAtMHhJVVNaeW1ZNHo2QQ?oc=5",
+    "description": "[세이프티퍼스트닷뉴스] 국토교통부는 2026년 10월 18일, 그해 10월 19일부터 11월 13일까지 불법하도급 집중 단속·자진신고 기간을 운영하고 경상권 민간 건설 현장 75곳을 집중 점검할 계획이라고 밝혔다. 보도 자료가 내세운 목표는 대금 체납의 해소와 공정한 건설 질서다. 언뜻 건설업계 안의 문제로 보인다. 그런데 정부는 불법하도급을 부실시공과 안전사고의 주요 원인으로도 꼽는다. 공사장 밖을 지나가던 시민이 목숨을 잃은 사고도 있었다. 불법하도급이 왜 우리 모두의 안전 문제인지 짚어봤다. ■ 정류장에 멈춘 버스 위로 무너진",
+    "published_at": "2026-12-19T13:00:00+09:00",
+    "cluster_id": "4d1c",
+    "publisher": "세이프티퍼스트닷뉴스",
+    "title_clean": "광주 학동 참사가 남긴 질문…철거공사장 밖 시민은 어떻게 보호하나",
+    "summary": "국토교통부가 2026년 불법하도급 집중 단속 및 자진신고 기간을 운영하고 경상권 민간 건설 현장 75곳을 점검할 계획을 발표했다. 정부는 불법하도급을 부실시공과 안전사고의 주요 원인으로 지목하며, 광주 학동 참사 같은 공사장 외부 시민 피해 사례를 언급하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T02:09:10+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32311,21 +32327,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-16T13:01:57+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설사 안전관리 ‘미흡’ 비중 절반 이하로…호반산업 시공사 유일 최고등급 - 매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qb09hZ0lMbEQ4S0JLT3RvNnJLYnFNQlE1R2hLelUyU2VqN18tUjloUmNSQUhmR3hVckFlZDNvczBOdWl2QXRJem1GNzZZdzIzTDdBN3BhS20?oc=5",
-    "description": "국토부, 공공 건설공사 안전 평가 호반산업 3년 연속 ‘매우 우수’ LH·서울시는 최하위 등급 받아",
-    "published_at": "2026-12-16T11:34:48+09:00",
-    "cluster_id": "4009",
-    "publisher": "매일경제",
-    "title_clean": "건설사 안전관리 ‘미흡’ 비중 절반 이하로…호반산업 시공사 유일 최고등급",
-    "summary": "국토부 공공 건설공사 안전 평가 결과 안전관리 미흡 비중이 절반 이하로 개선되었으며, 호반산업이 시공사 중 유일하게 3년 연속 최고등급을 획득했다. 반면 LH와 서울시는 최하위 등급을 받아 발주처 간 안전관리 수준 편차가 여전한 것으로 나타났다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-16T13:01:57+09:00",
-    "importance": 2
   }
 ]
