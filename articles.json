@@ -6001,23 +6001,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "부산시, 노후 사회복지시설 5곳에 '열회수형 환기장치' 설치 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202611191019484778",
-    "description": "이는 시와 대한기계설비건설협회 부산시회가 함께하는 민·관 협력사업으로, 시가 구·군 추천과 현장조사로 최종 대상지를 선정하면 협회가 재능기부로 열회수형 환기장치를 무상으로 설치한다. 시는 지난해 노후 경로당...",
-    "published_at": "2026-11-19T10:34:00+09:00",
-    "cluster_id": "6940",
-    "publisher": "fnnews.com",
-    "title_clean": "부산시, 노후 사회복지시설 5곳에 '열회수형 환기장치' 설치",
-    "summary": "부산시와 대한기계설비건설협회 부산시회가 민·관 협력으로 노후 사회복지시설 5곳에 열회수형 환기장치를 무상 설치한다. 협회가 재능기부 형태로 시공을 담당하는 사업이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-19T10:39:42+09:00",
-    "event_label": "대한기계설비건설협회 노후 사회복지시설 열회수형 환기장치 설치 사업",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -22016,6 +21999,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "민간은 미분양, 공공은 저마진···딜레마에 빠진 중견 건설사 - seoulfn.com",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646101",
+    "description": "한국건설산업연구원의 지난달 건설경기실사지수(CBSI)는 대기업이 83.3으로 전월 수준을 유지했지만, 중견기업은 2.7p 하락한 70.4에 그쳤다. 신규수주지수(62.7)와 주택지수(62.6)도 전월보다 각각 7.5p, 14.7p 떨어졌다....",
+    "published_at": "2026-12-19T10:00:00+09:00",
+    "cluster_id": "3cdd",
+    "publisher": "seoulfn.com",
+    "title_clean": "민간은 미분양, 공공은 저마진···딜레마에 빠진 중견 건설사",
+    "summary": "건설경기실사지수에서 대기업은 안정적이나 중견기업은 지수가 하락세를 보이고 있다. 민간 미분양과 공공사업의 저마진 문제로 중견 건설사들이 경영 딜레마에 직면해 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-19T10:40:25+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
