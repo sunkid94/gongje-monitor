@@ -5627,6 +5627,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "조선업계, 공정거래 사전 예방에 힘준다…삼성重·한화엔진 나란히 AA - 더글로벌기빙뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzOElsWmZEZjRNMGlsVWFGcmQxWjg3b25MdXZpanJEa2NfM1VWeDlBaUdsMnBWZ19NUTljNHN2VWlMQVhEdnJvNEVmTGp4TllaVEtlMQ?oc=5",
+    "description": "선박을 건조하는 삼성중공업과 선박용 엔진을 생산하는 한화엔진이 공정거래위원회의 자율준수 평가에서 나란히 AA(우수)등급을 받았다. 협력사와의 거래가 많은 조선업 특성상 계약과 업무 과정에서 발생할 수 있는 법 위반을 사전에 차단하는 데 두 회사 모두 공을 들였다.",
+    "published_at": "2026-12-19T21:13:00+09:00",
+    "cluster_id": "fc15",
+    "publisher": "더글로벌기빙뉴스",
+    "title_clean": "조선업계, 공정거래 사전 예방에 힘준다…삼성重·한화엔진 나란히 AA",
+    "summary": "삼성중공업과 한화엔진이 공정거래위원회 자율준수 평가에서 AA등급을 획득했다. 조선업의 협력사 거래 특성상 법 위반 사전 차단에 적극 나서며 업계의 공정거래 준수 체계를 강화하고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-19T21:28:39+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21609,22 +21625,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…정비사업 역대 최대 - news.bbsi.co.kr",
-    "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124625",
-    "description": "대우건설이 서울 양천구 목동8단지와 신월시영아파트 재건축사업을 동시에 수주하며 정비사업 수주 실적을 역대 최대 규모로 끌어올렸습니다. 대우건설은 지난 12일 열린 목동8단지 재건축 시공사 선정 총회에서...",
-    "published_at": "2026-12-14T14:58:00+09:00",
-    "cluster_id": "3bc2",
-    "publisher": "news.bbsi.co.kr",
-    "title_clean": "대우건설, 목동8단지·신월시영 재건축 동시 수주…정비사업 역대 최대",
-    "summary": "대우건설이 목동8단지와 신월시영아파트 재건축사업을 동시에 수주하며 정비사업 수주 실적을 역대 최대 규모로 기록했습니다. 이는 건설업계의 주요 수주 호재로 평가됩니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T15:12:19+09:00",
-    "importance": 3
   },
   {
     "keyword": "국토교통부 건설",
