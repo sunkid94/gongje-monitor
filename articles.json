@@ -5661,23 +5661,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, 18년째 김장 나눔… 지역사회 상생 실천 - 국토일보",
-    "link": "http://www.ikld.kr/news/articleView.html?idxno=344494",
-    "description": "건설공제조합 봉사단과 자원 봉사자들이 용인 소재 사회복지법인 성가원에서 김장 봉사활동을 실시 후 기념촬영을 하고 있다.(사진제공 : 건설공제조합) 건설공제조합이 장애인 거주시설 입소자들의 겨울나기를 돕기...",
-    "published_at": "2026-11-19T17:02:00+09:00",
-    "cluster_id": "3e9e",
-    "publisher": "국토일보",
-    "title_clean": "건설공제조합, 18년째 김장 나눔… 지역사회 상생 실천",
-    "summary": "건설공제조합이 18년째 장애인 거주시설 성가원을 방문해 '사랑의 김장 나눔' 봉사활동을 실시했다. 절임배추 800포기 처리부터 양념 버무리기까지 전 과정에 임직원이 참여했으며, 김장 재료비도 후원했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-19T17:10:42+09:00",
-    "event_label": "건설공제조합 18년째 김장 나눔 봉사활동 실시",
-    "importance": 6
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21676,6 +21659,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
     "importance": 3
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "전북개발공사 임실 공공임대주택 건설현장 재난대응 합동훈련 - 전북제일신문",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CaVZkR3B6VGdQWGtYblZ6OFRKMlNBc2JzWWNhY1R3NmhrZFVmbUs0ajNxVGlFLTZLSHh6WUFvZ2hvcUhsZ2tMdUhGdzdpcDFoSWQ3bTF2ZFNYdWRjQm5LMEhNWEJ1SUV3YWc?oc=5",
+    "description": "[전북제일신문] 전북개발공사는 지난 18일 임실군 관촌 공공임대주택 건설공사 현장에서 임실소방서 관촌119지역대와 함께 재난상황 대비 합동 모의훈련을 실시했다고",
+    "published_at": "2026-12-19T17:12:33+09:00",
+    "cluster_id": "c505",
+    "publisher": "전북제일신문",
+    "title_clean": "전북개발공사 임실 공공임대주택 건설현장 재난대응 합동훈련",
+    "summary": "전북개발공사가 임실군 공공임대주택 건설현장에서 소방서와 함께 재난상황 대비 합동 모의훈련을 실시했다. 건설현장의 안전관리 체계를 강화하고 재난 대응 역량을 점검하는 긍정적인 사례이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-19T17:29:07+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설수주",
