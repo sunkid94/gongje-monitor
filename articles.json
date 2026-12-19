@@ -5644,23 +5644,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, 취약계층 겨울나기 지원…김장 800포기 전달 - 아시아투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13bWhnMTNzR2ZGNDh2UEhQRk9USWNqN012eEluTWtLeUlmRUxWRjN1MFVzalBQOUNUNW16MEZQQWF4TjA1WGdCdkJWYkZiazR4MkViTVp6RTI1QzVKYmx4aG81SVR5cU10TGV2SA?oc=5",
-    "description": "건설공제조합이 겨울철을 앞두고 취약계층의 겨울나기를 돕기 위한 김장 나눔에 나섰다.건설공제조합은 지난 16일 경기도 용인시 소재 사회복지법인 성가원을 방문해 ‘사랑의 김장 나눔’ 봉사활동을 진행했다고 19일 밝혔다.성가원은 1984년 설립된 거주시설로 현재 성인 지적..",
-    "published_at": "2026-11-19T17:23:23+09:00",
-    "cluster_id": "d53c",
-    "publisher": "아시아투데이",
-    "title_clean": "건설공제조합, 취약계층 겨울나기 지원…김장 800포기 전달",
-    "summary": "건설공제조합이 겨울철 취약계층 돕기 위해 경기도 용인시 사회복지법인 성가원을 방문해 김장 800포기를 전달했다. 지역사회 나눔과 사회책임 활동을 실시한 것으로 보인다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-19T17:31:17+09:00",
-    "event_label": "건설공제조합 취약계층 겨울나기 지원 봉사활동",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21659,6 +21642,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:12:19+09:00",
     "importance": 3
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "고속도로 휴게소 운영 혁신 - 국토교통신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQVnZSaWR0Q09UU1FRWFBrUWhxMGNuOEZCVlRBRjhwOGxzTExxQ3JlblpieWNGZE55WWRyNkFPSGdQc181OEh6cWZJYlB1eFF5Sm1vTTJrbFVaSUNHY01CVzdLMHA2NTA?oc=5",
+    "description": "국토부·도로공사, 다단계 운영구조 개선내년 설 연휴 직계약 휴게소 개장여주휴게소 청년창업 매장 국민오디션첫해 임대료 50% 감면 국토교통부가 고속도로 휴게소의 다단계 운영구조를 개선하고 청년창업 기회를 확대하는 등 휴게소 서비스 혁신에 나섰다. 입점업체의 부담을 줄여 음식 가격을 합리화하고 서비스 품질을 높이겠다는 취지다.홍지선 국토교통부 장관은 18일 서울 성수동에서 열린 여주휴게소(인천 방향) 청년창업 매장 국민오디션 현장을 방문해 청년 창업자들을 격려했다.국토부는 고속도로 휴게소의 공공성 회복과 서비스 품질 개선을 위해 한국도",
+    "published_at": "2026-12-19T18:25:50+09:00",
+    "cluster_id": "2fa0",
+    "publisher": "국토교통신문",
+    "title_clean": "고속도로 휴게소 운영 혁신",
+    "summary": "국토교통부가 고속도로 휴게소의 다단계 운영구조를 개선하고 청년창업 기회를 확대하는 혁신에 나섰다. 입점업체 부담 감소를 통해 음식 가격 합리화와 서비스 품질 향상을 추진 중이며, 여주휴게소에서 청년 창업자를 모집하고 첫해 임대료 50% 감면 혜택을 제공한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-19T18:38:52+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설현장 안전",
