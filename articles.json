@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설업 규제",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제 - 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YOXYyaWYzVDIwS0YtS0lWeWVHaEsyN3dwZFlLSUhkUUlET1FTSUw3UDJRY3VmRWJmVTN1bDRKRWtpd1cyRWFwamZzV2N5c3ZwaTA1bkFIZ25zMXhVSl9NTmRwMmZCckRVbEHSAW9BVV95cUxNTjNzMVFON3BmTFBWY2lPWURuU2RIWE95OEFzNGJtN1lmT3h6OXl6anl0dkx4c2dzLVBjLVptQTRSQjA3Y0N5eUNBN1Ita1dlTnRpR3RhRl9qOTRnRjctM3lCRlBYaVJ4ZEVOdHd1cGc?oc=5",
+    "description": "특히 건설사고 유형 중 가장 빈번하고 치명적인 추락과 끼임 사고를 집중 관리한다. 전문가들은 위험을 줄일 수 있는 가장 효과적인 방안 중 하나로 무인 건설 로봇 활용을 꼽지만, 법과 제도적 기반이 미비하다는 지적이 있어 정부가 개선에 나섰다.",
+    "published_at": "2026-12-20T06:45:00+09:00",
+    "cluster_id": "3e33",
+    "publisher": "머니투데이",
+    "title_clean": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제",
+    "summary": "건설사고 중 추락 사고가 가장 빈번하고 치명적인 문제로 무인 건설 로봇 활용이 위험 감소의 효과적 방안으로 제시되고 있다. 현재 법과 제도적 기반이 미비하여 정부가 규제 개선에 나서는 상황이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T06:53:12+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32311,21 +32327,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T13:01:57+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "공공건설현장 안전관리, 한국전력·호반산업 '매우 우수'…서울시 '매우 미흡' - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ra0pVdURnZUxOcEFUSlc2VDJ2RXZuX3IyV2ROTDlaWTNENkpBQXh5ckw0RDlFQ3FHdDNmNTNOanRLcFlGWlZHVGlfZi1naWFRXzFSYV9HU2R0RElf?oc=5",
-    "description": "[서울=뉴스핌] 이동훈 선임기자 = 올해 280개 공공건설현장의 안전관리 수준을 평가한 결과 발주청은 한국전력과 인천국제공항공사가 최고 등급인",
-    "published_at": "2026-12-16T11:00:00+09:00",
-    "cluster_id": "eb17",
-    "publisher": "뉴스핌",
-    "title_clean": "공공건설현장 안전관리, 한국전력·호반산업 '매우 우수'…서울시 '매우 미흡'",
-    "summary": "올해 280개 공공건설현장의 안전관리 평가에서 한국전력·호반산업은 최고 등급의 '매우 우수'로 평가되었으나, 서울시는 '매우 미흡'으로 나타났다. 발주청별로 안전관리 수준의 편차가 큰 것으로 조사되었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T13:01:57+09:00",
-    "importance": 4
   }
 ]
