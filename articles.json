@@ -5797,6 +5797,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[섹터포인트] 영업익 늘고 주가는 반토막…K조선, 수주 둔화 시험대 - pointe.co.kr",
+    "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89557",
+    "description": "한화오션과 삼성중공업도 각각 2.71%, 3.65% 상승한 5만3000원과 1만5920원에 장을 마감했다. 한미 정상회담 관련 조선 협력 확대에 대한 기대감 등이 반영되면서 주요 조선주가 동반 상승했으나 최근 52주 최고가와...",
+    "published_at": "2026-12-19T14:50:00+09:00",
+    "cluster_id": "5464",
+    "publisher": "pointe.co.kr",
+    "title_clean": "[섹터포인트] 영업익 늘고 주가는 반토막…K조선, 수주 둔화 시험대",
+    "summary": "한화오션과 삼samsung중공업 등 주요 조선주가 한미 정상회담 조선 협력 확대 기대감으로 동반 상승했으나, 영업익 증가에도 불구하고 최근 주가가 크게 하락한 상태다. 수주 둔화 가능성이 업계의 주요 시험대가 되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-19T14:55:01+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21781,20 +21797,20 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "IPARK현산, 신월7동 1구역도 품었다…도시정비 수주 6조 돌파 - apnews.kr",
-    "link": "https://www.apnews.kr/news/articleView.html?idxno=3054146",
-    "description": "IPARK현대산업개발이 수주한 서울 양천구 신월7동 1구역 주택정비형 재개발사업 조감도. [이미지 = IPARK현대산업개발] IPARK현대산업개발이 서울 양천구 신월7동 1구역 재개발사업을 따내며 올해 도시정비사업 누적...",
-    "published_at": "2026-12-14T15:02:00+09:00",
-    "cluster_id": "6c23",
-    "publisher": "apnews.kr",
-    "title_clean": "IPARK현산, 신월7동 1구역도 품었다…도시정비 수주 6조 돌파",
-    "summary": "IPARK현대산업개발이 서울 양천구 신월7동 1구역 재개발사업을 수주하며 올해 도시정비사업 수주액이 6조 원을 돌파했다. 건설사의 수주 실적 증가로 건설업계에 긍정적인 신호를 보여주고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T15:12:19+09:00",
-    "importance": 2
+    "title": "[기고] 중처법 무죄 흐름, 판결문은 당신을 지켜주지 않는다 - 매일건설신문",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA3UmIyR2pkZU5KTERnYVIyMU5lWk95YTRVUHRDT05KYlZmT2FTRHM2Z3pBeUlWVXdEdGpJOGtGQmJDQWc?oc=5",
+    "description": "최명기 교수 © 매일건설신문 2023년 부산의 한 주상복합아파트 신축 공사 현장 15층에서 50대 근로자가 52.8m 아래로 추락해 숨진 사건이 있었다. 이 사",
+    "published_at": "2026-12-19T14:44:00+09:00",
+    "cluster_id": "2e5e",
+    "publisher": "매일건설신문",
+    "title_clean": "[기고] 중처법 무죄 흐름, 판결문은 당신을 지켜주지 않는다",
+    "summary": "2023년 부산 주상복합아파트 신축 공사 현장에서 근로자 추락 사망 사고가 발생했으며, 기고자는 중대재해처벌법의 무죄 흐름 속에서 판결문만으로는 현장 안전이 보장되지 않음을 지적하고 있습니다. 건설업계의 근본적인 안전 문화 개선과 법적 실효성에 대한 우려를 제기하는 내용입니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-19T14:55:01+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
