@@ -5508,23 +5508,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "어김없이 돌아온 나눔의 계절, 건설공제조합, 사랑의 김장 담그기 - 내외일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwbkNhMi1veW1VZmNWNTJ3dThPWDNoVk85YU5feEw0Q2R1MjdiQVdRaXFyYmp2RV9NQ09SejZ2YVdJSER4VnFyUTNjRnpFLVdsdDU5YmFUdTR2Y3lJSDJCa29TUjlwT0YxTEZtOVBKdw?oc=5",
-    "description": "[내외일보] 이수한 기자 = 건설공제조합(이사장 이석용, 이하 조합)은 16일 경기도 용인시에 위치한 사회복지법인 성가원을 방문해 소외된 이웃을 위한 ‘사랑의 김",
-    "published_at": "2026-11-20T10:13:20+09:00",
-    "cluster_id": "06ea",
-    "publisher": "내외일보",
-    "title_clean": "어김없이 돌아온 나눔의 계절, 건설공제조합, 사랑의 김장 담그기",
-    "summary": "건설공제조합이 경기도 용인시 사회복지법인 성가원을 방문하여 사랑의 김장 담그기 나눔 활동을 실시했다. 소외된 이웃을 돕기 위한 조합의 사회공헌 활동이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-20T11:02:00+09:00",
-    "event_label": "건설공제조합 사랑의 김장 담그기 나눔 활동",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21523,6 +21506,22 @@
     "sentiment": "negative",
     "collected_at": "2026-12-14T15:31:20+09:00",
     "importance": 4
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "위례과천선·CTX 민자사업 본격화…내년 4월 사업자 모집 - 건설이코노미뉴스",
+    "link": "https://www.cenews.kr/news/articleView.html?idxno=51016",
+    "description": "[건설이코노미뉴스] 수도권 남동부와 충청권의 광역교통망을 확충할 위례과천선과 CTX(충청권 광역급행철도) 사업이 민간투자사업 추진 절차에 들어갔다. 정부는 두 사업의 제3자 제안공고를 통해 민간사업자를 모집하고, 내년 상반기 우선협상대상자를 선정해 본격적인 사업 추진에 나설 계획이다.국토교통부(장관 홍지선)는 지난 18일 열린 제7차 민간투자사업심의위원회에서 위례과천선과 CTX의 민간투자대상사업 지정 및 제3자 제안공고문(RFP) 승인이 의결됐다고 최근 밝혔다.이에 따라 국토부는 두 사업을 시행할 우선협상대상자를 모집한다. 민간사업",
+    "published_at": "2026-12-20T11:04:36+09:00",
+    "cluster_id": "a843",
+    "publisher": "건설이코노미뉴스",
+    "title_clean": "위례과천선·CTX 민자사업 본격화…내년 4월 사업자 모집",
+    "summary": "정부가 위례과천선과 CTX 사업을 민간투자사업으로 지정하고 내년 4월 사업자 모집을 시작한다. 두 광역교통 인프라 프로젝트는 상반기 우선협상대상자 선정을 거쳐 본격적으로 추진될 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T11:06:06+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설수주",
