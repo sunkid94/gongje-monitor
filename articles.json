@@ -21508,6 +21508,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "철강산업, 공급과잉 속 항공우주·방산 소재는 공급부족 - kidd.co.kr",
+    "link": "https://kidd.co.kr/news/248551",
+    "description": "2016년 이후 국내 철강 생산능력과 조강 생산량이 모두 감소해 글로벌 공급과잉 확대에 미친 영향은 크지 않지만, 건설경기 부진으로 내수 수요가 줄면서 국내 과잉설비도 증가했다. 철강 수요는 2016년 5천700만 톤에서...",
+    "published_at": "2026-12-20T11:20:00+09:00",
+    "cluster_id": "60f9",
+    "publisher": "kidd.co.kr",
+    "title_clean": "철강산업, 공급과잉 속 항공우주·방산 소재는 공급부족",
+    "summary": "국내 철강산업은 건설경기 부진으로 내수 수요 감소 및 과잉설비 증가로 어려움을 겪고 있다. 반면 항공우주·방산 소재는 공급부족 상태로 대비되는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T11:23:31+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32306,21 +32322,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-16T13:41:46+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "유관단체協, 4일 회의서 내년 적극참여 기약 등 - 대한건설기계신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NdUtOb0o4al92YzloTFJ2V3UtNzU1NXIxRWhkamlMMjZERGtOSm1XX2VLUWlBSEhVRGVIcTNQOXRhbnVSN3FCbUZ3c3JoZkJ6QVVDSDQ3elVHQnVGUFZuSS1GZlV3WGVB?oc=5",
-    "description": "건설기계유관단체협의회(회장 안춘엽)는 지난 4일 서울시 서초동 건설기계회관에서 회의를 진행했다. 평소 회의가 건설기계 각 업종별 현안해소에 초점을 맞춰 논의됐던",
-    "published_at": "2026-12-16T13:22:48+09:00",
-    "cluster_id": "b923",
-    "publisher": "대한건설기계신문",
-    "title_clean": "유관단체協, 4일 회의서 내년 적극참여 기약 등",
-    "summary": "건설기계유관단체협의회가 서울시 서초동 건설기계회관에서 회의를 개최했다. 각 업종별 현안 해소를 중심으로 논의하고 내년도 적극적인 참여를 기약했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-16T13:41:46+09:00",
-    "importance": 2
   }
 ]
