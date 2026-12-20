@@ -5440,23 +5440,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "헤지펀드 투자 잰걸음…큰손들 앞다퉈 출자 - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026112010125955859",
-    "description": "해외주식, 상장사 메자닌, 비상장주식 등에 투자 가능하며 코스닥벤처펀드와 채권형펀드, 부동산 및 특별자산을 주된 투자 대상으로 하는 펀드는 제외된다.이에 앞서 전문건설공제조합도 국내주식 절대수익형...",
-    "published_at": "2026-11-20T13:44:00+09:00",
-    "cluster_id": "37fd",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "헤지펀드 투자 잰걸음…큰손들 앞다퉈 출자",
-    "summary": "전문건설공제조합이 국내주식 절대수익형 펀드에 출자하며, 헤지펀드 투자를 확대하고 있다. 해외주식, 상장사 메자닌, 비상장주식 등 다양한 자산에 투자 가능한 구조로 수익성 강화를 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-20T13:52:29+09:00",
-    "event_label": "전문건설공제조합 헤지펀드 투자 확대",
-    "importance": 5
-  },
-  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21455,6 +21438,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-14T15:41:15+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "중국산 저가철강에 '휘청' 제물포구…2년간 맞춤형 지원 받는다 - asiatoday.co.kr",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008004",
+    "description": "그러나 건설경기 장기 침체와 중국산 저가 철강재 공세, 산업용 전기요금 인상, 관세 이슈 등이 겹치며 구조적 침체가 계속되고 있다. 두 앵커기업의 전기로 기반·건설용 철강 소재 중심 생산구조가 맞물리면서...",
+    "published_at": "2026-12-20T14:06:00+09:00",
+    "cluster_id": "0e92",
+    "publisher": "asiatoday.co.kr",
+    "title_clean": "중국산 저가철강에 '휘청' 제물포구…2년간 맞춤형 지원 받는다",
+    "summary": "제물포구 철강산업이 건설경기 침체, 중국산 저가철강 공세, 전기요금 인상 등으로 구조적 침체를 겪고 있으며, 정부에서 2년간 맞춤형 지원을 추진 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T14:08:14+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설수주",
