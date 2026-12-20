@@ -21477,6 +21477,22 @@
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
+    "title": "GS건설, 올해 도시정비 수주 11.2조원으로 창사 이래 최대 기록 경신 - 생생비즈플러스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTEhtU2p3VmRiX19tZVdsTWZrTzRZOGNWUEMxTmhWY3hmeHRFczVNZWFhWk4tQ0d3S1dVMUwzQTZRZ1lyNnFsd0RwZnVGMjdvSWkzUGtQUXlYRGZENFktRHVHcVlHZHhITktkNA?oc=5",
+    "description": "GS건설이 올해 도시정비 누적 수주 금액이 11조1000억원을 넘어서면서 창사 이래 최대 기록을 갈아치웠다. 이는 당초 계획한 올해 수주목표보다 40%가 많은 금",
+    "published_at": "2026-12-20T20:44:55+09:00",
+    "cluster_id": "6e8b",
+    "publisher": "생생비즈플러스",
+    "title_clean": "GS건설, 올해 도시정비 수주 11.2조원으로 창사 이래 최대 기록 경신",
+    "summary": "GS건설이 올해 도시정비 누적 수주 금액 11.1조원으로 창사 이래 최대 기록을 달성했다. 이는 당초 계획한 수주목표보다 40% 초과 달성한 성과다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T22:08:03+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 2.1조원 수주 - 생생비즈플러스",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PNDlFSW1sV1otQnZ5ZzNkVU5Bd3FDbzlpeVlwWWM2TGtLeTdicXdwakQ4NFJfQWFlRUVaYm1oeFdGa0RyS0RfcG02anpEMzcycS0zeUlFS3NWRXdKcHhZNlluU0xQaHBROGpJMA?oc=5",
     "description": "현대건설이 파푸아뉴기니 액화천연가스(LNG) 프로젝트를 계약액 2조1000억원가량에 수주했다.현대건설이 해당 프로젝트 수주를 위해 지난 2022년 일본 엔지니어링",
@@ -32304,21 +32320,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-16T16:11:50+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "전문건설협회, 차세대 CEO 3기 모집…가업승계·경영역량 강화 지원 - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514847",
-    "description": "교육은 글로벌 경제 및 건설산업 전망을 비롯해 경영혁신과 마케팅, 가업승계 및 세제 전략, 리더십과 전략적 인적자원관리, 인공지능(AI) 및 스마트건설 등으로 구성된다. 국내외 연수와 첨단 건설기술 현장 탐방도...",
-    "published_at": "2026-12-16T16:04:00+09:00",
-    "cluster_id": "41d1",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "전문건설협회, 차세대 CEO 3기 모집…가업승계·경영역량 강화 지원",
-    "summary": "전문건설협회가 차세대 경영인을 위한 CEO 양성 프로그램 3기를 모집한다. 글로벌 경제·건설산업 전망, 경영혁신, 가업승계, AI·스마트건설 등 다양한 교육과정을 통해 건설업계 리더의 역량 강화를 지원한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-16T16:11:50+09:00",
-    "importance": 2
   }
 ]
