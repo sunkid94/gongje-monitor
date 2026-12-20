@@ -21457,6 +21457,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[인터뷰] 이재규 음성군 안전건설국장 “문제의 해답은 항상 현장에 있어” - 중부매일",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLbXNEVW94MWxOeExaRHZLZW04RzAxY3NYTm0yQVlZRkZhTmN4QUpITHgyY1hQU0lWcHhmXzhUaUl5UFp6NVoybDBycW5FZ0cySHlWZk5weGFrNy1FSHVoTVR1Q0piTmxtMWfSAW5BVV95cUxNOEtUUGlFX25HM2phd0E0bGVQMTVpclNMZ082bUctbW0zblJnbUNyTW5kNnFBbzFvZkdBXzBUNmpxOXBRc3RMa2hCanp0bnZlb1JEVEFqNDh6RVBVR3hIOXJ3cUdRdVB1LUI5c1AyQQ?oc=5",
+    "description": "［중부매일 서인석 기자］ “문제는 항상 현장에 답이 있습니다. 현장 현황을 눈으로 읽어 도면과 일치하는지, 현장과 부합하는지 생각해 봐야 합니다.”오는 23일 34년의 공직생활을 마감하는 이재규 음성군 안전건설국장(59)이 후배 공무원들에게 건네는 말이다.이 국장은 지난 1992년 7월 공무원에 임용돼 금왕읍에서 공직의 첫발을 내디뎠다. 이후 2009년 10월 재난안전과 팀장을 시작으로 상하수도사업소·수도사업소·산업개발과·도시건축과·금왕읍·도시과·허가과·안전총괄과·건설교통과 팀장을 거치며 9년여 동안 현장 중심의 기술직 공무원으로",
+    "published_at": "2026-12-20T16:41:53+09:00",
+    "cluster_id": "57ae",
+    "publisher": "중부매일",
+    "title_clean": "[인터뷰] 이재규 음성군 안전건설국장 “문제의 해답은 항상 현장에 있어”",
+    "summary": "음성군 안전건설국장 이재규가 34년의 공직생활을 마감하며 후배 공무원들에게 현장 중심의 업무 철학을 전달하고 있다. 금왕읍 첫 발령 이후 재난안전, 상하수도, 도시건축, 건설교통 등 다양한 부서에서 기술직으로 근무한 경력을 소개했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-20T19:57:59+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32303,21 +32319,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-16T15:46:46+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대구시, 지역업체 쓰면 용적률 최대 43%p 인센…정비사업 활기 찾나 - imaeil.com",
-    "link": "https://www.imaeil.com/page/view/2026121614205503463",
-    "description": "사업성 개선과 인허가 절차 간소화를 통해 침체된 지역 건설경기에 활력을 불어넣겠다는 취지다. 정책 변화에 대구 최대 건설사인 HS화성이 궁전맨션 정비사업 수주전에 나서는 등 지역 업체들의 재개발·재건축 시장...",
-    "published_at": "2026-12-16T15:38:00+09:00",
-    "cluster_id": "16a8",
-    "publisher": "imaeil.com",
-    "title_clean": "대구시, 지역업체 쓰면 용적률 최대 43%p 인센…정비사업 활기 찾나",
-    "summary": "대구시가 지역업체 사용 시 용적률 최대 43%p 인센티브를 제공하여 정비사업 활성화에 나섰다. 사업성 개선과 인허가 절차 간소화로 침체된 건설경기에 활력을 불어넣겠다는 취지며, 지역 건설사들의 재개발·재건축 시장 참여를 유도하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-16T15:46:46+09:00",
-    "importance": 3
   }
 ]
