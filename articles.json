@@ -21474,6 +21474,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "현대건설, 파푸아뉴기니서 연 600만톤 규모 LNG 플랜트 수주 - 천지일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Mc3pKMzV1VVVveE5tdVRud2lCcDVHVE05d1hKSFVXXzBVQi12WXFPOWJldENjdVNNdTNYZGZIX28yc0R1QXR2Rl9YRDZwRnhBQkgxdTRIbXFodlFhd2xiSTEzV2tLSE5FWlE?oc=5",
+    "description": "[천지일보=정다준 기자] 현대건설이 일본 JGC와 함께 파푸아뉴기니의 대규모 액화천연가스(LNG) 생산시설 건설 사업을 수주했다.현대건설은 지난 18일 JGC와 ‘파푸아 LNG 다운스트림 프로젝트’ 계약을 체결했다고 20일 밝혔다.이번 사업은 엘크-앤텔롭 가스전의 천연가스를 활용해 연",
+    "published_at": "2026-12-20T17:51:05+09:00",
+    "cluster_id": "1fce",
+    "publisher": "천지일보",
+    "title_clean": "현대건설, 파푸아뉴기니서 연 600만톤 규모 LNG 플랜트 수주",
+    "summary": "현대건설이 일본 JGC와 함께 파푸아뉴기니에서 연 600만톤 규모의 LNG 플랜트 건설 사업을 수주했다. 엘크-앤텔롭 가스전 개발 프로젝트로, 건설사의 대규모 해외 수주 성과다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T17:57:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32302,22 +32318,6 @@
     "title_clean": "공공 건설현장 안전관리 개선…‘미흡’ 이하 비율 40.7%서 23%로 감소",
     "summary": "국토부가 공공 건설현장의 안전관리 평가에서 '미흡' 이하 비율을 40.7%에서 23%로 감소시켜 안전 개선 성과를 거둔 것으로 나타났다. 건설현장 안전은 모든 참여자의 역할 이행이 중요하며, 안전관리 수준평가를 통해 실질적인 사고 예방에 나설 방침이다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-16T15:11:26+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "공공건설 현장 안전관리 개선…인천공항·한전·호반산업 최고 등급 - 서울뉴스통신",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wYzd5T2M4UkVQcWZQbHhhZUlselZJb3RIdmtkODNESEdUVjRWTzlOQXFyZm16SVppclp3RjNBNHdacUFPTWROdmFHZ3BrdUhqSjZYMHNPTExKeDRSalhhVzJCd3BBaXhNTFhN?oc=5",
-    "description": "【서울 = 서울뉴스통신】 이성현 기자 = 올해 공공 건설공사의 안전관리 수준이 지난해보다 개선된 가운데 인천국제공항공사와 한국전력공사, 호반산업이 최고 등급을 획득했다.국토교통부는 16일 총공사비 200억원 이상 공공발주 건설공사를 대상으로 실시한 ‘2026년 건설공사 참여자 안전관리 수준평가’ 결과를 공개했다.이번 평가는 전국 280개 건설현장의 발주청과 시공자, 건설사업관리용역사업자 등 357개 참여자를 대상으로 진행됐다. 국토안전관리원은 안전관리 조직 운영과 법령 준수, 현장점검, 위험요소 제거 등 153개 세부지표와 사망사고 발생 현황을 종합해 5단계 등급을 부여했다.전체 평균 점수는 71.94점으로 지난해보다 3.78점 상승했다. ‘미흡’ 이하 등급을 받은 참여자는 82개로 전체의 23.0%를 차지했으며, 지난해 40.7%보다 17.7%포인트 감소했다.최고 등급인 ‘매우 우수’는 발주청 가운데 인천국제공항공사와 한국전력공사가, 시공자 중에서는 호반산업이 받았다. 한국전력공사",
-    "published_at": "2026-12-16T15:00:00+09:00",
-    "cluster_id": "dfd2",
-    "publisher": "서울뉴스통신",
-    "title_clean": "공공건설 현장 안전관리 개선…인천공항·한전·호반산업 최고 등급",
-    "summary": "2026년 공공건설공사 안전관리 수준평가 결과 전체 평균 점수가 71.94점으로 전년 대비 3.78점 상승하며 개선되었다. '미흡' 이하 등급 비중이 40.7%에서 23.0%로 대폭 감소했으며, 인천공항공사·한전·호반산업이 최고 등급을 획득했다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-16T15:11:26+09:00",
     "importance": 2
   }
