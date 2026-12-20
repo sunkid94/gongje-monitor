@@ -21474,6 +21474,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경기도, 지역업체 수주 확대 추진… 대형건설사 26곳과 상생협약 - 경인일보",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXQV9aMGpHOGhGN3VRUlpHcjhlZFF4bnJUVHhaOS15Qk01a1c5Q01KSFVQWHFmTGI4eUdTTHU4R0xIMUZnZm5rT01SdDdYSHpNT3c?oc=5",
+    "description": "경기도가 현대건설·대우건설·GS건설 등 대형건설사 26곳과 손잡고 도내 건설업체의 공사 수주 기회 확대에 나선다. 도내에서 생산한 건설자재와 장비 사용, 지역 건설노동자 고용 확대에도 힘을 모으기로 했다. 대한전문건설협회 경기도회가 지역 건설산업 활성화를 위해 도움을",
+    "published_at": "2026-12-20T18:52:02+09:00",
+    "cluster_id": "6fec",
+    "publisher": "경인일보",
+    "title_clean": "경기도, 지역업체 수주 확대 추진… 대형건설사 26곳과 상생협약",
+    "summary": "경기도가 현대건설, 대우건설, GS건설 등 대형건설사 26곳과 상생협약을 체결하여 도내 건설업체의 수주 기회 확대를 추진한다. 지역 건설자재·장비 사용 확대 및 지역 건설노동자 고용 확대에도 협력하기로 했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-21T03:48:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32304,21 +32320,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T16:46:14+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "임금·대금 체불 차단 나선 국토부…117억 '하도급지킴이' 개편에 업계 ... - thepublic.kr",
-    "link": "https://www.thepublic.kr/news/articleView.html?idxno=331844",
-    "description": "하지만, 건설업계에서는 이미 대체 시스템 4개가 지정된 데다 법 시행과 시스템 가동 사이 1년의 시차가... 내년 1월 1일 시행되는 개정 건설산업기본법에 따라 공공공사(소규모·단기 제외 신규 도급계약 사업)와...",
-    "published_at": "2026-12-16T16:32:00+09:00",
-    "cluster_id": "9289",
-    "publisher": "thepublic.kr",
-    "title_clean": "임금·대금 체불 차단 나선 국토부…117억 '하도급지킴이' 개편에 업계 ...",
-    "summary": "국토부가 임금·대금 체불 방지를 위해 '하도급지킴이' 시스템을 117억원을 들여 개편한다. 내년 1월 1일부터 시행되는 개정 건설산업기본법에 따라 공공공사에 새로운 시스템 적용이 의무화되나, 건설업계는 이미 지정된 대체 시스템과의 충돌 및 준비 기간 부족으로 혼란을 우려하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T16:41:33+09:00",
-    "importance": 4
   }
 ]
