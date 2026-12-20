@@ -5525,23 +5525,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설공제조합, ‘사랑의 김장 담그기’ 봉사활동 실시 - 매일건설신문",
-    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43YUxoZWJic0NzV0YxTlgxNlRtZ0Z2cWotQkhPdGJLU09oNzZVeHAwWjhvNDNpVjlWTHJPbEN0V0pwTjg?oc=5",
-    "description": "건설공제조합 봉사단과 자원 봉사자들이 용인 소재 사회복지법인 성가원을 찾아김장 봉사활동을 하고 있다.(사진제공=건설공제조합)매일건설신문=허문",
-    "published_at": "2026-11-20T09:21:42+09:00",
-    "cluster_id": "876d",
-    "publisher": "매일건설신문",
-    "title_clean": "건설공제조합, ‘사랑의 김장 담그기’ 봉사활동 실시",
-    "summary": "건설공제조합 봉사단이 용인 소재 사회복지법인 성가원을 방문하여 사랑의 김장 담그기 봉사활동을 실시했다. 건설업계의 사회공헌 활동을 보여주는 사례이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-20T10:11:48+09:00",
-    "event_label": "건설공제조합 사랑의 김장 담그기 봉사활동 실시",
-    "importance": 6
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21542,6 +21525,38 @@
     "importance": 4
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "대구 '경제침체 공포' 확산…태왕 이어 '농기계 1위' 대동도 법정관리 - news1.kr",
+    "link": "https://www.news1.kr/local/daegu-gyeongbuk/6392652",
+    "description": "국토교통부 건설산업지식정보시스템(KISCON)에 따르면 올해 1~8월 폐업 신고한 대구 종합건설업체는 16곳, 전문건설업체는 50곳으로 모두 66곳이다. 건설업계에서는 부동산 경기 침체 속에 공사비 상승, 금융비용 증가 등...",
+    "published_at": "2026-12-20T10:27:00+09:00",
+    "cluster_id": "c618",
+    "publisher": "news1.kr",
+    "title_clean": "대구 '경제침체 공포' 확산…태왕 이어 '농기계 1위' 대동도 법정관리",
+    "summary": "대구 지역 건설업체의 폐업이 급증하고 있으며, 태왕 이후 농기계 업체 대동도 법정관리에 들어가는 등 경제침체가 확산되고 있다. 부동산 경기 침체, 공사비 상승, 금융비용 증가 등으로 인한 건설업계의 구조적 어려움이 심화되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T10:38:14+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "고흥-광주 고속도로 건설 국토교통부 제3차 고속도로 건설계획 포함 - 중도일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVkJhcTlkTExobEVHZzVleldtdmRUSHFhNXgtYXZsNVAwMTVuOEJIRHVKWFZTUHFpUzZrV3JKZE5vMzdSY3RfWm42Q1A4NzZ1RmM3eWFYVVVPeUZfR2JDX3NOTVM?oc=5",
+    "description": "고흥의 우주산업 기반시설과 광주권 경제·의료·교육 인프라를 연결할 광역교통망 구축이 국가사업으로 추진된다. 지역 발전의 걸림돌로 지적돼 온 교통 접근성 개선과 함께 우주산업 관련..",
+    "published_at": "2026-12-20T10:29:57+09:00",
+    "cluster_id": "07b9",
+    "publisher": "중도일보",
+    "title_clean": "고흥-광주 고속도로 건설 국토교통부 제3차 고속도로 건설계획 포함",
+    "summary": "고흥-광주 고속도로 건설이 국토교통부 제3차 고속도로 건설계획에 포함되어 국가사업으로 추진된다. 우주산업 기반시설과 광주권 경제·의료·교육 인프라를 연결하는 광역교통망 구축으로 지역 교통 접근성이 개선될 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T10:38:14+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32307,22 +32322,6 @@
     "summary": "보령시의 숙원사업인 '보령~대전 고속도로'가 국토교통부 도로정책심의위원회 심의를 통과하여 제3차 고속도로 건설계획에 반영될 예정이다. 이는 서해안과 충청 내륙을 연결하는 동·서축 간선교통망 구축으로 지역 발전을 도모하는 사업이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-16T13:26:32+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "최현덕 남양주시장, 왕숙 신도시 개발에 지역 건설업체 참여 확대 추진 - fieldnews.kr",
-    "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33959",
-    "description": "남양주시는 지난 15일 열린 '2026년 남양주시 전문건설협회 송년회'에서 최 시장이 지역 건설업계 관계자들과 만나 건설경기 침체에 따른 어려움을 공유하고 상생협력 의지를 밝혔다고 16일 전했다. 1985년 출범해 올해 창립...",
-    "published_at": "2026-12-16T13:04:00+09:00",
-    "cluster_id": "2a3a",
-    "publisher": "fieldnews.kr",
-    "title_clean": "최현덕 남양주시장, 왕숙 신도시 개발에 지역 건설업체 참여 확대 추진",
-    "summary": "최현덕 남양주시장이 왕숙 신도시 개발 사업에 지역 건설업체의 참여 확대를 추진하겠다고 밝혔다. 건설경기 침체 속에서 지역 건설업계와의 상생협력을 통해 수주 기회 확대를 모색하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-16T13:11:32+09:00",
     "importance": 2
   }
 ]
