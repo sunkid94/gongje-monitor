@@ -21494,6 +21494,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "제물포구 산업위기지역 지정…철강 생태계 방어 - sedaily.com",
+    "link": "https://www.sedaily.com/article/20129018?ref=naver",
+    "description": "건설경기 장기 부진과 중국산 저가 제품 공세, 산업용 전기요금 인상, 관세 이슈 등이 겹친 결과다. 두 공장이 전기로 기반의 건설용 철강 소재를 중심으로 생산해 온 구조적 특성도 경영난을 키웠다. 이번 결정으로...",
+    "published_at": "2026-12-21T07:40:00+09:00",
+    "cluster_id": "da33",
+    "publisher": "sedaily.com",
+    "title_clean": "제물포구 산업위기지역 지정…철강 생태계 방어",
+    "summary": "제물포구가 산업위기지역으로 지정되었다. 건설경기 부진, 중국산 저가 제품 공세, 전기요금 인상, 관세 이슈 등으로 전기로 기반 철강 소재 생산업체들이 경영난을 겪고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-21T07:43:01+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "고금리·내수 부진에 자영업자 ‘비명’...5대 은행 대출 연체액 45% 급증 - m-economynews.com",
     "link": "https://www.m-economynews.com/news/article.html?no=74642",
     "description": "숙박·음식점업은 소비 위축과 회식 감소 등 생활양식 변화의 영향을 받고 있으며, 건설업은 비수도권 부동산 프로젝트파이낸싱(PF) 부실과 건설경기 침체 등이 연체율 상승 요인으로 지목됐다. 다만 은행들이 분기...",
@@ -32305,21 +32321,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T17:51:24+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "공공 건설현장 안전관리 평가해보니···LH·서울시 등 ‘매우 미흡’ - khan.co.kr",
-    "link": "https://www.khan.co.kr/article/202612161741001",
-    "description": "한국토지주택공사(LH)와 서울시가 정부의 올해 공공 건설현장 안전관리 수준평가에서 최하위 등급을 받았다. 국토교통부가 16일 공개한 ‘2026년 건설공사 참여자 안전관리 수준평가’ 결과에 따르면, 124개 공공...",
-    "published_at": "2026-12-16T17:41:00+09:00",
-    "cluster_id": "e869",
-    "publisher": "khan.co.kr",
-    "title_clean": "공공 건설현장 안전관리 평가해보니···LH·서울시 등 ‘매우 미흡’",
-    "summary": "LH와 서울시 등 공공기관이 2026년 건설공사 안전관리 수준평가에서 최하위 등급을 받았다. 공공 건설현장의 안전관리 체계가 미흡한 것으로 평가되었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T17:51:24+09:00",
-    "importance": 5
   }
 ]
