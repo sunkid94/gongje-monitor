@@ -5491,21 +5491,20 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설협회 울산·경남도회, 지역 건설산업 활성화 방안 논의 - 기계설비신문",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWkc3bUJDU0w1S2dsQnZzU05hS1lIaTNBUG1kZXN0U3NQck1fM1o4eERCNDdJZ2dnWW1maXZmRWhYMXhNLU1mUmxXYmh3WktiZXo1SlIzN2dDTVNFaTJLUmR4YjJ1aDRfLVlDcA?oc=5",
-    "description": "대한기계설비건설협회 울산·경남도회(회장 김진명)는 지난 16일 창원시청 제3회의실에서 열린 ‘2026년 지역건설산업 활성화 소통 간담회’에 참석해 지역건설업체 수",
-    "published_at": "2026-11-20T11:15:54+09:00",
-    "cluster_id": "6dc2",
-    "publisher": "기계설비신문",
-    "title_clean": "기계설비건설협회 울산·경남도회, 지역 건설산업 활성화 방안 논의",
-    "summary": "대한기계설비건설협회 울산·경남도회가 창원시청에서 '2026년 지역건설산업 활성화 소통 간담회'를 개최했다. 지역 건설업체들과 함께 산업 활성화 방안을 논의했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-20T11:26:15+09:00",
-    "event_label": "대한기계설비건설협회 2026년 지역건설산업 활성화 소통 간담회 개최",
-    "importance": 5
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "현대건설·대우건설, 남태평양서 5조원대 LNG 플랜트 수주 - segye.com",
+    "link": "https://www.segye.com/newsView/20261220504258?OutUrl=naver",
+    "description": "파푸아뉴기니 연간 600만t 생산 사업 현대건설, 日 JGC와 액화설비 구축 대우건설, 3.2조 규모 가스처리시설 건설 현대건설과 대우건설이 남태평양 파푸아뉴기니에서 총 5조원대의 액화천연가스(LNG) 플랜트...",
+    "published_at": "2026-12-20T11:24:00+09:00",
+    "cluster_id": "56d3",
+    "publisher": "segye.com",
+    "title_clean": "현대건설·대우건설, 남태평양서 5조원대 LNG 플랜트 수주",
+    "summary": "현대건설과 대우건설이 파푸아뉴기니 LNG 플랜트 사업에서 총 5조원대 규모를 수주했다. 현대건설은 일본 JGC와 함께 액화설비를 구축하고, 대우건설은 3.2조 규모의 가스처리시설을 건설한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T11:27:55+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21490,22 +21489,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-14T15:35:59+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, '1조2,551억원' 신월시영 재건축 시공권 땄다 - arunews.com",
-    "link": "https://www.arunews.com/news/articleView.html?idxno=70734",
-    "description": "대우건설이 공사비 1조2,551억원 규모의 서울 양천구 신월시영아파트 재건축사업 시공권을 따냈다. 신월시영아파트 재건축 사업시행자인 한국토지신탁과 정비사업 위원회는 지난 12일 동양미래대학교 대강당에서...",
-    "published_at": "2026-12-14T15:28:00+09:00",
-    "cluster_id": "c8e5",
-    "publisher": "arunews.com",
-    "title_clean": "대우건설, '1조2,551억원' 신월시영 재건축 시공권 땄다",
-    "summary": "대우건설이 서울 양천구 신월시영아파트 재건축사업의 시공권을 획득했으며, 공사비 규모는 1조2,551억원이다. 이는 건설업계의 대형 수주 사례로 볼 수 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T15:35:59+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설경기",
