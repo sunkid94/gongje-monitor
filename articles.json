@@ -21457,6 +21457,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "도심복합사업 도입 5년 만에 첫 착공…제물포역 3497가구 공급 - 데일리안",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZG9iaTVjeFU5dERUUHlIZzVnbGhyby1uOE5rT3pmY1ktS2hScm05cUFLUEUxMFlpZXp2NFJ2Ml9mUTdmNkF2ejNTVEcwVW1HaEtKYm92bTdWSF9vOEFfc1FsZm4zVm9Uc05yYVZfYk1ncHNoWjB3Y2RIMlo0TGgxODJZZ2wzSHFpYXg1WllHX3J4ZWgyVDVkSnZjOEF0WldFVU1JOW9FNkpLRmJCVGtjNGxpZVJaemRCVjJtV3NMNVlqUUk2cmZHbkktWFJyamZYMWtFX0xKMEF6bk9tZGpwVkp5ZTV5bVpGQTU1Mm90Zlp6QlJfbE5RZDFpQzdSNDc2UmlBQVdEeEpFNEhLUlE?oc=5",
+    "description": "도심 공공주택 복합사업(도심복합사업)이 제도 도입 5년여 만에 첫 착공에 들어갔다.국토교통부는 2021년 도심 공공주택 복합사업(도심복합사업) 도입 이후 처음으로 제물포역 사업지에서 주택 건설에 본격 착수했다고 20일 밝혔다.제물포역 사업은 역 인근의 약 9만9000㎡ 부지에 총 3497가구 주택과 상업·편의시설 등을 조성하는 사업이다. DL이앤씨·현대건설",
+    "published_at": "2026-12-20T11:00:00+09:00",
+    "cluster_id": "3da1",
+    "publisher": "데일리안",
+    "title_clean": "도심복합사업 도입 5년 만에 첫 착공…제물포역 3497가구 공급",
+    "summary": "도심복합사업이 제도 도입 5년 만에 처음 착공하여 제물포역 사업지에서 3497가구 주택과 상업시설을 건설한다. DL이앤씨·현대건설이 약 9만9000㎡ 규모의 사업을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T20:03:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32302,22 +32318,6 @@
     "summary": "홍지선 국토장관이 건설업계와 간담회를 열어 공사비 현실화, 인력 수급 개선 등을 논의했다. 국토부는 현장 규제 개선 등 즉시 조치 과제를 신속히 정책에 반영하고, 금융·제도 개선은 후속 협의를 거쳐 검토하기로 했다.",
     "sentiment": "positive",
     "collected_at": "2026-12-16T15:51:33+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대광그룹, 2027년 정기 임원인사 단행 - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161538351020642",
-    "description": "이를 통해 민간 건설경기의 불확실성에 대비하고, 견고한 수주기반을 바탕으로 사업 포트폴리오의 안정성과 수익성을 함께 높일 방침이다. 대광그룹 관계자는 “이번 인사와 조직개편은 기획역량을 키워 그룹의 안정적...",
-    "published_at": "2026-12-16T15:40:00+09:00",
-    "cluster_id": "6c33",
-    "publisher": "대한경제",
-    "title_clean": "대광그룹, 2027년 정기 임원인사 단행",
-    "summary": "대광그룹이 2027년 정기 임원인사와 조직개편을 단행했다. 민간 건설경기 불확실성에 대비하고 기획역량 강화를 통해 사업 포트폴리오의 안정성과 수익성을 높일 계획이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-16T15:46:46+09:00",
     "importance": 2
   }
 ]
