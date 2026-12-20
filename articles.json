@@ -21474,6 +21474,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "한국어촌어항공단, '소비자 ESG혁신대상' 3년 연속 수상 - cstimes.com",
+    "link": "https://www.cstimes.com/news/articleView.html?idxno=732663",
+    "description": "실제로 홍종욱 한국어촌어항공단 이사장이 안전보건점검회의를 6차례 주재하며 현장의 위험요인과 후속 조치를 점검한 결과 지난해 건설현장 안전사고는 6건으로 전년보다 10건 감소했고 중대재해는 단 한 건도...",
+    "published_at": "2026-12-20T23:20:00+09:00",
+    "cluster_id": "6e0a",
+    "publisher": "cstimes.com",
+    "title_clean": "한국어촌어항공단, '소비자 ESG혁신대상' 3년 연속 수상",
+    "summary": "한국어촌어항공단이 ESG 경영 추진으로 소비자 ESG혁신대상을 3년 연속 수상했다. 안전보건점검을 강화한 결과 건설현장 안전사고를 6건으로 감소시켰으며 중대재해 발생을 방지했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T23:23:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32304,21 +32320,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-16T16:11:50+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "봉화군, 21일부터 주요 건설 현장 공사 중지…겨울철 부실시공 예방 - kyongbuk.co.kr",
-    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094499",
-    "description": "봉화군이 겨울철 기온 저하에 따른 건설현장 안전사고를 예방하고 시공 품질을 확보하기 위해 관내 주요 건설사업장에 대한 동절기 공사 중지에 들어간다. 군은 오는 21일부터 관내 주요 건설사업장의 공사를 중지하고...",
-    "published_at": "2026-12-16T16:06:00+09:00",
-    "cluster_id": "86a5",
-    "publisher": "kyongbuk.co.kr",
-    "title_clean": "봉화군, 21일부터 주요 건설 현장 공사 중지…겨울철 부실시공 예방",
-    "summary": "봉화군이 21일부터 겨울철 저온으로 인한 안전사고 및 부실시공 예방을 위해 관내 주요 건설사업장의 동절기 공사를 중지한다. 이는 건설 품질 확보를 위한 행정조치로, 건설사들의 공사 일정 단축 및 추가 비용 발생을 초래할 수 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T16:11:50+09:00",
-    "importance": 4
   }
 ]
