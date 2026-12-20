@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[오늘의 주요일정]울산(12월21일 월요일) - newsis.com",
+    "link": "https://www.newsis.com/view/NISX20261221_0003916716",
+    "description": "성금전달식(대한기계설비건설협회 울산·경남도회), 접견실 ▲오후 3시, 울산시 새마을지도자대회, 대강당 ▲오후 3시, 울산시 명장선정 기념식, 노동종합복지관 2층 로비 ▲오후 4시, 제4회 적극행정위원회...",
+    "published_at": "2026-12-21T07:47:00+09:00",
+    "cluster_id": "b9e9",
+    "publisher": "newsis.com",
+    "title_clean": "[오늘의 주요일정]울산(12월21일 월요일)",
+    "summary": "울산시의 12월21일 주요 일정을 안내하는 뉴스로, 대한기계설비건설협회 울산·경남도회의 성금전달식이 오후 2시30분 개최될 예정이다. 이외 노동전환 종합계획, 에너지위원회, 적극행정위원회 등 다양한 행정 일정이 포함되어 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-21T07:58:04+09:00",
+    "event_label": "대한기계설비건설협회 성금전달식 개최",
+    "importance": 5
+  },
+  {
     "keyword": "건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32302,22 +32319,6 @@
     "publisher": "국토일보",
     "title_clean": "\"2027년 엔지니어링산업, 저점 통과 후 확장 국면 진입 전망된다\"",
     "summary": "엔지니어링산업이 2027년 저점을 통과한 후 확장 국면에 진입할 것으로 전망된다. 심리, 금융, 수주 등 3개 부문 5개 지표로 구성된 지수가 산업 경기를 평균 5~6분기 선행 지표로 활용될 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-16T18:01:21+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "복기왕, 아산 도로망 더 촘촘해진다…아산 지나는 3개 도로사업 정부 건설계획 반영 - 뉴스체인지",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UOXgtRW9sT1loa05jVVB4VFJpY0pCdGJPdG9rRC00ZEFGYWFmY2VFa1JuSTJkRWdsRFE2Z2R1YS11V0QxN0V4cFFXMA?oc=5",
-    "description": "제 3 차 고속도로 건설계획 당진 ~ 아산 고속도로 건설사업 [뉴스체인지=오혜인 기자] 더불어민주당 복기왕 국회의원(충남 아산시갑, 국회 국토교통위원",
-    "published_at": "2026-12-16T13:58:00+09:00",
-    "cluster_id": "f5c2",
-    "publisher": "뉴스체인지",
-    "title_clean": "복기왕, 아산 도로망 더 촘촘해진다…아산 지나는 3개 도로사업 정부 건설계획 반영",
-    "summary": "복기왕 국회의원이 아산시를 지나는 3개 도로사업을 정부 건설계획에 반영시켰다. 당진~아산 고속도로 건설사업을 포함한 도로망 확충으로 지역 인프라가 개선될 전망이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-16T18:01:21+09:00",
     "importance": 2
