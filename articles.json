@@ -21542,6 +21542,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "지방 노후 인프라 개선에 힘 싣는다…건설업계, 지역 SOC 투자 확대 건의 - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171111265230746",
+    "description": "반면 기존 시설물 개선은 신속한 집행이 가능해 국민 안전 확보와 지역 건설경기 활성화를 동시에 거둘 수 있다. 건설업계는 또 내년 예산 편성 과정에서 ‘지출구조조정’ 명목으로 올해보다 총 5394억원이 감액된...",
+    "published_at": "2026-12-20T10:00:00+09:00",
+    "cluster_id": "bba2",
+    "publisher": "대한경제",
+    "title_clean": "지방 노후 인프라 개선에 힘 싣는다…건설업계, 지역 SOC 투자 확대 건의",
+    "summary": "건설업계가 지방 노후 인프라 개선을 위한 지역 SOC 투자 확대를 정부에 건의하고 있다. 기존 시설물 개선은 신속한 집행이 가능해 국민 안전과 지역 건설경기 활성화를 동시에 달성할 수 있다는 입장이나, 내년 예산에서 5394억원이 감액될 우려가 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-20T10:03:23+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32306,22 +32322,6 @@
     "title_clean": "국토부, 공공건설현장 안전관리평가…한전 '매우우수'·서울시 '매우미...",
     "summary": "국토부가 공공건설현장 안전관리평가를 실시한 결과, 미흡 등급 이하 비율이 전년 대비 17.7%포인트 감소하며 업계 안전관리 수준이 전반적으로 개선되었다. 한전이 2년 연속 최고등급을 획득하는 등 주요 기관의 안전성과가 두드러졌다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-16T13:11:32+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "국토부, 공공건설현장 안전관리평가…한전 ‘매우우수’·서울시 ‘매우미흡’ - 이지경제",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OSEd5Q3NrdG1CbF9NYXo3Wmo3b2VUMllFLW1lbXRoakZsa1BWZ1RFUTZvcU8xNk9qWVdrdkRTTWtRanY2MTU5RkdCTHhUYi02cG1aSmFEQVB3MXdfbE5KOHJWTXVfa0VRSk5BZlFn?oc=5",
-    "description": "[이지경제 강선우 기자] 공공 건설현장의 안전관리 수준이 전반적으로 개선된 것으로 나타났다. 올해 안전관리 수준평가에서 ‘미흡’ 이하 등급을 받은 건설공사 참여자 비율이 지난해보다 17.7%포인트 감소했다. 한국전력공사는 2년 연속 최고 등급을 받은 반면 서울특별시청은 2년 연속 최하",
-    "published_at": "2026-12-16T13:02:14+09:00",
-    "cluster_id": "80ac",
-    "publisher": "이지경제",
-    "title_clean": "국토부, 공공건설현장 안전관리평가…한전 ‘매우우수’·서울시 ‘매우미흡’",
-    "summary": "국토부의 공공건설현장 안전관리평가 결과 전반적으로 안전관리 수준이 개선되어 미흡 등급 비율이 17.7%포인트 감소했다. 한전은 2년 연속 최고 등급, 서울시는 최하 등급을 받았다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-16T13:11:32+09:00",
     "importance": 2
   }
