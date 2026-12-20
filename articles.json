@@ -5474,6 +5474,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "현대건설·대우건설, 파푸아뉴기니서 5.4조원 규모 LNG 사업 수주 - mt.co.kr",
+    "link": "https://www.mt.co.kr/estate/2026/12/20/2026122014232592647",
+    "description": "현대건설과 대우건설이 남태평양 파푸아뉴기니에서 대규모 액화천연가스(LNG) 플랜트 건설공사를 수주했다. 현대건설은 천연가스 액화시설을 건설하는 다운스트림 사업을, 대우건설은 천연가스 생산·정제시설을...",
+    "published_at": "2026-12-20T18:10:00+09:00",
+    "cluster_id": "7eee",
+    "publisher": "mt.co.kr",
+    "title_clean": "현대건설·대우건설, 파푸아뉴기니서 5.4조원 규모 LNG 사업 수주",
+    "summary": "현대건설과 대우건설이 파푸아뉴기니에서 5.4조원 규모의 LNG 플랜트 건설공사를 수주했다. 현대건설은 액화시설, 대우건설은 생산·정제시설을 각각 담당하며 국내 건설업계의 대규모 해외 수주 성과를 기록했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T18:12:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21458,20 +21474,20 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "IPARK현대산업개발, 신월7동 재개발 수주…도시정비 6조원 돌파 - 뉴스퀘스트",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hamJKd3g4TFpkMDZOeGZyOEJHU1J2MFN6Rm1FRVlwM1JGLXRCU2JfbzJSR21RVldvaDlQNTN5MWVYaGZMU3dCM2xhWG9GaE10azctcFhUTk53Ykl5bmJhQkJfRTVoeGxJUnVPVjVQNA?oc=5",
-    "description": "【뉴스퀘스트=이윤희 기자】IPARK현대산업개발이 서울 양천구 신월7동 1구역 재개발 사업을 수주하면서 올해 도시정비사업 누적 수주액을 6조원 이상으로 끌어올렸다.",
-    "published_at": "2026-12-14T15:57:10+09:00",
-    "cluster_id": "580e",
-    "publisher": "뉴스퀘스트",
-    "title_clean": "IPARK현대산업개발, 신월7동 재개발 수주…도시정비 6조원 돌파",
-    "summary": "IPARK현대산업개발이 서울 양천구 신월7동 재개발 사업을 수주하여 올해 도시정비사업 누적 수주액이 6조원을 돌파했다. 건설사의 수주 증가로 도시정비 시장이 활성화되고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T16:02:37+09:00",
-    "importance": 3
+    "title": "전북 주택사업경기 전망꺾여 전국 최저폭 - jjn.co.kr",
+    "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060583",
+    "description": "올해 들어 세 차례에 걸친 기준금리 인상과 건설경기 침체 등으로 주택 구입 부담이 커진 가운데 전북지역 주택사업경기 전망이 전국 최저폭으로 악화했다. 전북지역은 최근 아파트 매매가격 상승에 따른 기대감으로...",
+    "published_at": "2026-12-20T18:10:00+09:00",
+    "cluster_id": "cea3",
+    "publisher": "jjn.co.kr",
+    "title_clean": "전북 주택사업경기 전망꺾여 전국 최저폭",
+    "summary": "기준금리 인상과 건설경기 침체로 주택 구입 부담이 증가하면서 전북지역의 주택사업경기 전망이 전국에서 가장 낮게 악화했다. 이는 건설업계 전반의 경기 부진을 반영하는 부정적 신호다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T18:12:56+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
@@ -32304,21 +32320,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T15:31:15+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[기고] 청년이 돌아와야 건설산업의 미래가 열린다 - joongdo.co.kr",
-    "link": "https://www.joongdo.co.kr/web/view.php?key=20261216010004711",
-    "description": "건설경기 침체로 경험 많은 기술인들이 일자리를 잃는 반면, 청년층의 신규 진입마저 위축되는 이중의 위기에 직면한 것이다. 건설현장에는 오랜 경험과 숙련된 기술이 필요하다. 그러나 기술은 사람을 통해 전수된다....",
-    "published_at": "2026-12-16T15:10:00+09:00",
-    "cluster_id": "b378",
-    "publisher": "joongdo.co.kr",
-    "title_clean": "[기고] 청년이 돌아와야 건설산업의 미래가 열린다",
-    "summary": "건설경기 침체로 인한 기술인 일자리 감소와 청년층 신규 진입 위축이라는 이중 위기 상황을 지적하며, 건설현장의 숙련 기술 전수를 위해 청년 인력 유입의 중요성을 강조하는 기고문이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T15:16:26+09:00",
-    "importance": 4
   }
 ]
