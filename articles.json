@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[ISSUE①]조합원 돈으로 세운 공제조합…정부 통제 강화에 업계 반발 - bizwork.co.kr",
+    "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421844",
+    "description": "지난 10월 국정감사에서 제기된 전문건설공제조합 운영위원회의 권한 집중과 외부 전문가 위원의 견제 기능 문제가 입법 배경으로 지목된다. 개정안에 따르면 대의원 정수를 200명 이내로 제한하고 자격과 선출 방법 등을...",
+    "published_at": "2026-12-21T07:30:00+09:00",
+    "cluster_id": "eea5",
+    "publisher": "bizwork.co.kr",
+    "title_clean": "[ISSUE①]조합원 돈으로 세운 공제조합…정부 통제 강화에 업계 반발",
+    "summary": "복기왕 의원이 발의한 건설산업기본법 개정안이 공제조합의 지배구조를 전면 개편하려 하자, 건설업계가 민간 협동조직의 경영 자율성 침해와 헌법상 결사의 자유 위반을 주장하며 강하게 반발하고 있다. 일부 조합의 운영 문제를 계기로 전체 공제조합에 일괄 규제를 강화하는 것의 타당성이 논쟁이 되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-21T07:38:07+09:00",
+    "event_label": "전문건설공제조합 지배구조 개편 입법안 발의 및 업계 반발",
+    "importance": 7
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5472,6 +5489,38 @@
     "collected_at": "2026-11-23T06:08:04+09:00",
     "event_label": "대한기계설비건설협회 회원사 근로자를 대상으로 전주비전대 기계과의 협동로봇 교육 프로그램 강화",
     "importance": 5
+  },
+  {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌... - etoday.co.kr",
+    "link": "https://www.etoday.co.kr/news/view/2663148",
+    "description": "두산에너빌리티는 미국 원전 사업 수주 기대감에 상승했고 현대차와 한화오션도 강세를 나타냈다. 21일 금융투자업계에 따르면 이날 장 시작 전 네이버페이증권 검색 상위 종목은 삼성전자, SK하이닉스, 안랩...",
+    "published_at": "2026-12-21T07:32:00+09:00",
+    "cluster_id": "fbe9",
+    "publisher": "etoday.co.kr",
+    "title_clean": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌...",
+    "summary": "두산에너빌리티가 미국 원전 사업 수주 기대감에 상승세를 보였으며, 현대차와 한화오션도 강세를 나타냈다. 삼성전자와 SK하이닉스는 혼조를 보인 가운데 안랩이 5%대 급등했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-21T07:38:07+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌리티 원전 수주 기대 - 이투데이",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RSlZGX1BZeS1LdEVFVWhnUkw4eUtMT0M5bjZGZFVXWWVKWVBJZEppc1ZJRlZQNFpKR3FXajlaZ0JmRnZTYTktVHJsTlZnMkFQTHFyanpFQ1NKbWVDZDJOWW0zV0FCNnhLQm1aOUREUnd2UQ?oc=5",
+    "description": "삼성전자와 SK하이닉스가 엇갈린 주가 흐름을 보인 가운데 정부의 사이버보안 강화 정책에 안랩이 급등하며 투자자들의 관심을 받고 있다. 두산에너빌",
+    "published_at": "2026-12-21T07:30:00+09:00",
+    "cluster_id": "7a13",
+    "publisher": "이투데이",
+    "title_clean": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌리티 원전 수주 기대",
+    "summary": "삼성전자·SK하이닉스 등 대형주가 혼조를 보이는 가운데 안랩이 정부 사이버보안 강화 정책으로 급등하고 있다. 두산에너빌리티는 원전 수주 기대감으로 투자자 관심을 받고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-21T07:38:07+09:00",
+    "importance": 3
   },
   {
     "keyword": "두산에너빌리티",
@@ -21442,38 +21491,6 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현대산업개발, '신월7동1구역 재개발 수주'…누적 수주액 6조원 - paxetv.com",
-    "link": "http://www.paxetv.com/news/articleView.html?idxno=289395",
-    "description": "[사진=IPARK현대산업개발] IPARK현대산업개발이 지난 13일 열린 서울 양천구 '신월7동1구역 재개발사업' 시공사선정총회에서 찬성률 85.5%로 시공사에 선정됐다고 14일 밝혔습니다. 공사비는 약 9375억원 규모로, 이번...",
-    "published_at": "2026-12-14T16:02:00+09:00",
-    "cluster_id": "1d11",
-    "publisher": "paxetv.com",
-    "title_clean": "IPARK현대산업개발, '신월7동1구역 재개발 수주'…누적 수주액 6조원",
-    "summary": "IPARK현대산업개발이 서울 양천구 신월7동1구역 재개발사업 시공사에 선정되었으며, 공사비 규모는 약 9375억원입니다. 이번 수주로 누적 수주액이 6조원에 도달했습니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T16:11:14+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "IPARK현산, 9375억원 규모 신월7동1구역 재개발 수주 - asiatime.co.kr",
-    "link": "https://www.asiatime.co.kr/article/20261214500290",
-    "description": "9375억원 규모 재개발 시공권 확보…조합원 85.5% 찬성 올해 누적 수주액 6조1612억원…전년 대비 28.3% 증가 강변강서·숙대입구역세권 등 연내 추가 수주 추진 [아시아타임즈=옥한빈 기자] IPARK현대산업개발(이하...",
-    "published_at": "2026-12-14T16:02:00+09:00",
-    "cluster_id": "e881",
-    "publisher": "asiatime.co.kr",
-    "title_clean": "IPARK현산, 9375억원 규모 신월7동1구역 재개발 수주",
-    "summary": "IPARK현대산업개발이 신월7동1구역 재개발 사업 9375억원 규모의 시공권을 확보했으며, 조합원 85.5%의 찬성을 얻었다. 올해 누적 수주액이 6조1612억원으로 전년 대비 28.3% 증가하는 호실적을 기록했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-14T16:11:14+09:00",
-    "importance": 2
-  },
-  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32304,21 +32321,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-16T17:51:24+09:00",
     "importance": 5
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "가덕도신공항 건설 업무협약 체결..\"안전·품질 확보\" - 투데이서경",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zNlNZMmNmaERuSUJLOGZ4TGVacC05NDhkRG84NkJqWlZnd2NIT3RLSEVqZGh6VC1wMkJLYmdpa3JCNl9BbkVIcXY1YWRsQnlYa2k1TXdRTHhBdlU1OURiWFlWUkN4Q29TbVE?oc=5",
-    "description": "[앵커]2035년 개항을 목표로 추진 중인 가덕도 신공항 건설 사업의 안전 관리를 위해 국토안전관리원과 가덕도신공항건설공단이 업무협약을 맺었습니다. 착공에 앞서",
-    "published_at": "2026-12-16T17:37:54+09:00",
-    "cluster_id": "4465",
-    "publisher": "투데이서경",
-    "title_clean": "가덕도신공항 건설 업무협약 체결..\"안전·품질 확보\"",
-    "summary": "가덕도신공항 건설사업의 안전 관리를 위해 국토안전관리원과 가덕도신공항건설공단이 업무협약을 체결했다. 2035년 개항을 목표로 착공을 앞두고 안전·품질 확보에 협력하기로 합의했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-16T17:51:24+09:00",
-    "importance": 2
   }
 ]
