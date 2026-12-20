@@ -21474,6 +21474,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "4조 실적에도 고삐죄는 LG전자… '이익 체력' 다지는 류재철 - asiatoday.co.kr",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008372",
+    "description": "반면 냉난방공조(HVAC) 사업을 맡고 있는 ES사업본부는 3분기까지 냉각솔루션 누적 수주액 3조원을 넘기고도, 건설경기 침체와 선행 투자 부담이 겹치며 영업이익률이 뒷걸음질쳤다.수익성 방어는 신용등급 AA+ 진입과도...",
+    "published_at": "2026-12-20T17:48:00+09:00",
+    "cluster_id": "8818",
+    "publisher": "asiatoday.co.kr",
+    "title_clean": "4조 실적에도 고삐죄는 LG전자… '이익 체력' 다지는 류재철",
+    "summary": "LG전자 ES사업본부의 냉각솔루션이 3분기까지 3조원 이상 수주를 달성했으나, 건설경기 침체와 선행 투자 부담으로 영업이익률이 감소했다. 수익성 개선이 신용등급 상향 등 재무 건전성 강화의 과제로 대두되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-20T17:53:12+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32304,21 +32320,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T15:11:26+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "경기지역 산업재해 예방 현장 중심 협력체계 강화 - 안전신문",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzWHdKcEVRX1A0WGhlRjR0REp1Ukk4WHRaNndrOGUyanFJaDdJaTgyQ0NhaVpMcXlDTERqSkh1NlMzN0gwSTJ3ajVycVBDb3ZMN1NnSFEydnJadGp2aEdOYk1WUmxCYkc4MXBOaGFER1c?oc=5",
-    "description": "경기지역 노동당국과 안전보건 유관기관들이 산업현장의 안전 사각지대 해소를 위한 협력을 강화한다.고용노동부 경기청은 16일 노보텔 앰배서더 수원에서 안전보건공단 경기광역본부와 지자체, 기업 관계자 등 150여명이 참석한 가운데 산업재해 예방 성과공유 워크숍을 개최했다.이날 워크숍에서는 레미콘협의체 운영을 통한 현장 중심의 재해예방체계 구축과 인공지능(AI) 영상공모전을 활용한 안전문화 확산, 건설현장 사고예방 활동 등이 주요 성과로 소개됐다.참석자들은 올해 사업 추진 경험을 토대로 내년도 산업재해 예방사업의 효율성을 높이기 위한 기관",
-    "published_at": "2026-12-16T14:59:58+09:00",
-    "cluster_id": "ed75",
-    "publisher": "안전신문",
-    "title_clean": "경기지역 산업재해 예방 현장 중심 협력체계 강화",
-    "summary": "경기지역 노동당국과 안전보건 유관기관들이 산업재해 예방을 위한 협력을 강화하고 있으며, 레미콘협의체 운영, AI 영상공모전, 건설현장 사고예방 활동 등을 추진 중이다. 내년도 산업재해 예방사업의 효율성을 높이기 위한 기관 간 협력체계를 구축하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T15:11:26+09:00",
-    "importance": 4
   }
 ]
