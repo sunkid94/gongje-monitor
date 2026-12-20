@@ -21457,6 +21457,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "국토교통부, 인천 제물포역에 주택 3,497호 첫 삽, 도심 공공주택 복합사업 본격화 - OTN뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10bWc0ZGtTNFRfNFpiNWU1S3NOTGpUZlBYYVhKYXFSSTFKYzU1a3M4dzdLSUlFdW5vckcyYXB2ZUpOb29GYzlpU0lXUE1rWEprSzAyb1Q4SWRQTHVDT2JqYWFtWlJNV2dz?oc=5",
+    "description": "[OTN뉴스 임헌선 기자] 국토교통부는 ’21년 도심 공공주택 복합사업 도입 이후 처음으로 12월 17일 제물포역 사업지에서 주택 건설에 본격 착수했다고 밝혔다.",
+    "published_at": "2026-12-20T12:53:40+09:00",
+    "cluster_id": "ee8b",
+    "publisher": "OTN뉴스",
+    "title_clean": "국토교통부, 인천 제물포역에 주택 3,497호 첫 삽, 도심 공공주택 복합사업 본격화",
+    "summary": "국토교통부가 인천 제물포역에서 3,497호 규모의 도심 공공주택 복합사업에 착수했다. 2021년 도입된 도심 공공주택 복합사업의 첫 본격 착공으로, 대규모 주택건설 프로젝트가 진행될 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T20:38:01+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32303,21 +32319,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T16:01:20+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "봉화군, 21일부터 주요 건설사업장 동절기 공사 중지 - 신아일보",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14SXJqal9FNWxHU2pJc3h6UEM3QVl3MzVEZXNBXzFGeldGdWNGUHRDSFV1RTA0R0xlWGxkODJURHJXd0lsM0ZXdmdxUmxTZ0JOXzZOcDVYaFVFZFplNzlXU2hkTC1XLWREcVVQUE5vR3A?oc=5",
-    "description": "경북 봉화군이 겨울철 건설현장의 안전사고와 부실시공을 예방하기 위해 주요 건설사업장의 공사를 일시 중단한다.봉화군은 오는 21일부터 지역 내 주요 건설사업장을 대",
-    "published_at": "2026-12-16T15:40:27+09:00",
-    "cluster_id": "6cdd",
-    "publisher": "신아일보",
-    "title_clean": "봉화군, 21일부터 주요 건설사업장 동절기 공사 중지",
-    "summary": "경북 봉화군이 겨울철 건설현장의 안전사고와 부실시공 예방을 위해 21일부터 주요 건설사업장의 공사를 일시 중단한다. 동절기 건설현장 관리 강화 조치로, 건설업계에 단기적 공사 지연을 초래할 것으로 예상된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T16:01:20+09:00",
-    "importance": 4
   }
 ]
