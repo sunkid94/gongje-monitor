@@ -21457,6 +21457,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 신기술",
+    "category": "신기술",
+    "is_company": false,
+    "title": "[건설신기술 심층분석] 발파의 경제성을 다시 설계하다 - 토목신문",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLNWU4THczM0ZlajV2ellqRE1mMl9oc0czOVc5RjViYkJnNUd3bWtmSE9HX2pXbTMwMnMySUM3YUxLNmlSam5vOGZHb1VDR1JmZ2Z0WW1mOEVSZGI0OERMN2prR3lhV2phdEE?oc=5",
+    "description": "건설신기술 제1059호, 전단농화 메커니즘 적용한 지능형 전색기술기존 모래·쇄석 전색재와 근본적으로 다른 물리적 작동 원리직접공사비 평균 13.43% 절감 분석후",
+    "published_at": "2026-12-20T19:45:14+09:00",
+    "cluster_id": "aeb9",
+    "publisher": "토목신문",
+    "title_clean": "[건설신기술 심층분석] 발파의 경제성을 다시 설계하다",
+    "summary": "건설신기술 제1059호로 지정된 지능형 전색기술이 기존 전색재와 다른 물리적 작동 원리를 적용하여 직접공사비를 평균 13.43% 절감할 수 있는 것으로 분석되었다. 이는 발파공사의 경제성을 개선하는 혁신기술로, 건설업계의 원가 절감에 기여할 수 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-20T19:47:59+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32303,21 +32319,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-16T15:46:46+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "\"노동 존중 약속한 허태정 대전시장, 예산은 어디 있나\" - ohmynews.com",
-    "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294910&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-    "description": "구제군 건설노조 대전세종건설지부 사무국장은 \"몇 년 전 건설경기가 좋았을 때도 지역의 건설노동자들은 불법 하도급과 불법 고용으로 인해 현장에서 배척당하고 산업재해와 임금체불에 시달려야 했다\"며 공공사업...",
-    "published_at": "2026-12-16T15:31:00+09:00",
-    "cluster_id": "d763",
-    "publisher": "ohmynews.com",
-    "title_clean": "\"노동 존중 약속한 허태정 대전시장, 예산은 어디 있나\"",
-    "summary": "대전시장이 노동 존중을 약속했으나 구체적인 예산 지원이 뒷받침되지 않고 있다는 지적. 건설노동자들이 불법 하도급, 임금체불, 산업재해 등으로 고통받고 있는 상황이 개선되지 않고 있음.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-16T15:41:54+09:00",
-    "importance": 4
   }
 ]
