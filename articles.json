@@ -5712,6 +5712,22 @@
     "importance": 5
   },
   {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[삼성물산, 도시정비 수주 첫 10조 돌파] 강남 넘어 여의도ㆍ성수ㆍ목동... - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211308362610180",
+    "description": "포스코이앤씨와 맞붙은 신반포19ㆍ25차에서는 사업비 한도 없는 최저금리 책임 조달, 이주비 담보인정비율(LTV) 100%, HUG 보증수수료 ‘제로’ 등을 내걸어 239표 대 158표로 승리했다. 인근에 조성한 래미안...",
+    "published_at": "2026-12-22T05:20:00+09:00",
+    "cluster_id": "ca6c",
+    "publisher": "대한경제",
+    "title_clean": "[삼성물산, 도시정비 수주 첫 10조 돌파] 강남 넘어 여의도ㆍ성수ㆍ목동...",
+    "summary": "삼성물산이 도시정비 수주에서 사상 처음 10조 원을 돌파했으며, 강남을 넘어 여의도·성수·목동 등으로 사업 영역을 확대하고 있다. 신반potpourri반포 재개발 사업에서 최저금리 책임 조달, 100% LTV 등 공격적인 금융 조건을 제시해 경합사를 제치고 수주했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-22T05:29:27+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21691,22 +21707,6 @@
     "publisher": "gosiweek.com",
     "title_clean": "아토스터디 ‘그린램프라이브러리’, 올해 삼성물산·GS건설·롯데건설...",
     "summary": "아토스터디의 '그린램프라이브러리' 솔루션이 삼성물산, GS건설, 롯데건설, 우미건설 등 주요 건설사 5개 단지에 도입되며 시장 확대 중이다. 이는 건설업계의 신규 기술 수요 증가와 협력사 성장 기회를 의미한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-16T10:31:41+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "한전, 국내 최초 건식 바이오가스 플랜트 준공…폐자원 에너지화 속도 - ezyeconomy.com",
-    "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242916",
-    "description": "한전은 지난 15일 나주 신사업기술연구소에서 기후테크 기업 그리네플, 롯데건설과 공동 구축한 '건식 혐기소화 바이오가스 실증 플랜트' 준공식을 개최했다고 16일 밝혔다. 이날 행사에는 김동철 한전 사장을 비롯해...",
-    "published_at": "2026-12-16T10:24:00+09:00",
-    "cluster_id": "00c2",
-    "publisher": "ezyeconomy.com",
-    "title_clean": "한전, 국내 최초 건식 바이오가스 플랜트 준공…폐자원 에너지화 속도",
-    "summary": "한전이 그리네플, 롯데건설과 함께 나주에 국내 최초 건식 바이오가스 플랜트를 준공했다. 폐자원을 에너지화하는 신기술 사업으로 환경 에너지 시장 확대와 건설 수주 기회를 창출한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-16T10:31:41+09:00",
     "importance": 2
