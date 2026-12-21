@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "경북개발공사, 동절기 건설현장 안전점검… 중대재해 ‘ZERO’ 실천 - munhwa.com",
+    "link": "https://www.munhwa.com/article/11640357?ref=naver",
+    "description": "청도=박천학 기자 경북도개발공사는 청도 청려도원 지역활력타운 조성사업 현장에서 ‘동절기 건설현장 합동 안전 점검 및 한파 예방 캠페인’을 실시했다고 22일 밝혔다. 공사는 따뜻한 옷·따뜻한 쉼터(휴식)·따뜻한 물...",
+    "published_at": "2026-12-22T06:54:00+09:00",
+    "cluster_id": "df1f",
+    "publisher": "munhwa.com",
+    "title_clean": "경북개발공사, 동절기 건설현장 안전점검… 중대재해 ‘ZERO’ 실천",
+    "summary": "경북도개발공사가 청도 청려도원 지역활력타운 조성사업 현장에서 동절기 건설현장 안전점검 및 한파 예방 캠페인을 실시했다. 따뜻한 옷·쉼터·물 등을 제공하여 중대재해 ZERO를 실천하고자 하는 사전 예방 활동이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-22T06:59:34+09:00",
+    "importance": 3
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32316,22 +32332,6 @@
     "title_clean": "음성군, 제6차 국도·국지도 건설계획 2개 노선 반영···국비 920억 원 확보",
     "summary": "음성군의 국가지원지방도 2개 노선이 제6차 국도·국지도 건설계획(2026~2030)에 반영되어 국비 920억 원이 확보됐다. 향후 5년간 국지도 개량·확장 사업으로 건설 수주 기회가 증대될 전망이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-17T16:25:48+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한국국토정보공사, 겨울철 안전관리 실태 직접 점검 - 건설이코노미뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsRnp2OF92TjRxOTNVWkhSVmpubHhXSEQ2cU56WDhrdFNYdk0ydFMwaWFMZnFzZFgyVWx1S1M2WnRQeDluMk80UWR6VjhSZWFTT2RIZzAzZHQ2OUctQzY5VjdMX1duZw?oc=5",
-    "description": "[건설이코노미뉴스] 한국국토정보공사(사장 어명소·LX공사)는 어려운 경영여건 속에서도 현장 직원의 안전을 최우선으로 하는 책임경영을 이어가고 있다.어명소 사장은",
-    "published_at": "2026-12-17T16:09:21+09:00",
-    "cluster_id": "9bd9",
-    "publisher": "건설이코노미뉴스",
-    "title_clean": "한국국토정보공사, 겨울철 안전관리 실태 직접 점검",
-    "summary": "한국국토정보공사가 겨울철 안전관리를 강화하며 현장 직원의 안전을 최우선으로 하는 책임경영을 추진 중이다. 어려운 경영여건 속에서도 안전 관리에 집중하는 모습을 보이고 있다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-17T16:25:48+09:00",
     "importance": 2
   }
