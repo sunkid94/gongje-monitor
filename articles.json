@@ -5712,6 +5712,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "12월 21일 주식시장 주요공시 - catchnews.kr",
+    "link": "https://www.catchnews.kr/news/articleView.html?idxno=131827",
+    "description": "약 1조 3,781억원(최근 매출액대비 11.07%) 규모 하안주공12단지 재건축정비사업 시공자 선정 ▶대우건설, 약 3,599억원(최근 매출액대비 4.47%) 규모 GTX금정역역세권1구역 재개발사업 시공자 선정 ▶디아이...",
+    "published_at": "2026-12-22T08:49:00+09:00",
+    "cluster_id": "37a2",
+    "publisher": "catchnews.kr",
+    "title_clean": "12월 21일 주식시장 주요공시",
+    "summary": "현대건설과 대우건설이 각각 하안주공12단지 재건축정비사업(약 1조 3,781억원)과 GTX금정역역세권1구역 재개발사업(약 3,599억원)의 시공자로 선정되었다. 대형 건설 프로젝트 수주로 건설업계에 긍정적인 신호를 제공한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-22T08:54:20+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21696,20 +21712,20 @@
     "importance": 2
   },
   {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "하정우, 거제 조선소·부산항 찾아 피지컬 AI 현장 점검 - yna.co.kr",
-    "link": "https://www.yna.co.kr/view/AKR20261216029100017?input=1195m",
-    "description": "삼성중공업·한화오션 경영진과 AI·로봇 기술 활용방안 논의 하정우 국가인공지능전략위원회 상근 부위원장이 부산과 경남 거제 산업 현장을 찾아 항만·조선업의 인공지능 전환(AX) 추진 상황을 점검했다. 이번 방문은...",
-    "published_at": "2026-12-16T11:00:00+09:00",
-    "cluster_id": "dd85",
-    "publisher": "yna.co.kr",
-    "title_clean": "하정우, 거제 조선소·부산항 찾아 피지컬 AI 현장 점검",
-    "summary": "하정우 국가인공지능전략위원회 상근 부위원장이 부산과 거제 조선소·항만을 방문하여 삼성중공업·한화오션 경영진과 AI·로봇 기술 활용방안을 논의했다. 항만·조선업의 인공지능 전환(AX) 추진 현황을 점검하며 고부가가치 산업 경쟁력 강화를 위한 정부 차원의 지원을 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-16T11:12:26+09:00",
-    "importance": 2
+    "title": "교량 붕괴에 철근 누락까지…현대건설, 안전·품질관리 잇단 시험대 - https://www.ppss.kr/",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3aXJ6YjlTSkh4SkFKNzFqSmlJU3VLbmt0TmRtOThVWHlCRVptTWUyVzl1Q2pqdzZhNl94WW5GenhDRXBCeGlueTJwZVh5US1MRjRaMDdqaEtmUVN6Si0wMzdmUUw?oc=5",
+    "description": "(PPSS 정성남 기자)현대건설의 주요 건설현장에서 발생한 산업재해와 시공 오류에 대한 관계 당국의 조사 및 후속 조치가 잇따르면서 안전관리와 시공 품질관리 체계",
+    "published_at": "2026-12-22T08:37:44+09:00",
+    "cluster_id": "298e",
+    "publisher": "https://www.ppss.kr/",
+    "title_clean": "교량 붕괴에 철근 누락까지…현대건설, 안전·품질관리 잇단 시험대",
+    "summary": "현대건설의 주요 건설현장에서 산업재해와 시공 오류가 연이어 발생하면서 관계 당국의 조사와 후속 조치가 진행 중이다. 안전관리와 시공 품질관리 체계에 대한 점검이 강화되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-22T08:54:20+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
@@ -32318,21 +32334,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-17T16:36:13+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "내달부터 외국인근로자 ‘기초안전보건교육’ 의무화 - 대한전문건설신문",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=328083",
-    "description": "내년 1월8일부터 외국인근로자를 채용하는 사업주는 해당 근로자가 ‘외국인근로자 기초안전보건교육’을 이수하도록 해야 한다. 외국인근로자 비중이 높은 건설현장도 채용 단계에서 체류자격과 교육 이수 여부를 꼼꼼히 확인해야 할 것으로 보인다.고용노동부와 한국산업안전보건공단에 따르면 개정 산업안전보건법에 따라 외국인근로자 기초안전보건교육이 2027년 1월8일부터 의무 시행된다. 교육 대상은 국내 사업장에서 임금을 목적으로 근로를 제공하려는 전체 외국인근로자다. 주요 체류자격으로는 단기취업(C-4), 특정활동(E-7), 계절근로(E-8), 거",
-    "published_at": "2026-12-17T16:33:22+09:00",
-    "cluster_id": "25aa",
-    "publisher": "대한전문건설신문",
-    "title_clean": "내달부터 외국인근로자 ‘기초안전보건교육’ 의무화",
-    "summary": "내년 1월 8일부터 외국인근로자를 채용하는 사업주는 '기초안전보건교육' 이수를 의무화해야 한다. 외국인근로자 비중이 높은 건설현장에서 채용 단계에서 체류자격과 교육 이수 여부를 엄격히 확인해야 할 것으로 예상된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T16:36:13+09:00",
-    "importance": 4
   }
 ]
