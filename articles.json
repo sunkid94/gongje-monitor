@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "SM그룹 삼환기업, 한파 대비 건설현장 안전점검·방한용품 지원 - lawissue.co.kr",
+    "link": "https://www.lawissue.co.kr/view.php?ud=202612211146593790204ead0791_12",
+    "description": "SM그룹 건설부문 계열사 삼환기업이 겨울철 한랭질환 예방을 위해 건설현장 안전점검과 근로자 지원에 나섰다. 삼환기업은 정환오 대표이사가 지난 18일 세종-안성 7공구 고속도로 건설현장을 찾아 안전관리감독자 등과...",
+    "published_at": "2026-12-21T11:48:00+09:00",
+    "cluster_id": "43cd",
+    "publisher": "lawissue.co.kr",
+    "title_clean": "SM그룹 삼환기업, 한파 대비 건설현장 안전점검·방한용품 지원",
+    "summary": "SM그룹 계열사 삼환기업이 겨울철 한파 대비 세종-안성 고속도로 건설현장에서 안전점검 및 근로자 방한용품 지원을 실시했다. 건설현장의 안전관리 강화를 통해 한랭질환 예방에 주력하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-21T11:54:00+09:00",
+    "importance": 3
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32306,22 +32322,6 @@
     "summary": "국토교통부가 국가도로망종합계획 수정계획을 발표하면서 안성 지역의 국도·국지도 사업 3건과 경부고속도로 확장 사업 1건 등 총 4건의 도로사업을 최종 반영했다. 이는 건설업계에 신규 수주 기회를 제공하는 대규모 국가 도로 인프라 사업으로서 건설사 및 기계설비건설공제조합의 수익성 증대에 긍정적인 영향을 미칠 것으로 예상된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-17T07:29:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "충북 국도·국지도 8개 사업, 국가계획 반영 - CTN",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VXzV0X2VxRjItV3VQdk5kTHotV1JzcG9JUnR0dUV1Rk9KSkhQRXNONWE4RVZ0Y1A0by13eWFGLTl6NF8wOG5wNkVqSHhRQUZS?oc=5",
-    "description": "[충북/CTN]김욱래 기자 = 충청북도는 국토교통부가 발표한 제6차 국도·국지도 건설계획(2026~2030년)에 도내 8개 사업이 반영됐다고 밝혔다. 이번에 반영된 사업은 총연장 31.3㎞, 총사업비 5,21...",
-    "published_at": "2026-12-17T01:10:05+09:00",
-    "cluster_id": "4c23",
-    "publisher": "CTN",
-    "title_clean": "충북 국도·국지도 8개 사업, 국가계획 반영",
-    "summary": "충청북도는 국토교통부의 제6차 국도·국지도 건설계획(2026~2030년)에 도내 8개 사업이 반영되었다고 발표했다. 이번에 반영된 사업은 총연장 31.3㎞, 총사업비 5,210억 원 규모로 충북 지역의 도로 인프라 확충에 기여할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-17T07:24:44+09:00",
     "importance": 2
   }
 ]
