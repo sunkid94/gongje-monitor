@@ -5525,6 +5525,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "세라믹기술원, 이산화탄소로 굳히고 이산화탄소 저장하는 - dailian.co.kr",
+    "link": "https://www.dailian.co.kr/news/view/1729668/?sc=Naver",
+    "description": "특히 공동연구팀이 시범 생산한 블록은 롯데건설을 통해 부산의 건설현장에 시공하고 실제 사용 환경에서의 성능을 확인하고 있다. 향후 데코페이브는 기존 자동화 블록 생산라인에 이산화탄소로 블록을 굳히는 양생...",
+    "published_at": "2026-12-21T09:17:00+09:00",
+    "cluster_id": "c805",
+    "publisher": "dailian.co.kr",
+    "title_clean": "세라믹기술원, 이산화탄소로 굳히고 이산화탄소 저장하는",
+    "summary": "세라믹기술원이 이산화탄소로 콘크리트 블록을 양생하고 탄소를 저장하는 기술을 개발했으며, 롯데건설과 협력해 부산 건설현장에서 실제 성능을 검증 중이다. 기존 블록 생산라인에 적용 가능한 기술로 건설업의 탄소감축과 친환경 소재 수요 증대에 대응할 수 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-21T09:23:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21509,20 +21525,20 @@
     "importance": 4
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "1조원대 재건축도 '나홀로 입찰'…건설사 선별 수주에 경쟁 실종 - 4th.kr",
-    "link": "http://www.4th.kr/news/articleView.html?idxno=2124137",
-    "description": "대우건설과 IPARK현대산업개발이 밝힌 3개 사업장의 공사금액은 부가가치세를 제외하고 총 3조3725억원이다. 정비사업을 통해 새로 조성되는 아파트는 총 7601가구다. IPARK현대산업개발(대표 강민석)은 13일...",
-    "published_at": "2026-12-14T16:24:00+09:00",
-    "cluster_id": "7909",
-    "publisher": "4th.kr",
-    "title_clean": "1조원대 재건축도 '나홀로 입찰'…건설사 선별 수주에 경쟁 실종",
-    "summary": "대우건설과 IPARK현대산업개발이 3조3725억원 규모의 재건축 사업을 수주했으나, 경쟁입찰 부재로 건설사 선별 수주가 관행화되고 있다. 이는 건설업계의 공정한 경쟁 체계가 훼손되고 있음을 시사한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-14T16:32:00+09:00",
-    "importance": 4
+    "title": "충북개발공사, 겨울철 건설현장 안전관리 강화 - 국토일보",
+    "link": "http://www.ikld.kr/news/articleView.html?idxno=346229",
+    "description": "김순구 충북개발공사 사장(앞줄 가운데)이  지난 18일 오송 바이오산업단지 건설현장에서 대한산업안전협회 충북지회와 '건설현장 동절기 재해 예방 합동 캠페인'을 실시 후 관계자들과 기념촬영을 하고 있다.(사진제공...",
+    "published_at": "2026-12-21T09:18:00+09:00",
+    "cluster_id": "1f3c",
+    "publisher": "국토일보",
+    "title_clean": "충북개발공사, 겨울철 건설현장 안전관리 강화",
+    "summary": "충북개발공사가 겨울철 건설현장의 안전사고 예방을 위해 대한산업안전협회 충북지회와 함께 동절기 재해 예방 캠페인을 실시했다. 오송 바이오산업단지 건설현장에서 진행된 이 캠페인은 겨울철 안전관리 강화를 위한 업계의 자발적 노력이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-21T09:23:15+09:00",
+    "importance": 3
   },
   {
     "keyword": "건설경기",
@@ -32306,22 +32322,6 @@
     "summary": "대한전문건설협회가 100년 전문건설기업 육성과 세대 경영진 양성을 위해 '차세대 CEO 과정' 제3기 교육생을 모집한다. 협회는 차세대 경영인의 성공적인 가업승계 지원을 통해 업계의 지속적 발전을 도모하고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-16T19:40:59+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "남양주시 전문건설인, 한 해 마무리하며 지역 건설산업 발전 모색 - 경기포커스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQZU1oOVV0N2ZybjJ2NndBZ2RYTzU5dm54eGFORF92X1dlYVROMmQ1Ym5QMHJRRlRSTmpmSDZ0QlJLVlRsbWxqSlZ1YmxMTDdoRnRiWWdXUk5keDY3T2JYc1NXemc4N3lLYjg1Ug?oc=5",
-    "description": "[경기포커스신문] 남양주시는 지난 15일 남양주시 전문건설협회가 임원과 관계자 등 50여 명이 참석한 가운데 ‘2026년 남양주시 전문건설협회 송년회’를 개최했다",
-    "published_at": "2026-12-16T12:11:53+09:00",
-    "cluster_id": "a02f",
-    "publisher": "경기포커스",
-    "title_clean": "남양주시 전문건설인, 한 해 마무리하며 지역 건설산업 발전 모색",
-    "summary": "남양주시 전문건설협회가 송년회를 개최하여 임원과 관계자 50여 명이 참석했다. 지역 건설산업 발전을 모색하는 자리로 진행되었다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-16T19:31:16+09:00",
     "importance": 2
   }
 ]
