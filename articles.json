@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "현대건설, 파푸아뉴기니 LNG 플랜트 2조1,409억원 수주 - 해사신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJTGU4VlhJQ283c2tvTVNmeXdOMG5MOThPOW5DbktpSVo4RVNjcUZsUEZmZV9nbDFDa2Q1Wlg2UUlpNEFwbHhXYmhKN3VBZEExSnVoVGVydzJoSUZYcy1OT0RHc09jMkk5Ymhr?oc=5",
+    "description": "일본 JGC와 공동 수행…연간 600만톤 LNG 생산시설 구축현대건설이 파푸아뉴기니에서 2조1,409억원 규모의 액화천연가스(LNG) 생산시설 건설사업을 수주하며 글로벌 에너지 플랜트 시장 공략을 강화하고 있다.현대건설은 20일 파푸아뉴기니의 신규 LNG 생산시설을 건설하는 &#39;파푸아 LNG 다운스트림 프로젝트&#39; 계약을 완료했다고 밝혔다.이번 사업은 파푸아뉴기니 엘크-앤텔롭 가스전에서 생산되는 천연가스를 활용해 연간 약 600만톤의 LNG 생산능력을 확보하는 프로젝트다.현대건설은 수도 포트모르즈비에서 북서쪽으로 약 18",
+    "published_at": "2026-12-21T07:59:44+09:00",
+    "cluster_id": "06ab",
+    "publisher": "해사신문",
+    "title_clean": "현대건설, 파푸아뉴기니 LNG 플랜트 2조1,409억원 수주",
+    "summary": "현대건설이 파푸아뉴기니에서 2조1,409억원 규모의 LNG 생산시설 건설사업을 수주했다. 일본 JGC와 공동으로 연간 600만톤의 LNG 생산능력을 갖춘 플랜트를 구축하는 프로젝트다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-21T12:38:47+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32307,21 +32323,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-17T08:14:36+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "시흥시, 건설경기 침체 대응 지역업체 지원 방안 모색 - shinailbo.co.kr",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096104",
-    "description": "경기 시흥시가 건설경기 침체로 어려움을 겪는 지역 건설업체의 경쟁력 확보를 위해 행정절차 개선과 조례 개정 등 제도적 지원 방안을 모색한다. 시흥시는 지난 16일 시청에서 대한건설협회 경기도회 시흥시협의회와...",
-    "published_at": "2026-12-17T07:58:00+09:00",
-    "cluster_id": "da00",
-    "publisher": "shinailbo.co.kr",
-    "title_clean": "시흥시, 건설경기 침체 대응 지역업체 지원 방안 모색",
-    "summary": "시흥시가 건설경기 침체로 어려움을 겪는 지역 건설업체 지원을 위해 행정절차 개선과 조례 개정 등 제도적 지원 방안을 모색하고 있다. 대한건설협회 경기도회 시흥시협의회와 협력하여 업체의 경쟁력 확보를 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-17T08:09:38+09:00",
-    "importance": 3
   }
 ]
