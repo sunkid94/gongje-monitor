@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "SM그룹 삼환기업, 혹한기 건설현장 안전관리 강화 - 웹이코노미",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5maVJrbVZxWjFqaS1XZklnRzAxcDZTdzZXVm1Zd3E2bU9oN19qczZwcmR5ODlXZlY2MTV2SHB6OHRVV21fWTZUdjVmazBTaFZPWG9aQ05henBMVjEtOWt6cHpCR1ZLUDNHWjNnNUFhMk1FUQ?oc=5",
+    "description": "SM그룹은 건설부문 계열사 삼환기업이 지난 18일 정환오 대표이사가 충남 천안시 세종~안성 고속도로 7공구 건설현장에서 한랭질환 예방을 위한 안전점검을 실시했다고",
+    "published_at": "2026-12-22T00:12:24+09:00",
+    "cluster_id": "9716",
+    "publisher": "웹이코노미",
+    "title_clean": "SM그룹 삼환기업, 혹한기 건설현장 안전관리 강화",
+    "summary": "SM그룹 계열사 삼환기업이 충남 천안시 세종~안성 고속도로 7공구 건설현장에서 한랭질환 예방을 위한 안전점검을 실시했다. 혹한기 건설현장 안전관리를 강화하는 조치이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-22T00:30:14+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32318,21 +32334,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-17T15:50:42+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설경기 한파에도 식지 않은 나눔…청송 학생들에 장학금 500만원 - kyongbuk.co.kr",
-    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094654",
-    "description": "건설경기 침체로 어려움을 겪는 전문건설업계가 지역의 미래를 이끌어갈 학생들을 위해 따뜻한 나눔을 이어가고 있다. 대한전문건설협회 경상북도회(회장 최진현)와 청송군운영위원회(회장 김만근)는 지난 11일 (재)...",
-    "published_at": "2026-12-17T15:40:00+09:00",
-    "cluster_id": "3c99",
-    "publisher": "kyongbuk.co.kr",
-    "title_clean": "건설경기 한파에도 식지 않은 나눔…청송 학생들에 장학금 500만원",
-    "summary": "건설경기 침체 속에서도 대한전문건설협회 경상북도회와 청송군운영위원회가 지역 학생들을 위해 장학금 500만원을 기탁했다. 전문건설업계가 경기 어려움 속에서도 사회 기여 활동을 지속하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-17T15:50:42+09:00",
-    "importance": 2
   }
 ]
