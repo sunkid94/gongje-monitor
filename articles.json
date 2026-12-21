@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "[국토부 현안] 시공오류인가 부실시공인가? - 국토교통신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16dk94VWxLN2plUDc5UmJDUXJ0WmkxSklMSUg3cks1NS1UYWd2MUxOZVJwcm5lenNQNzlXaWZmTXFvQXNGNk9QQlhWZnVfeGdRSnZwRFZvNWtodFM3Mk9IcGVYMl9jNVk?oc=5",
+    "description": "전문가 40명·6개월 합동점검에도 근본 원인 규명 미흡시공상세도 미작성·형식적 감리·발주처 대처 의문감사원 감사와 국회 국정감사 필요철근이 누락된 기둥 80개 전체에 보강이 필요하고, 철근 시공상세도조차 작성되지 않았으며, 감리단마저 이를 발견하지 못했다. 그런데 정부는 이번 GTX 삼성역 철근 누락 사태를 ‘시공오류’라고 명명했다.과연 단순한 시공오류인가, 설계·시공·감리 전반의 검증체계가 무너진 총체적 부실시공인가.국토교통부와 행정안전부, 국가철도공단은 21일 GTX 삼성역 철근 누락 사태에 대한 정부합동점검 결과와 보강 등 후",
+    "published_at": "2026-12-21T20:18:19+09:00",
+    "cluster_id": "cec8",
+    "publisher": "국토교통신문",
+    "title_clean": "[국토부 현안] 시공오류인가 부실시공인가?",
+    "summary": "GTX 삼성역 철근 누락 사태와 관련해 정부가 '시공오류'로 규정했으나, 시공상세도 미작성, 형식적 감리 등 설계·시공·감리 전반의 검증체계 붕괴로 보는 비판이 제기되고 있다. 감사원 감사와 국회 국정감사 필요성이 대두되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-21T20:30:26+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32315,22 +32331,6 @@
     "publisher": "ziksir.com",
     "title_clean": "노사정, 석유화학산업 고용안정 대책 마련…협력사·연관 산업 종사자 ...",
     "summary": "노사정이 석유화학산업 고용안정을 위해 플랜트·건설 노동자에게 교육·훈련 및 자격 취득 지원, 화물운송 사업자에게 폐업 지원금 등의 대책을 마련했다. 불황으로 어려움을 겪는 협력사 및 연관산업 종사자들을 위한 고용 유지 및 전환 프로그램을 추진하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-17T15:10:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "석유화학 고용안정 노사정 합의…협력사·플랜트·화물 지원 - news1.kr",
-    "link": "https://www.news1.kr/society/labor/6390279",
-    "description": "플랜트·건설 노동자에게는 숙련 향상 교육·훈련을 지원하고, 불황으로 차량을 파는 화물운송 사업자의 폐업과 전업은 희망리턴패키지로 돕는다. 전남광주 여수시, 울산 남구, 충남 서산시의 산업·고용위기 선제대응지역...",
-    "published_at": "2026-12-17T14:57:00+09:00",
-    "cluster_id": "461f",
-    "publisher": "news1.kr",
-    "title_clean": "석유화학 고용안정 노사정 합의…협력사·플랜트·화물 지원",
-    "summary": "석유화학 산업 노사정이 고용안정을 위해 합의하고, 플랜트·건설 노동자 교육훈련 지원과 화물운송 사업자 경영난 지원책을 추진한다. 여수, 울산, 서산 등 산업위기 지역에 대한 선제대응을 실시한다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-17T15:10:43+09:00",
     "importance": 2
