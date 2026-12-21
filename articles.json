@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[2026년 부동산·건설 10대 뉴스] 규제·금리에 흔들린 집값…건설은 양극화 - 대한데일리",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hd0tEV3hHQzhTU19sZnhYNnJTUE1yUUZyX0pkTDB2MDBHaEhkWkhwV1pncTl5RDhJTWJmVG1DY3M3SFJHX3h6cWNPTGE1Vm9nUTJlN3J2YXVzVER4MW1ZVlRNY2sxMEdDdTVB?oc=5",
+    "description": "2026년 부동산·건설시장은 정부의 고강도 규제와 금리 부담, 주택 공급 확대 정책이 맞물리며 큰 변화를 겪었다. 서울 아파트값은 장기간 상승세를 이어가다 연말",
+    "published_at": "2026-12-21T16:36:30+09:00",
+    "cluster_id": "2041",
+    "publisher": "대한데일리",
+    "title_clean": "[2026년 부동산·건설 10대 뉴스] 규제·금리에 흔들린 집값…건설은 양극화",
+    "summary": "2026년 부동산·건설시장이 정부의 고강도 규제와 금리 인상, 주택 공급 확대 정책으로 큰 변화를 경험했다. 서울 아파트값은 장기 상승 후 연말에 하락세로 돌아서며 건설업계 양극화가 심화되었다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-21T22:45:02+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32318,21 +32334,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-17T15:40:42+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[Special] 2026 송무 분야 리그테이블 - legaltimes.co.kr",
-    "link": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97525",
-    "description": "◇송무 분야 리그테이블(동일 그룹내 가나다 순) 아울러 부동산 PF 시장의 구조조정이 지속되고 건설경기 침체와 공사비 상승에 따른 유동성 위기가 이어지면서 금융사, 시행사, 시공사 및 신탁사 사이의 대출금...",
-    "published_at": "2026-12-17T15:30:00+09:00",
-    "cluster_id": "adb3",
-    "publisher": "legaltimes.co.kr",
-    "title_clean": "[Special] 2026 송무 분야 리그테이블",
-    "summary": "2026년 송무(소송·중재) 분야 법무법인 순위표를 발표했다. 부동산 PF 시장 구조조정, 건설경기 침체, 공사비 상승으로 인한 금융사·시행사·시공사·신탁사 간 분쟁이 증가하고 있는 상황을 반영한 것이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T15:40:42+09:00",
-    "importance": 4
   }
 ]
