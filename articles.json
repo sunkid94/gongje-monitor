@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "포천시 도로사업 3건, 제6차 국도·국지도 건설계획에 반영 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NTW5pMHlmUXRncWJQWkM2cWFwNGdRQ3lkWUdHeGFkYmpuQ1kzYU5TNkFwcTNxYmpvZVdSRW12ejIzRG9rU0dmYzZ6MHBpZTE1YkMzcm0yUmEydmdsRzJyZ1psZ3I?oc=5",
+    "description": "매일일보 = 김정종 기자 | 포천시는 국토교통부가 지난 16일 발표한 '제6차 국도·국지도 건설계획(2026~2030)'에 관내 도로 건설사업 3개가 선정됐다고",
+    "published_at": "2026-12-21T12:52:52+09:00",
+    "cluster_id": "fc91",
+    "publisher": "매일일보",
+    "title_clean": "포천시 도로사업 3건, 제6차 국도·국지도 건설계획에 반영",
+    "summary": "포천시의 도로 건설사업 3건이 국토교통부의 제6차 국도·국지도 건설계획(2026~2030)에 선정되었다. 이는 향후 5년간 포천시의 도로 인프라 구축 사업이 추진될 예정임을 의미한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-22T01:04:51+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32318,21 +32334,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-17T15:50:42+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "'M&A의 귀재' 박삼구, 왜 아시아나까지 잃었나 - dealsite.co.kr",
-    "link": "https://dealsite.co.kr/articles/174858",
-    "description": "2008년 글로벌 금융위기로 건설경기가 침체되면서 대우건설 주가는 한때 6000원대까지 떨어졌다. 주당 3만원대인 풋백옵션 행사 가격을 크게 밑돌면서 금호아시아나그룹은 막대한 주식 매입 자금을 마련해야 했다....",
-    "published_at": "2026-12-17T15:42:00+09:00",
-    "cluster_id": "e730",
-    "publisher": "dealsite.co.kr",
-    "title_clean": "'M&A의 귀재' 박삼구, 왜 아시아나까지 잃었나",
-    "summary": "2008년 금융위기 당시 건설경기 침체로 대우건설 주가가 급락하면서 금호아시아나그룹이 막대한 주식 매입 자금을 마련해야 했던 상황을 보도했다. M&A 전문가로 알려진 박삼구 회장이 결국 아시아나항공까지 손실을 보게 된 배경을 조명한 기사다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T15:50:42+09:00",
-    "importance": 4
   }
 ]
