@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건설경기 침체 속 '근재보험'도 위축…줄어드는 신계약 - etnews.com",
+    "link": "https://www.etnews.com/20261221000217",
+    "description": "근재보험이 위축되는 건 국내 건설경기가 침체됐기 때문으로 분석된다. 국가데이터처가 16일 발표한 '11월 고용동향'에 따르면 지난달 건설업 취업자는 지난해 같은 달보다 5만9000명 줄었다. 2024년 5월부터 31개월...",
+    "published_at": "2026-12-21T12:42:00+09:00",
+    "cluster_id": "33e6",
+    "publisher": "etnews.com",
+    "title_clean": "건설경기 침체 속 '근재보험'도 위축…줄어드는 신계약",
+    "summary": "건설경기 침체로 인해 근로자재해보험(근재보험)의 신계약이 위축되고 있다. 11월 건설업 취업자가 전년 동월 대비 5만9000명 감소했으며, 2024년 5월부터 31개월 연속 감소 추세를 보이고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-21T12:49:07+09:00",
+    "importance": 5
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32306,22 +32322,6 @@
     "summary": "대구시가 2375억원 규모의 국도·국지도 3개 사업을 2026~2030년 제6차 국도·국지도 건설계획에 반영시켰다. 국토교통부 도로정책심의위원회 심의를 통과하며 향후 건설사업 수주 기회 창출이 예상된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-17T08:29:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "시흥시, 지역 건설업체 지원책 검토…건설협회와 상생 간담회 - 데일리안",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yd3lYWVFteGMwN1c0dXZjTFN0WEFkN05XWGtVazJZV0E1cTlEaGdNTFNFY256emw2ckZoT1JLeUI3MVBnUllmTXBVUDNVMzFMMENZMlhKTQ?oc=5",
-    "description": "시흥시는 최근 대한건설협회 경기도회 시흥시협의회와 간담회를 열고 침체한 건설경기에 대응할 방안과 지역 업체 지원책을 논의했다고 17일 밝혔다.이번 간담회는 최근 건설경기 침체로 어려움을 겪는 지역 건설업계의 현장 목소리를 듣고, 관내 건설기업의 경쟁력을 높일 실질적인 지원 방안을 모색하기 위해 열렸다.임병택 시장과 건설행정과장, 회계과장 등 시 관계자, 협",
-    "published_at": "2026-12-17T08:04:00+09:00",
-    "cluster_id": "da47",
-    "publisher": "데일리안",
-    "title_clean": "시흥시, 지역 건설업체 지원책 검토…건설협회와 상생 간담회",
-    "summary": "시흥시가 침체한 건설경기에 대응하기 위해 대한건설협회 경기도회 시흥시협의회와 간담회를 개최했다. 지역 건설업계의 현장 목소리를 수렴하고 관내 건설기업의 경쟁력 강화를 위한 실질적인 지원 방안을 모색했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-17T08:14:36+09:00",
     "importance": 2
   }
 ]
