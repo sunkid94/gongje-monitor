@@ -21715,6 +21715,22 @@
     "keyword": "중대재해 건설",
     "category": "안전·노동",
     "is_company": false,
+    "title": "현대건설 소명 안 통했다…거더 사고 6개월 만에 '중대재해' - 센트럴경제",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pcmp2Q1FJZHBXVzhPVUFGXzBMOVVPR2V6MG82S1BWd3ZLZkw3UV9oWXlkbjdibGpIVTBjUFRPSkt0SDUtcC1raDA1WTNfM0hLRjFJY1IzT1dGLU1GQmRvTFBXeG5Ld9IBakFVX3lxTE1mRE1EUGU3ZWw0V25UXzh1YmdCOVJzT1MzNVFNQU9LV2VtX1pNOWFzRVlHanc4X3BPa3NWVWNyUVZjUmFLY1dreTFHREw3VmY0T09lSDVlR0JBdmJ6YkRCb19YWEJxZDNydXc?oc=5",
+    "description": "[센트럴경제 = 손지하 기자] 현대건설이 지난 6월 부산 교량 공사 현장에서 난 거더 전도 사고를 21일 고용노동부에 중대재해로 보고했다. 사고가 난 지 193일 만이다. 현대건설은 부상자의 요양기간이 90일이 안 된다고 소명했지만 노동부는 이를 받아들이지 않았다.현대건설이 21일 낸",
+    "published_at": "2026-12-21T17:50:51+09:00",
+    "cluster_id": "5c57",
+    "publisher": "센트럴경제",
+    "title_clean": "현대건설 소명 안 통했다…거더 사고 6개월 만에 '중대재해'",
+    "summary": "현대건설이 지난 6월 부산 교량 공사 현장의 거더 전도 사고를 중대재해로 보고했다. 회사의 부상자 요양기간 90일 미만 소명이 고용노동부에 받아들여지지 않았으며, 사고 발생 193일 만에 중대재해 판정을 받았다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-21T20:50:43+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "현대건설, 부상 사고 중대재해 공시…\"요양기간 재승인 따른 것\" - 한국농어촌방송",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pcmp2Q1FJZHBXVzhPVUFGXzBMOVVPR2V6MG82S1BWd3ZLZkw3UV9oWXlkbjdibGpIVTBjUFRPSkt0SDUtcC1raDA1WTNfM0hLRjFJY1IzT1dGLU1GQmRvTFBXeG5Ldw?oc=5",
     "description": "[센트럴경제 = 손지하 기자] 현대건설이 지난 6월 부산 교량 공사 현장에서 난 거더 전도 사고를 21일 고용노동부에 중대재해로 보고했다. 사고가 난 지 193일 만이다. 현대건설은 부상자의 요양기간이 90일이 안 된다고 소명했지만 노동부는 이를 받아들이지 않았다.현대건설이 21일 낸",
@@ -32318,21 +32334,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-17T15:15:54+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "공공 건설현장 사망사고 막는다…국토부 내일 발주청 점검 회의 - 티제이비",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4bmI3RVhqUDNjWGQzY2djWmUxYUZQODBBTG43aVBtQklqbUN6RzlsYWFfOXFydDM3NDA2akFXN1B3elNKeklEQTdlcFBicGRsX1JndnZHUkRVZXpG?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4bmI3RVhqUDNjWGQzY2djWmUxYUZQODBBTG43aVBtQklqbUN6RzlsYWFfOXFydDM3NDA2akFXN1B3elNKeklEQTdlcFBicGRsX1JndnZHUkRVZXpG?oc=5\" target=\"_blank\">공공 건설현장 사망사고 막는다…국토부 내일 발주청 점검 회의</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">티제이비</font>",
-    "published_at": "2026-12-17T14:56:40+09:00",
-    "cluster_id": "023e",
-    "publisher": "티제이비",
-    "title_clean": "공공 건설현장 사망사고 막는다…국토부 내일 발주청 점검 회의",
-    "summary": "국토부가 공공 건설현장의 사망사고 예방을 위해 발주청 점검 회의를 개최한다. 건설현장 안전관리 강화를 목표로 하는 정부의 규제 조치로 보인다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T15:15:54+09:00",
-    "importance": 4
   }
 ]
