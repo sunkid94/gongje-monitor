@@ -21712,6 +21712,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[오늘의 세계] 영국, 청각 장애 고양이 '야옹 소리' 세계 기록 - obsnews.co.kr",
+    "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547880",
+    "description": "호텔 운영사에 따르면 예술가와 건설 노동자 40여 명이 약 6주 동안 호텔을 짓는 작업에 매달린다고 하는데요. 얼음 덩어리는 '마법의 접착제'라 불리는 물로 붙여 단단하게 결합합니다. 내부는 0도에서 영하 5도 사이여서...",
+    "published_at": "2026-12-21T19:44:00+09:00",
+    "cluster_id": "865d",
+    "publisher": "obsnews.co.kr",
+    "title_clean": "[오늘의 세계] 영국, 청각 장애 고양이 '야옹 소리' 세계 기록",
+    "summary": "영국의 얼음 호텔 건설 사례를 다룬 기사로, 약 40명의 건설 인력이 6주간 프로젝트에 참여하고 있습니다. 얼음을 접착제로 붙여 건설하는 특수 건설 기법을 소개하고 있습니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-21T19:50:31+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "세종 합강동 1,327세대 건설현장 소방안전 점검 - 내외일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84dS1vcldoZWRuODJfckxwSXVCMDZCTU53dzFOUzRrYkFDZHhEbGF4MmZMSHJvOElKaHJqS1lVMks0M1lDT3JEVmlwWkJWVzA3VXdWMUlqb012ODlDek1WSVU4R2xzQm40NHNpZU1NNA?oc=5",
+    "description": "[내외일보] 김주환 기자 = 세종소방본부가 새로운 건축공법을 적용해 건설 중인 대규모 공동주택 현장의 안전관리 실태를 점검했다.세종소방본부는 21일 세종시 합강동",
+    "published_at": "2026-12-21T19:36:34+09:00",
+    "cluster_id": "17f6",
+    "publisher": "내외일보",
+    "title_clean": "세종 합강동 1,327세대 건설현장 소방안전 점검",
+    "summary": "세종소방본부가 합강동 1,327세대 대규모 공동주택 건설현장에 대한 소방안전 점검을 실시했다. 새로운 건축공법이 적용된 현장의 안전관리 실태를 확인하는 것으로 보인다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-21T19:50:31+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32302,37 +32334,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-17T15:01:12+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "국토부, 공공공사 발주청 안전 점검 - 토목신문",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CUXhoanBIdkVqS19OZmxPQk80X2Fvd3h0Q1BhZ19JX1MtVjZ2TXUyanVRdEhiQVhMdF9rUVJaRTg4NmhrT2NoQnVGTFI3cVhPTUIzTmkyS0pCNGI2bHVqQ1VIRXN5anVxdVE?oc=5",
-    "description": "18일 국토관리청·공공기관 회의고위험 작업 사전허가·2인 1조 실효성 점검소규모 현장 안전관리자 배치 확대 논의순회 컨설팅 강화 국토교통부가 공공 건설현장에서 발",
-    "published_at": "2026-12-17T14:39:03+09:00",
-    "cluster_id": "8025",
-    "publisher": "토목신문",
-    "title_clean": "국토부, 공공공사 발주청 안전 점검",
-    "summary": "국토교통부가 공공 건설현장의 안전 점검을 강화하기 위해 발주청 회의를 개최했다. 고위험 작업 사전허가, 2인 1조 근무, 소규모 현장 안전관리자 배치 확대 등의 조치를 추진한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T15:01:12+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[2026 건설 결산①] 정비사업은 잔치 해외수주는 한파…폐업도 역대 최... - newspost.kr",
-    "link": "https://www.newspost.kr/news/articleView.html?idxno=228541",
-    "description": "국토교통부 건설공사 계약 통계에 따르면 올해 상반기 건설공사 계약액은 154조9000억원으로 지난해 같은 기간보다 31조5000억원 늘었다. 전체 증가분의 약 86%인 27조2000억원이 계약액 기준 상위 50개 기업에 집중됐다....",
-    "published_at": "2026-12-17T14:42:00+09:00",
-    "cluster_id": "fbb9",
-    "publisher": "newspost.kr",
-    "title_clean": "[2026 건설 결산①] 정비사업은 잔치 해외수주는 한파…폐업도 역대 최...",
-    "summary": "2026년 상반기 건설공사 계약액은 154조9000억원으로 전년 동기 대비 31조5000억원 증가했으나, 증가분의 86%가 상위 50개 기업에 집중되면서 양극화 심화. 정비사업 호황과 달리 해외수주 부진과 폐업 증가로 중소 건설사의 경영 환경은 악화.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T14:50:14+09:00",
-    "importance": 4
   }
 ]
