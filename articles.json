@@ -21865,6 +21865,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 PF",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "오일근 롯데건설 대표, 정비 4조 질주…PF는 브릿지론 97% - CEO저널",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhNUw5MUZsMWFfYUs1M0RadEpXQjJKRmtSM09ZX2VySTFabnhJTjlhYXhxZm9YNmhQdFlndXpDbm93VzJKNXNZQkxPOXNydXVoM3BtY0thalhXMlAxXzZXbjNQYlZSZ9IBa0FVX3lxTE9xSkUtZXB6aFBkaHhmS2VTU3NJakhja1AyRENiMkx1czRxR2ZYM2JBc0p6NndUMC03dnhCWG9Ec01haHdPNFhmS0V6RlEyNWxXYWh5MGEwdW92d04xLWZHbURIRko2dVRwMjVN?oc=5",
+    "description": "오일근 대표이사 부사장이 이끄는 롯데건설이 올해 서울 정비사업 시장에서 존재감을 되찾았다. 9년 만의 경쟁 입찰 승리로 성수4지구를 따냈고, 강남 도곡우성 재건축까지 수주하며 올",
+    "published_at": "2026-12-22T17:15:00+09:00",
+    "cluster_id": "69b9",
+    "publisher": "CEO저널",
+    "title_clean": "오일근 롯데건설 대표, 정비 4조 질주…PF는 브릿지론 97%",
+    "summary": "오일근 롯데건설 대표가 9년 만에 서울 정비사업 시장에서 경쟁 입찰 승리로 성수4지구와 도곡우성 재건축 등을 수주하며 존재감을 회복했다. 다만 PF 자금의 97%를 브릿지론에 의존하고 있어 금융 리스크가 높은 상황이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-22T19:01:56+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32327,21 +32343,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-18T16:31:48+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설노동자와 자녀의 학업 지원…건설근로자공제회, 장학금 직접 지급으... - gosiweek.com",
-    "link": "https://www.gosiweek.com/article/1065597740216187",
-    "description": "건설근로자공제회는 18일 서울 중구 하나은행 명동 본점 대강당에서 ‘2026년 2학기 건설노동자 대학생 장학금 수여식’을 열었다. 이날 행사에는 전국에서 선발된 장학생 150명 가운데 90여 명이 참석했다. 공제회는 올해...",
-    "published_at": "2026-12-18T16:24:00+09:00",
-    "cluster_id": "9f84",
-    "publisher": "gosiweek.com",
-    "title_clean": "건설노동자와 자녀의 학업 지원…건설근로자공제회, 장학금 직접 지급으...",
-    "summary": "건설근로자공제회가 건설노동자 대학생 자녀를 위한 장학금 수여식을 개최하여 150명 중 90여 명의 장학생에게 직접 지급했다. 이는 건설업계 종사자의 교육 지원 및 사회적 책임을 다하는 사업으로, 건설근로자의 복지 향상을 위한 공제회의 노력을 보여주는 행사다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T16:31:48+09:00",
-    "importance": 2
   }
 ]
