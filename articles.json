@@ -21746,6 +21746,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "멈췄던 청년안심주택 다시 시동… 서울시, 공공기여 부담 3분의 1 줄여 ... - newscj.com",
+    "link": "https://www.newscj.com/news/articleView.html?idxno=3459528",
+    "description": "그러나 최근 건설경기 침체와 건축자재 가격 및 인건비 상승, 부동산 프로젝트파이낸싱(PF) 시장 위축 등으로 민간사업자의 사업 추진 여건이 악화됐다. 일반 분양주택과 달리 임대료와 임대 의무기간 등에 제약을 받는...",
+    "published_at": "2026-12-22T12:38:00+09:00",
+    "cluster_id": "2e67",
+    "publisher": "newscj.com",
+    "title_clean": "멈췄던 청년안심주택 다시 시동… 서울시, 공공기여 부담 3분의 1 줄여 ...",
+    "summary": "서울시가 건설경기 침체와 PF 시장 위축으로 중단됐던 청년안심주택 사업을 재개하기 위해 민간사업자의 공공기여 부담을 3분의 1 수준으로 완화하기로 결정했다. 이는 악화된 사업 추진 여건을 개선하기 위한 규제 완화 조치다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-22T12:46:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32320,21 +32336,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-17T22:00:59+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "지난해 건설업 매출액 438조…1년새 10% 감소 - idaegu.co.kr",
-    "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568787",
-    "description": "건설경기 침체가 장기화하면서 지난해 건설업 매출액과 종사자 수가 국제통화기금(IMF) 외환위기 여파가 컸던 1999년 이후 26년 만에 가장 큰 감소율을 기록했다. 매출액은 1년 새 49조원 급감했고, 종사자 수도...",
-    "published_at": "2026-12-17T21:34:00+09:00",
-    "cluster_id": "680c",
-    "publisher": "idaegu.co.kr",
-    "title_clean": "지난해 건설업 매출액 438조…1년새 10% 감소",
-    "summary": "건설업 매출액이 438조원으로 1년새 49조원(10%) 급감했으며, 종사자 수도 1999년 IMF 외환위기 이후 26년 만에 최대 낙폭을 기록했다. 건설경기 침체 장기화로 업계 전반의 경영 악화가 심화되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T21:40:51+09:00",
-    "importance": 4
   }
 ]
