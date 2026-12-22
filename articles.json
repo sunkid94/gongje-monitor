@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "2026 동양일보 송년모임 참석자 명단 - dynews.co.kr",
+    "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879708",
+    "description": "사무처장 △장순경 대한기계설비건설협회 충북도회장 △김대중 대한기계설비건설협회 충북도회 사무처장 △하재상 오송첨단의료산업진흥재단 본부장 △손용한 대한기계설비건설협회 충북도회 운영위원 △문길곤...",
+    "published_at": "2026-12-22T20:30:00+09:00",
+    "cluster_id": "eb60",
+    "publisher": "dynews.co.kr",
+    "title_clean": "2026 동양일보 송년모임 참석자 명단",
+    "summary": "동양일보가 2026년 송년모임을 개최하여 충북 지역의 정관계, 건설업계, 문화예술계 등 각계 인사 100여명이 참석했다. 대한기계설비건설협회 충북도회장과 사무처장을 포함한 건설협회 관계자들이 참석하여 업계 네트워킹을 도모했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-22T20:41:30+09:00",
+    "event_label": "대한기계설비건설협회 2026 동양일보 송년모임 참석",
+    "importance": 6
+  },
+  {
     "keyword": "엔지니어링공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -32327,21 +32344,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-18T16:52:25+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 신기술",
-    "category": "신기술",
-    "is_company": false,
-    "title": "건설자원협회 지배구조 논란 확산…회원사 직선제 요구 본격화 - ER 이코노믹리뷰",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBNzNZaHpSNFAtczRGRi1vd3ZBTlItZFVpSEJmLVBGRGZSa0RGMHFQZXFacHk2RXd6WGgwQjZTNmJFcFN0RUhDaVNzUlpLUVh3b3lTS2J3LXNnaU1fVmJEdDI0YWZETThDUXpQNQ?oc=5",
-    "description": "한국건설자원협회의 지배구조를 둘러싼 내부 갈등이 수면 위로 부상하고 있다.기술지원부 간부의 이해충돌 의혹과 협회의 대응을 둘러싼 논란이 확산하면서 회원사들이 협회장 직선제 도입을 요구하고 나섰다.20년 넘게 이어진 외부 관료 출신 단임 회장 체제로는 업계의 목소리를 대변하고 협회 운영의 투명성을 확보하는 데 한계가 있다는 주장이다.전·현직 임원을 포함한 회원사 대표 20명이 참여한 건설자원협회 바로세우기 운동본부는 현행 지배구조의 개편을 요구하며 조직적인 대응에 나섰다.협회 내부에서 제기된 이해충돌 의혹을 계기로 기존 운영 방식의",
-    "published_at": "2026-12-18T16:40:52+09:00",
-    "cluster_id": "2ef4",
-    "publisher": "ER 이코노믹리뷰",
-    "title_clean": "건설자원협회 지배구조 논란 확산…회원사 직선제 요구 본격화",
-    "summary": "한국건설자원협회의 기술지원부 간부 이해충돌 의혹과 투명성 문제를 계기로 회원사들이 협회장 직선제 도입을 요구하며 개편을 촉구하고 있다. 20년 이상 이어진 외부 관료 출신 단임 체제로는 업계 대변과 운영 투명성이 부족하다는 주장이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-18T16:52:25+09:00",
-    "importance": 4
   }
 ]
