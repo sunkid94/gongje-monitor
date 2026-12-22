@@ -21865,6 +21865,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "\"불황땐 공공이 효자\"....DL이앤씨 공공주택 수주잔고 4.3조, 역대 최대 - consumernews.co.kr",
+    "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770867",
+    "description": "건설경기 침체 속에서 공공부문 일감으로 사업을 다각화한 결과로 풀이된다. DL이앤씨는 지난해부터 공공도급과 민관합동사업 참여 확대를 주요 수주 전략으로 제시하고 공공주택 사업을 확대해 왔다. 지난 17일...",
+    "published_at": "2026-12-23T06:10:00+09:00",
+    "cluster_id": "7b2d",
+    "publisher": "consumernews.co.kr",
+    "title_clean": "\"불황땐 공공이 효자\"....DL이앤씨 공공주택 수주잔고 4.3조, 역대 최대",
+    "summary": "건설경기 침체 속에서 DL이앤씨가 공공주택 수주 확대 전략으로 수주잔고 4.3조원을 기록해 역대 최대를 달성했다. 공공도급과 민관합동사업 참여를 통해 사업을 다각화하며 불황기 수익성 확보에 성공한 사례로 평가된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-23T06:16:10+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32327,21 +32343,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-18T18:11:47+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "경기도, 대형건설사 26곳과 맞손…지역 건설업체 수주 확대 - enewstoday.co.kr",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506225",
-    "description": "도내에서 생산한 건설자재와 장비 사용, 지역 건설노동자 고용 확대에도 협력한다. 경기도는 대형건설사의 원활한 도내 건설사업 추진을 지원한다. 대한전문건설협회 경기도회는 대형건설사와 지역 건설업체 간 만남...",
-    "published_at": "2026-12-18T18:05:00+09:00",
-    "cluster_id": "1c41",
-    "publisher": "enewstoday.co.kr",
-    "title_clean": "경기도, 대형건설사 26곳과 맞손…지역 건설업체 수주 확대",
-    "summary": "경기도가 대형건설사 26곳과 협력하여 지역 건설업체의 수주 기회 확대를 추진한다. 도내 건설자재·장비 사용 및 지역 건설노동자 고용 확대에 함께 협력하는 협약이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T18:11:47+09:00",
-    "importance": 2
   }
 ]
