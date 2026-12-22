@@ -21865,6 +21865,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "그룹회장 갑질 횡포 속 DL이앤씨 건설노동자 664명, 50억 원대 임금체불 - 노동과세계",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0RGhVNWFRS2RFelhjZTB3RTA3ZVB0TzZPTmhNdlktNXJGM2dUV0pwMEZXa1pfWXpHWDBXY2lIaHF3Y29JcWVDdlU0MWVOQ19xUFVQT1d4U1J5bzFGQU9TVUJ2SEtXSEc2QnVMRGZRONIBckFVX3lxTE1INUxUT3V2WEoxSlBZR0F4NXpoeFEzYTA1amNrTzJmS0NsTkFMZ0JIQ09UU3Z0UjdoXzZXWHpEeFZ6bzR6ZmNkTnFhMmFTT0JfYmRXRXNwSzB1TUV5Z1g2dUxzZE96OXJHVmljMllRLVZCUQ?oc=5",
+    "description": "9조2,580원이 투자된 국내 최대 규모의 석유화학 플랜트 사업인 울산 에쓰오일 샤힌프로젝트에서 대규모 임금체불 사태가 발생했다. 공사 준공을 마치고 내년 상업가동을 앞둔 가운데 노동자들의 땀과 노력으로 현장을 마무리해 온 노동자들은 정작 일하고도 임금을 받지 못하는 상황에 놓였다. 원청은 DL이앤씨로 DL그룹 이해욱 회장이 새벽에 직원들을 불러모아 갑질횡포를 부린 주요 원인도 샤힌프로젝트현장 때문이다.건설산업연맹 전국플랜트건설노동조합 울산지부에 따르면 에쓰오일 샤힌프로젝트 DL이앤씨 하청업체인 국제산공(주)과 (주)대공에서 일한",
+    "published_at": "2026-12-22T17:11:57+09:00",
+    "cluster_id": "f74a",
+    "publisher": "노동과세계",
+    "title_clean": "그룹회장 갑질 횡포 속 DL이앤씨 건설노동자 664명, 50억 원대 임금체불",
+    "summary": "DL이앤씨가 시공 중인 울산 에쓰오일 샤힌프로젝트에서 664명의 건설노동자가 50억 원대 임금을 받지 못하는 대규모 체불 사태가 발생했다. 공사 준공을 마친 상황에서 하청업체 소속 노동자들이 임금 미지급으로 고통받고 있으며, DL그룹 회장의 갑질 논란까지 겹쳐 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-22T19:41:19+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "중대재해 건설",
     "category": "안전·노동",
     "is_company": false,
@@ -32327,21 +32343,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T16:42:02+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "수자원공사, 겨울철 건설현장 안전관리 강화하고 취약계층 지원 - ekn.kr",
-    "link": "https://www.ekn.kr/web/view.php?key=20261218026165444",
-    "description": "한국수자원공사가 겨울철 건설현장의 안전사고 예방과 지역사회 취약계층의 겨울나기 지원에 나섰다. 양승조 한국수자원공사 사장은 18일 충남 예산군 충남서부권 광역상수도사업 건설현장을 방문해 결빙에 따른...",
-    "published_at": "2026-12-18T16:24:00+09:00",
-    "cluster_id": "aa76",
-    "publisher": "ekn.kr",
-    "title_clean": "수자원공사, 겨울철 건설현장 안전관리 강화하고 취약계층 지원",
-    "summary": "한국수자원공사가 겨울철 건설현장의 안전관리를 강화하고 취약계층 지원에 나서고 있다. 결빙 등 겨울 환경에 따른 건설현장 안전사고 예방에 주력하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-18T16:31:48+09:00",
-    "importance": 3
   }
 ]
