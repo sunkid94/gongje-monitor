@@ -21783,6 +21783,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "경북도회, 김장호 구미시장과 지역 전문건설산업 활성화 방안 논의 - 대한전문건설신문",
+    "link": "https://www.koscaj.com/news/articleView.html?idxno=328161",
+    "description": "대한전문건설협회 경북도회(회장 최진현)는 도회 구미시운영위원회(위원장 백금희)와 함께 지난 17일 구미시 소재 라뷰웨딩컨벤션에서 김장호 구미시장과 간담회를 갖고 지역 전문건설업계의 현안을 전달하고 전문건설산업 활성화 방안을 논의했다.‘구미시운영위원회 정기총회 및 전문건설인 송년의 밤’ 행사에 맞춰 마련된 이날 간담회에는 최진현 회장을 대신해 이정희 부회장이 참석했다.이정희 부회장은 “평소 지역 건설산업 활성화와 전문건설업체의 수주 기회 확대를 위해 각별한 관심과 노력을 기울여 주신 데 대해 감사드린다”며 “건설경기 침체 장기화로 지",
+    "published_at": "2026-12-22T15:42:23+09:00",
+    "cluster_id": "8fbd",
+    "publisher": "대한전문건설신문",
+    "title_clean": "경북도회, 김장호 구미시장과 지역 전문건설산업 활성화 방안 논의",
+    "summary": "경북도회가 구미시장과 간담회를 열어 전문건설업계의 현안을 전달하고 산업 활성화 방안을 논의했다. 건설경기 침체 장기화로 어려움을 겪고 있는 업계를 지원하기 위한 협력 방안을 모색한 것으로 보인다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-22T15:44:07+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "현대제철 이보룡의 딜레마 : 철근 부진에 자동차강판 중요해지는데 현대... - huffingtonpost.kr",
     "link": "https://www.huffingtonpost.kr/article/263153",
     "description": "현대제철이 건설경기 침체 장기화에 따른 철근사업의 수익성 악화로 어려움을 겪고 있다. 이 때문에 철근 판매가격을 잇따라 인상하고 생산설비 가동을 중단하는 등 수익성 회복에 총력을 기울이고 있지만 시장가격은...",
@@ -32322,21 +32338,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T11:42:15+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "③남양주시 신도시 건설 특수 잡으려면…지역기업 맞춤형 수주 지원책 필요 - 포커스경제",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zZVNxMEdPbC1DNTczVUdHVVNiWWExUXRmdG5mNnhHRXZ3b2I5YjhpOHJfYzgwWmZxeDBsU0d4WENiNXZZVjlkemF3b3dwZEJFRFNfV0lyOGp4ckptQUhCUVJaSzg0cDlXRzRtbV9R?oc=5",
-    "description": "남양주시 왕숙파트너스센터 브리핑데이에서 발주계획 41건이 공개됐으나 높은 하도급 참여 자격요건에 실효성 논란이 제기됐다. 기업 육성, 계약 연계, 자율 참여 목표제 등 종합대책이 요구된다.",
-    "published_at": "2026-12-18T08:15:07+09:00",
-    "cluster_id": "138c",
-    "publisher": "포커스경제",
-    "title_clean": "③남양주시 신도시 건설 특수 잡으려면…지역기업 맞춤형 수주 지원책 필요",
-    "summary": "남양주시 신도시 건설 발주 41건이 공개됐으나 지역기업의 높은 하도급 자격요건이 실질적 참여를 제한하고 있다. 기업 육성과 계약 연계, 자율 참여 목표제 등의 종합적 지원책 마련이 필요한 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-18T11:42:15+09:00",
-    "importance": 4
   }
 ]
