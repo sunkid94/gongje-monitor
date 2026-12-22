@@ -5766,6 +5766,22 @@
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
+    "title": "GS건설·포스코이앤씨 필리핀 도로공사 수주 - naeil.com",
+    "link": "https://www.naeil.com/news/read/613215?ref=naver",
+    "description": "GS건설과 포스코이앤씨가 필리핀에서 5719억원 규모의 도로 건설공사(조감도)를 수주했다. GS건설은 필리핀 공공사업도로부가 발주한 라구나호 호반도로 1단계 건설공사(CP1B) 계약을 체결했다고 22일 밝혔다. 전체...",
+    "published_at": "2026-12-22T13:04:00+09:00",
+    "cluster_id": "0c35",
+    "publisher": "naeil.com",
+    "title_clean": "GS건설·포스코이앤씨 필리핀 도로공사 수주",
+    "summary": "GS건설과 포스코이앤씨가 필리핀에서 5719억원 규모의 라구나호 호반도로 1단계 건설공사를 수주했다. 국내 건설사들의 해외 수주 확대로 건설업계의 사업 기회 확대를 나타낸다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-22T13:11:13+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
     "title": "GS건설, 포스코이앤씨와 필리핀 도로공사 5719억원 수주 - koreareport.co.kr",
     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56273",
     "description": "GS건설과 포스코이앤씨가 필리핀에서 5700억원 규모의 국책 인프라 사업을 공동 수주했다. GS건설은 필리핀 공공사업도로부(DPWH)가 발주한 '라구나호 호반도로 1단계 CP1B' 건설공사 계약을 체결했다고 22일 밝혔다....",
@@ -21747,20 +21763,20 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "롯데이노베이트, 산업 특화 AI 번역 플랫폼 출시…구독형으로 사업화 - it-b.co.kr",
-    "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91172",
-    "description": "롯데이노베이트는 롯데건설과 대우건설 현장에 AI 음성번역 기술을 적용하며 산업 특화 번역 역량을 축적해 왔다. 롯데이노베이트는 건설 분야를 중심으로 고객사를 확보하는 한편, 산업별 전문 용어 데이터를 축적해...",
-    "published_at": "2026-12-17T11:36:00+09:00",
-    "cluster_id": "a1fa",
-    "publisher": "",
-    "title_clean": "롯데이노베이트, 산업 특화 AI 번역 플랫폼 출시…구독형으로 사업화 - it-b.co.kr",
-    "summary": "롯데이노베이트가 건설 현장에서 축적한 AI 음성번역 기술을 기반으로 산업 특화 AI 번역 플랫폼을 출시하고 구독형으로 사업화한다. 건설 분야의 전문 용어 데이터를 활용해 건설업계 등 다양한 산업으로 확대할 계획이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-17T11:40:50+09:00",
-    "importance": 2
+    "title": "[분석_상장유지 리스크 ⑩대림통상] 외형 성장과 재무건전성 저하 교차... - newsworker.co.kr",
+    "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521132",
+    "description": "건설경기와 주택 리모델링 수요에 대한 의존도가 높은 가운데 원재료 가격 변동과 유통시장 경쟁 등이 수익성에 영향을 미치는 사업구조를 갖고 있다. 2026년 3분기 누적 연결 매출액은 전년 동기 대비 8.8% 증가했으며...",
+    "published_at": "2026-12-22T13:06:00+09:00",
+    "cluster_id": "4a23",
+    "publisher": "newsworker.co.kr",
+    "title_clean": "[분석_상장유지 리스크 ⑩대림통상] 외형 성장과 재무건전성 저하 교차...",
+    "summary": "대림통상이 외형상 매출 증가(8.8%)를 기록했으나, 건설경기 의존도 심화와 원재료 가격 변동, 유통시장 경쟁으로 인한 수익성 악화라는 이중 구조적 위험에 직면해 있다. 재무건전성 저하 추세가 상장유지 리스크로 작용할 수 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-22T13:11:13+09:00",
+    "importance": 4
   },
   {
     "keyword": "모듈러 건설",
@@ -32321,21 +32337,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-17T23:40:10+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "해고는 57년來 최저, 집짓기는 급랭…엇갈린 美경제 - edaily.co.kr",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=04880646645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "description": "4% 줄었다. 1년 전보다는 23.1% 감소했다. 지난 2014년 7월 7일(현지시간) 미국 플로리다주 마이애미에서 건설 노동자들이 10억5000만달러 규모의 주거·상업 복합단지 '브리켈 시티센터'를 짓고 있다. (사진=AFP)",
-    "published_at": "2026-12-17T23:04:00+09:00",
-    "cluster_id": "2194",
-    "publisher": "edaily.co.kr",
-    "title_clean": "해고는 57년來 최저, 집짓기는 급랭…엇갈린 美경제",
-    "summary": "미국에서 해고는 57년 만에 최저 수준으로 개선되었으나, 주택 건설은 전년도 대비 23.1% 급감하며 건설업계의 약세가 뚜렷해지고 있다. 고용 개선과 건설 부진이 엇갈리며 미국 경제의 불균형적 회복을 보여주고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-17T23:10:14+09:00",
-    "importance": 4
   }
 ]
