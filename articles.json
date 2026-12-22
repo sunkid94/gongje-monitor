@@ -21882,6 +21882,22 @@
     "importance": 3
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "한국전력·한전KDN, 안전관리 2년 연속 최고 등급과 ESG 4년 연속 AA 달성 - 라이센스뉴스",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tR2ljdk5ZUWJQRnlObUg5dnlCcDBwRkFEREp1S1ZYYzYwZ3I2ZFdCcVNlQjdXNUpyODZyWWRsRHBCMzZVN0t5Z0t3NkRwREt3VWU4X1VkT3RnWl9kTUE1UWRMVEtoSEdneWJR?oc=5",
+    "description": "라이센스뉴스 = 박창배 기자 | 한국전력·한전KDN이 국가 전력망 건설 현장의 안전관리 역량과 전사적 ESG 경영 수준에서 각각 최고 등급을 이어갔다.한국전력은",
+    "published_at": "2026-12-22T17:33:53+09:00",
+    "cluster_id": "d998",
+    "publisher": "라이센스뉴스",
+    "title_clean": "한국전력·한전KDN, 안전관리 2년 연속 최고 등급과 ESG 4년 연속 AA 달성",
+    "summary": "한국전력과 한전KDN이 국가 전력망 건설 현장의 안전관리에서 2년 연속 최고 등급을 달성하고, 전사적 ESG 경영 수준에서 4년 연속 AA를 획득했다. 이는 건설업계에서 안전관리와 ESG 경영이 중요한 평가 지표로 강조되고 있음을 보여준다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-23T02:41:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32328,21 +32344,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-18T18:02:05+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "인천시, 제물포구 산업위기선제대응지역 지정… 철강기업 금융·기술·인... - lawissue.co.kr",
-    "link": "https://www.lawissue.co.kr/view.php?ud=202612181702487897d94aa4ada6_12",
-    "description": "현대제철과 동국제강 인천공장을 중심으로 협력업체가 밀집한 제물포구는 건설용 철강 소재를 생산하는 전기로 기반의 산업구조를 갖추고 있어 국내 건설경기 침체의 영향을 받고 있다. 중국산 저가 철강재 유입과 관세...",
-    "published_at": "2026-12-18T17:44:00+09:00",
-    "cluster_id": "6c12",
-    "publisher": "lawissue.co.kr",
-    "title_clean": "인천시, 제물포구 산업위기선제대응지역 지정… 철강기업 금융·기술·인...",
-    "summary": "인천시가 제물포구를 산업위기선제대응지역으로 지정하여 현대제철, 동국제강 등 철강기업과 협력업체에 금융·기술·인력 지원을 제공한다. 건설경기 침체와 중국산 저가 철강재 유입으로 어려움을 겪고 있는 지역산업의 위기 극복을 위한 정부 차원의 지원책이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T17:52:33+09:00",
-    "importance": 2
   }
 ]
