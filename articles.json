@@ -5882,6 +5882,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "원전-수소기술… 저탄소 에너지 시대 준비 - donga.com",
+    "link": "https://www.donga.com/news/Economy/article/all/20261222/135241928/2",
+    "description": "총 사업비 약 946억 원이 투입되는 국가 연구개발 과제로 삼성물산과 두산에너빌리티 등 13개 기관이 참여한다. 2027년 준공한 뒤 2028년 3월까지 실증 운영을 진행해 하루 4t 이상의 수소를 생산·공급하는 것이 목표다....",
+    "published_at": "2026-12-23T04:33:00+09:00",
+    "cluster_id": "ee6e",
+    "publisher": "donga.com",
+    "title_clean": "원전-수소기술… 저탄소 에너지 시대 준비",
+    "summary": "정부가 946억 원을 투입해 원전-수소 기술 연구개발 과제를 추진 중이며, 삼성물산·두산에너빌리티 등 13개 기관이 참여한다. 2027년 준공 후 2028년까지 실증 운영을 거쳐 일일 4톤 이상의 수소 생산·공급을 목표로 한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-23T04:41:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "포스코이앤씨",
     "category": "종합건설사",
     "is_company": false,
@@ -21861,22 +21877,6 @@
     "publisher": "mk.co.kr",
     "title_clean": "대우건설, 기장 연구용원자로 원자로 건물 축조 완료…2027년 준공 목표",
     "summary": "대우건설이 부산 기장군에서 건설 중인 15MW급 수출용 신형연구로의 원자로 건물 축조를 완료하고 기계·전기 설비 공사를 본격화했다. 2027년 준공을 목표로 하며, 이는 방사성동위원소 국내 공급 기반 확보에 기여할 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-17T16:41:12+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 수출용신형연구로 원자로 건물 축조 완료…내년 말 준공 - news.tf.co.kr",
-    "link": "https://news.tf.co.kr/read/economy/2402522.htm",
-    "description": "부산 기장서 토목·건축 골조공사 마무리 대우건설 컨소시엄 참여…공정률 높여 대우건설이 부산 기장군에 건설 중인 수출용신형연구로의 원자로 건물 축조를 마쳤다. 토목·건축 골조공사를 마무리하면서 내년 말 시설...",
-    "published_at": "2026-12-17T16:31:00+09:00",
-    "cluster_id": "848a",
-    "publisher": "news.tf.co.kr",
-    "title_clean": "대우건설, 수출용신형연구로 원자로 건물 축조 완료…내년 말 준공",
-    "summary": "대우건설이 부산 기장군에서 추진 중인 수출용신형연구로 원자로 건물의 축조를 완료했으며, 토목·건축 골조공사를 마무리하면서 공정률을 높였다. 해당 프로젝트는 내년 말 준공 예정이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-17T16:41:12+09:00",
     "importance": 3
