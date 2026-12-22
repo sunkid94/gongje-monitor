@@ -21882,6 +21882,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "샤힌프로젝트 하청노동자 수십억대 임금체불 반발 - ksilbo.co.kr",
+    "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075972",
+    "description": "민주노총 전국플랜트건설노동조합 울산지부(이하 노조)는 22일 DL이앤씨 하청업체인 국제산공(주)과 (주)대공에서 임금 체불이 발생했다며 발주사 S-OIL과 원청 DL이앤씨, 두 업체에 즉각 해결을 촉구했다. 노조에 따르면...",
+    "published_at": "2026-12-23T00:04:00+09:00",
+    "cluster_id": "65fc",
+    "publisher": "ksilbo.co.kr",
+    "title_clean": "샤힌프로젝트 하청노동자 수십억대 임금체불 반발",
+    "summary": "민주노총 전국플랜트건설노동조합 울산지부가 샤힌프로젝트 관련 DL이앤씨 하청업체들의 수십억대 임금 체불 문제를 제기하며 발주사 S-OIL과 원청업체에 즉각 해결을 촉구했다. 건설현장의 임금 체불 및 하청구조 문제로 인한 노사갈등이 심화되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-23T00:12:09+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32327,22 +32343,6 @@
     "summary": "인천시가 제물포구를 산업위기선제대응지역으로 지정하여 현대제철, 동국제강 등 철강기업과 협력업체에 금융·기술·인력 지원을 제공한다. 건설경기 침체와 중국산 저가 철강재 유입으로 어려움을 겪고 있는 지역산업의 위기 극복을 위한 정부 차원의 지원책이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:52:33+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "연천군, 양주~연천 고속도로 등 국가 도로계획 반영 - 내외뉴스통신",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0cVV1ZEZVTHVFd2F6WmhQX3RoYjVUNnhaOEwzRWxCcWNzcHJkNTR2eWItVzg3UlhJT0xXMXZudjdOT28tRlBXbWpNYW1fcmNCQzVkdTJULWc1VlRFdnFGd0liUnQ1SGhYMVNLetIBcEFVX3lxTE4ydy0tNlRwMmcyM3NQQlBxTXVLMk9FeWNzaVg4ckZUM1FkbG1VQnltdHZuYlp1MUtwRUIwOFZRYjlhckg3cTFsODkzaVhFSmJ1a0JDMGJmTC1hMnVnUC1rdWJJUU5Tc2o4eEstQVdLR0Y?oc=5",
-    "description": "[연천=내외뉴스통신] 이용범 기자연천군이 정부의 제3차 고속도로 건설계획과 제6차 국도·국지도 건설계획에 지역 핵심 도로사업을 반영시키며 광역교통망 확충과 지역발전의 기반을 마련했다.제3차 고속도로 건설계획에는 남북 5축인 양주~연천 고속도로와 동서 10축 동서평화물류고속도로의 한 축인 문산~연천 고속도로가 포함됐다.특히 양주~연천 고속도로는 총연장 27.2㎞, 총사업비 1조 3,876억 원 규모로, 수도권 접근성 개선과 경기 북부 지역경제 활성화에 기여할 것으로 기대된다.제6차 국도·국지도 건설계획에는 국지도 78호선 백학~왕징",
-    "published_at": "2026-12-18T17:11:27+09:00",
-    "cluster_id": "895f",
-    "publisher": "내외뉴스통신",
-    "title_clean": "연천군, 양주~연천 고속도로 등 국가 도로계획 반영",
-    "summary": "연천군이 정부의 제3·6차 도로건설계획에 양주~연천 고속도로(27.2㎞, 1조 3,876억 원), 문산~연천 고속도로 등 핵심 도로사업을 반영시켰다. 이를 통해 수도권 접근성 개선과 경기 북부 지역경제 활성화가 기대된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T17:32:52+09:00",
     "importance": 2
   }
 ]
