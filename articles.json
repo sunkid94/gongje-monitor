@@ -21882,6 +21882,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "내수와 민생 함께 살리는 균형성장 이뤄야 - kwangju.co.kr",
+    "link": "http://www.kwangju.co.kr/article.php?aid=1797944400806599131",
+    "description": "건설경기 역시 우리 경제의 발목을 잡는 요인이다. 반도체 공장 등 비주거용 건축과 산업시설 투자를 중심으로 부진이 다소 완화되고 있지만 지방 주택시장 침체는 여전히 지속되고 있다. 건설경기 위축은 단순히...",
+    "published_at": "2026-12-22T22:06:00+09:00",
+    "cluster_id": "aa6c",
+    "publisher": "kwangju.co.kr",
+    "title_clean": "내수와 민생 함께 살리는 균형성장 이뤄야",
+    "summary": "건설경기 부진이 경제의 발목을 잡고 있으며, 비주거용 건축과 산업시설 투자는 다소 호전되고 있으나 지방 주택시장 침체는 계속되고 있다. 건설경기 위축이 경제 전반에 미치는 부정적 영향을 경고하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-22T22:16:51+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "'이해욱 갑질' 샤힌프로젝트, DL이앤씨 건설노동자 50억원 임금 체불 - m.skyedaily.com",
+    "link": "https://m.skyedaily.com/news_view.html?ID=316665",
+    "description": "22일 전국플랜트건설노동조합 울산지부에 따르면, 에쓰오일 샤힌프로젝트 공사를 진행하는 DL이앤씨 하청업체인 국제산공(주)과 (주)대공 노동자의 임금 약 50억5000만 원이 체불됐다. 국제산공(주)은 에쓰오일...",
+    "published_at": "2026-12-22T22:10:00+09:00",
+    "cluster_id": "d4a2",
+    "publisher": "m.skyedaily.com",
+    "title_clean": "'이해욱 갑질' 샤힌프로젝트, DL이앤씨 건설노동자 50억원 임금 체불",
+    "summary": "에쓰오일 샤힌프로젝트를 진행 중인 DL이앤씨의 하청업체 노동자들이 약 50억 5000만 원의 임금을 체불당했다. 건설업계의 구조적 문제인 하청업체를 통한 임금 체불 사태로, 건설노동자의 권익 침해와 업계 신뢰도 하락을 초래하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-22T22:16:51+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32312,37 +32344,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:12:45+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "인천 제물포구 ‘산업위기선제대응지역’ 지정…철강업계 지원 - kyeonggi.com",
-    "link": "https://www.kyeonggi.com/article/20261218580245",
-    "description": "하지만 건설경기 침체가 장기화하고 중국산 저가 철강재 공세가 이어지면서 지역 철강업계가 어려움을 겪고 있다. 앞서 시는 지난 9월 산업부에 산업위기선제대응지역 지정 신청서를 제출했다. 산업부 실사단은 지난...",
-    "published_at": "2026-12-18T17:01:00+09:00",
-    "cluster_id": "4c08",
-    "publisher": "kyeonggi.com",
-    "title_clean": "인천 제물포구 ‘산업위기선제대응지역’ 지정…철강업계 지원",
-    "summary": "인천 제물포구가 산업위기선제대응지역으로 지정되어 철강업계에 대한 정부 지원이 본격화된다. 건설경기 침체와 중국산 저가 철강재 공세로 어려움을 겪던 지역 철강업계에 대한 구제 조치다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T17:12:45+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대덕구의회 이삼남 의원, 지역업체 공공사업 참여 확대 종합대책 촉구 - newsworker.co.kr",
-    "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520618",
-    "description": "이 의원은 이날 발언에서 국가데이터처의 건설업조사 결과를 인용하며, 2025년 대전지역 건설수주액이 5조 7,077억 원으로 전년 대비 15.5% 감소했고 지역업체의 관내 건설공사 비중 역시 46.3%에서 42.7%로 줄어든 현실을...",
-    "published_at": "2026-12-18T17:06:00+09:00",
-    "cluster_id": "2673",
-    "publisher": "newsworker.co.kr",
-    "title_clean": "대덕구의회 이삼남 의원, 지역업체 공공사업 참여 확대 종합대책 촉구",
-    "summary": "대덕구의회 이삼남 의원이 2025년 대전지역 건설수주액이 전년 대비 15.5% 감소하고 지역업체의 공공사업 참여 비중이 46.3%에서 42.7%로 축소된 현황을 지적하며 지역업체 공공사업 참여 확대를 촉구했습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-18T17:12:45+09:00",
-    "importance": 4
   }
 ]
