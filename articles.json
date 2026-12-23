@@ -22120,6 +22120,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "대형사 '수주 경쟁' 중견사 '폐업 걱정'…건설업 양극화 심화 - newsis.com",
+    "link": "https://www.newsis.com/view/NISX20261223_0003921767",
+    "description": "국토교통부 건설산업지식정보시스템(KISCON)에 따르면 이달 13일 기준 전국 건설업 폐업 신고(변경·정정·철회 포함)는 4940건으로 집계됐다. 지난해 같은 기간(3319건)보다 48.8% 증가한 수치로, 같은 기간 기준 역대...",
+    "published_at": "2026-12-24T06:30:00+09:00",
+    "cluster_id": "bfba",
+    "publisher": "newsis.com",
+    "title_clean": "대형사 '수주 경쟁' 중견사 '폐업 걱정'…건설업 양극화 심화",
+    "summary": "건설업 폐업 신고가 전년 동기 대비 48.8% 증가하며 업계 양극화가 심화되고 있다. 대형사는 수주 경쟁이 활발한 반면 중견사는 폐업 위기에 직면해 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-24T06:35:06+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32341,22 +32357,6 @@
     "summary": "경기 포천시가 국도 43호선과 국지도 56호선 확장 개량 등 3개 도로 건설사업을 2026~2030년 제6차 국도·국지도 건설계획에 반영했다. 사업 규모는 1,346억 원으로 총연장 5.8㎞의 도로 개선을 추진한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-21T11:48:54+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "현대건설, 남태평양 초대형 에너지 사업 수주 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEV3aHZpZ1k4QmhsT0g4cEF0bFJFOFF5TjZDeUlMV2pTem5CUElzTlV3WmhfYk9mNFJVNGE0RlRPRUQ3NlRCRUFwYU9aQ3B3Z1JpZUVWbTNWdVktMjFtaTNxZzRzb1NDN0I1Yk5rMk41NXVwR2Y2QkpJaHZjV0JCNWZxVUZwQ1NzT1k0UHg3Qk9EWVFpdFIyQmNhaXhza2Iwd09zbjlyRldJcnl2OTlsTU1B?oc=5",
-    "description": "현대건설이 일본 JGC와 합작해 파푸아 LNG 다운스트림 EPC 본 계약을 체결했습니다. 연 600만 톤 규모 LNG 플랜트로 에너지 시장 경쟁력을 높입니다.",
-    "published_at": "2026-12-17T00:00:00+09:00",
-    "cluster_id": "e4d8",
-    "publisher": "Hyundai Motor Group",
-    "title_clean": "현대건설, 남태평양 초대형 에너지 사업 수주 | 뉴스 | 현대자동차그룹",
-    "summary": "현대건설이 일본 JGC와 합작하여 파푸아뉴기니의 LNG 다운스트림 EPC 본 계약을 체결했습니다. 연 600만 톤 규모의 초대형 LNG 플랜트 사업으로 건설업계의 대규모 수주 실적을 기록하게 됩니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T11:38:48+09:00",
     "importance": 2
   }
 ]
