@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "GTX는 삼성역을 지나지 못하는데… - 국토교통신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GdFQ1VVFzMVNmZDI1MWtoNkZoQmdDWkdtVXN3QlZkNXlWN3Bwdk9ZdVNUTTFDNEJqMk1DdGdJMzV3dlZYdExPR2pBTlJob3A1Q3ZFaG1aZGUzRU5iUzBQQUUtdlJMck0?oc=5",
+    "description": "호준석 서울시 대변인, 지방선거 연계 의혹 제기국토부 반박에 서울시 재반박보강공법·점검기간·재정 손실 놓고 공방 확산시민 교통 불편은 장기화GTX-A 삼성역 철근누락 사태를 둘러싼 국토교통부와 서울시의 갈등이 기술적 논쟁에서 정치적 책임 공방으로 확대되고 있다.지난 21일 국토부의 정부합동점검 결과 발표를 시작으로 22일 호준석 서울시 대변인의 입장문, 국토부의 반박 설명자료, 23일 서울시의 재반박이 잇따르면서 양 기관의 갈등이 고조되는 양상이다.정부합동점검을 통해 보강공법이 확정됐음에도 양 기관이 공사 지연과 재정 손실에 대한",
+    "published_at": "2026-12-23T20:16:19+09:00",
+    "cluster_id": "1750",
+    "publisher": "국토교통신문",
+    "title_clean": "GTX는 삼성역을 지나지 못하는데…",
+    "summary": "GTX-A 삼성역 철근누락 사태를 둘러싸고 국토부와 서울시가 보강공법, 공사 지연, 재정 손실 등을 놓고 기술적 논쟁에서 정치적 책임 공방으로 확대하고 있다. 양 기관의 갈등 고조로 시민 교통 불편이 장기화될 우려가 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-23T20:31:27+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32338,22 +32354,6 @@
     "title_clean": "현대건설, 2.1조원 규모 파푸아뉴기니 LNG 플랜트 사업 수주",
     "summary": "현대건설이 파푸아뉴기니에서 2.1조원 규모의 LNG 플랜트 사업을 수주했다. 대규모 플랜트 프로젝트 수주로 건설업계의 해외 수주 실적 증대에 긍정적인 신호를 보내고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-21T10:08:38+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "충북개발공사, 건설현장 동절기 재해 예방 합동 캠페인 전개 - 국제뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IbWhVRThmb3NGb1I5WV90TldJNHFTN3lIWjlFR2w1T1pMUTZWRkhwMF9uMW5QOUxIczgxUVlPS0x0ZmQwNEM4aWdWN1hDd2o4bllhbkUyZWYySjlDcjUteFhpZkhsQVkwZXZkbnBn?oc=5",
-    "description": "(청주=국제뉴스) 이재기 기자 = 충북개발공사(사장 김순구, 이하 공사)는 대한산업안전협회 충북지회(지회장 김학응)와 오송바이오산업단지 건설현장에서",
-    "published_at": "2026-12-21T09:58:20+09:00",
-    "cluster_id": "19cd",
-    "publisher": "국제뉴스",
-    "title_clean": "충북개발공사, 건설현장 동절기 재해 예방 합동 캠페인 전개",
-    "summary": "충북개발공사가 대한산업안전협회 충북지회와 함께 오송바이오산업단지 건설현장에서 동절기 재해 예방을 위한 합동 캠페인을 전개하고 있다. 건설현장의 안전관리 강화 활동으로 업계 종사자 보호에 나서고 있다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-21T10:08:38+09:00",
     "importance": 2
   }
