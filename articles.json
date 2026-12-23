@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "문성요 새만금개발청장, 지역간연결도로사업 '스마트 건설기술 시연회' 참석 - 전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBLXJxYnRrZlNsaUZYYTlvZFJrMmtnSXpoejdITHNpM2p3TlJRUld4NldpcEFDTG9LaGRuNldHUkpLMWN2TnRJSTBESUhYUQ?oc=5",
+    "description": "문성요 새만금개발청장은 23일 새만금 지역간 연결도로 건설공사 현장에서 열린 시공 품질 향상 및 현장 안전 확보를 위한",
+    "published_at": "2026-12-23T19:20:11+09:00",
+    "cluster_id": "a270",
+    "publisher": "전자신문",
+    "title_clean": "문성요 새만금개발청장, 지역간연결도로사업 '스마트 건설기술 시연회' 참석",
+    "summary": "문성요 새만금개발청장이 지역간연결도로 건설공사 현장에서 스마트 건설기술 시연회에 참석했다. 시공 품질 향상과 현장 안전 확보를 위한 행사로 진행되었다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-23T19:31:21+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-21T09:58:46+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "GS건설, 도시정비 수주 11조원 돌파⋯창사 이래 최대 - 이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GTlJObnZQTHpJZTgxeEVSTHAwSV8wNEVXa0MyQ2Uxbk9HMk9wcy1icEVLalVna2ZsRmJycmd0ZjlRUmluU0JLOGcyQVJ6T2l0MHRVNw?oc=5",
-    "description": "올해 11조1688억원 수주⋯전년 대비 76% 증가11년 만에 최대 실적 경신⋯연초 목표 40% 초과 달성성수·여의도·목동 등 서울 핵심 정비사업지 확보▲GS건",
-    "published_at": "2026-12-21T09:39:00+09:00",
-    "cluster_id": "a36a",
-    "publisher": "이투데이",
-    "title_clean": "GS건설, 도시정비 수주 11조원 돌파⋯창사 이래 최대",
-    "summary": "GS건설이 올해 11조1688억원의 수주를 기록하며 창사 이래 최대 실적을 달성했다. 전년 대비 76% 증가한 수치로, 성수·여의도·목동 등 서울 핵심 도시정비사업지를 확보하며 연초 목표를 40% 초과 달성했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T09:58:46+09:00",
-    "importance": 2
   }
 ]
