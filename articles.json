@@ -22086,6 +22086,22 @@
     "importance": 3
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "[심층분석] GTX 삼성역 보강공법 공방 - 국토교통신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KTFR5eThJVWNTYlVVc2RQbXlvTEJGNnlqSUlud3p1Mm95cnBUOWdzZXFBaHgteTZXeGZDWmktY1lGczBvNmE2amRiRjduLVNoVHNRWkRPQzhUY05JNHVDamhXaEloWnc?oc=5",
+    "description": "강판으로 기둥 감싸는 기본 원리는 유사하중 전달 방식과 구조적 성능에 차이이종한 인하대 교수, 축내력 확보·내화성·장기 내구성 측면에서 합성보강 평가 GTX-A 삼성역 철근누락 사태를 둘러싼 국토교통부와 서울시의 책임 공방에서 핵심 쟁점으로 떠오른 것이 기둥 보강공법의 기술적 차이다.서울시는 당초 제시한 공법과 정부가 최종 선정한 공법의 공학적 기본 원리가 크게 다르지 않다는 입장이다.반면 국토부는 구조적 안전성과 내화성, 유지관리성 등에서 상당한 차이가 있다고 설명하고 있다.그렇다면 두 공법은 실제로 얼마나 다른 것일까.정부의 기",
+    "published_at": "2026-12-23T20:21:42+09:00",
+    "cluster_id": "e6da",
+    "publisher": "국토교통신문",
+    "title_clean": "[심층분석] GTX 삼성역 보강공법 공방",
+    "summary": "GTX-A 삼성역 철근누락 사태와 관련하여 기둥 보강공법의 기술적 차이가 핵심 쟁점으로 떠올랐다. 서울시는 두 공법의 기본 원리가 유사하다고 주장하는 반면, 국토부는 구조적 안전성, 내화성, 유지관리성 등에서 상당한 차이가 있다고 반박하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-24T02:30:37+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 PF",
     "category": "시장·경기",
     "is_company": false,
@@ -32339,22 +32355,6 @@
     "summary": "SM그룹 계열사 삼환기업이 겨울철 한파에 대비해 건설현장의 안전시설을 점검했다. 근로자 건강장해, 화재, 동결·결빙 등 동절기 안전사고 사전 예방에 중점을 두고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-21T11:08:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건축허가 46%↑·처리기간 단축···부산진해경자구역 변화 - daily.hankooki.com",
-    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437471",
-    "description": "부산진해경제자유구역청 전경 고금리와 건설경기 침체에도 부산진해경제자유구역의 건축허가가 크게 늘었다. 데이터센터와 대형 물류시설 투자가 이어지면서 건축허가 면적은 전년보다 60% 이상 증가했다....",
-    "published_at": "2026-12-21T10:56:00+09:00",
-    "cluster_id": "fc6b",
-    "publisher": "daily.hankooki.com",
-    "title_clean": "건축허가 46%↑·처리기간 단축···부산진해경자구역 변화",
-    "summary": "부산진해경제자유구역의 건축허가가 전년 대비 60% 이상 증가하며 처리기간도 단축되었다. 데이터센터와 대형 물류시설 투자 증가가 주요 요인으로, 고금리·건설경기 침체 속에서도 긍정적 성과를 거두고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T10:58:58+09:00",
     "importance": 2
   }
 ]
