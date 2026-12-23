@@ -22086,6 +22086,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설 PF",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[건설사 체력점검 – 태영건설②] 끝나지 않은 PF 부실과의 싸움 - 뷰어스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SejFZbm9hanFDYjdpc29KWjVucURpU042b1dkSmEtekN3TUdPcjVBTHNoX3BoUW1CMkpvV0o1bm5OaVZ6OC1XQnJUbHNKS0dQSFJ6MlhqZHo?oc=5",
+    "description": "워크아웃 이후 부동산 프로젝트파이낸싱(PF) 사업장 구조조정에 나선 태영건설이 정리 대상 사업장의 절반 가까이를 처리했다. 사업성이 낮은 현장은 시공사를 교체하거나 청산하고 계속 추진하기로 한 사업장은 준공을 이어가고 있다.사업장 정리 성과와 달리 PF 관련 금융 부담은 다른 형태로 나타나고 있다. 올해 3분기까지 약 2021억원의 PF 충당부채가 차입금으로 전환된 데 이어 지난달에는 구로 지식산업센터 개발사업과 관련해 634억원의 채무를 인수했다. 사업장 정리가 태영건설의 실질적인 채무 부담 감소로 이어지고 있는지가 중요해졌다.",
+    "published_at": "2026-12-23T13:00:03+09:00",
+    "cluster_id": "ec7b",
+    "publisher": "뷰어스",
+    "title_clean": "[건설사 체력점검 – 태영건설②] 끝나지 않은 PF 부실과의 싸움",
+    "summary": "태영건설이 워크아웃 이후 PF 사업장 정리에서 절반 가까이를 처리했으나, PF 충당부채의 차입금 전환(약 2,021억원)과 추가 채무 인수(634억원) 등으로 금융 부담이 지속되고 있다. 사업장 정리가 실질적인 채무 감소로 이어질 수 있을지가 관건인 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-24T01:11:36+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-21T10:58:58+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[위클리오늘] 12월 건설자재지수 4개월 연속 하락···올해 최대 낙폭 - weeklytoday.com",
-    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806280",
-    "description": "이형철근은 건설경기 침체와 동절기 비수기로 수요가 줄고 유통업체의 연말 저가 판매가 늘면서 톤당 85만1000원으로 3만원(3.4%) 떨어졌다. 철스크랩도 kg당 250원으로 10원 내렸다. 후판은 조선·반도체 공장 건설용...",
-    "published_at": "2026-12-21T10:56:00+09:00",
-    "cluster_id": "1258",
-    "publisher": "weeklytoday.com",
-    "title_clean": "[위클리오늘] 12월 건설자재지수 4개월 연속 하락···올해 최대 낙폭",
-    "summary": "12월 건설자재지수가 4개월 연속 하락하며 올해 최대 낙폭을 기록했다. 건설경기 침체와 동절기 비수기, 유통업체의 연말 저가 판매로 인해 이형철근, 철스크랩 등 주요 자재 가격이 하락했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T10:58:58+09:00",
-    "importance": 4
   }
 ]
