@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "한국도로공사, 공공건설 상생협력 협약 체결…부당특약·체불 방지 추진 - lawissue.co.kr",
+    "link": "https://www.lawissue.co.kr/view.php?ud=202612231839171973f34b3b3f63_12",
+    "description": "주요 협약 내용은 부당특약 근절, 임금 및 하도급대금 체불 방지, 적정 공사기간·공사비 반영, 건설현장 안전 강화, 건설참여자 간 상생협력 지원 등이다. 공사는 공공발주자로서의 책임을 강화하고 협약에 담긴...",
+    "published_at": "2026-12-23T19:48:00+09:00",
+    "cluster_id": "4a18",
+    "publisher": "lawissue.co.kr",
+    "title_clean": "한국도로공사, 공공건설 상생협력 협약 체결…부당특약·체불 방지 추진",
+    "summary": "한국도로공사가 건설업계와 부당특약 근절, 임금·하도급대금 체불 방지, 적정 공사기간·공사비 반영 등을 담은 상생협력 협약을 체결했다. 공사는 공공발주자로서 책임을 강화하고 건설현장 안전과 협력사 간 상생을 지원하기로 했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-23T19:56:46+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-21T10:03:37+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "중대재해 건설",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "일성건설, 부대시설공사 현장서 근로자 1명 추락 사망 중대재해 발생 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xbmFNNXhGNUlvU3c1VnNKVVEyNjl5bjc0SUcyQ2szR01PaXFYcXRfRlVVT1M1UkxkdzRiaFB4aWIwMXpuSmFHNm81Y0dDLTdDV2l3bjhISmdnamtZYUI2SE9rdTVrdHF4MnJGU2xVckt3NDJvNDNsV3dyUQ?oc=5",
-    "description": "[디지털투데이 김지선 에디터] 주택·토목 건설 기업 일성건설(013360)이 25-A-00 부대시설공사 (1019) 현장에서 근로자 1명이 사망하는 중대재해가 발생했다고 21일 공시했다.중대재해 발생일자는 2026년 12월 19일로 기재됐다. 재해자는 지상 1층 바닥 슬래브 보에서 철근 배근 작업 중 이동하다가 중심을 잃고 상부난간대와 중간난간대 사이로 넘어지면서 시스템비계 외부로 추락한 것으로 보고됐다. 해당 내용은 목격자 진술에 따른 것으로 명시됐다. 이번 사고로 인한 사망자는 1명, 부상자는 0명으로 기재됐다.고용노동부 보고일",
-    "published_at": "2026-12-21T09:50:02+09:00",
-    "cluster_id": "334b",
-    "publisher": "디지털투데이",
-    "title_clean": "일성건설, 부대시설공사 현장서 근로자 1명 추락 사망 중대재해 발생",
-    "summary": "일성건설 부대시설공사 현장에서 근로자가 철근 배근 작업 중 난간대 사이로 추락하여 사망하는 중대재해가 발생했다. 건설업계의 안전 관리 부실과 중대재해 위험성을 드러내는 사건으로, 업계 전반의 규제 강화와 신뢰도 하락을 초래할 것으로 예상된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T10:03:37+09:00",
-    "importance": 4
   }
 ]
