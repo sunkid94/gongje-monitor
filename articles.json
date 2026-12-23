@@ -22086,6 +22086,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "서울시, 건설공사장 동영상 기록관리 우수현장 12곳 표창 - breaknews.com",
+    "link": "http://www.breaknews.com/1263502",
+    "description": "서울시는 부실시공 예방과 건설현장 안전관리를 위해 2022년 전국 최초로 공공 건설공사장 동영상 기록관리 제도를 도입했고, 2023년부터 민간 건축공사장까지...",
+    "published_at": "2026-12-23T20:40:00+09:00",
+    "cluster_id": "c9e9",
+    "publisher": "breaknews.com",
+    "title_clean": "서울시, 건설공사장 동영상 기록관리 우수현장 12곳 표창",
+    "summary": "서울시가 2022년 도입한 공공 건설공사장 동영상 기록관리 제도를 2023년 민간까지 확대하여 운영 중이며, 우수현장 12곳을 표창했다. 부실시공 예방과 안전관리 강화를 위한 제도로 평가되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-23T20:52:07+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32340,21 +32356,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-21T10:08:38+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 PF",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[더벨][롯데 리스트럭처링 성과 점검] 레고랜드 4년, 롯데건설 PF 우발채... - thebell.co.kr",
-    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141011353320105153",
-    "description": "롯데케미칼과 함께 그룹 재무건전성의 주요 변수로 꼽혔던 롯데건설의 PF 리스크가 완화되면서 그룹 차원의 재무구조 개선 작업에도 힘이 실렸다는 평가가 나온다. ◇브릿지론→본PF 전환, 우발채무 2조대 14일...",
-    "published_at": "2026-12-21T10:02:00+09:00",
-    "cluster_id": "508f",
-    "publisher": "thebell.co.kr",
-    "title_clean": "[더벨][롯데 리스트럭처링 성과 점검] 레고랜드 4년, 롯데건설 PF 우발채...",
-    "summary": "롯데건설의 PF 리스크가 완화되면서 그룹 재무구조 개선이 진전되고 있다. 브릿지론에서 본PF로의 전환을 통해 우발채무 규모가 2조대로 감소했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T10:08:38+09:00",
-    "importance": 2
   }
 ]
