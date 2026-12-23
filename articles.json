@@ -21950,6 +21950,38 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "LH, 수도권 민간택지 미분양 매입확약…PF 부담 낮춰 조기착공 유도 - newsis.com",
+    "link": "https://www.newsis.com/view/NISX20261223_0003920983",
+    "description": "신청 기간은 2027년 1월 4일부터 6월 30일까지다. LH 경기남부지역본부 건설경기안정화지원단에 방문해 접수하면 된다. LH는 내년 1월 사업설명회를 열어 가격 산정과 확약 절차 등을 안내할 예정이다.",
+    "published_at": "2026-12-23T12:05:00+09:00",
+    "cluster_id": "a076",
+    "publisher": "newsis.com",
+    "title_clean": "LH, 수도권 민간택지 미분양 매입확약…PF 부담 낮춰 조기착공 유도",
+    "summary": "LH가 수도권 민간택지의 미분양 주택을 매입 확약하기로 결정했다. 이는 건설사의 PF 부담을 낮추고 조기착공을 유도하기 위한 정책으로, 2027년 1월부터 신청을 받을 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-23T12:13:49+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "반도체 인프라·수도권 주택이 건설경기 견인…\"완만한 회복\" - junggi.co.kr",
+    "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38971",
+    "description": "건설 | 반도체·수도권 주택이 건설경기 견인…2027년 완만한 회복 4. 반도체 | AI가 키운 메모리 슈퍼사이클…2027년에도 DRAM이 주도 5. 철강 | 철강 수요 늘어도 웃지 못하는 업계…중국발 공급과잉 여전 6. 이차전지...",
+    "published_at": "2026-12-23T12:00:00+09:00",
+    "cluster_id": "27d3",
+    "publisher": "junggi.co.kr",
+    "title_clean": "반도체 인프라·수도권 주택이 건설경기 견인…\"완만한 회복\"",
+    "summary": "반도체와 수도권 주택 건설이 주도하면서 건설경기가 2027년까지 완만한 회복세를 보일 전망이다. AI 수요 증가로 메모리 슈퍼사이클이 지속되고 반도체 인프라 투자가 늘어나면서 건설 프로젝트 수주가 증가할 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-23T12:13:49+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32315,38 +32347,6 @@
     "summary": "한수원이 신한울 3·4호기 건설현장에서 AI 로봇 '누비독'을 활용한 산업안전 훈련을 실시했다. 4족 보행로봇에 열화상 카메라와 가스 센서를 탑재하여 작업자가 접근하기 어려운 고위험 작업장의 안전관리를 강화하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-19T16:29:09+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "[기고] 중처법 무죄 흐름, 판결문은 당신을 지켜주지 않는다 - 매일건설신문",
-    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA3UmIyR2pkZU5KTERnYVIyMU5lWk95YTRVUHRDT05KYlZmT2FTRHM2Z3pBeUlWVXdEdGpJOGtGQmJDQWc?oc=5",
-    "description": "최명기 교수 © 매일건설신문 2023년 부산의 한 주상복합아파트 신축 공사 현장 15층에서 50대 근로자가 52.8m 아래로 추락해 숨진 사건이 있었다. 이 사",
-    "published_at": "2026-12-19T14:44:00+09:00",
-    "cluster_id": "2e5e",
-    "publisher": "매일건설신문",
-    "title_clean": "[기고] 중처법 무죄 흐름, 판결문은 당신을 지켜주지 않는다",
-    "summary": "2023년 부산 주상복합아파트 신축 공사 현장에서 근로자 추락 사망 사고가 발생했으며, 기고자는 중대재해처벌법의 무죄 흐름 속에서 판결문만으로는 현장 안전이 보장되지 않음을 지적하고 있습니다. 건설업계의 근본적인 안전 문화 개선과 법적 실효성에 대한 우려를 제기하는 내용입니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-19T14:55:01+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "인천 제물포구, 산업위기선제대응지역 지정…철강업체 2년간 지원 - betanews.net",
-    "link": "https://www.betanews.net/article/view/beta202612190019",
-    "description": "건설경기 침체와 중국산 저가 철강재 유입, 산업용 전기요금 인상, 관세 문제 등도 업계 부담 요인으로 꼽힌다. 인천시는 대형 철강업체와 협력업체가 밀집한 지역 특성상 산업 위기가 고용과 상권 등 지역경제 전반으로...",
-    "published_at": "2026-12-19T14:44:00+09:00",
-    "cluster_id": "35cd",
-    "publisher": "betanews.net",
-    "title_clean": "인천 제물포구, 산업위기선제대응지역 지정…철강업체 2년간 지원",
-    "summary": "인천 제물포구가 산업위기선제대응지역으로 지정되어 철강업체에 2년간 지원이 이루어진다. 건설경기 침체, 중국산 저가 철강재 유입, 산업용 전기요금 인상 등이 업계 부담 요인으로 작용하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-19T14:50:05+09:00",
     "importance": 2
   }
 ]
