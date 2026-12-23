@@ -5865,6 +5865,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[단독] EU, '팀코리아 수주' 체코 원전 역외보조금 승인…사업 탄력 - theguru.co.kr",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111418",
+    "description": "다만 지난달 한수원과 대우건설·두산에너빌리티 컨소시엄 간 원전 시공 협상이 결렬되며 사업 지연 우려가 나온다. 양측은 공사비와 위험 분담 구조 등을 놓고 입장 차를 보여온 것으로 알려졌다. 이에 사업 지연...",
+    "published_at": "2026-12-23T08:52:00+09:00",
+    "cluster_id": "dccb",
+    "publisher": "theguru.co.kr",
+    "title_clean": "[단독] EU, '팀코리아 수주' 체코 원전 역외보조금 승인…사업 탄력",
+    "summary": "EU가 체코 원전 사업의 역외보조금을 승인하면서 한수원 컨소시엄의 수주 가능성이 높아졌다. 다만 한수원과 대우건설·두산에너빌리티 간 시공협상이 결렬되어 공사비와 위험 분담을 놓고 갈등 중이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-23T09:01:03+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21847,22 +21863,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-17T19:40:37+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 수출용 신형연구로 원자로 건물 완공 - 국토일보",
-    "link": "http://www.ikld.kr/news/articleView.html?idxno=346107",
-    "description": "대우건설(대표이사 이강석)은 17일 부산광역시 기장군에 위치한 수출용 신형연구로 건설 현장에서 원자로 건물 축조 완료 기념행사를 열었다. 가칭 '기장 연구용원자로'로 불리는 수출용신형연구로는 부산광역시...",
-    "published_at": "2026-12-17T19:30:00+09:00",
-    "cluster_id": "926d",
-    "publisher": "국토일보",
-    "title_clean": "대우건설, 수출용 신형연구로 원자로 건물 완공",
-    "summary": "대우건설이 부산 기장군의 수출용 신형연구로 원자로 건물 축조를 완료했다. 이는 원전 관련 대형 프로젝트의 진행으로 건설업계의 수주 확대를 의미한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-17T19:35:45+09:00",
-    "importance": 3
   },
   {
     "keyword": "건설경기",
