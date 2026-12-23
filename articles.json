@@ -22086,6 +22086,22 @@
     "importance": 3
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "LH, 국회·정부·건설업계와 공공건설분야 상생 '맞손' - 한국건설신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZUxBSDR0SDBNM3JBdmVZLWEzTjE4RUxFblprVWQ0ak5MTmlJbF9DY2MxdWxmc0lqMUh6T1ZvTDhCZ1NDOF82QWxIZ1J2SEhSTDk5bzlOWmRiQXFPMXI1X2xNZEVlNmt3WkVj?oc=5",
+    "description": "한국토지주택공사(LH)가 23일 국회에서 정부, 한국도로공사, 건설업계, 노동계 등과",
+    "published_at": "2026-12-23T14:56:58+09:00",
+    "cluster_id": "d412",
+    "publisher": "한국건설신문",
+    "title_clean": "LH, 국회·정부·건설업계와 공공건설분야 상생 '맞손'",
+    "summary": "LH가 국회, 정부, 한국도로공사, 건설업계, 노동계와 공공건설분야 상생을 위한 협력을 추진 중이다. 공공건설분야의 지속가능한 발전을 위한 정부·업계 간 협력 체계 구축으로 보인다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T03:10:29+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32338,22 +32354,6 @@
     "title_clean": "삼환기업, 세종-안성 고속도로 현장 한파 대비 안전점검…1·2·3 안전 캠페인",
     "summary": "삼환기업이 세종-안성 고속도로 건설현장에서 겨울철 한파에 대비한 안전점검을 실시하고 방한물품을 지급했다. 대표이사 주관으로 진행된 현장 방문을 통해 안전관리 강화와 근로자 복지에 집중하고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-21T11:08:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "[재계 브리핑] SM 삼환기업, 한파 대비 안전시설 점검 外 - 스마트투데이",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByQnlIOU8tVTlzd19yMF9WWXRNMncyWGtmX1NBYXM0SzlNR3V4SFhqX0FtNlNPTFpWT2s1c045N1dEYjExTHVtdHJSQ2NSUVFwT2tRcmRtUGE2anB0UVBn?oc=5",
-    "description": "[스마트투데이=김종현 기자] SM그룹 건설부문 계열사 삼환기업은 겨울철 한파에 대비해 대표이사가 직접 건설현장을 찾아 안전관리 실태를 점검했다고 21일 밝혔다. 이번 점검은 동절기 현장에서 발생할 수 있는 근로자 건강장해와 화재, 동결·결빙에 따른 안전사고 등을 사전에 막기...",
-    "published_at": "2026-12-21T10:54:00+09:00",
-    "cluster_id": "7267",
-    "publisher": "스마트투데이",
-    "title_clean": "[재계 브리핑] SM 삼환기업, 한파 대비 안전시설 점검 外",
-    "summary": "SM그룹 계열사 삼환기업이 겨울철 한파에 대비해 건설현장의 안전시설을 점검했다. 근로자 건강장해, 화재, 동결·결빙 등 동절기 안전사고 사전 예방에 중점을 두고 있다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-21T11:08:43+09:00",
     "importance": 2
   }
