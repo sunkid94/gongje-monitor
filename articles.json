@@ -6086,6 +6086,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "매물 쏟아지는 여의도 재건축 괜찮나요 [감평사의 부동산 현장진단] - mk.co.kr",
+    "link": "https://www.mk.co.kr/article/12237777",
+    "description": "현대건설은 한양·광장(38-1번지 1~2동) 등 2곳, 대우건설은 공작과 화랑아파트 2곳에서 시공권을 각각 확보했다. 9개 단지를 삼성물산(3곳), 현대건설(2곳), 대우건설(2곳), GS건설(2곳) 등 대형 건설사가 독식하는 모습이다....",
+    "published_at": "2026-12-23T21:01:00+09:00",
+    "cluster_id": "cc23",
+    "publisher": "mk.co.kr",
+    "title_clean": "매물 쏟아지는 여의도 재건축 괜찮나요 [감평사의 부동산 현장진단]",
+    "summary": "여의도 재건축 9개 단지 중 삼성물산, 현대건설, 대우건설, GS건설 등 대형 건설사 4곳이 시공권을 독식하고 있다. 매물 쏟아지는 상황 속에서 시장 현황을 진단하는 기사이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-23T21:06:45+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -22065,22 +22081,6 @@
     "publisher": "yna.co.kr",
     "title_clean": "대우건설, 3조2천억원 파푸아 LNG 프로젝트 단독 수주",
     "summary": "대우건설이 파푸아뉴기니 LNG 프로젝트에서 3조2천억원대 본계약을 단독 수주했다. 2022년 기본설계 수주 이후 4년만에 대형 프로젝트를 확보하며 건설업계의 대규모 수주 성과를 달성했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T12:12:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 파푸아뉴기니 LNG 프로젝트 계약 체결 - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181155350570933",
-    "description": "설계ㆍ조달ㆍ공급ㆍ시공ㆍ시운전(EPSCC) 전 과정 단독 수행 대우건설(대표 이강석)은 파푸아뉴기니 LNG 프로젝트의 대표 사업주인 엑슨모빌(ExxonMobil, 현지법인 MOBIL PNG Gas Holdings Pty Ltd.)과...",
-    "published_at": "2026-12-18T12:00:00+09:00",
-    "cluster_id": "73b9",
-    "publisher": "대한경제",
-    "title_clean": "대우건설, 파푸아뉴기니 LNG 프로젝트 계약 체결",
-    "summary": "대우건설이 파푸아뉴기니 LNG 프로젝트에서 엑슨모빌과 EPSCC 계약을 체결하여 설계부터 시운전까지 전 과정을 단독 수행한다. 대규모 해외 에너지 인프라 프로젝트 수주로 건설업계의 수출 수주 실적 증대에 기여하는 호재다.",
     "sentiment": "positive",
     "collected_at": "2026-12-18T12:12:49+09:00",
     "importance": 2
