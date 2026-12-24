@@ -5967,21 +5967,20 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "대한기계설비건설협회 대구광역시회, 대구교육미래인재재단에 장학금 1천만 원 기탁 - 시사일보",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QdmEyZG5oV2EwSTZUNzdmZjR1b3BMSjdmU3QzSkJaNDJOMXUwMmhESEZWeDcybWhIQmp1ZERmNmxQelNlcTBOb0YyQVk?oc=5",
-    "description": "대한기계설비건설협회 대구광역시회, 대구교육미래인재재단에 장학금 1천만 원 기탁 [시사일보=백승두 기자] 대구시교육청은 11월 24일 오후 5시 시교육",
-    "published_at": "2026-11-24T18:06:00+09:00",
-    "cluster_id": "9551",
-    "publisher": "시사일보",
-    "title_clean": "대한기계설비건설협회 대구광역시회, 대구교육미래인재재단에 장학금 1천만 원 기탁",
-    "summary": "대한기계설비건설협회 대구광역시회가 대구교육미래인재재단에 장학금 1천만 원을 기탁했다. 업계 단체의 사회공헌 활동으로, 지역 인재 육성에 기여하는 사례이다.",
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "“R＆D는 머리 아닌 엉덩이싸움” - seoul.co.kr",
+    "link": "https://www.seoul.co.kr/news/peoples/2026/12/25/20261225023009?wlog_tag3=naver",
+    "description": "경제관료(기획재정부)와 산업현장(두산에너빌리티)을 두루 경험한 김 장관은 반도체와 수도권에 편중된 산업구조의 취약성을 개선하고 잠재성장률을 끌어올리지 않으면 한국 경제는 다시 어려움에 처할 수도 있다고...",
+    "published_at": "2026-12-25T05:04:00+09:00",
+    "cluster_id": "ca0b",
+    "publisher": "seoul.co.kr",
+    "title_clean": "“R＆D는 머리 아닌 엉덩이싸움”",
+    "summary": "경제관료 출신 장관이 반도체·수도권 중심의 산업구조 개선과 잠재성장률 제고의 필요성을 강조. R&D 투자를 통해 산업 다각화 및 경제 체질 개선을 추진하려는 정부 정책 방향 제시.",
     "sentiment": "neutral",
-    "collected_at": "2026-11-25T01:54:24+09:00",
-    "event_label": "대한기계설비건설협회 장학금 1천만 원 기탁",
-    "importance": 5
+    "collected_at": "2026-12-25T05:09:36+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산퓨얼셀",
@@ -21966,22 +21965,6 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-18T16:31:48+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "부산 대연3구역 조합원들의 분노…IPARK현대산업개발 본사 앞 “1,839억 원 증액 철회하라” - https://www.ppss.kr/",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWXlISUJNMjA5ejBQdWx4ZTJxS2M3dTh2MjhZd2ZsZG1VMXRZWEFsbDE5V2FHMThXTjRocURsVGFnU3h6Vk5PamZGOUlZLXdjMFlQWWRWMzBPd0FEbHdDSDFxQzk?oc=5",
-    "description": "(PPSS 이진화 기자) “우리가 원하는 것은 특별한 혜택이 아닙니다. 처음 약속한 계약을 지키라는 것입니다.”부산 남구 대연3구역 주택재개발정비사업 조합원들이",
-    "published_at": "2026-12-18T16:12:50+09:00",
-    "cluster_id": "009a",
-    "publisher": "https://www.ppss.kr/",
-    "title_clean": "부산 대연3구역 조합원들의 분노…IPARK현대산업개발 본사 앞 “1,839억 원 증액 철회하라”",
-    "summary": "부산 대연3구역 주택재개발정비사업 조합원들이 시공사 현대산업개발의 1,839억 원 증액 요구에 반발하며 본사 앞에서 계약 준수를 촉구하고 있다. 조합원들은 초기 약속한 계약 조건 이행을 요구하고 있는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-18T16:31:48+09:00",
-    "importance": 4
   },
   {
     "keyword": "건설경기",
