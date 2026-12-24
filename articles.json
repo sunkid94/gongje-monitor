@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "전문건설공제조합 기술교육원, 2027학년도 고등학교위탁교육생 모집 - gosiweek.com",
+    "link": "https://www.gosiweek.com/article/1065600172786559",
+    "description": "▲기술교육원 제공 진학과 취업 사이에서 진로를 고민하는 고등학교 3학년 학생들을 위해 전문건설공제조합 기술교육원이 2027학년도 고등학교위탁교육생 모집을 진행한다. 충북 음성에 위치한 전문건설공제조합...",
+    "published_at": "2026-12-24T17:06:00+09:00",
+    "cluster_id": "96a5",
+    "publisher": "gosiweek.com",
+    "title_clean": "전문건설공제조합 기술교육원, 2027학년도 고등학교위탁교육생 모집",
+    "summary": "전문건설공제조합 기술교육원이 2027학년도 고등학교 위탁교육생을 모집한다. 건축목공인테리어 분야 실무 중심 교육을 제공하며, 국가기술자격증 취득과 취업 연계 프로그램을 지원한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T17:12:01+09:00",
+    "event_label": "전문건설공제조합 기술교육원 2027학년도 고등학교위탁교육생 모집",
+    "importance": 5
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -5999,6 +6016,22 @@
     "collected_at": "2026-11-24T18:12:39+09:00",
     "event_label": "대한기계설비건설협회 2026년 부산 건설산업 역량강화 지원 용역 완료보고회 개최",
     "importance": 5
+  },
+  {
+    "keyword": "두산퓨얼셀",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "AI 전력 수요 커지자 수소연료전지 부각…금양그린파워 수혜 부각 - pinpointnews.co.kr",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517856",
+    "description": "두산퓨얼셀 등 연료전지 시스템 관련 기업은 발전소 신규 건설과 교체 수요가 늘어날 경우 사업 기회를 얻을 수 있다. 다만 이번 강동그린에너지 지분 취득이 특정 장비업체의 신규 수주로 이어진다는 의미는 아니다. 실제...",
+    "published_at": "2026-12-24T17:02:00+09:00",
+    "cluster_id": "62ad",
+    "publisher": "pinpointnews.co.kr",
+    "title_clean": "AI 전력 수요 커지자 수소연료전지 부각…금양그린파워 수혜 부각",
+    "summary": "AI 전력 수요 증가로 수소연료전지 발전소 신규 건설과 교체 수요가 늘어날 것으로 예상되며, 두산퓨얼셀 등 관련 기업의 사업 기회가 확대될 가능성이 있다. 다만 금양그린파워의 강동그린에너지 지분 취득이 즉시적인 신규 수주로 이어지지는 않을 것으로 보인다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T17:12:01+09:00",
+    "importance": 2
   },
   {
     "keyword": "대우건설",
@@ -21985,20 +22018,20 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
     "is_company": false,
-    "title": "서울아산청라병원 건물 시공사 선정, 내년으로 - health.chosun.com",
-    "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801683.html",
-    "description": "사업시행사는 서울아산병원 컨소시엄이 세운 사업법인 청라메디폴리스피에프브이로, 서울아산병원과 KT&G, 하나은행, HDC현대산업개발 등이 주주로 참여하고 있다. 병원 건립 일정은 앞서도 여러 차례 조정됐다....",
-    "published_at": "2026-12-18T15:29:00+09:00",
-    "cluster_id": "3c15",
-    "publisher": "health.chosun.com",
-    "title_clean": "서울아산청라병원 건물 시공사 선정, 내년으로",
-    "summary": "서울아산청라병원 건물 시공사 선정이 내년으로 연기되었다. 서울아산병원, KT&G, 하나은행, HDC현대산업개발 등이 참여한 청라메디폴리스피에프브이가 사업시행사로 선정되었으나 건립 일정이 여러 차례 조정되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-18T15:42:13+09:00",
-    "importance": 4
+    "title": "3분기 건설공사 계약액 77.1조…전년 대비 28.4% 증가 - 전기신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrYjRTalpGd0xhVzdSWV9uQ1RoalZvLXVXTF9pbWppLW1IUEF6V2lNTWlSaHhMbnFBbmIzRDNxdGJzMmcwUFNPY2pVM2NXXzh0aEtDbTdMTnd2LVBELW1nbDVWWGdoaEkzTmE2ZtIBcEFVX3lxTE5fVlF2QWZXVXZoUk1NMFNQc21QS1M3dHhsN3VWUklOZUxrZFpFWTFGNmV3dWJ0MHFWb0g1RDRxNnJCS3VuSDNNOWJlSXh5Z1Q3bWhKa0FnU2Y2T2xKTzRaeldwdVFoZTdfc2dJZzhQNy0?oc=5",
+    "description": "올해 3분기 건설공사 계약액이 민간 반도체 생산시설과 주택 사업에 힘입어 큰 폭으로 늘었다.24일 국토교통부에 따르면 올해 3분기(7~9월) 건설공사 계약액은 77조1000억원으로, 지난해 같은 기간보다 28.4% 증가했다.주체별로는 민간부문이 64조8000억원으로 37.8% 늘었다. 반도체 생산시설 사업 등으로 토목 공종이 19조7000억원(33.3% 증가), 주택과 공장 증설 사업 등으로 건축 공종이 45조1000억원(39.8% 증가)을 기록했다. 반면 공공부문은 12조3000억원으로 5.6% 줄었다. 에너지 발전소 등 산업설비",
+    "published_at": "2026-12-24T09:44:55+09:00",
+    "cluster_id": "958c",
+    "publisher": "전기신문",
+    "title_clean": "3분기 건설공사 계약액 77.1조…전년 대비 28.4% 증가",
+    "summary": "올해 3분기 건설공사 계약액이 77.1조원으로 전년 동기 대비 28.4% 증가했으며, 민간부문이 37.8% 증가를 주도했다. 반도체 생산시설과 주택 사업이 성장을 이끌었으나 공공부문은 5.6% 감소했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T17:12:01+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설경기",
@@ -32318,38 +32351,6 @@
     "summary": "화성특례시의회 도시건설위원회 최태양 위원이 봉담읍의 동 전환 추진에 앞서 생활 인프라 확충과 행정서비스 개선을 촉구했다. 봉담읍의 인구가 현재 11만명에서 2033년 약 18만명으로 증가 예상됨에 따라 교육, 복지, 교통 환경 개선의 필요성을 강조했다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-21T19:00:13+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "얼어붙은 건설경기 돌파구 찾는다…서귀포시·지역 건설업계 머리 맞대 - 뉴스N제주",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZdENhU24tcmV0anhnWkFMaDlLTkVPUWR2YmRJLUlUX0hVNUJTSnpaTDkwczZfNmdvaHZHVjB2SlJET2FBelZzazcxc3hJMHRrR19BZzdJVWpWZm81MXY0NTlRdFd6VUwtVUgwYg?oc=5",
-    "description": "건설경기 침체가 장기화하면서 지역 건설업체들의 어려움이 커지는 가운데 서귀포시가 건설업계와 함께 실질적인 경기 회복 방안 마련에 나섰다.서귀포시는 21일 지역 건설업체 관계자들과 ‘지역 건설업체 상생·협력 소통의 장’을 개최했다.이번 간담회는 최근 건설경기 위축으로 어려움을 겪고 있는 지역 건설업체의 현장 목소리를 직접 듣고 실효성 있는 지원 방안을 모색하기 위해 마련됐다.이날 대한건설협회 제주특별자치도회와 대한전문건설협회 제주특별자치도회 소속 건설업체 대표 등 업계 관계자들이 참석해 지역 건설시장 동향과 경영 애로사항을 공유했다.",
-    "published_at": "2026-12-21T18:41:56+09:00",
-    "cluster_id": "38fc",
-    "publisher": "뉴스N제주",
-    "title_clean": "얼어붙은 건설경기 돌파구 찾는다…서귀포시·지역 건설업계 머리 맞대",
-    "summary": "건설경기 침체로 어려움을 겪는 지역 건설업체들을 위해 서귀포시가 건설협회와 함께 상생·협력 간담회를 개최했다. 업계 현장 의견을 수렴하여 실질적인 경기 회복 방안을 모색하는 자리다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-21T18:55:13+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "조명자 경기도의원, ‘화성국제공항 추진 범시민단체 연합’과 경기국제공항 건설 추진에 뜻 모아… - 도민연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11bjI5WmF5dzJqQm15cW8ydEZHVlNXaXlZVWctM2ZoWG54bGxEUUpUb3BibW5qMG9hN250ZEpOMGF0RDg2bXB4elFoZ1A3N0tRckxidmotRmExQXRQYUhySE9TUEQ2blpJdmc?oc=5",
-    "description": "[도민연합뉴스] 경기도의회 건설교통위원회 조명자 의원은 21일 화성국제공항 추진 범시민단체 연합이 개최한 ‘경기국제공항 제7차 공항개발 종합계획 최종 반영 촉구 기자회견’에 참석해 경기국제공항 건설의 실질적인 추진을 바라는 지역사회의 목소리에 뜻을 함께했다.이번 기자회견은 지난 7일",
-    "published_at": "2026-12-21T18:08:54+09:00",
-    "cluster_id": "73b1",
-    "publisher": "도민연합뉴스",
-    "title_clean": "조명자 경기도의원, ‘화성국제공항 추진 범시민단체 연합’과 경기국제공항 건설 추진에 뜻 모아…",
-    "summary": "경기도의원 조명자가 화성국제공항 추진 범시민단체 연합과 함께 경기국제공항 건설 추진을 위한 기자회견에 참석했다. 지역사회와 정치권이 대형 공항 개발 사업의 실질적 진행을 촉구하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T18:55:13+09:00",
     "importance": 2
   }
 ]
