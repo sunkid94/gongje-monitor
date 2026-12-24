@@ -21984,6 +21984,22 @@
     "importance": 4
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "3분기 건설공사 계약액 77조1000억원...작년비 28.4% 증가 - 도농라이프타임즈",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vUUhkRFdOTVdBeW1NY0F0MHdCYzF1cFR2X1RUYk5yZkpSeGtzMlMyNzY1dEdqZWdERTBGeU5xUXdHcnBVbTVzWnV1NWhnd0lYYkxYTmx2ZURlTWNGa01salh5S01qTzE4REtrdw?oc=5",
+    "description": "올해 3분기 건설공사 계약액이 지난해 같은 기간보다 28.4% 증가한 것으로 나타났다.국토교통부가 24일 발표한 '3분기 건설공사 계약액 현황'에 따르면 지난 3",
+    "published_at": "2026-12-24T06:00:00+09:00",
+    "cluster_id": "a6df",
+    "publisher": "도농라이프타임즈",
+    "title_clean": "3분기 건설공사 계약액 77조1000억원...작년비 28.4% 증가",
+    "summary": "올해 3분기 건설공사 계약액이 77조 1000억원으로 지난해 같은 기간 대비 28.4% 증가했다. 국토교통부 발표 자료로, 건설업계의 수주 호황을 나타내는 긍정적 지표다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T21:30:22+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32333,22 +32349,6 @@
     "summary": "현대건설이 지난 6월 부산 교량 공사 현장의 거더 전도 사고를 중대재해로 보고했다. 회사의 부상자 요양기간 90일 미만 소명이 고용노동부에 받아들여지지 않았으며, 사고 발생 193일 만에 중대재해 판정을 받았다.",
     "sentiment": "negative",
     "collected_at": "2026-12-21T20:50:43+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "중대재해 건설",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "현대건설, 부상 사고 중대재해 공시…\"요양기간 재승인 따른 것\" - 한국농어촌방송",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pcmp2Q1FJZHBXVzhPVUFGXzBMOVVPR2V6MG82S1BWd3ZLZkw3UV9oWXlkbjdibGpIVTBjUFRPSkt0SDUtcC1raDA1WTNfM0hLRjFJY1IzT1dGLU1GQmRvTFBXeG5Ldw?oc=5",
-    "description": "[센트럴경제 = 손지하 기자] 현대건설이 지난 6월 부산 교량 공사 현장에서 난 거더 전도 사고를 21일 고용노동부에 중대재해로 보고했다. 사고가 난 지 193일 만이다. 현대건설은 부상자의 요양기간이 90일이 안 된다고 소명했지만 노동부는 이를 받아들이지 않았다.현대건설이 21일 낸",
-    "published_at": "2026-12-21T17:50:51+09:00",
-    "cluster_id": "6743",
-    "publisher": "한국농어촌방송",
-    "title_clean": "현대건설, 부상 사고 중대재해 공시…\"요양기간 재승인 따른 것\"",
-    "summary": "현대건설이 지난 6월 부산 교량 공사 현장의 거더 전도 사고를 중대재해로 보고했다. 사고 193일 후 보고된 것으로, 부상자 요양기간 판단을 놓고 현대건설과 고용노동부 간 의견 차이가 있었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T20:45:18+09:00",
     "importance": 4
   }
 ]
