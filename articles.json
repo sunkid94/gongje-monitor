@@ -21984,6 +21984,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "동부건설 수주 3213억원, 매출 대비 18.27% - 데일리인베스트",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pekpxUXZhRW54VDRFSXN5OHJnOTNMYm1hS2NDOUc0Tzd4eFpVeHVlclQ2TWExYUE0ZTl5ODlmbTBZT3ZsNWI3V21CMGt0QVB2cGNOdldvN0REUjJ4RUpqUl9aOVd6STdISHNZMtIBb0FVX3lxTFBNdXF5ellqcEt6c2x4RF9HTUNJeG0yZlRXZXVOOXhnTkYzTTRPNnh0d3ROSFRUZ19aejdwcjVUYklrV1ozNEN5UWk2WGxOTHZpbmUwNmQ4RzFNdXVrWUdWbmhvQUpTdEhSbUxjNHloSQ?oc=5",
+    "description": "동부건설이 SK하이닉스 주식회사에게 SK하이닉스 주식회사 용인 Y2 생산부속시설, 345kV 변전소 건설공사를 수주했다. 계약금액은 3213억원이다. 계약 기간은 27년 2월 1일부터 31년 6월 30일까지다. 전년 매출 대비 18.27%에 해당한다. 대금 지급 조건은 기성불이다. 계약기간, 계약금액 등은 진행 과정에서 변동될 수 있다.☞ 타키온뉴스에서 생산하는 로봇기사로 AI가 신속·정확하게 알려드립니다.",
+    "published_at": "2026-12-24T17:39:47+09:00",
+    "cluster_id": "b804",
+    "publisher": "데일리인베스트",
+    "title_clean": "동부건설 수주 3213억원, 매출 대비 18.27%",
+    "summary": "동부건설이 SK하이닉스로부터 용인 Y2 생산부속시설 및 345kV 변전소 건설공사 3213억원을 수주했다. 전년 매출 대비 18.27%에 해당하는 규모로 2027년 2월부터 2031년 6월까지 약 4년 5개월간 진행된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T20:31:18+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32334,21 +32350,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-21T20:40:33+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설업 규제",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "새해부터 안전 규제 강화…건설업계, 무거워지는 안전 책임 - 뉴스드림",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWYXJMUnpoUFBCZGVhMFBlRXVnTnM5bUpGNFF5aXFzU1JtQ3RjU0lGWXJSQnRCd3plX0h3X2o0cWZNQXZtbE53WlBfTnotNHU5ZXVYOUtyTXZTbFZfaFkxSVNTZ1pOZ3M2eFpz0gFuQVVfeXFMUF80SHpnajMxLXAxM2hwY09mdmJvbUU2Yk5fT2Z5dmthMzZZN2dTZy01bFE5MndvTU1ZaW5WNEt1NU9KMkdRXzZJM2JRT1lHRU1EWG11WXZuaWttTHdsaW4tWldHVDVFYnRidDZCN0E?oc=5",
-    "description": "오는 2027년 새해부터는 건설사의 안전관리 책임이 한층 무거워질 전망이다. 위험성평가 의무를 위반할 시 과태료를 물고, 반복 사망사고 발생 시 과징금이 부과된다, 안전보건 현황 의무공시제도도 실시된다. 이에 맞춰 주요 건설사들이 안전관리 조직을 재정비하고 현장 관리체계를 손보고 있는 가운데, 업계 일각에선 실효성에 대한 우려도 제기된다.지난 10월 고용노동부가 발표한",
-    "published_at": "2026-12-21T16:53:51+09:00",
-    "cluster_id": "e1a0",
-    "publisher": "뉴스드림",
-    "title_clean": "새해부터 안전 규제 강화…건설업계, 무거워지는 안전 책임",
-    "summary": "2027년부터 건설사의 안전관리 책임이 강화되며, 위험성평가 의무 위반 시 과태료, 반복 사망사고 시 과징금 부과, 안전보건 현황 의무공시제도가 실시된다. 주요 건설사들이 대응하고 있으나 업계에서는 실효성에 대한 우려를 제기하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T20:40:33+09:00",
-    "importance": 4
   }
 ]
