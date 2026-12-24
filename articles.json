@@ -22137,6 +22137,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "3분기 건설공사 계약액 77.1조 원…민간 반도체·주택이 견인 - www.kscnews.co.kr",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GSFE5RVVsWGtDQ3lNZ1NLSDBIRjhkbmh0QlVOVHBmdEQ3Wm1NZFhST2w3XzYxVmdkYkNSZjBvSnluQ0pVUF9GNXBwN3p0WmtUUkRFa3FxcnRXcWFSQ05aY1dWMFRmcS15TmFz?oc=5",
+    "description": "올해 3분기 국내 건설공사 계약액이 지난해 같은 기간보다 큰 폭으로 늘어나며 최근 10년간 최고 수준에 근접했다. 민간 부문의 대규모 반도체 생산시설 발주와 주택 사업이 전체 증가세를 이끌었지만, 공공 부문과 중견·중소 건설사의 계약액은 오히려 줄어들며 양극화 양상이 뚜렷해졌다. 국토교통부가 24일 발표한",
+    "published_at": "2026-12-24T09:01:00+09:00",
+    "cluster_id": "5909",
+    "publisher": "www.kscnews.co.kr",
+    "title_clean": "3분기 건설공사 계약액 77.1조 원…민간 반도체·주택이 견인",
+    "summary": "3분기 건설공사 계약액이 77.1조 원으로 전년 같은 기간 대비 큰 폭 증가하며 최근 10년간 최고 수준을 기록했다. 민간 부문의 반도체 시설 발주와 주택 사업이 성장을 주도했으나, 공공 부문과 중견·중소 건설사의 계약액 감소로 업계 양극화가 심화되었다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-24T11:26:39+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32340,22 +32356,6 @@
     "publisher": "ekn.kr",
     "title_clean": "‘점 하나’에 철근 절반 누락… GTX 삼성역 기둥 80개 전면 보강",
     "summary": "GTX 삼성역 건설 현장에서 철근 절반이 누락된 구조 결함이 적발되어 기둥 80개가 전면 보강되는 사태가 발생했다. 국토부는 시공사에 대한 행정처분 권한이 업체 등록지 관할 지자체에 있다고 밝혔으며, 이는 건설업계의 품질관리 미흡과 감시 체계의 문제를 드러낸다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T16:04:34+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "‘철근 누락’ GTX 삼성역 기둥 80개 전면 보강…내년 상반기 무정차 통과 - 데일리안",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc3dwTEpOTkwyd2tuUDNfaFFGNTRkV2JGODNKU2dhWmpDWjdKVnB3WnNadTZJMTR0NmQzSWtDbTNiWkxOT2tOUVNBRkFlTHgyZkRndnpDSFBURFdJTVhCX2R5Znd5aU1LSG0yTU1hLW1yNnhCdUwyd3lSS3YxdzlxTDU0UTc1QWZ1d3VySENqQURZaU1NVmlab184R1JyWnphb003ak8zVE5ieW0wWDZDSG5Tc2pFMFdrVHBfMW8zXzY2WndZbFBmMnFUdXpORDRaRnQ0dFVRV0l6V1BLcDJfOUcxTmk0cTYyYmZOMkpn?oc=5",
-    "description": "정부가 수도권광역급행철도(GTX)-A 삼성역 구간에서 철근이 누락된 기둥 80개 전체를 보강한다. 내년 4월까지 보강공사를 마무리하고 5~6월 중 삼성역 무정차 통과를 추진할 방침이다. 다만 당초 2028년로 예정됐던 삼성역 완전 개통 일정은 차질이 불가피할 전망이다.국토교통부와 행정안전부, 국가철도공단은 GTX 삼성역 구간 철근 누락과 관련해 정부합동점검",
-    "published_at": "2026-12-21T16:00:00+09:00",
-    "cluster_id": "9fa7",
-    "publisher": "데일리안",
-    "title_clean": "‘철근 누락’ GTX 삼성역 기둥 80개 전면 보강…내년 상반기 무정차 통과",
-    "summary": "GTX-A 삼성역 구간에서 발견된 철근 누락 기둥 80개에 대해 정부가 내년 4월까지 전면 보강을 완료하기로 결정했다. 이에 따라 삼성역 무정차 통과는 5~6월 중 추진되나, 당초 2028년 예정이던 완전 개통 일정은 지연될 것으로 보인다.",
     "sentiment": "negative",
     "collected_at": "2026-12-21T16:04:34+09:00",
     "importance": 4
