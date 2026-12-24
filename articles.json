@@ -21984,6 +21984,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "청년·영세 사업자 비은행권 연체율 껑충… 취약차주 비상등 - segye.com",
+    "link": "https://www.segye.com/newsView/20261224512492?OutUrl=naver",
+    "description": "건설경기 침체가 장기간 지속되면서 사업자들의 채무 상환 부담이 커진 것으로 분석된다. 이어 사업지원·임대업(1.52%), 농림어업(1.50%), 정보통신업(1.29%), 숙박·음식점업(1.26%) 등의 순이었다. 개인사업자의...",
+    "published_at": "2026-12-24T18:20:00+09:00",
+    "cluster_id": "3d3b",
+    "publisher": "segye.com",
+    "title_clean": "청년·영세 사업자 비은행권 연체율 껑충… 취약차주 비상등",
+    "summary": "건설경기 침체로 인한 사업자들의 채무 상환 부담 증가로 비은행권 연체율이 상승하고 있다. 청년·영세 사업자 등 취약차주의 금융 위험이 심화되는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-24T20:56:25+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32334,21 +32350,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-21T20:45:18+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "상주시, 동서횡단철도 국가계획 반영과 도심 철도 교량화 강력 건의 - 국제i저널",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14Vy1UbkhKZDctVnhOTUxsZElCZXV6NzFhMWhoaFBMVWRXcXhvU09rczBaOVZNRkRBbFVQNEV5LWZUNFVpLXhjVHAwMUxWN0I5MFI3RVlwOTQ3eVZZbUVCVDV6QXRCQ2s?oc=5",
-    "description": "[국제i저널 = 손보라 기자] 상주시가 동서횡단철도 유치와 문경~상주~김천 철도건설사업의 도심 및 마을 통과구간 교량화를 위해 정부를 상대로 적극적인 건의에 나섰다.안재민 상주시장은 지난 17일 국회 국민의힘 정책위의장실에서 임이자 정책위의장과 함께 정의경 국토교통부 제2차관, 방현하",
-    "published_at": "2026-12-21T20:18:30+09:00",
-    "cluster_id": "6812",
-    "publisher": "국제i저널",
-    "title_clean": "상주시, 동서횡단철도 국가계획 반영과 도심 철도 교량화 강력 건의",
-    "summary": "상주시가 동서횡단철도 국가계획 반영과 문경~상주~김천 철도건설사업의 도심 구간 교량화를 정부에 적극 건의했다. 이는 신규 철도 건설사업으로 기계설비건설, 토목공사 등 관련 산업에 수주 기회를 제공할 가능성이 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T20:40:33+09:00",
-    "importance": 2
   }
 ]
