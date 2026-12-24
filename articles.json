@@ -22103,6 +22103,38 @@
     "importance": 3
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "LH, 수능 주차장 내준 건설현장 등 건설문화 혁신 우수사례 12건 선정 - public25.com",
+    "link": "https://www.public25.com/news/articleView.html?idxno=60866",
+    "description": "이상조 LH 스마트건설안전본부장은 \"소통하고 존중하는 긍정적인 건설 문화를 현장에 안정적으로 정착시켜 근로자들이 일하기 좋은 건설 현장을 만들 것\"이라며 \"이를 토대로 3기 신도시를 성공적으로 조성하고 정부의...",
+    "published_at": "2026-12-24T13:54:00+09:00",
+    "cluster_id": "e1f2",
+    "publisher": "public25.com",
+    "title_clean": "LH, 수능 주차장 내준 건설현장 등 건설문화 혁신 우수사례 12건 선정",
+    "summary": "LH가 수능 주차장 개방, 건설문화 혁신 등 우수사례 12건을 선정하여 건설현장의 긍정적 문화 정착을 추진 중이다. 근로자 친화적인 근무환경 조성을 통해 3기 신도시 조성을 성공적으로 추진할 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-24T14:01:28+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "서울시의회 박칠성 도시안전건설위원장, '건설공사장 동영상 기록관리 우수사례 발표' 축사 - 내외일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xSDN2RHoxaFI2RkRQaENCVmVEN1FPVUxMcDRpR3NYRGxORTFBc0pyQlJSV0hURWhXeEZwNFRDYmVnenlwVEh6bmFuYUpjX3F2ajZ1TVZfZFB5Y29ZQkp1SVBBRmlHTXJOa0NfSkRvYw?oc=5",
+    "description": "[내외일보] 이수한 기자 = 서울특별시의회 도시안전건설위원회 박칠성위원장(더불어민주당, 구로4)은 12월 23일 서울시청 서소문 1청사 13층 대회의실에서 열린",
+    "published_at": "2026-12-24T12:31:01+09:00",
+    "cluster_id": "e7e7",
+    "publisher": "내외일보",
+    "title_clean": "서울시의회 박칠성 도시안전건설위원장, '건설공사장 동영상 기록관리 우수사례 발표' 축사",
+    "summary": "서울시의회 박칠성 도시안전건설위원장이 건설공사장 동영상 기록관리 우수사례 발표 행사에서 축사를 했다. 건설공사의 안전성 강화와 투명성 확보를 위한 기록관리 개선 사례를 공유하는 행사이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-24T14:01:28+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32325,37 +32357,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-21T17:30:45+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "조 단위 재건축은 수의계약, 소규모 사업장은 경쟁···시공권 수주전... - sisajournal-e.com",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425921",
-    "description": "건설경기 악화로 수주 비용 부담이 커지면서 입찰 문턱이 높은 대형 사업장에서는 경쟁입찰 사례를 찾기 어려워진 반면, 상대적으로 초기 자금 부담이 적은 중소형 사업장에서는 시공권을 둘러싼 경쟁이 이어지고...",
-    "published_at": "2026-12-21T17:18:00+09:00",
-    "cluster_id": "7afc",
-    "publisher": "",
-    "title_clean": "조 단위 재건축은 수의계약, 소규모 사업장은 경쟁···시공권 수주전... - sisajournal-e.com",
-    "summary": "건설경기 악화로 대형 사업장은 경쟁입찰이 감소하고 수주 비용 부담이 증가하는 반면, 중소형 사업장에서는 초기 자금 부담이 적어 시공권 경쟁이 지속되고 있다. 대형과 중소형 사업장 간 양극화 현상이 심화되는 상황.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T17:30:45+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "예상 환율 낮추고 유연탄값 높여 잡고…시멘트업계, 내년 경영 셈법 복... - etoday.co.kr",
-    "link": "https://www.etoday.co.kr/news/view/2663559",
-    "description": "이투데이=김동효 기자 | 환율 6% 내릴 때 유연탄값 49% ↑ 건설경기 침체로 시멘트 수요 위축 내년 출하량도 4000만t 밑돌 전망 시멘트업계가 내년 사업계획에 예상 환율은 낮추고 유연탄 가격은 높여 잡고 있다. 중동전쟁...",
-    "published_at": "2026-12-21T17:10:00+09:00",
-    "cluster_id": "a1b7",
-    "publisher": "etoday.co.kr",
-    "title_clean": "예상 환율 낮추고 유연탄값 높여 잡고…시멘트업계, 내년 경영 셈법 복...",
-    "summary": "시멘트업계가 내년 경영계획에서 환율 하락과 유연탄 가격 상승을 반영하고 있다. 건설경기 침체로 시멘트 수요가 위축되면서 내년 출하량이 4000만톤 이하로 전망되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T17:15:05+09:00",
-    "importance": 4
   }
 ]
