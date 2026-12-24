@@ -6120,6 +6120,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "대우건설, 남천동 공동주택 계약금액 7,657억 원으로 정정…매출액 대비 6.57% - 파이낸스투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pcUNsSlNPd1lhcHh6S1BVaVNIRTJUbDVBZjkxb0dYbjNpeTJyZWE0Y3NuaU52eFNBQ3pLc2c1Q2UtVGJCVzdieFpJR3dkeGxpTDQtdDdWSlQ5U2NrRHNXbDBpaHFXbXBOY0NDRA?oc=5",
+    "description": "유가증권시장 상장사 대우건설(047040)이 부산광역시 남천동 공동주택 신축사업의 계약금액을 변경하는 정정 공시를 했다고 24일 공시했다. 지난 8월 26일 제출한 단일판매·공급계약 체결 공시를 변경계약 체결에 따라 정정한 것이다. 계약금액은 정정 전 7,363억 3,482만 2,604원에서 정정 후 7,657억 9,290만 2,604원으로 늘었다. 매출액 대비 계약금액 비율은 6.32%에서 6.57%로 바뀌었다. 계약금액은 부가가치세를 포함하며, 매출액 대비 비율은 2023년 말 연결 재무제표 기준이다. 계약상대는 큐브광안피에프브",
+    "published_at": "2026-12-24T09:50:41+09:00",
+    "cluster_id": "9693",
+    "publisher": "파이낸스투데이",
+    "title_clean": "대우건설, 남천동 공동주택 계약금액 7,657억 원으로 정정…매출액 대비 6.57%",
+    "summary": "대우건설이 부산 남천동 공동주택 신축사업의 계약금액을 7,363억원에서 7,657억원으로 정정 공시했다. 매출액 대비 비율은 6.32%에서 6.57%로 상향 조정되었으며, 계약금액 증가는 변경계약 체결에 따른 것이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-24T09:55:04+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -22104,19 +22120,19 @@
     "importance": 3
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "대우건설, 엑슨모빌과 파푸아 LNG 중앙가스처리시설 EPSCC 계약 - cnbizm.com",
-    "link": "https://www.cnbizm.com/news/articleView.html?idxno=325296",
-    "description": "문화경제 CNB저널 | CNB저널 | 씨앤비저널 대우건설이 엑슨모빌이 주도하는 파푸아뉴기니 LNG 프로젝트의 핵심 설비 건설을 맡는다. 대우건설은 프로젝트의 대표 사업주인 엑슨모빌과 'The Central Processing Facility...",
-    "published_at": "2026-12-18T13:40:00+09:00",
-    "cluster_id": "729e",
-    "publisher": "cnbizm.com",
-    "title_clean": "대우건설, 엑슨모빌과 파푸아 LNG 중앙가스처리시설 EPSCC 계약",
-    "summary": "대우건설이 엑슨모빌이 주도하는 파푸아뉴기니 LNG 프로젝트의 중앙가스처리시설(EPSCC) 건설을 수주했다. 대규모 해외 EPC 프로젝트 수주로 건설업계의 수주 실적 증대에 기여하는 호재다.",
+    "title": "반도체·주택이 살린 건설 수주…대형사 중심 회복세 뚜렷 - ziksir.com",
+    "link": "https://www.ziksir.com/news/articleView.html?idxno=158313",
+    "description": "[국토교통부] ◇반도체·AI 데이터센터가 새 동력…건설경기 회복은 과제 정부도 첨단산업 투자와 공공주택 공급을 향후 건설경기 회복의 주요 동력으로 보고 있다. 정부가 최근 발표한 '2027년 경제정책방향'에...",
+    "published_at": "2026-12-24T09:50:00+09:00",
+    "cluster_id": "08a9",
+    "publisher": "ziksir.com",
+    "title_clean": "반도체·주택이 살린 건설 수주…대형사 중심 회복세 뚜렷",
+    "summary": "반도체와 AI 데이터센터 투자, 공공주택 공급이 건설 수주를 주도하면서 대형 건설사를 중심으로 회복세를 보이고 있다. 정부가 첨단산업 투자와 공공주택 공급을 향후 건설경기 회복의 핵심 동력으로 추진하고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-18T13:52:28+09:00",
+    "collected_at": "2026-12-24T09:55:04+09:00",
     "importance": 2
   },
   {
@@ -32341,22 +32357,6 @@
     "summary": "LH가 3기 신도시의 도시조명 설계기준을 마련했으며, 삼환기업은 혹한기를 앞두고 건설현장 안전점검 및 한랭질환 예방 캠페인을 실시하고 있다. 건설업계의 안전관리 강화 및 표준화 추진 움직임이 나타나고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-21T14:29:30+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "옥천군 내년도 소규모사업 합동설계단 운영 - ccdn.co.kr",
-    "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118942",
-    "description": "충북 옥천군은 내년도 소규모사업의 조기 발주를 통한 지역 건설경기 활성화와 설계용역비 절감을 위해 합동설계단을 운영한다고 21일 밝혔다. 이번 합동설계 대상은 농로, 마을안길, 세천, 소교량 등 소규모 공공시설의...",
-    "published_at": "2026-12-21T14:18:00+09:00",
-    "cluster_id": "34f1",
-    "publisher": "ccdn.co.kr",
-    "title_clean": "옥천군 내년도 소규모사업 합동설계단 운영",
-    "summary": "옥천군이 내년도 소규모사업의 조기 발주를 위해 합동설계단을 운영하기로 결정했다. 농로, 마을안길, 세천, 소교량 등 소규모 공공시설 설계를 통합 추진하여 지역 건설경기 활성화와 설계용역비 절감을 도모한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T14:24:05+09:00",
     "importance": 2
   }
 ]
