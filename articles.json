@@ -21814,6 +21814,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가? - https://www.moneystorm.kr/",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
+    "description": "GS건설이 이달들어서만 지난 24일까지 7건, 6.44조원에 달하는 재건축·재개발 물량을 쓸어 담으며 이 건설사 역사상 처음으로 도시정비사업 누적수주액 12조원을",
+    "published_at": "2026-12-25T17:57:40+09:00",
+    "cluster_id": "f3a1",
+    "publisher": "https://www.moneystorm.kr/",
+    "title_clean": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가?",
+    "summary": "GS건설이 12월 들어 7건, 6.44조원의 재건축·재개발 수주로 도시정비사업 누적수주액 12조원을 달성했다. 대규모 수주로 반등을 노리고 있으나, 이것이 실질적 경영 개선으로 이어질지는 불확실한 상황이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-26T07:57:49+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32323,22 +32339,6 @@
     "summary": "민주노총 전국건설기업노동조합이 DL이앤씨의 노동인권 유린 및 불법 행위에 대한 정부의 철저한 조사를 촉구하는 탄원서를 청와대에 접수했다. 이는 건설업계의 노동 환경 개선과 규제 강화로 이어질 가능성이 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-22T09:30:22+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "중대재해 건설",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "교량 붕괴에 철근 누락까지…현대건설, 안전·품질관리 잇단 시험대 - https://www.ppss.kr/",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3aXJ6YjlTSkh4SkFKNzFqSmlJU3VLbmt0TmRtOThVWHlCRVptTWUyVzl1Q2pqdzZhNl94WW5GenhDRXBCeGlueTJwZVh5US1MRjRaMDdqaEtmUVN6Si0wMzdmUUw?oc=5",
-    "description": "(PPSS 정성남 기자)현대건설의 주요 건설현장에서 발생한 산업재해와 시공 오류에 대한 관계 당국의 조사 및 후속 조치가 잇따르면서 안전관리와 시공 품질관리 체계",
-    "published_at": "2026-12-22T08:37:44+09:00",
-    "cluster_id": "298e",
-    "publisher": "https://www.ppss.kr/",
-    "title_clean": "교량 붕괴에 철근 누락까지…현대건설, 안전·품질관리 잇단 시험대",
-    "summary": "현대건설의 주요 건설현장에서 산업재해와 시공 오류가 연이어 발생하면서 관계 당국의 조사와 후속 조치가 진행 중이다. 안전관리와 시공 품질관리 체계에 대한 점검이 강화되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T08:54:20+09:00",
     "importance": 4
   }
 ]
