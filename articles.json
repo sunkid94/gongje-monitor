@@ -21933,6 +21933,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경산시, 1560억 규모 건설사업 ‘조기발주’ 속도 - tk.newdaily.co.kr",
+    "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/25/2026122550017.html",
+    "description": "뉴데일리 강승탁 기자 = 경산시가 지역 건설경기 활성화를 위해 내년 1560억 원 규모의 건설사업을 대상으로 상반기 집중 발주에 나선다. 경산시는 지난 24일 시청 대회의실에서 건설 관계 공무원 160여 명이 참석한...",
+    "published_at": "2026-12-25T12:38:00+09:00",
+    "cluster_id": "ffa5",
+    "publisher": "tk.newdaily.co.kr",
+    "title_clean": "경산시, 1560억 규모 건설사업 ‘조기발주’ 속도",
+    "summary": "경산시가 지역 건설경기 활성화를 위해 내년 1560억 원 규모의 건설사업을 상반기에 집중 발주한다. 이는 건설업계에 수주 기회 증대와 경기 부양 효과를 가져올 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-25T12:43:37+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32331,21 +32347,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-22T00:04:34+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "경기도의회 조명자 의원, 경기국제공항 건설 추진 촉구 - 웹이코노미",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZmFRWXB3TjM4TDYzSktkRFdMSFQxeE15bFlYMENnSHFiaEVSWDVaVmRmZ3hmQTBFZDNOcTFNZ3VPeWswQXdMcTZzZzlrUlBwak11ek9sQnVKdWRRakhCNGNOWkZfYkI4bGxPaVNLSkN6Zw?oc=5",
-    "description": "조명자 경기도의회 건설교통위원회 의원은 21일 열린 ‘경기국제공항 제7차 공항개발 종합계획 최종 반영 촉구 기자회견’에 참석해 경기국제공항 건설 추진에 뜻을 모았",
-    "published_at": "2026-12-21T20:09:39+09:00",
-    "cluster_id": "b691",
-    "publisher": "웹이코노미",
-    "title_clean": "경기도의회 조명자 의원, 경기국제공항 건설 추진 촉구",
-    "summary": "경기도의회 조명자 의원이 경기국제공항 건설 추진을 촉구하는 기자회견에 참석했다. 경기국제공항 제7차 공항개발 종합계획에 건설 추진을 최종 반영할 것을 촉구하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T23:59:45+09:00",
-    "importance": 2
   }
 ]
