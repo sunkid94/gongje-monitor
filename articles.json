@@ -21831,6 +21831,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "김정은, 휴양지 건설 노동자들과 기념사진 촬영 - news1.kr",
+    "link": "https://www.news1.kr/photos/8281684",
+    "description": "= 북한 노동당 기관지 노동신문은 26일 삼지연시 북포태산지구 스키문화휴양지 준공식이 24일 성대히 진행됐다고 보도했다. 김정은 총비서는 이날 군인건설자들과 돌격대원들을 만나고 휴양지를 배경으로 이들과...",
+    "published_at": "2026-12-26T08:18:00+09:00",
+    "cluster_id": "1daf",
+    "publisher": "news1.kr",
+    "title_clean": "김정은, 휴양지 건설 노동자들과 기념사진 촬영",
+    "summary": "북한이 삼지연시에 스키문화휴양지를 준공하고 김정은이 건설자들과 기념사진을 촬영했다. 북한의 건설 프로젝트 완성 사례로 보도되는 내용이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-26T08:23:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32325,21 +32341,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T09:30:22+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "중대재해 건설",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "현대건설, 부산 현장 교량 거더 전도 사고 중대재해로 공시 - 안전신문",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wbnhEN3hOVHlqel9YbmlfczUtOGlONGI5U1htSUJQS0ZKUU5xWGJGQkJNX3hpVUd4VjlBR1dmdGJuWHprTVdSelltNTBBZ0hqUkxaakFGQU1jWTE5cThOYlVuSnlfd2NGaVJPaWl1TzY?oc=5",
-    "description": "지난 6월 부산의 현대건설 현장 교량 거더 전도 사고로 인한 부상자 1명의 요양기간이 늘고 중대재해로 판명된 사실이 공시됐다.22일 금융감독원 전자공시시스템을 보면 전날 현대건설은 지난 6월 11일 부산 에코델타시티 3단계 제3공구서 교량 거더 거치 작업 중 거더가 전도되며 2명이 다리 부상을 당한 사고에 대해 고용노동부로부터 중대재해로 최종 판단 받은 결과를 유선 통보 받아 중대재해 발생보고서를 제출했다고 밝혔다.부상자 2명 중 1명은 사고 발생 이후 초기엔 경미한 부상으로 최초 진단상 요양기간이 4주로 승인, 중대재해 판단 기준",
-    "published_at": "2026-12-22T09:14:23+09:00",
-    "cluster_id": "4e08",
-    "publisher": "안전신문",
-    "title_clean": "현대건설, 부산 현장 교량 거더 전도 사고 중대재해로 공시",
-    "summary": "현대건설 부산 에코델타시티 현장에서 지난 6월 발생한 교량 거더 전도 사고가 고용노동부로부터 중대재해로 최종 판정되었다. 부상자 2명 중 1명의 요양기간이 초기 4주에서 늘어난 것으로 알려졌다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T09:30:22+09:00",
-    "importance": 4
   }
 ]
