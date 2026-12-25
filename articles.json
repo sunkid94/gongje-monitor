@@ -5933,23 +5933,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "(주)신우이엔지 하민호 대표, 중소기업 경쟁력 강화 기여 '품질혁신 대... - 기계설비신문",
-    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=52953",
-    "description": "한편, 하민호 대표는 대한기계설비건설협회 전남광주통합특별시회 운영위원으로도 활동하며 기계설비산업 발전에 힘을 보태고 있다. 하 대표는 \"어려운 경제 상황이지만 꾸준한 품질혁신과 도전으로 성장동력을 확보해...",
-    "published_at": "2026-11-25T11:38:00+09:00",
-    "cluster_id": "f037",
-    "publisher": "기계설비신문",
-    "title_clean": "(주)신우이엔지 하민호 대표, 중소기업 경쟁력 강화 기여 '품질혁신 대...",
-    "summary": "(주)신우이엔지 하민호 대표가 품질혁신을 통한 중소기업 경쟁력 강화 공로로 2026 중소기업 혁신대전에서 대통령상을 수상했다. 하 대표는 대한기계설비건설협회 전남광주통합특별시회 운영위원으로도 활동하며 기계설비산업 발전에 기여하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-25T11:54:42+09:00",
-    "event_label": "대한기계설비건설협회 소속 운영위원 하민호 대표 품질혁신 대통령상 수상",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21947,6 +21930,22 @@
     "summary": "대우건설이 엑슨모빌의 파푸아뉴기니 LNG 프로젝트 중 핵심 가스처리시설(CPF) 건설 사업을 단독 수주했다. 글로벌 대형 에너지 프로젝트 수주로 건설업계의 해외 대규모 수주 실적 창출을 의미한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:01:30+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "녹색 트리는 겨울이 아닌 봄을 기린다 [도시 속 인문학 읽기] - weekly.chosun.com",
+    "link": "https://weekly.chosun.com/news/articleView.html?idxno=61055",
+    "description": "대공황 시절, 센터를 짓던 건설노동자들이 공사장에 작은 나무를 세운 것이 시작이었다. 나무를 고르는 사람은 록펠러센터의 수석 정원사다. 그는 직접 차를 몰고 주택가를 돌아다니거나 추천을 받아 후보를 찾는데...",
+    "published_at": "2026-12-25T12:00:00+09:00",
+    "cluster_id": "ff36",
+    "publisher": "weekly.chosun.com",
+    "title_clean": "녹색 트리는 겨울이 아닌 봄을 기린다 [도시 속 인문학 읽기]",
+    "summary": "록펠러센터의 크리스마스 트리 전통에 대한 역사적 배경을 소개하는 기사로, 대공황 시절 건설노동자들이 공사장에 세운 나무에서 시작되어 현재까지 이어지고 있음을 설명합니다. 건설업과 직접적인 연관성이 없는 문화·역사 중심의 콘텐츠입니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-25T12:08:51+09:00",
     "importance": 2
   },
   {
