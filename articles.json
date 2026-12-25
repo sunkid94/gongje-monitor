@@ -21967,6 +21967,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "반도체가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑ - ekn.kr",
+    "link": "https://www.ekn.kr/web/view.php?key=20261224029127788",
+    "description": "다만 반도체 등 산업설비와 대형 건설사를 중심으로 계약액 증가세가 집중된 만큼 건설경기 회복세가 공공공사와 중견·중소 건설사까지 확산될지는 지켜봐야 할 대목이다. 한편 건설공사 계약액 통계는...",
+    "published_at": "2026-12-25T09:00:00+09:00",
+    "cluster_id": "5668",
+    "publisher": "ekn.kr",
+    "title_clean": "반도체가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑",
+    "summary": "3분기 건설공사 계약액이 77조원을 돌파하며 전년 대비 28.4% 증가했다. 다만 증가세가 반도체 등 산업설비와 대형 건설사에 집중되어 있어 공공공사와 중견·중소 건설사까지 회복세가 확산될지는 불확실한 상황이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-25T09:09:23+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32333,21 +32349,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-21T21:39:40+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설자재지수 전월比 1.3%↓…올 최대 낙폭 - idaegu.co.kr",
-    "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569091",
-    "description": "건설경기 침체 장기화와 국제 원자재 가격 하락이 맞물리면서 국내 건설자재 가격이 올해 들어 가장 큰 폭으로 떨어졌다. 21일 한국물가정보의 '2026년 12월 KPI 물가동향 보고서'에 따르면 이달 종합건설자재지수...",
-    "published_at": "2026-12-21T21:34:00+09:00",
-    "cluster_id": "8d4a",
-    "publisher": "idaegu.co.kr",
-    "title_clean": "건설자재지수 전월比 1.3%↓…올 최대 낙폭",
-    "summary": "건설경기 침체와 국제 원자재 가격 하락으로 국내 건설자재 가격이 올해 최대 낙폭인 전월 대비 1.3% 하락했다. 건설업계의 수익성 악화와 원가 경쟁력 약화로 이어질 가능성이 높다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-21T21:39:40+09:00",
-    "importance": 4
   }
 ]
