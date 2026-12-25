@@ -5831,23 +5831,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "고교생 10명에 100만원씩… 부산교육청, 장학금 1000만원 받아 - paxetv.com",
-    "link": "http://www.paxetv.com/news/articleView.html?idxno=287884",
-    "description": "김석준 부산시교육감(왼쪽)과 엄세현 대한기계설비건설협회 부산시회장이 장학금 전달식을 마친 뒤 기념촬영을 하고 있다. [사진=부산교육청] 대한기계설비건설협회 부산시회가 부산지역 고등학생의 학업을 지원하기...",
-    "published_at": "2026-11-25T23:44:00+09:00",
-    "cluster_id": "5690",
-    "publisher": "paxetv.com",
-    "title_clean": "고교생 10명에 100만원씩… 부산교육청, 장학금 1000만원 받아",
-    "summary": "대한기계설비건설협회 부산시회가 부산시교육청에 장학금 1000만원을 전달했으며, 경제적 지원이 필요한 고등학생 10명에게 각각 100만원씩 지급될 예정이다. 협회는 2011년부터 지속적으로 장학사업을 추진해 왔다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-25T23:55:55+09:00",
-    "event_label": "대한기계설비건설협회 부산시회 장학금 1000만원 전달",
-    "importance": 5
-  },
-  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21845,6 +21828,22 @@
     "summary": "삼성물산, 현대건설, 대우건설, GS건설 등 대형 건설사들이 송파 정비사업 수주를 놓고 경쟁을 벌이고 있다. 약 7조 규모의 사업으로 하이엔드 브랜드 경쟁과 금융지원 경쟁이 예상된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:12:45+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경산시, 청렴설계단 출범… 2027년 건설사업 조기발주 총력 - mhns.co.kr",
+    "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773776",
+    "description": "이번 출범식은 침체된 지역 건설경기에 활력을 불어넣고 투명하고 공정한 계약 문화를 정착시키기 위해 마련됐다. 이날 행사에서는 청렴설계단의 구성 및 운영 계획을 공유하고 부서별 당면 현안을 심도 있게...",
+    "published_at": "2026-12-25T23:50:00+09:00",
+    "cluster_id": "f690",
+    "publisher": "mhns.co.kr",
+    "title_clean": "경산시, 청렴설계단 출범… 2027년 건설사업 조기발주 총력",
+    "summary": "경산시가 청렴설계단을 출범시켜 건설사업의 투명성과 공정성을 강화하고 조기발주를 추진한다. 침체된 지역 건설경기 활성화와 건전한 계약 문화 정착을 목표로 한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-25T23:57:56+09:00",
     "importance": 2
   },
   {
