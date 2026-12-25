@@ -21834,6 +21834,22 @@
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
+    "title": "사기 혐의로 한국 떠나 태국서 17년…공사장 전전하던 65세 한국인 체포 - weekly.khan.co.kr",
+    "link": "https://weekly.khan.co.kr/article/202612260821001",
+    "description": "다른 건설 노동자들과 외양이 다르고 태국어 의사소통도 원활하지 않다는 것이 주민들의 신고 내용이었다. 태국 이민경찰 제1국 수사팀과 톤부리 지역 담당 경찰관들이 현장에 출동했다. 경찰이 신분증 제시를...",
+    "published_at": "2026-12-26T08:21:00+09:00",
+    "cluster_id": "c3ad",
+    "publisher": "weekly.khan.co.kr",
+    "title_clean": "사기 혐의로 한국 떠나 태국서 17년…공사장 전전하던 65세 한국인 체포",
+    "summary": "사기 혐의로 한국을 떠나 태국에서 17년간 도주 중이던 65세 한국인이 건설공사장에서 적발되어 체포됐다. 외국인 신분으로 건설 현장에서 불법 근로하던 상황이 적발된 것으로, 건설업계의 불법 인력 운영 문제를 드러낸다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-26T08:28:03+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "김정은, 휴양지 건설 노동자들과 기념사진 촬영 - news1.kr",
     "link": "https://www.news1.kr/photos/8281684",
     "description": "= 북한 노동당 기관지 노동신문은 26일 삼지연시 북포태산지구 스키문화휴양지 준공식이 24일 성대히 진행됐다고 보도했다. 김정은 총비서는 이날 군인건설자들과 돌격대원들을 만나고 휴양지를 배경으로 이들과...",
@@ -32325,21 +32341,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-22T09:30:22+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "상주시, 국도·국지도 건설계획 2개 사업 동시 반영…882억 확보 - 쿠키뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WeUl0RmpPN2YzUm5ISjJJQ0lpckdDTGc1b0xKVGZBTmlhRFh4ckcwTjJqQjkxV3VjT2ptNGl1cWNrejMxbnhMdzN6aEJJNVRzM3JHOXE5bUZkcElqbk9SZlZhNA?oc=5",
-    "description": "상주시가 국토교통부의 제6차 국도·국지도 건설계획(2026~2030)에 지역 도로 현안사업 2건을 동시에 반영시키며 총사업비 882억 원 규모의 국가 도로사업",
-    "published_at": "2026-12-22T06:00:12+09:00",
-    "cluster_id": "f5d9",
-    "publisher": "쿠키뉴스",
-    "title_clean": "상주시, 국도·국지도 건설계획 2개 사업 동시 반영…882억 확보",
-    "summary": "상주시가 국토교통부의 제6차 국도·국지도 건설계획(2026~2030)에 지역 도로 현안사업 2건을 반영하여 총사업비 882억 원 규모의 국가 도로사업을 확보했다. 이는 향후 5년간 도로 건설 수주 기회를 창출하는 긍정적 신호다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T09:30:22+09:00",
-    "importance": 2
   }
 ]
