@@ -5865,23 +5865,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비협회 부산시회, 장학금 기부 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202611251826084358",
-    "description": "부산시교육청은 25일 오후 교육감실에서 대한기계설비건설협회 부산광역시회로부터 장학금 1000만원을 전달받았다고 밝혔다. 이날 전달식에는 김석준 교육감을 비롯해 대한기계설비건설협회 부산시회 엄세현 회장...",
-    "published_at": "2026-11-25T18:28:00+09:00",
-    "cluster_id": "1121",
-    "publisher": "fnnews.com",
-    "title_clean": "기계설비협회 부산시회, 장학금 기부",
-    "summary": "대한기계설비건설협회 부산시회가 부산시교육청에 1000만원의 장학금을 기부했다. 업계 단체의 사회공헌 활동으로, 지역 교육 발전에 기여하는 활동이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-25T18:45:31+09:00",
-    "event_label": "대한기계설비건설협회 부산시회 장학금 1000만원 기부",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21880,6 +21863,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:12:45+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경산시 내년 건설사업 1560억원 규모 조기 발주 추진 - kbsm.net",
+    "link": "https://www.kbsm.net/news/view.php?idx=547482",
+    "description": "경산시가 지역 건설경기 활성화를 위해 내년 1560억원 규모의 건설사업 536건을 대상으로 조기 발주에 나선다.경산시는 전체 대상 사업의 80% 이상을 상반기에 발주한다는 목표로 24일 청렴설계단을 출범시켰다....",
+    "published_at": "2026-12-25T20:42:00+09:00",
+    "cluster_id": "8803",
+    "publisher": "kbsm.net",
+    "title_clean": "경산시 내년 건설사업 1560억원 규모 조기 발주 추진",
+    "summary": "경산시가 지역 건설경기 활성화를 위해 내년 1560억원 규모의 건설사업 536건을 조기 발주한다. 전체 대상 사업의 80% 이상을 상반기에 발주하여 건설업계에 조기 수주 기회를 제공할 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-25T20:47:58+09:00",
+    "importance": 3
   },
   {
     "keyword": "건설 노동",
