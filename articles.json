@@ -21933,6 +21933,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "떨어짐 사고 예방…현장에서 확인할 3+1 기초 안전수칙 - 세이프티퍼스트닷뉴스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3MnlLTGd1anlJc2dTM3Z0NV9wVTBnZGVYYVV6WUNhSFlJVG5wOGtKSnNXenNzcHNZSHpOcVpuSWJhVXBMenFOdjE5dkt5WFpvVDRIaEJabU5Pa013Q1FMS19LYXlybWljbmZRMW9aUQ?oc=5",
+    "description": "[세이프티퍼스트닷뉴스] 고용노동부에 따르면 2026년 상반기 전 업종의 재해조사 대상 사고사망자 253명 가운데 떨어짐 사고 사망자는 84명으로 가장 많았다. 단순 교육과 단속만으로는 사고를 막는데 한계가 있다는 지적이 나오는 가운데, 실질적인 예방을 위한 ‘안전문화’ 정착의 중요성이 커지고 있다. 이에 최근 추진되는 추락예방 정책과 가이드라인을 짚어보고, 현장의 자율적 실천으로 이어지는 안전문화의 방향성을 제시하고자 한다. 떨어짐 사고 예방에 필요한 작업 여건 「추락 위험작업 높이에 따른 안전조치 방안 연구 보고서」에 따르면 추락",
+    "published_at": "2026-12-25T10:00:00+09:00",
+    "cluster_id": "d898",
+    "publisher": "세이프티퍼스트닷뉴스",
+    "title_clean": "떨어짐 사고 예방…현장에서 확인할 3+1 기초 안전수칙",
+    "summary": "2026년 상반기 산업재해 중 떨어짐 사고 사망자가 84명으로 가장 많은 가운데, 단순 교육과 단속만으로는 한계가 있다는 지적이 제기되고 있다. 고용노동부는 '안전문화' 정착을 통한 실질적인 추락예방 정책과 가이드라인을 추진 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-25T16:08:13+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "중대재해 건설",
     "category": "안전·노동",
     "is_company": false,
@@ -32331,21 +32347,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-22T06:59:34+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[엇갈린 토목 성적표] 주택시장 한파 속 중견건설사 토목사업 ‘훈풍’ - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211044573600142",
-    "description": "국가데이터처의 ‘건설경기동향조사’에 따르면, 일반토목 기성액(경상금액 기준)의 전년 동월 대비 증가율은 7월 8.6%, 8월 14.7%, 9월 19.6%로 매달 확대했다. 한국건설산업연구원도 지난 18일 발간한...",
-    "published_at": "2026-12-22T06:22:00+09:00",
-    "cluster_id": "57b8",
-    "publisher": "대한경제",
-    "title_clean": "[엇갈린 토목 성적표] 주택시장 한파 속 중견건설사 토목사업 ‘훈풍’",
-    "summary": "주택시장 부진 속에서도 일반토목 기성액이 7월 8.6%, 8월 14.7%, 9월 19.6%로 매달 증가세를 보이며 중견건설사들이 토목사업에서 훈풍을 맞고 있다. 주택 경기와 별개로 토목 부문이 견조한 성장을 이어가고 있는 상황이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T06:29:35+09:00",
-    "importance": 2
   }
 ]
