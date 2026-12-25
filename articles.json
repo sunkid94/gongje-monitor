@@ -5967,6 +5967,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "선박 넘어 조선소·기술도 수출…K-조선, 세계 생산망 넓힌다 - newsway.co.kr",
+    "link": "https://www.newsway.co.kr/news/view?ud=2026122409450788829",
+    "description": "25일 조선업계에 따르면 국내 조선 3사(HD현대와 삼성중공업, 한화오션)는 미국과 동남아에서 생산거점을 확충하고 있다. 국내 조선소가 고부가가치 선박 수주로 수년 치 일감을 확보하면서 추가 생산 여력을 해외에서...",
+    "published_at": "2026-12-25T09:40:00+09:00",
+    "cluster_id": "c477",
+    "publisher": "newsway.co.kr",
+    "title_clean": "선박 넘어 조선소·기술도 수출…K-조선, 세계 생산망 넓힌다",
+    "summary": "국내 조선 3사가 미국과 동남아에서 생산거점을 확충하며 해외 생산망을 확대하고 있다. 고부가가치 선박 수주로 확보한 일감을 바탕으로 추가 생산 여력을 해외에서 창출하는 전략이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-25T09:49:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21949,22 +21965,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:01:30+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "‘수익성 반등에도 매출 4조 붕괴’ 현대산업개발, 2년 연속 외형 역성장…자체공사 제외 전 부문 외형 위축 - 뉴스퀘스트",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIc21BRFlsWldkS3hqc3hVeFNEWDRVQ1Byb2FNSk9XaGFMaFlUY3N3UWZKQW10Vm15REpkenJwV2JOQi1yNEpXZHVfcEkyRk9LOHlWZVNUYzg4RmIwOE5TMWR0Rl9mYkJYM3JzZmtLaw?oc=5",
-    "description": "【뉴스퀘스트=장원수 기자】IPARK현대산업개발이 수익성 개선에도 불구하고 올해 연간 매출액이 3조원대로 주저앉으며 2년 연속 외형 역성장을 기록할 전망이다. 유안",
-    "published_at": "2026-12-18T16:51:45+09:00",
-    "cluster_id": "2eac",
-    "publisher": "뉴스퀘스트",
-    "title_clean": "‘수익성 반등에도 매출 4조 붕괴’ 현대산업개발, 2년 연속 외형 역성장…자체공사 제외 전 부문 외형 위축",
-    "summary": "현대산업개발이 수익성은 개선했으나 올해 연간 매출액이 3조원대로 감소하며 2년 연속 외형 역성장을 기록할 전망이다. 자체공사를 제외한 전 부문에서 외형이 위축되는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-18T17:01:30+09:00",
-    "importance": 4
   },
   {
     "keyword": "건설경기",
