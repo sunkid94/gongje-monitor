@@ -21865,6 +21865,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "오세훈 서울시장, 한파 취약계층 보호 위해 연휴 첫날부터 직접 현장 점... - cnbizm.com",
+    "link": "https://www.cnbizm.com/news/articleView.html?idxno=326083",
+    "description": "오 시장은 성탄절인 25일(금) 오후 2시 서울역광장 희망지원센터와 광화문 대심도 빗물배수터널 공사현장, 열린송현녹지광장을 차례로 방문해 거리 노숙인과 야외 건설노동자 등 추위에 취약한 시민들의 보호·안전대책이...",
+    "published_at": "2026-12-25T20:48:00+09:00",
+    "cluster_id": "03d2",
+    "publisher": "cnbizm.com",
+    "title_clean": "오세훈 서울시장, 한파 취약계층 보호 위해 연휴 첫날부터 직접 현장 점...",
+    "summary": "오세훈 서울시장이 성탄절 연휴 첫날 서울역광장, 광화문 대심도 빗물배수터널 공사현장, 열린송현녹지광장 등을 방문하여 한파 취약계층 보호 현황을 점검했습니다. 거리 노숙인과 야외 건설노동자 등 추위에 취약한 시민들의 안전대책을 살펴보는 현장 방문입니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-25T20:58:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32327,21 +32343,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-22T08:09:26+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "中 철강 감산에도 수출 최대…K철강 내년에도 '저가 공세' 부담 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202612211454562640",
-    "description": "업계 관계자는 \"국내 건설경기 침체와 통상 리스크 확산으로 내수와 수출 모두 어려움을 겪고 있는 가운데 중국의 실질적인 공급과잉 해소 여부가 내년 실적 회복의 주요 변수일 것\"이라고 말했다.",
-    "published_at": "2026-12-22T07:29:00+09:00",
-    "cluster_id": "4118",
-    "publisher": "fnnews.com",
-    "title_clean": "中 철강 감산에도 수출 최대…K철강 내년에도 '저가 공세' 부담",
-    "summary": "중국의 철강 감산에도 수출이 최대 수준을 기록했으나, 국내 건설경기 침체와 중국의 공급과잉으로 인해 한국 철강산업은 내년에도 저가 공세 부담이 클 것으로 예상된다. 업계는 내수·수출 모두 어려운 상황에서 중국의 실질적 공급과잉 해소가 실적 회복의 핵심 변수로 보고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T07:34:13+09:00",
-    "importance": 4
   }
 ]
