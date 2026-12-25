@@ -5950,23 +5950,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비협회, 전국 5개 권역 회원사 실무교육 마무리 - 기계설비신문",
-    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=52948",
-    "description": "대한기계설비건설협회(회장 허용주·사진)가 전국 5개 권역을 대상으로 진행한 ‘2026년 회원사 건설업 실무교육 강습회’를 마무리했다고 지난 24일 밝혔다. 이번 강습회는 회원사의 건설현장 노무관리 실무능력을 높이고 불공정 하도급거래 대응 역량을 강화하고자 마련됐다. 협회는 지난 3일 전남 광주를 시작으로 9일 대전, 11일 서울·경기, 18일 대구, 24일 부산·울산·경남 권역에서 순차적으로 교육을 실시했다. 교육은 열린노무법인 김신형 노무사의 건설현장 노무관리 실무와 법무법인 세종 강영규 전문위원의 불공정 하도급거래 대응을 주제로",
-    "published_at": "2026-11-25T10:08:05+09:00",
-    "cluster_id": "d5af",
-    "publisher": "기계설비신문",
-    "title_clean": "기계설비협회, 전국 5개 권역 회원사 실무교육 마무리",
-    "summary": "대한기계설비건설협회가 전국 5개 권역에서 '2026년 회원사 건설업 실무교육 강습회'를 완료했다. 건설현장 노무관리 실무와 불공정 하도급거래 대응을 주제로 회원사의 역량 강화를 도모했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-25T10:14:07+09:00",
-    "event_label": "대한기계설비건설협회 2026년 회원사 건설업 실무교육 강습회 완료",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21965,6 +21948,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:01:30+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "안전관리 ‘우수’ 평가받은 GS건설, 8일 만에 현장 사망사고 - 녹색경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tOW42SW1memlaWXpKaEhXYnQ3RTJ5ei1laXdENi1ucFhEMlpwMkJCLWRYZ0RZVktTQThEeUh2NlRWM1FkSnNWbkxMWDRGTFBwcVZIZkhrMUEzc3l1N1JLWC1xOG1nMW1F?oc=5",
+    "description": "정부의 건설공사 안전관리 수준평가에서 ‘우수’ 등급을 받은 GS건설의 공사현장에서 평가 결과 공개 8일 만에 사망사고가 발생했다.25일 금융감독원 전자공시시스템에 따르면 GS건설은 전날 경기 안산 성포지구 주상복합 개발사업 현장에서 화물차 운전원 1명이 사망하는 중대재해가 발생했다고 공시했다.사망자는 자재 하역을 준비하던 중 무게 6.5t의 철제 자재에 깔려 숨졌다.공교롭게도 GS건설은 지난 16일 국토교통부가 공개한 ‘2026년 건설공사 참여자 안전관리 수준평가’에서 우수 등급을 받은 건설사 23곳 중 하나였다. 올해 초 공개된",
+    "published_at": "2026-12-25T10:23:02+09:00",
+    "cluster_id": "dc66",
+    "publisher": "녹색경제신문",
+    "title_clean": "안전관리 ‘우수’ 평가받은 GS건설, 8일 만에 현장 사망사고",
+    "summary": "GS건설이 국토교통부의 안전관리 우수 등급 평가를 받은 지 8일 만에 경기 안산 현장에서 화물차 운전원이 6.5t 철제 자재에 깔려 사망하는 중대재해가 발생했다. 안전등급과 실제 현장 안전 사이의 괴리가 드러나 건설업계의 안전관리 체계에 대한 신뢰도가 저하될 수 있는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-25T10:28:59+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설경기",
