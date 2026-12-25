@@ -21933,6 +21933,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "PV5를 현장 관제탑으로…기아 공모전 최우수상 - 전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JMVVmTDQtZUswRUQ4SFJhQ01qQWNDc0dqV2dHMXdNV200VXJyd2wzNFB6SHNLa2M1WWx6aUpMOGRGTzdZQjB5bnM1TXh4ZWdEYkpfU0pTZUxiczVqeXZOdGdQWTg0UlJMNGVKVFkyRQ?oc=5",
+    "description": "강원 원주의 산림·생태복원 기술기업이 기아 목적기반차량(PBV) PV5에 AI 안전관제 시스템을 실은 아이디어로 기아 공모전 최우수상을 받았다.구루이엔티(대표 심",
+    "published_at": "2026-12-25T14:57:00+09:00",
+    "cluster_id": "b347",
+    "publisher": "전남일보|진일보",
+    "title_clean": "PV5를 현장 관제탑으로…기아 공모전 최우수상",
+    "summary": "기아의 목적기반차량(PBV) PV5에 AI 안전관제 시스템을 탑재하는 아이디어로 강원 원주의 산림·생태복원 기술기업이 기아 공모전 최우수상을 수상했다. 이는 PBV 기술 개발과 안전 시스템 고도화를 통해 관련 산업의 혁신 사례를 제시하는 것으로 평가된다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-25T15:08:38+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "스마트건설",
     "category": "신기술",
     "is_company": false,
@@ -32330,22 +32346,6 @@
     "summary": "국내 건설경기 침체로 건설업 외국인 취업자가 5,000명 감소(4.8% 하락)하며 외국인 인력이 제조업과 농촌으로 이동 중이다. 방문취약 동포 취업자는 57.9% 급감하는 등 건설업의 일감 감소가 외국인 노동시장에까지 영향을 미치고 있다.",
     "sentiment": "negative",
     "collected_at": "2026-12-22T06:29:35+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "'작지만 알짜'…중견 건설사, 가로주택·모아타운 수주 꽂혔다 - news1.kr",
-    "link": "https://www.news1.kr/realestate/general/6394274",
-    "description": "과거 건설경기 호황기에는 비수도권 주택사업을 통해 일감을 확보할 수 있었지만 지금은 상황이 다르다. 지방 건설경기 침체로 미분양 위험도 높은 상황이다. 국토교통부에 따르면 10월 말 기준 전국 '준공 후 미분양...",
-    "published_at": "2026-12-22T05:05:00+09:00",
-    "cluster_id": "5663",
-    "publisher": "news1.kr",
-    "title_clean": "'작지만 알짜'…중견 건설사, 가로주택·모아타운 수주 꽂혔다",
-    "summary": "지방 건설경기 침체로 비수도권 주택사업 수주가 어려워지면서 중견 건설사들이 가로주택, 모아타운 등 소규모 사업에 집중하고 있다. 미분양 위험이 높아지는 등 건설업계 전반의 어려운 상황이 지속되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T05:09:31+09:00",
     "importance": 4
   }
 ]
