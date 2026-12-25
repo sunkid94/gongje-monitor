@@ -21950,6 +21950,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 PF",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[2026 K-산업 결산 ④ 건설·부동산] 장부엔 흑자, 현장은 청구서…갈라진 PF·AIDC 문턱 - 뉴시안",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYkJtUUtDNkFBZjhDWGpEeC1talR2b0NocGY2YzFrcXNBR1BZY2F0Ulk0WGFXOXAtZmQyWGNYWXZNd1dMai1BR0xCOGxEWkhnRktCNTB1cmx1eEV6YjBZSDBoaVVkUDB4VnBFMw?oc=5",
+    "description": "편집자주｜2026년 국내 건설·부동산 업계는 실적 반등 기대 뒤편에서 미수금 누적과 비주거 PF 규제, 공기·안전 분쟁이 겹친 한 해를 보냈다. 장부상 이익에서",
+    "published_at": "2026-12-25T07:07:42+09:00",
+    "cluster_id": "fb36",
+    "publisher": "뉴시안",
+    "title_clean": "[2026 K-산업 결산 ④ 건설·부동산] 장부엔 흑자, 현장은 청구서…갈라진 PF·AIDC 문턱",
+    "summary": "2026년 건설·부동산 업계는 장부상 흑자에도 불구하고 미수금 누적, 비주거 PF 규제, 공기·안전 분쟁 등으로 현장 어려움이 심화되고 있다. PF와 AIDC 등 금융 구조에서 업계 이해관계가 갈려 있는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-25T10:58:51+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32331,22 +32347,6 @@
     "summary": "기사 내용이 판독 불가능한 상태입니다. 제목은 소방청이 제주공항에 대해 화재안전 점검을 실시한 것으로 보이나, 본문 내용이 손상되어 정확한 분석이 어렵습니다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-21T22:39:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "거창군 석재산업 재도약... 발전협의체 출범 위촉식 - gnmaeil.com",
-    "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601438",
-    "description": "그러나 최근 건설경기 침체에 따른 석재 수요 감소와 생산비용 상승, 수입 석재와의 경쟁 등으로 어려움을 겪고 있다. 이에 군은 석재산업의 체계적인 육성과 활성화를 위해 관련 조례를 개정하고 행정과 석재업계...",
-    "published_at": "2026-12-21T21:34:00+09:00",
-    "cluster_id": "20af",
-    "publisher": "gnmaeil.com",
-    "title_clean": "거창군 석재산업 재도약... 발전협의체 출범 위촉식",
-    "summary": "거창군이 석재산업의 체계적 육성을 위해 발전협의체를 출범했다. 건설경기 침체, 생산비용 상승, 수입 석재 경쟁 등으로 어려움을 겪는 석재산업의 활성화를 도모하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-21T21:39:40+09:00",
     "importance": 2
   }
 ]
