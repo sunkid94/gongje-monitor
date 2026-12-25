@@ -5831,6 +5831,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "['26 격랑] 정비사업 역대급 수주 잔치에도 건설사별 온도차 '뚜렷' - news.tf.co.kr",
+    "link": "https://news.tf.co.kr/read/economy/2405237.htm",
+    "description": "대우건설은 상도15구역(1조4367억원), 신월시영(1조2551억원), 목동8단지(1조1799억원) 등을 따내며 8조1374억원을 수주했다. 전년 실적(3조7727억원)의 2배를 넘겼고 연초 목표(6조원)도 초과 달성했다....",
+    "published_at": "2026-12-26T00:01:00+09:00",
+    "cluster_id": "8494",
+    "publisher": "news.tf.co.kr",
+    "title_clean": "['26 격랑] 정비사업 역대급 수주 잔치에도 건설사별 온도차 '뚜렷'",
+    "summary": "정비사업 수주 호황 속에서 대우건설이 8조1374억원을 수주하며 전년 대비 2배 이상의 실적을 기록했다. 다만 건설사별로 수주 편차가 크게 나타나 업계 내 온도차가 뚜렷한 상황이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-26T00:03:01+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21813,22 +21829,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T17:12:45+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "[집중분석] 압구정·목동 이어 송파로…'7조' 정비사업 수주전 막 오른... - daily.hankooki.com",
-    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437122",
-    "description": "삼성물산과 현대건설, 대우건설, GS건설 등 주요 대형 건설사들이 사업장별로 수주 가능성을 검토할 것으로 예상된다. 업계에서는 내년 송파 정비사업 수주 시장에서 건설사들의 하이엔드 브랜드 경쟁과 함께 금융지원...",
-    "published_at": "2026-12-18T17:00:00+09:00",
-    "cluster_id": "9569",
-    "publisher": "daily.hankooki.com",
-    "title_clean": "[집중분석] 압구정·목동 이어 송파로…'7조' 정비사업 수주전 막 오른...",
-    "summary": "삼성물산, 현대건설, 대우건설, GS건설 등 대형 건설사들이 송파 정비사업 수주를 놓고 경쟁을 벌이고 있다. 약 7조 규모의 사업으로 하이엔드 브랜드 경쟁과 금융지원 경쟁이 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-18T17:12:45+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설경기",
