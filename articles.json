@@ -21933,6 +21933,22 @@
     "importance": 2
   },
   {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[공시] GS건설, 안산 성포지구 현장서 중대재해로 1명 사망 - 빅데이터뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YZlk5b0EzRDBRQUFIcFRwczBtZFFvQi1VWWE1VUJocnhlZzBRcDU3WEItQjRUV295NUNOdkE3ZlU4c29lNVBxMldBZEtOOUFabk93R1F4UW9fQ3RPUHpGa2E3UG12SXVIVmpSbm9STXZRM2NEUzI1T0dB?oc=5",
+    "description": "GS건설(006360)은 24일 금융감독원 전자공시시스템(DART)을 통해 안산 성포지구 주상복합 개발사업 현장에서 중대재해가 발생해 1명이 숨졌다고 공시했다.공시에 따르면 사고는 이날 화물차 운전원이 자재 하역을 준비하던 중 자재에 깔리면서 발생했다. 사망자는 1명이며 부상자는 없는",
+    "published_at": "2026-12-24T18:52:09+09:00",
+    "cluster_id": "dcee",
+    "publisher": "빅데이터뉴스",
+    "title_clean": "[공시] GS건설, 안산 성포지구 현장서 중대재해로 1명 사망",
+    "summary": "GS건설 안산 성포지구 주상복합 현장에서 중대재해 발생으로 1명 사망. 화물차 운전원이 자재 하역 중 자재에 깔리는 사고로, 건설업계 안전관리 문제 재조명.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-25T15:43:14+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32331,21 +32347,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T06:29:35+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설 불황에 외국인 일자리도 '한파'…제조ㆍ농촌으로 이동 - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211404190940199",
-    "description": "외국인 취업자 7만1000명 늘 때 건설업만 5000명 감소…4.8%↓ 방문취업 동포 취업자 57.9% 급감 \"일감 줄자 외국인도 현장 떠나\" [대한경제=최지희 기자] 국내 건설경기 침체가 외국인 인력시장까지 덮쳤다. 국내 상주...",
-    "published_at": "2026-12-22T06:22:00+09:00",
-    "cluster_id": "d540",
-    "publisher": "대한경제",
-    "title_clean": "건설 불황에 외국인 일자리도 '한파'…제조ㆍ농촌으로 이동",
-    "summary": "국내 건설경기 침체로 건설업 외국인 취업자가 5,000명 감소(4.8% 하락)하며 외국인 인력이 제조업과 농촌으로 이동 중이다. 방문취약 동포 취업자는 57.9% 급감하는 등 건설업의 일감 감소가 외국인 노동시장에까지 영향을 미치고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T06:29:35+09:00",
-    "importance": 4
   }
 ]
