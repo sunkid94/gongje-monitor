@@ -5763,40 +5763,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설협회 대전·세종·충남도회, 실적신장 우수업체 시상식 개... - 기계설비신문",
-    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=52985",
-    "description": "대한기계설비건설협회 대전·세종·충남도회(회장 이태왕)는 지난 24일 2025년도 실적신장 우수업체에 대한 표창장 수여식을 개최했다. 이번 시상은 어려운 건설경기와 불확실한 경제 여건 속에서도 괄목할 만한 공사실적...",
-    "published_at": "2026-11-26T10:44:00+09:00",
-    "cluster_id": "ef8c",
-    "publisher": "기계설비신문",
-    "title_clean": "기계설비건설협회 대전·세종·충남도회, 실적신장 우수업체 시상식 개...",
-    "summary": "대한기계설비건설협회 대전·세종·충남도회가 2025년도 실적신장 우수업체 12개사를 선정해 표창장을 수여했다. 어려운 건설경기 속에서도 괄목할 만한 공사실적 신장을 이룬 회원사들의 노력을 격려하기 위한 행사다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T10:55:53+09:00",
-    "event_label": "대한기계설비건설협회 2025년도 실적신장 우수업체 시상식 개최",
-    "importance": 5
-  },
-  {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "부산교육청, 학생의 꿈·안전 지키고 학교혁신 가속 - industrynews.co.kr",
-    "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90257",
-    "description": "지역사회 교육기부…고교생 꿈 응원 부산교육청은 지난 25일 교육감실에서 대한기계설비건설협회 부산광역시회로부터 장학금 1000만원을 전달받았다고 26일 밝혔다. 전달식에는 김석준 교육감과 엄세현 협회 회장...",
-    "published_at": "2026-11-26T10:42:00+09:00",
-    "cluster_id": "8dd4",
-    "publisher": "industrynews.co.kr",
-    "title_clean": "부산교육청, 학생의 꿈·안전 지키고 학교혁신 가속",
-    "summary": "부산교육청이 대한기계설비건설협회 부산광역시회로부터 1000만원 장학금을 전달받아 고등학생 10명을 지원한다. 협회는 2011년부터 매년 지역사회 교육 나눔을 실천하고 있으며, 부산지역 639개 회원사를 보유하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T10:55:53+09:00",
-    "event_label": "대한기계설비건설협회 부산광역시회 1000만원 장학금 전달",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21795,6 +21761,22 @@
     "sentiment": "positive",
     "collected_at": "2026-12-18T18:02:05+09:00",
     "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "서울·인천 뛰는데 경기도만 꺾였다…연말 자재값 낙폭 키운 ‘일감 가... - kyeonggi.com",
+    "link": "https://www.kyeonggi.com/article/20261222580340",
+    "description": "건설경기 침체 장기화와 비수기인 동절기 영향에 국제 원자재 가격 하락까지 겹치면서 국내 건설자재 가격의 하락폭이 확대됐다. 특히 비철금속 가격이 큰 폭으로 떨어졌고, 수개월간 보합세를 유지했던 기초자재도...",
+    "published_at": "2026-12-26T13:02:00+09:00",
+    "cluster_id": "4c09",
+    "publisher": "kyeonggi.com",
+    "title_clean": "서울·인천 뛰는데 경기도만 꺾였다…연말 자재값 낙폭 키운 ‘일감 가...",
+    "summary": "건설경기 침체, 동절기 비수기, 국제 원자재 가격 하락이 복합적으로 작용하면서 국내 건설자재 가격이 하락폭을 확대했다. 특히 비철금속 가격이 크게 떨어졌고, 서울·인천과 달리 경기도 지역의 낙폭이 더 커졌다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-26T13:08:11+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설 노동",
