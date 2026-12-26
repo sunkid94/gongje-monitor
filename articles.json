@@ -5593,23 +5593,6 @@
     "importance": 7
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설협회 충북도회, 충주교육지원청 장학금 300만원 기탁 - cctimes.kr",
-    "link": "http://www.cctimes.kr/news/articleView.html?idxno=939427",
-    "description": "대한기계설비건설협회 충북도회는 26일 충주교육지원청을 방문해 지역 우수 인재 양성을 위한 장학금 300만 원을 기탁했다. /대한기계설비건설협회 충북도회 제공",
-    "published_at": "2026-11-26T19:56:00+09:00",
-    "cluster_id": "e62d",
-    "publisher": "cctimes.kr",
-    "title_clean": "기계설비건설협회 충북도회, 충주교육지원청 장학금 300만원 기탁",
-    "summary": "대한기계설비건설협회 충북도회가 충주교육지원청에 지역 우수 인재 양성을 위한 장학금 300만 원을 기탁했다. 건설업계의 사회 공헌 활동을 보여주는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T20:12:11+09:00",
-    "event_label": "대한기계설비건설협회 충북도회 장학금 300만 원 기탁",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21607,6 +21590,22 @@
     "summary": "대우건설이 파푸아뉴기니 LNG 프로젝트의 중앙가스처리시설(CPF) 건설 계약을 체결했다. FEED 단계부터 참여해온 경험을 바탕으로 핵심 설비 구축을 맡게 되어 대형 해외 프로젝트 수주 성과를 거뒀다.",
     "sentiment": "positive",
     "collected_at": "2026-12-18T18:02:05+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설 신기술",
+    "category": "신기술",
+    "is_company": false,
+    "title": "[설계] LH, 화성진안지구 281억원 실시설계 발주 임박 - 토목신문",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jLTdMeFJsTTB5SU1xbHhocG5Oc2ViUjlNZGhWbzJZLVktZ0Q5OWI5YjhyWC1aaFNZVjd4NkpGMF9Yd0hqWHhDNUlYY3B4em0zNUs4MEloWTFGaHFOdUlTd0E5TEllRHNhbkE?oc=5",
+    "description": "공법사 ‘BIM 설계영업’ 주목도화·건화·유신 등 참여 가능성…신기술·특허공법 비교검토 과업에 명시 한국토지주택공사(LH)가 281억540만원 규모의 ‘화성진안",
+    "published_at": "2026-12-26T21:41:02+09:00",
+    "cluster_id": "5118",
+    "publisher": "토목신문",
+    "title_clean": "[설계] LH, 화성진안지구 281억원 실시설계 발주 임박",
+    "summary": "LH가 화성진안지구 실시설계 281억원 규모 프로젝트를 발주하며, BIM 설계영업과 신기술·특허공법 비교검토가 과업에 명시되어 있다. 도화·건화·유신 등 주요 공법사들의 참여 가능성이 높아 건설설계업계에 수주 기회를 제공할 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-26T21:48:00+09:00",
     "importance": 2
   },
   {
