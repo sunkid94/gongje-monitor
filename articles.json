@@ -5712,23 +5712,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "대한기계설비건설협회 충청북도회, 충주교육지원청에 인재 양성 장학금... - ccdn.co.kr",
-    "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1113861",
-    "description": "대한기계설비건설협회 충청북도회가 2007년부터 20년째 충주 지역 학생들을 위한 장학금을 전달하며 변함없는 인재 사랑을 실천하고 있다. 충주교육지원청(교육장 유충석)은 26일 대한기계설비건설협회 충청북도회(회장...",
-    "published_at": "2026-11-26T14:54:00+09:00",
-    "cluster_id": "2cb7",
-    "publisher": "ccdn.co.kr",
-    "title_clean": "대한기계설비건설협회 충청북도회, 충주교육지원청에 인재 양성 장학금...",
-    "summary": "대한기계설비건설협회 충청북도회가 2007년부터 20년째 충주 지역 학생들을 위한 장학금을 전달하고 있으며, 올해 300만 원을 충주교육지원청에 기탁했다. 지역 인재 양성과 교육 발전을 위한 사회공헌 활동을 지속하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-26T15:05:28+09:00",
-    "event_label": "대한기계설비건설협회 충청북도회 충주교육지원청에 장학금 300만 원 기탁",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21726,6 +21709,22 @@
     "summary": "대우건설이 파푸아뉴기니 LNG 프로젝트의 중앙가스처리시설(CPF) 건설 계약을 체결했다. FEED 단계부터 참여해온 경험을 바탕으로 핵심 설비 구축을 맡게 되어 대형 해외 프로젝트 수주 성과를 거뒀다.",
     "sentiment": "positive",
     "collected_at": "2026-12-18T18:02:05+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[2026 송년 오비추어리②] '가치투자' 워런 버핏 · \"비이성적 과열\" 그... - theviewers.co.kr",
+    "link": "https://theviewers.co.kr/View.aspx?No=4374906",
+    "description": "건설경기의 부침에 대응하려면 사업계획부터 자금 조달 능력과 현금흐름을 고려해야 한다는 그의 경영철학을 보여준다. 정창선이 남긴 유산은 기업의 규모에만 있지 않다. 지역 기업도 내실과 신뢰를 기반으로...",
+    "published_at": "2026-12-26T15:30:00+09:00",
+    "cluster_id": "49ca",
+    "publisher": "theviewers.co.kr",
+    "title_clean": "[2026 송년 오비추어리②] '가치투자' 워런 버핏 · \"비이성적 과열\" 그...",
+    "summary": "고인 정창선의 경영철학과 유산을 조명하는 기사로, 건설경기 부침에 대응하기 위해 자금조달 능력과 현금흐름을 중시하는 경영 원칙을 강조합니다. 지역 기업의 내실과 신뢰 기반의 경영이 중요함을 제시합니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-26T15:33:07+09:00",
     "importance": 2
   },
   {
