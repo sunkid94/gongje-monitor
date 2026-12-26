@@ -21814,6 +21814,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[박헌정 더봄] 지금은 말레이시아에 갈 때다 - womaneconomy.co.kr",
+    "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262680",
+    "description": "그런데 이들의 이주 노동력 활용, 교육과 토지 제도 등이 결국 각 민족에게 경제적 역할을 고착시켜 중국계는 상업과 광산 노동에, 말레이인은 농어업에, 인도계는 고무 농장 노동과 철도·도로 건설 노동에 주로...",
+    "published_at": "2026-12-26T10:00:00+09:00",
+    "cluster_id": "32e9",
+    "publisher": "womaneconomy.co.kr",
+    "title_clean": "[박헌정 더봄] 지금은 말레이시아에 갈 때다",
+    "summary": "말레이시아의 역사적 경제 구조를 설명하는 기사로, 식민지 시대 이주 노동력 활용으로 인한 민족별 경제적 역할 분화를 다루고 있습니다. 건설업계와 직접적인 연관성이 없는 역사·사회 분석 기사입니다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-26T10:02:49+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32324,21 +32340,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T10:00:19+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "축포 너머 반도체 중심 '성장 편차' 극복 위한 시험대 서다 - m-joongang.com",
-    "link": "https://www.m-joongang.com/news/articleView.html?idxno=403455",
-    "description": "국내 반도체 기업이 증설 일정을 늦추면 장비·소재 업체의 수주와 지역 건설경기가 영향을 받는다. 기업 이익이 줄면 시차를 두고 세수도 감소할 수 있다. 수출과 투자, 재정이 단일 업황과 함께 움직일수록 그 충격을...",
-    "published_at": "2026-12-22T09:38:00+09:00",
-    "cluster_id": "cf96",
-    "publisher": "",
-    "title_clean": "축포 너머 반도체 중심 '성장 편차' 극복 위한 시험대 서다 - m-joongang.com",
-    "summary": "국내 반도서 기업의 증설 지연이 장비·소재 업체의 수주 감소와 건설경기 악화로 이어지는 연쇄 영향을 초래하고 있다. 반도체 중심의 편차된 경제 구조 속에서 수출, 투자, 재정이 단일 업황에 의존하면서 경제 충격이 확대되는 문제를 지적하는 기사다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T09:50:09+09:00",
-    "importance": 4
   }
 ]
