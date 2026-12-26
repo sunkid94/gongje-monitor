@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "오세훈 시장, 성탄절 한파 현장점검…취약계층 보호 나서 - gukjenews.com",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793382",
+    "description": "오 시장은 이어 광화문 대심도 빗물배수터널 공사현장에서 야외 건설노동자 근무환경과 안전대책을 점검하고, 열린송현녹지광장 '온기소' 운영 현황도 확인했다. 오세훈 시장이 서울역 지하보도에서 거리노숙인에게...",
+    "published_at": "2026-12-26T16:20:00+09:00",
+    "cluster_id": "24f1",
+    "publisher": "gukjenews.com",
+    "title_clean": "오세훈 시장, 성탄절 한파 현장점검…취약계층 보호 나서",
+    "summary": "오세훈 서울시장이 성탄절 한파 시기에 광화문 대심도 빗물배수터널 공사현장을 방문해 야외 건설노동자의 근무환경과 안전대책을 점검했다. 취약계층 보호를 위한 현장 활동으로, 건설업계의 안전관리 강화 필요성을 부각했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-26T16:23:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32318,21 +32334,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-22T10:00:19+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "국토부 “철근 누락 보강비는 원인자 부담”…현대건설, 공법 변경에 비용 부담 커지나 - 녹색경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15eV9qRlRrdXdBX1RsNkdiZHVpd0hMOVJLQi1LU3A5eFpQZFRIbFFWbG5ZWDFNaGNPSV94dEk5UzI0Y0ZnbnZTcHFVVUFveVg0S2R3LVBic2tON0ZmbFFoRUpkUDJqRXhU?oc=5",
-    "description": "정부가 수도권광역급행철도(GTX)-A 삼성역 철근 누락에 따른 보강공사 비용을 원인자가 부담해야 한다는 원칙을 재확인하면서 시공사인 현대건설의 추가 비용 부담이 커질 것으로 보인다.22일 국토교통부에 따르면 방현하 철도국장은 전날 정부합동점검 결과 발표에서 보강공사에 대해 “원인자가 부담해야 될 비용”이라며 개통 지연에 따른 손실보상과는 별개로 다뤄질 사안이라고 밝혔다.당초 현대건설이 부담하기로 했던 추가 공사비는 30억원. 앞서 서울시는 당시 철근 누락 기둥의 보강공사 비용을 약 30억원으로 산정하고 이를 현대건설이 전액 부담한다",
-    "published_at": "2026-12-22T09:43:56+09:00",
-    "cluster_id": "c3e6",
-    "publisher": "녹색경제신문",
-    "title_clean": "국토부 “철근 누락 보강비는 원인자 부담”…현대건설, 공법 변경에 비용 부담 커지나",
-    "summary": "국토부가 GTX-A 삼성역 철근 누락 보강공사 비용을 시공사 현대건설이 전액 부담해야 한다는 원칙을 재확인했다. 현대건설은 약 30억원의 추가 공사비를 부담하게 되며, 개통 지연에 따른 손실보상과는 별개로 처리될 예정이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T10:00:19+09:00",
-    "importance": 4
   }
 ]
