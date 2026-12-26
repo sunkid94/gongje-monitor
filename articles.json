@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "창신대 디지털도시건설학과, 경남 공간정보 드론 챔피언십 2년 연속 대... - kukinews.com",
+    "link": "https://www.kukinews.com/article/view/kuk202612270002?mtm_campaign=naver",
+    "description": "창신대 디지털도시건설학과는 건축·토목공학에 디지털 기술을 접목한 스마트건설 특성화 교육과정을 운영하고 있다. 김두표 교수는 “학생들의 끊임없는 노력과 도전정신이 만들어낸 성과”라며 “AI와 라이다(LiDAR)...",
+    "published_at": "2026-12-27T06:46:00+09:00",
+    "cluster_id": "9973",
+    "publisher": "kukinews.com",
+    "title_clean": "창신대 디지털도시건설학과, 경남 공간정보 드론 챔피언십 2년 연속 대...",
+    "summary": "창신대 디지털도시건설학과가 경남 공간정보 드론 챔피언십에서 2년 연속 대상을 수상했다. 대학이 AI와 라이다 등 첨단 디지털 기술을 건설·토목공학에 접목한 스마트건설 교육과정을 운영하며 미래 건설 인력 양성에 힘쓰고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-27T06:47:41+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32311,21 +32327,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T10:15:13+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[SK의 에코플랜트 셈법] 상장 위해 심은 반도체…열매는 SK㈜가 독식 - dealsite.co.kr",
-    "link": "https://dealsite.co.kr/articles/175051",
-    "description": "건설경기 침체가 이어지는 가운데 미래 먹거리로 낙점했던 환경사업에서도 기대만큼 수익성을 확보하지 못하면서 상장을 앞두고 기업가치를 끌어올릴 새로운 성장동력이 필요했던 까닭이다. 이에 SK㈜는 2024년...",
-    "published_at": "2026-12-22T10:02:00+09:00",
-    "cluster_id": "168a",
-    "publisher": "dealsite.co.kr",
-    "title_clean": "[SK의 에코플랜트 셈법] 상장 위해 심은 반도체…열매는 SK㈜가 독식",
-    "summary": "SK㈜가 에코플랜트 상장을 앞두고 기업가치를 높이기 위해 반도체 사업을 추진하고 있으나, 수익성 확보는 SK㈜가 독식하면서 건설경기 침체 속 환경사업의 성장성이 제한되고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T10:11:10+09:00",
-    "importance": 4
   }
 ]
