@@ -21814,6 +21814,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건설업계, 불황에도 연말 나눔 이어가…소아암 환아 지원부터 연탄 배달... - sports.hankooki.com",
+    "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945876",
+    "description": "건설경기 침체로 경영 부담이 커진 가운데 건설업계가 연말을 맞아 지역사회와 취약계층을 위한 사회공헌 활동에 나섰다. 소아암 환아를 위한 물품 제작부터 에너지 취약계층 연탄 지원, 임직원 기부금 전달, 사업장...",
+    "published_at": "2026-12-26T09:50:00+09:00",
+    "cluster_id": "a1a2",
+    "publisher": "sports.hankooki.com",
+    "title_clean": "건설업계, 불황에도 연말 나눔 이어가…소아암 환아 지원부터 연탄 배달...",
+    "summary": "건설경기 불황 속에서도 건설업계가 소아암 환아 지원, 연탄 배달, 기부금 전달 등 연말 사회공헌 활동을 추진하고 있다. 경영 어려움에도 불구하고 지역사회와 취약계층을 돕는 나눔 문화를 이어가고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-26T09:52:47+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32324,21 +32340,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-22T09:50:09+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건설자재값 4개월째 내리막 전기동 아스팔트 한 달 새 12% 급락 - newsclaim.co.kr",
-    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087956",
-    "description": "한국물가정보 제공 건설경기 침체와 겨울철 비수기, 국제 원자재 가격 하락이 맞물리면서 국내 건설자재 가격이 올해 들어 가장 큰 폭으로 떨어졌다. 특히 전기동과 아스팔트 가격이 한 달 새 12% 급락하며 전체...",
-    "published_at": "2026-12-22T09:38:00+09:00",
-    "cluster_id": "c9f1",
-    "publisher": "newsclaim.co.kr",
-    "title_clean": "건설자재값 4개월째 내리막 전기동 아스팔트 한 달 새 12% 급락",
-    "summary": "건설경기 침체, 겨울철 비수기, 국제 원자재 가격 하락이 겹치면서 국내 건설자재 가격이 4개월째 하락세를 보이고 있다. 특히 전기동과 아스팔트는 한 달 새 12% 급락하며 건설업계에 가격 부담 완화 효과가 나타나고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-22T09:50:09+09:00",
-    "importance": 2
   }
 ]
