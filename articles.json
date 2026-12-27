@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "세종시교육청 학교 공사현장 안전·청렴 점검 - 충청일보",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBT0hITW1sNTJPcUt2cHl4RXppY3JWT3diQ01zM29LcmYyNWd1S0hBQW5LUDZZZ1JqVndRaG96aDlOUUhmT0FoQzlDdlRxMjdzdjc1QjBHUDNpdG1yLVZQYmM3TUJESnRxZURidm13dXo?oc=5",
+    "description": "학교 신축공사 과정에서 발생할 수 있는 부패 요인을 사전에 차단하고 겨울철 안전사고를 예방하기 위해 세종시교육청이 건설현장을 직접 찾았다.세종시교육청은 지난 21~23일 가칭 합강1초등학교 신축공사 현장 등 5개 학교 건설현장에서 찾아가는 청렴간담회를 열고 공사 진행 상황과 안전관리 실태를 살폈다.공사감독의 투명성을 높이고 학교시설의 품질을 확보하기 위한 현장 중심의 점검에 무게를 뒀다.발주청 공사감독자의 청렴 의무를 비롯해 설계변경 절차 준수와 검사자 겸직 제한 등 공사 과정에서 지켜야 할 업무 기준을 구체적으로 안내했다.공사감독",
+    "published_at": "2026-12-27T11:03:21+09:00",
+    "cluster_id": "d8ab",
+    "publisher": "충청일보",
+    "title_clean": "세종시교육청 학교 공사현장 안전·청렴 점검",
+    "summary": "세종시교육청이 5개 학교 신축공사 현장에 대한 안전·청렴 점검을 실시했으며, 공사감독자의 투명성 강화와 설계변경·검사자 겸직 제한 등 업무 기준을 안내했다. 겨울철 안전사고 예방과 부패 요인 사전 차단을 목표로 현장 중심의 감시체계를 강화하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T11:12:46+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32308,22 +32324,6 @@
     "publisher": "newspim.com",
     "title_clean": "[2027 경제정책] 내년 경상 GDP 8.7% 성장 전망…경기 따라 재정집행 탄...",
     "summary": "2027년 경상 GDP 8.7% 성장을 전망하며 정부가 재정 운용 기조를 변경했습니다. 반도체 호황에도 골목상권과 지방 건설경기 회복이 부진한 가운데 경기 상황에 따라 예산 집행 속도를 조절하기로 했습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T10:41:37+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "안은 수요 부진, 밖은 무역 장벽…K-철강 돌파구 찾기 고심 - news.tf.co.kr",
-    "link": "https://news.tf.co.kr/read/economy/2404109.htm",
-    "description": "여기에 건설경기 침체, 저가 수입재 공세로 내수시장마저 회복이 더딘 가운데 해외 생산거점 확보와 저탄소 공정 전환을 위한 대규모 투자까지 병행해야 하는 상황이다. 22일 관련업계에 따르면 김정관 산업통상부...",
-    "published_at": "2026-12-22T10:28:00+09:00",
-    "cluster_id": "4047",
-    "publisher": "news.tf.co.kr",
-    "title_clean": "안은 수요 부진, 밖은 무역 장벽…K-철강 돌파구 찾기 고심",
-    "summary": "K-철강산업이 국내 건설경기 침체와 저가 수입재 공세로 내수 부진을 겪고 있으며, 해외 생산거점 확보와 저탄소 공정 전환을 위한 대규모 투자 부담까지 안고 있다. 무역 장벽 등 외부 환경 악화 속에서 산업 돌파구 마련에 고심 중인 상황이다.",
     "sentiment": "negative",
     "collected_at": "2026-12-22T10:41:37+09:00",
     "importance": 4
