@@ -21596,6 +21596,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[2027 경제전망] 4% 성장 바라보는 한국 경제…장밋빛 지표 속 불확실성... - ajunews.com",
+    "link": "https://www.ajunews.com/view/20261227123945603",
+    "description": "인구 유출과 건설경기 부진이 지방 경제의 회복을 제약하는 가운데 산업별 경기 양극화가 지역 간 경제력 격차를 더욱 확대할 수 있다는 우려도 나온다. 재정 여건도 안심할 수만은 없다. 반도체발 세수 호조로 정부의...",
+    "published_at": "2026-12-27T15:26:00+09:00",
+    "cluster_id": "d287",
+    "publisher": "ajunews.com",
+    "title_clean": "[2027 경제전망] 4% 성장 바라보는 한국 경제…장밋빛 지표 속 불확실성...",
+    "summary": "2027년 한국 경제는 4% 성장을 목표로 하나, 인구 유출과 건설경기 부진으로 지방 경제 회복이 제약되고 있다. 산업별 경기 양극화로 지역 간 경제력 격차 확대와 재정 여건 악화 우려가 제기되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T15:28:01+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "포항 제조업 경기전망 소폭 개선…기업 64.3% '수비 경영' - dkilbo.com",
     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565895",
     "description": "지역 주력산업인 철강업은 국내 건설경기 회복 지연과 미국의 고율 관세, 유럽연합(EU)의 철강 수입 규제 등으로 여전히 어려움을 겪고 있다. 다만 포항제철소의 조강 생산량과 포항철강산업단지 생산액이 전년 동월...",
@@ -32311,21 +32327,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-22T11:51:16+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[WIKI 2027 경제정책] 반도체 호황에도 팍팍한 살림...정부, 내년 민생에... - wikileaks-kr.org",
-    "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196746",
-    "description": "최근 카드 매출 둔화와 건설경기 부진 등을 반영한 결과다. 문제는 경제성장과 국민들이 체감하는 경기 사이의 격차다. 올해 1~3분기 명목 국민총소득(GNI)은 지난해 같은 기간보다 487조원 늘었다. 이 가운데 기업 몫은...",
-    "published_at": "2026-12-22T11:40:00+09:00",
-    "cluster_id": "ec4c",
-    "publisher": "",
-    "title_clean": "[WIKI 2027 경제정책] 반도체 호황에도 팍팍한 살림...정부, 내년 민생에... - wikileaks-kr.org",
-    "summary": "반도체 호황에도 불구하고 카드 매출 둔화와 건설경기 부진으로 국민 체감 경기가 약화되고 있다. 경제성장률과 실제 국민 삶의 질 사이의 격차가 발생하고 있으며, 정부가 내년 민생 개선에 나설 예정이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T11:51:16+09:00",
-    "importance": 4
   }
 ]
