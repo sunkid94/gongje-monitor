@@ -21576,6 +21576,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "한국도로공사, 공정한 건설계약 앞장 - 국토일보",
+    "link": "http://www.ikld.kr/news/articleView.html?idxno=346443",
+    "description": "협약은 ▲부당특약 근절 등 공정한 계약문화 조성 ▲임금 및 하도급대금 체불 방지 ▲적정 공사기간·공사비 반영 ▲건설현장 안전 강화 ▲건설참여자 간 상생협력 지원 등 실천과제가 담겼다. 박정석 한국도로공사...",
+    "published_at": "2026-12-27T18:54:00+09:00",
+    "cluster_id": "ddd4",
+    "publisher": "국토일보",
+    "title_clean": "한국도로공사, 공정한 건설계약 앞장",
+    "summary": "한국도로공사가 건설업계와 공정한 계약문화 조성을 위한 협약을 체결했다. 부당특약 근절, 체불 방지, 적정 공사기간·공사비 반영, 안전 강화 등을 주요 실천과제로 추진한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-27T18:58:02+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32310,21 +32326,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-22T13:01:19+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "대전노동청, '건설안전 프로보노' 성과 공유... 소규모 건설현장 안전 ... - chungnamilbo.co.kr",
-    "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928376",
-    "description": "(사진제공=대전고용노동청)  대전·충청권 민간 건설안전 전문가들의 자발적인 재능기부가 소규모 건설현장의 위험요인 개선과 안전관리 역량 강화에 기여한 것으로 나타났다. 대전고용노동청이 22일 청사 대회의실에서...",
-    "published_at": "2026-12-22T12:44:00+09:00",
-    "cluster_id": "c719",
-    "publisher": "chungnamilbo.co.kr",
-    "title_clean": "대전노동청, '건설안전 프로보노' 성과 공유... 소규모 건설현장 안전 ...",
-    "summary": "대전고용노동청이 민간 건설안전 전문가들의 자발적 재능기부(프로보노) 사업의 성과를 공유했다. 소규모 건설현장의 위험요인 개선과 안전관리 역량 강화에 기여한 것으로 평가되고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T12:52:03+09:00",
-    "importance": 3
   }
 ]
