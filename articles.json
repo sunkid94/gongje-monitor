@@ -5610,6 +5610,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "반포·방배·흑석·노량진…내년 서울 핵심지 분양 잇따라 - mt.co.kr",
+    "link": "https://www.mt.co.kr/estate/2026/12/28/2026122312161384791",
+    "description": "노량진뉴타운에선 SK에코플랜트가 7구역을 1분기에, 현대건설이 4구역을 5월에, 대우건설이 5구역을 7월에 분양할 계획이다. 일반분양 예정 물량은 각각 75가구, 266가구, 284가구다. 강북권에서는 대규모 재개발...",
+    "published_at": "2026-12-28T05:00:00+09:00",
+    "cluster_id": "9bc4",
+    "publisher": "mt.co.kr",
+    "title_clean": "반포·방배·흑석·노량진…내년 서울 핵심지 분양 잇따라",
+    "summary": "내년 서울 강남권 핵심지인 노량진뉴타운에서 SK에코플랜트, 현대건설, 대우건설 등이 대규모 주택 분양을 추진한다. 625가구 규모의 순차적 분양으로 건설사들의 수주 기회가 증대될 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-28T05:08:22+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21594,20 +21610,20 @@
     "importance": 4
   },
   {
-    "keyword": "포스코이앤씨",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "포스코이앤씨, 건축사업 호조에 실적 반등…플랜트 적자 탈출은 과제 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRWlFZmVKTThwcnRCcHhONndaZW1mZGFPSHVDTEhjX3dZN0trWWJTR0RBTEVyTUM2bXMybFY5WXBHS2RTbVZFOFhSTnJBRjhTMnVkczdXZkJ0S0gy?oc=5",
-    "description": "[서울=뉴스핌] 정영희 기자 = 지난해 대규모 영업손실을 기록한 포스코이앤씨가 사업 경쟁력 강화와 재무건전성 회복에 속도를 내고 있다. 주택사업의 수익성을 개선하고 차입 부담을 줄이며 중장기 성장을 위한 기반을 다지는 모습이다.앞으로는 확보한 수주 물량을 실제 매출로",
-    "published_at": "2026-12-20T06:00:00+09:00",
-    "cluster_id": "f665",
-    "publisher": "뉴스핌",
-    "title_clean": "포스코이앤씨, 건축사업 호조에 실적 반등…플랜트 적자 탈출은 과제",
-    "summary": "포스코이앤씨가 건축사업 호조로 실적 반등을 기록하며 사업 경쟁력 강화와 재무건전성 회복에 나서고 있다. 주택사업 수익성 개선과 차입 부담 경감을 추진 중이며, 플랜트 사업의 적자 탈출이 향후 과제로 지적되고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-20T06:08:19+09:00",
-    "importance": 2
+    "title": "반도체·조선 맑고 자동차는 흐림… 수출 1조 달러 시대, 업종별 희비 - seoul.co.kr",
+    "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228030004?wlog_tag3=naver",
+    "description": "핵심 제조업 품목인 자동차(73)는 14포인트, 기계(79)는 8포인트 하락했고 비금속광물(56)은 건설경기 부진 등으로 32포인트 떨어졌다. 내년 경영 전략에 대해서는 비용 절감과 내실 다지기 등 ‘수비 경영’을 계획한...",
+    "published_at": "2026-12-28T05:03:00+09:00",
+    "cluster_id": "be41",
+    "publisher": "seoul.co.kr",
+    "title_clean": "반도체·조선 맑고 자동차는 흐림… 수출 1조 달러 시대, 업종별 희비",
+    "summary": "한국의 수출 1조 달러 시대에 반도체와 조선은 호조를 보이는 반면, 자동차와 기계는 수출 지수가 큰 폭으로 하락했다. 특히 건설경기 부진으로 비금속광물 지수가 32포인트 급락하며 업종별 명암이 갈리고 있으며, 기업들은 내년 수비 경영 전략을 추진할 계획이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T05:08:22+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설현장 안전",
@@ -32310,22 +32326,6 @@
     "title_clean": "한전, 건설현장 안전관리 2년 연속 '매우 우수'",
     "summary": "한전이 국토교통부 주관 건설현장 안전관리 평가에서 2년 연속 '매우 우수' 등급을 획득했다. 전국 280개 현장, 357명을 대상으로 153개 세부 지표를 심사한 결과이다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-22T14:01:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "화성특례시의회 도시건설위원회, 최태양 위원 '건축 업무대행 수수료 산정기준 현실화…적정한 보상체계 마련' - 경기in",
-    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1XSFZkRUd6WFBsMGtobEZibWE5d3VGSkhUVndsdjB3V1B3SUl1aV9NcWwwUXRhcVhQaE5nemlzTnA3Mm8?oc=5",
-    "description": "화성특례시의회_최태양의원_조례발의(주택관련) [경기IN=강동완 기자] 화성특례시의회 도시건설위원회 최태양 위원이 건축 관련 현장조사·검사 및 확",
-    "published_at": "2026-12-22T12:45:00+09:00",
-    "cluster_id": "af6d",
-    "publisher": "경기in",
-    "title_clean": "화성특례시의회 도시건설위원회, 최태양 위원 '건축 업무대행 수수료 산정기준 현실화…적정한 보상체계 마련'",
-    "summary": "화성특례시의회 도시건설위원회 최태양 위원이 건축 업무대행 수수료 산정기준을 현실화하고 적정한 보상체계 마련을 위한 조례를 발의했다. 건축 관련 현장조사·검사 등의 업무에 대한 수수료 기준 개선을 추진 중이다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-22T14:01:49+09:00",
     "importance": 2
   }
