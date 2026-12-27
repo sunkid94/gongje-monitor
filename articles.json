@@ -21661,6 +21661,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[노동 심판체계 개편] ② AI로 낮아진 권리구제 문턱…노봉법 사용자성... - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231551045570663",
+    "description": "건설산업의 경우 현장별로 근로계약을 체결하는 근로자가 많은 데다 건설경기 침체로 일감이 줄면서 계약 갱신 여부를 둘러싼 갈등이 발생하는 것이다. 노동권을 바라보는 의식 변화도 영향을 미친다. 해고나 계약 종료를...",
+    "published_at": "2026-12-28T06:40:00+09:00",
+    "cluster_id": "bb1b",
+    "publisher": "대한경제",
+    "title_clean": "[노동 심판체계 개편] ② AI로 낮아진 권리구제 문턱…노봉법 사용자성...",
+    "summary": "노동 심판체계 개편으로 AI 활용 등 권리구제 절차가 간소화되면서 건설업체들의 사용자성 판단이 더 엄격해질 것으로 예상된다. 현장별 근로계약, 건설경기 침체 등으로 인한 계약 갱신 분쟁 증가와 노동권 의식 변화가 맞물려 건설업계의 노무 리스크가 높아지고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T06:48:30+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "중대재해 건설",
     "category": "안전·노동",
     "is_company": false,
@@ -32315,21 +32331,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T14:16:53+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "한전, 국토부 주관 건설공사 안전관리 수준평가 2년 연속 최고 등급 달성 - 데일리안",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IOE9jWXNNT18xRTVQbVNnU3dsczl3RUY3QkNBVGxJWWxlcHdWRVNrcExHSTlMN0xNMVlQQUE5VkdpTThaemlaRTV4QkY0d1hGZzZGVWtXSQ?oc=5",
-    "description": "한국전력이 국토교통부 소관 건설현장에서 3년 연속 사망사고 0건을 기록하면서 안전관리 수준평가 최고 등급을 달성했다.한전은 국토부가 주관하는 '2026년 공공 건설공사 참여자 안전관리 수준평가'에서 2년 연속 최고 등급인 '매우 우수' 등급을 획득하며 안전 최우선 경영 성과를 입증했다고 22일 밝혔다.이번 평가는 '건설기술 진흥법'에 따라 국토부가 주관하고",
-    "published_at": "2026-12-22T14:02:00+09:00",
-    "cluster_id": "99ce",
-    "publisher": "데일리안",
-    "title_clean": "한전, 국토부 주관 건설공사 안전관리 수준평가 2년 연속 최고 등급 달성",
-    "summary": "한국전력이 국토교통부 주관 건설공사 안전관리 수준평가에서 2년 연속 최고 등급('매우 우수')을 획득했으며, 3년 연속 사망사고 0건을 기록했다. 이는 건설업계의 안전관리 수준 향상을 보여주는 긍정적 사례이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T14:16:53+09:00",
-    "importance": 3
   }
 ]
