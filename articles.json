@@ -5576,21 +5576,20 @@
     "importance": 5
   },
   {
-    "keyword": "엔지니어링공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "[단독] '4000억 자구책' 다원시스, 결국 신사옥까지 묶어 2100억 매각 - fieldnews.kr",
-    "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33486",
-    "description": "엔지니어링공제조합은 다원시스에 1조원대 보증을 섰고 지난해 1000억원을 빌려줬다. 공제조합은 다원시스가 조합원으로 보유한 출자증권을 담보로 잡고 있는 것으로 알려졌다. 인수구조에는 이 출자증권을...",
-    "published_at": "2026-11-27T16:14:00+09:00",
-    "cluster_id": "bc05",
-    "publisher": "fieldnews.kr",
-    "title_clean": "[단독] '4000억 자구책' 다원시스, 결국 신사옥까지 묶어 2100억 매각",
-    "summary": "전력전자 기업 다원시스가 회생절차 중 과천 신사옥을 포함한 일괄 매각으로 2100억원에 인수될 예정이다. 납품 지연과 자본잠식으로 경영난을 겪던 회사는 엔지니어링공제조합으로부터 1조원대 보증과 1000억원 차입을 받은 상태다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-27T16:32:53+09:00",
-    "event_label": "엔지니어링공제조합 보증·대출 기업 다원시스 회생절차 진행 중 일괄 매각 추진",
-    "importance": 7
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "IPARK현대산업개발, 강변강서 재건축 잡았다…자이에스앤디 72표 차로 꺾... - news.mtn.co.kr",
+    "link": "https://news.mtn.co.kr/article/2026122714434670292",
+    "description": "27일 열린 강변강서아파트 재건축 시공사 선정 총회에서 IPARK현대산업개발 임직원들이 감사인사를 하고 있다./사진=윤하늘 기자“용산구 경험을 바탕으로 신속하고 빠른 사업 추진을 이뤄내겠습니다.”...",
+    "published_at": "2026-12-27T16:40:00+09:00",
+    "cluster_id": "989e",
+    "publisher": "news.mtn.co.kr",
+    "title_clean": "IPARK현대산업개발, 강변강서 재건축 잡았다…자이에스앤디 72표 차로 꺾...",
+    "summary": "IPARK현대산업개발이 강변강서아파트 재건축 시공사 선정 총회에서 자이에스앤디를 72표 차로 누르고 낙찰됐다. 용산구 경험을 바탕으로 신속한 사업 추진을 약속했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-27T16:42:58+09:00",
+    "importance": 2
   },
   {
     "keyword": "포스코이앤씨",
@@ -21574,22 +21573,6 @@
     "summary": "경기도가 현대건설, 대우건설, GS건설 등 대형건설사 26곳과 협력하여 도내 건설업체의 민간 건설시장 진입 기회를 확대한다. 이는 지역 건설업체의 수주 활동 증진과 시장 진입 기회 확대를 목표로 한다.",
     "sentiment": "positive",
     "collected_at": "2026-12-19T10:01:06+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 파푸아 LNG 중앙가스처리시설 EPSCC 본계약 체결 - seoultimes.news",
-    "link": "https://www.seoultimes.news/news/article.html?no=2000103752",
-    "description": "기자] 대우건설은 파푸아뉴기니 LNG 프로젝트의 대표 사업주인 엑슨모빌(현지법인 MOBIL PNG Gas Holdings Pty Ltd.)과 'The Central Processing Facility(CPF) and Wellpads of the Papua LNG Project'의 EPSCC 계약을 체결했다고 18일...",
-    "published_at": "2026-12-19T09:40:00+09:00",
-    "cluster_id": "f74d",
-    "publisher": "seoultimes.news",
-    "title_clean": "대우건설, 파푸아 LNG 중앙가스처리시설 EPSCC 본계약 체결",
-    "summary": "대우건설이 파푸아뉴기니 LNG 프로젝트에서 엑슨모빌과 중앙가스처리시설(CPF) 및 웰패드 EPSCC 본계약을 체결했다. 이는 대우건설의 해외 대형 플랜트 수주로 건설업계의 긍정적 신호이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-19T09:51:07+09:00",
     "importance": 2
   },
   {
