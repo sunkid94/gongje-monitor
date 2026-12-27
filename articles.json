@@ -5610,6 +5610,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[이번주 재개발ㆍ재건축] 광주 신가동 재개발 시공사 선정 - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612270828189130836",
+    "description": "조합은 DL이앤씨, 롯데건설, GS건설, SK에코플랜트, BS한양 등 5개 건설사로 구성된 사업단과 계약 해지 협의를 진행 중이다. 입찰=주요 입찰 일정으로는 부산 연제구 연산11구역 재개발 3차 입찰이 28일 마감할...",
+    "published_at": "2026-12-28T05:20:00+09:00",
+    "cluster_id": "14ac",
+    "publisher": "대한경제",
+    "title_clean": "[이번주 재개발ㆍ재건축] 광주 신가동 재개발 시공사 선정",
+    "summary": "광주 신가동 재개발 사업에서 기존 5개 건설사 사업단(DL이앤씨, 롯데건설, GS건설, SK에코플랜트, BS한양)과의 계약 해지 협의가 진행 중이며, 부산 연제구 등 주요 재개발 사업의 입찰이 진행 중이다. 재개발 프로젝트의 시공사 변경 및 재입찰은 건설시장의 기존 계약 재조정 단계를 반영한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-28T05:28:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21592,22 +21608,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-20T08:08:28+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "송치영 포스코이앤씨 위기 수습하다 도시정비 선두권서 이탈, 목동·분당... - businesspost.co.kr",
-    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454644",
-    "description": "12월9일 열린 현장설명회에는 GS건설과 대우건설 등 건설사 5곳이 참석했다. 양지마을과 더시범, 샛별마을 등 나머지 선도지구에서는 아직 시공사가 정해지지 않았다. 포스코이앤씨 관계자는 \"목동에서는 1단지와...",
-    "published_at": "2026-12-20T06:02:00+09:00",
-    "cluster_id": "1d16",
-    "publisher": "businesspost.co.kr",
-    "title_clean": "송치영 포스코이앤씨 위기 수습하다 도시정비 선두권서 이탈, 목동·분당...",
-    "summary": "포스코이앤씨가 도시정비 사업에서 위기를 겪으며 목동, 분당 등 선도지구에서 이탈하고 있다. GS건설, 대우건설 등 다른 건설사들이 참여하면서 시공사 선정이 진행 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-20T06:08:19+09:00",
-    "importance": 4
   },
   {
     "keyword": "건설경기",
