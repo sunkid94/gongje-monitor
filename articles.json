@@ -21596,6 +21596,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "대한상의 “제조기업 10곳 중 7곳 내년 수비ㆍ비상 경영” - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271019039700852",
+    "description": "비금속광물(56)은 겨울철 비수기와 건설경기 부진이 겹쳐 32p 하락해 주요 업종 가운데 가장 낮았다. 의료ㆍ정밀(82)은 26p, 식음료(72)는 13p 내렸다. 기계(79), 섬유(73), 정유ㆍ석유화학(72), 철강(69)도 전분기보다...",
+    "published_at": "2026-12-27T12:20:00+09:00",
+    "cluster_id": "cc26",
+    "publisher": "대한경제",
+    "title_clean": "대한상의 “제조기업 10곳 중 7곳 내년 수비ㆍ비상 경영”",
+    "summary": "대한상의 조사에 따르면 제조기업 10곳 중 7곳이 내년에 수비·비상 경영을 계획 중이다. 비금속광물, 의료·정밀, 식음료 등 주요 업종의 경기 전망지수가 전분기 대비 대폭 하락했으며, 건설경기 부진과 비수기가 복합적으로 작용하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T12:22:50+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "반도체 경기전망 또 최고치…내년 1분기 제조업 BSI는 79로 하락 - edaily.co.kr",
     "link": "https://www.edaily.co.kr/News/Read?newsId=01489126645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "description": "반면 비금속광물은 겨울철 비수기와 건설경기 부진이 겹치면서 32포인트 하락한 56으로 주요 업종 중 가장 낮았다. 자동차는 판매 둔화에 따른 발주 감소로 14포인트 내린 73, 식음료는 소비 위축과 원재료 조달 부담에...",
@@ -32311,21 +32327,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T11:01:25+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "건설현장 안전, 시공사 책임만?…공사비·공기 쥔 발주처 역할 주목 - news.tf.co.kr",
-    "link": "https://news.tf.co.kr/read/economy/2404149.htm",
-    "description": "공공 건설공사 안전관리 최하위 20곳 중 11곳이 발주청 무리한 공기 단축에 사고 위험…발주 단계서 예방 필요 정부가 건설현장 사망사고 예방을 위해 안전관리를 강화하는 가운데 공사기간과 공사비를 결정하는...",
-    "published_at": "2026-12-22T10:56:00+09:00",
-    "cluster_id": "a429",
-    "publisher": "news.tf.co.kr",
-    "title_clean": "건설현장 안전, 시공사 책임만?…공사비·공기 쥔 발주처 역할 주목",
-    "summary": "공공 건설공사 안전사고의 원인으로 발주청의 무리한 공기 단축이 지적되고 있으며, 정부가 안전관리 강화에 나서고 있다. 시공사뿐 아니라 공사비와 공기를 결정하는 발주처의 책임과 역할이 주목받고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T11:01:25+09:00",
-    "importance": 4
   }
 ]
