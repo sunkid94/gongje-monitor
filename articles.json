@@ -21661,6 +21661,38 @@
     "importance": 2
   },
   {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "(37) 2026년 달라진 제도 - 기계설비신문",
+    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53433",
+    "description": "2026년 노동·산업안전제도는 근로자 참여 확대, 안전보건관리 현황 공개, 재해 원인조사와 감독 강화라는 방향으로 변화했다. 한 해를 마무리하는 지금, 기업은 이러한 제도가 자신의 사업장에 제대로 반영됐는지 점검할 필요가 있다.3월 10일부터 이른바 노란봉투법으로 불리는 개정 노동조합법이 시행됐다. 근로계약의 당사자가 아니더라도 근로조건을 실질적이고 구체적으로 지배·결정할 수 있는 지위에 있다면 그 범위에서 사용자로 인정될 수 있다. 6월 1일부터는 산업안전보건법상 위험성평가에 관한 근로자 참여와 평가 결과 공유 의무 등이 강화됐다",
+    "published_at": "2026-12-28T05:30:00+09:00",
+    "cluster_id": "10c5",
+    "publisher": "기계설비신문",
+    "title_clean": "(37) 2026년 달라진 제도",
+    "summary": "2026년 노동·산업안전제도가 근로자 참여 확대, 안전보건관리 현황 공개, 재해 원인조사 강화 방향으로 개편되었다. 위험성평가 의무화, 안전보건 현황 공시제, 산업재해 조사 대상 확대 등으로 기업의 규제 준수 부담과 감시 강화가 예상된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T06:12:09+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "(37) 2027년 노동법 변화의 핵심 - 기계설비신문",
+    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53431",
+    "description": "고용노동부와 안전보건공단은 지난 12월 14일 ‘2027 제도 개편을 반영한 위험성평가 안내서’를 배포했습니다. 3년 만에 전면 개정된 안내서로, 내년도 기업이 준비해야 할 노동관계법령 변화 중 가장 주목해야 할 사항이라고 생각합니다.2013년 도입된 위험성평가 제도는 그동안 직접적인 과태료 규정이 없었으나, 2027년 1월 1일부터 상시근로자 50인 이상 사업장과 공사금액 50억원 이상 건설현장에 과태료가 부과됩니다. 그 미만의 사업장은 2028년 1월 1일부터 적용됩니다.위험성평가 미실시의 경우 1차 위반 500만원, 2차 위반",
+    "published_at": "2026-12-28T05:30:00+09:00",
+    "cluster_id": "13c2",
+    "publisher": "기계설비신문",
+    "title_clean": "(37) 2027년 노동법 변화의 핵심",
+    "summary": "2027년 1월 1일부터 위험성평가 미실시에 대한 과태료 제도가 시행된다. 상시근로자 50인 이상 사업장과 공사금액 50억원 이상 건설현장에 먼저 적용되며, 1차 위반 500만원부터 과태료가 부과된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T06:12:09+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32299,37 +32331,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T14:16:53+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대한건설협회 대전시회, 지역 장애인 위해 1,100만원 기탁 - nbn 시사경제",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ1o2VlhHVm9uQURHbHl6YmpNMXNITTIzUzczRHpna1ktVEZFNENiZFR0ekQzT1owS2Nhbm9VZ0lSd2lIc1IyUUVIT1RSRFJ6eGgtTEVhWGtPQTVSdV9XZGp3TWY4dnZyMXc?oc=5",
-    "description": "[nbn시사경제] 신동익 기자대한건설협회 대전광역시회가 지역 내 장애인 복지 증진을 위해 대전시에 성금 1,100만 원을 기탁했다. 대전시는 22일 시청 응접실에서 최문규 대한건설협회 대전시회장 등이 참석한 가운데 기탁식을 가졌다고 밝혔다.이번에 전달된 성금은 대전사회복지공동모금회를 통해 관내 장애인 관련 단체 세 곳에 지정 기탁 방식으로 전달될 예정이다. 협회는 어려운 건설 경기 여건 속에서도 지역사회를 위한 나눔 활동을 꾸준히 이어오고 있는 것으로 전해졌다.기탁식에 참석한 허태정 대전시장은 어려운 상황에서도 나눔을 실천한 협회",
-    "published_at": "2026-12-22T14:03:57+09:00",
-    "cluster_id": "e895",
-    "publisher": "nbn 시사경제",
-    "title_clean": "대한건설협회 대전시회, 지역 장애인 위해 1,100만원 기탁",
-    "summary": "대한건설협회 대전시회가 지역 장애인 복지 증진을 위해 1,100만원을 기탁했다. 어려운 건설 경기 여건 속에서도 지역사회 나눔 활동을 지속하고 있는 것으로 전해졌다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-22T14:16:53+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "경북개발공사, 청도 건설현장서 한파 안전 집중 점검 - CNB뉴스",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1USVRGM3J1STdZSzRFZC1SYkpEQUduNi1Yc2lYa2t1ZlQ4WnpJNGxZUkJWcHVVSEVLczJKOEQ5ZTU1aEVkdEJseVhUc3lkYWMtVlZmd0U3dUdwM0FxTUhyN0JxVmdSNmZjSDRF?oc=5",
-    "description": "경북개발공사가 지난 18일 청도 청려도원 지역활력타운 조성사업 현장에서 ‘동절기 건설현장 합동 안전점검 및 한파예방 캠페인’을 벌였다.공사 안전경영실과 현장 관계",
-    "published_at": "2026-12-22T14:04:17+09:00",
-    "cluster_id": "c950",
-    "publisher": "CNB뉴스",
-    "title_clean": "경북개발공사, 청도 건설현장서 한파 안전 집중 점검",
-    "summary": "경북개발공사가 청도 건설현장에서 동절기 안전점검 및 한파예방 캠페인을 실시했다. 건설현장의 안전관리 강화를 위한 합동점검 활동이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-22T14:16:53+09:00",
-    "importance": 2
   }
 ]
