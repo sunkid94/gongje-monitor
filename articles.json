@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "하도급률 82% 미달에도 심사 없이 통과…시흥시 공사현장 ‘기본’이 무... - betanews.net",
+    "link": "https://www.betanews.net/article/view/beta202612270023",
+    "description": "'건설산업기본법'상 하도급률이 82%에 미달하면 하도급계약심사위원회의 적정성 심사를 거쳐야 하지만, 최초 계약(80.47%)과 변경 계약(81.16%) 모두 기준에 못 미쳤는데도 심사는 이뤄지지 않았다. 저가 하도급을 걸러내기...",
+    "published_at": "2026-12-27T14:18:00+09:00",
+    "cluster_id": "4fba",
+    "publisher": "betanews.net",
+    "title_clean": "하도급률 82% 미달에도 심사 없이 통과…시흥시 공사현장 ‘기본’이 무...",
+    "summary": "시흥시 공사현장에서 하도급률이 기준(82%) 미달에도 불구하고 적정성 심사 없이 계약이 통과된 적법성 위반 사례가 적발됐다. 건설산업기본법상 의무 절차가 제대로 이행되지 않아 저가 하도급 관행이 적법성 검증 없이 진행된 것으로 보인다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T14:22:56+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32311,21 +32327,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-22T11:26:11+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "청년안심주택 올해 첫 사업 승인…건대입구역에 151가구 조성 - news1.kr",
-    "link": "https://www.news1.kr/realestate/general/6394652",
-    "description": "청년안심주택 승인은 건설경기 침체와 공사비·금융비용 상승으로 한동안 중단됐다. 서울시는 공공기여율을 낮추고 전체 가구 수의 30% 이내에서 분양을 허용하는 등 제도를 손질했다. 금융지원도 확대했다. 공급...",
-    "published_at": "2026-12-22T11:15:00+09:00",
-    "cluster_id": "0f37",
-    "publisher": "news1.kr",
-    "title_clean": "청년안심주택 올해 첫 사업 승인…건대입구역에 151가구 조성",
-    "summary": "서울시가 청년안심주택 사업을 올해 처음 승인하며 건대입구역에 151가구를 조성한다. 공공기여율 인하와 분양 허용, 금융지원 확대 등 제도를 개선해 건설경기 침체 극복을 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T11:26:11+09:00",
-    "importance": 2
   }
 ]
