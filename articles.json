@@ -21610,6 +21610,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "충남 아산, 농업기계 안전교육·수리 지원…안전한 영농환경 조성 - 충청매일",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9td3JuVS1rYy1iSE4wbHpjX2piVlhJNG82TlU3dFhOVzdJUWlhQjNxXzgzaXlnWnpEdExfWmljUEsya2lHRHJvSVVnc09LbDBIcHAtWS0zczMtYXVRVk5uQXRqNUMwVUoyQkE?oc=5",
+    "description": "충남 아산시가 농업기계 안전교육부터 면허 취득, 수리비 지원까지 농업인의 안전과 영농 부담 완화를 위한 맞춤형 지원을 펼쳤다. 아산시는 2026년 한 해 동안 농업인의 안전한 농업기계 사용과 농작업 효율 향상을 위해 농업기계 안전교육, 소형건설기계 조종사면허 취득 교육, 농업기계 수리",
+    "published_at": "2026-12-27T14:40:13+09:00",
+    "cluster_id": "5f22",
+    "publisher": "충청매일",
+    "title_clean": "충남 아산, 농업기계 안전교육·수리 지원…안전한 영농환경 조성",
+    "summary": "충남 아산시가 농업인을 위해 농업기계 안전교육, 소형건설기계 조종사면허 취득 교육, 농업기계 수리비 지원 등 맞춤형 지원을 2026년에 추진한다. 이는 농업인의 안전한 기계 사용과 영농 부담 완화를 목표로 한다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-28T03:38:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32310,22 +32326,6 @@
     "title_clean": "화성특례시의회 도시건설위원회, 최태양 위원 '건축 업무대행 수수료 산정기준 현실화…적정한 보상체계 마련'",
     "summary": "화성특례시의회 도시건설위원회 최태양 위원이 건축 업무대행 수수료 산정기준을 현실화하고 적정한 보상체계 마련을 위한 조례를 발의했다. 건축 관련 현장조사·검사 등의 업무에 대한 수수료 기준 개선을 추진 중이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-22T14:01:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한전, 건설안전 수준평가 2년 연속 ‘매우 우수’… 3년 무사망 성과 - 에너지코리아뉴스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MbWdTUjJSRjVBQks0ZGxaOE84UmJjMTA3RHpVWTdqTUFRdlBjQkFuYTNxTl9ueVdQaHpSQTRmMm90RTFKQTBYcFdsemJPRUhpN0NXZktkUnlxSmFGR3pSU0JHNEgtSUFGUUpQeHdGUTM?oc=5",
-    "description": "한국전력이 국토교통부 주관 건설안전 평가에서 최고 등급을 지키며 현장 통제 강화 효과를 입증했다. 기동점검 조직 확충과 협력사 지원이 맞물리며 경영평가 반영 지표",
-    "published_at": "2026-12-22T13:35:00+09:00",
-    "cluster_id": "a7f4",
-    "publisher": "에너지코리아뉴스",
-    "title_clean": "한전, 건설안전 수준평가 2년 연속 ‘매우 우수’… 3년 무사망 성과",
-    "summary": "한국전력이 국토교통부 건설안전 평가에서 2년 연속 최고 등급을 획득하고 3년 무사망 성과를 달성했다. 기동점검 조직 확충과 협력사 지원으로 현장 안전관리 수준을 강화한 결과로 평가된다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-22T14:01:49+09:00",
     "importance": 2
   }
