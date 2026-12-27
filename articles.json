@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "제조사 62.4% 내년 수비 경영…반도체 58.5%는 공격 경영 - joongangenews.com",
+    "link": "https://www.joongangenews.com/news/articleView.html?idxno=573632",
+    "description": "겨울철 비수기에 건설경기 부진까지 겹쳐 32포인트 떨어진 56에 그쳤다. 의료·정밀은 국내외 수요가 부진한 탓에 26포인트 내린 82로 밀렸다. 판매 둔화로 발주가 줄어든 자동차(73)와 소비 위축에 원재료 조달 부담까지...",
+    "published_at": "2026-12-27T14:24:00+09:00",
+    "cluster_id": "8965",
+    "publisher": "joongangenews.com",
+    "title_clean": "제조사 62.4% 내년 수비 경영…반도체 58.5%는 공격 경영",
+    "summary": "제조업체 62.4%가 내년 수비 경영을 계획하는 가운데, 건설경기 부진과 비수기가 겹쳐 경기 지수가 56으로 하락했다. 의료·정밀, 자동차 등 주요 산업에서 수요 부진과 원재료 조달 부담이 심화되고 있는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T14:28:07+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32311,21 +32327,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T11:31:41+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "반도체 호황에도 민생은 '냉랭'…정부, 내년 50조 투입 - mstoday.co.kr",
-    "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200869",
-    "description": "정부는 건설경기 부진과 지방 소비 위축, 골목상권 침체 등이 내수 회복을 제약하는 요인으로 보고 있다. 내년 민간소비 증가율은 올해 1.7%에서 2.3%로 높아질 것으로 전망했다. 소비자물가 상승률은 올해 2.7%에서...",
-    "published_at": "2026-12-22T11:20:00+09:00",
-    "cluster_id": "ac8c",
-    "publisher": "mstoday.co.kr",
-    "title_clean": "반도체 호황에도 민생은 '냉랭'…정부, 내년 50조 투입",
-    "summary": "반도체 산업 호황에도 불구하고 건설경기 부진, 지방 소비 위축 등으로 민생 경기가 냉랭한 상황이다. 정부는 내수 회복을 위해 내년 50조원을 투입하고 민간소비 증가율을 2.3%로 전망하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T11:26:11+09:00",
-    "importance": 4
   }
 ]
