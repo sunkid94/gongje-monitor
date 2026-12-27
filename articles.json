@@ -21576,6 +21576,22 @@
     "importance": 2
   },
   {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "광주공고 재학생 80명, 산업기사 자격 취득 - jndn.com",
+    "link": "http://www.jndn.com/article.php?aid=1798363160445661011",
+    "description": "이번 시험에서 광주공고는 자동화기계과·발전설비과·AI반도체과·건축인테리어과·스마트건설과 등 5개 학과 학생 88명이 응시해 80명이 합격하며 90.9%의 합격률을 기록했다. 특히 자동화기계과·발전설비과...",
+    "published_at": "2026-12-27T18:22:00+09:00",
+    "cluster_id": "5689",
+    "publisher": "jndn.com",
+    "title_clean": "광주공고 재학생 80명, 산업기사 자격 취득",
+    "summary": "광주공고 5개 학과 88명이 산업기사 자격시험에 응시해 80명이 합격, 90.9%의 높은 합격률을 기록했다. 자동화기계과, 발전설비과, AI반도체과, 건축인테리어과, 스마트건설과 등 기계·건설·에너지 관련 학과에서 우수한 성과를 달성했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-27T18:27:58+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32310,21 +32326,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-22T12:52:03+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "멈췄던 청년안심주택 다시 시동… 서울시, 공공기여 부담 3분의 1 줄여 ... - newscj.com",
-    "link": "https://www.newscj.com/news/articleView.html?idxno=3459528",
-    "description": "그러나 최근 건설경기 침체와 건축자재 가격 및 인건비 상승, 부동산 프로젝트파이낸싱(PF) 시장 위축 등으로 민간사업자의 사업 추진 여건이 악화됐다. 일반 분양주택과 달리 임대료와 임대 의무기간 등에 제약을 받는...",
-    "published_at": "2026-12-22T12:38:00+09:00",
-    "cluster_id": "2e67",
-    "publisher": "newscj.com",
-    "title_clean": "멈췄던 청년안심주택 다시 시동… 서울시, 공공기여 부담 3분의 1 줄여 ...",
-    "summary": "서울시가 건설경기 침체와 PF 시장 위축으로 중단됐던 청년안심주택 사업을 재개하기 위해 민간사업자의 공공기여 부담을 3분의 1 수준으로 완화하기로 결정했다. 이는 악화된 사업 추진 여건을 개선하기 위한 규제 완화 조치다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T12:46:15+09:00",
-    "importance": 2
   }
 ]
