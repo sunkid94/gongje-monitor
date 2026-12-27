@@ -5576,6 +5576,22 @@
     "importance": 5
   },
   {
+    "keyword": "롯데건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "10대 건설사 분양 목표 3분의 2도 못 채웠다…GS건설만 초과 달성 - 아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tX3NQal8td1FSU21nbXBpcEhIRDFzY3RnUWdHaWNxaUxDZVczTXVFU21QcDMwUVF3UmxmU0lIbFFiQ29mOWw2QVB4RG9IWUhFZmtucm0zVGVjZw?oc=5",
+    "description": "올해 10대 건설사의 아파트 분양 물량이 당초 계획의 3분의 2 수준에 그친 것으로 나타났다. 공사비 상승과 정비사업 규제 등이 맞물리면서 분양 일정이 내년으로 ...",
+    "published_at": "2026-12-27T10:45:01+09:00",
+    "cluster_id": "da9e",
+    "publisher": "아주경제",
+    "title_clean": "10대 건설사 분양 목표 3분의 2도 못 채웠다…GS건설만 초과 달성",
+    "summary": "올해 10대 건설사의 아파트 분양 실적이 목표의 3분의 2 수준에 불과한 것으로 나타났다. 공사비 상승과 정비사업 규제 강화로 분양 일정이 지연되었으며, GS건설만 목표를 초과 달성했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T18:38:07+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21560,20 +21576,20 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "[연말결산] 현대건설 사상 첫 15조 돌파…5개 건설사 도시정비 수주 50조 넘었다 - 에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWjZkTjVBekY3NllLSDcySWVhb0t1NUNYcDdXcXphQU91TlFUQUJzTjdWa2J2U2hJUGo2NmtuYmlmalJfUG5DWjRPOEpDcnJNVjZUM2UzU0M5T2s?oc=5",
-    "description": "올해 도시정비사업 수주 시장이 역대 최대 규모로 커졌다. 현대건설은 국내 건설사 가운데 처음으로 연간 수주액 15조원을 넘어섰고, 삼성물산 건설부문은 12조원대를 확보했다. GS건..",
-    "published_at": "2026-12-19T09:00:00+09:00",
-    "cluster_id": "45f2",
-    "publisher": "에너지경제신문",
-    "title_clean": "[연말결산] 현대건설 사상 첫 15조 돌파…5개 건설사 도시정비 수주 50조 넘었다",
-    "summary": "2024년 도시정비사업 수주 시장이 역대 최대 규모로 성장했으며, 현대건설이 국내 건설사 최초로 연간 수주액 15조원을 돌파했다. 상위 5개 건설사의 도시정비 수주액이 50조원을 넘어 건설업계의 호황을 반영하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-19T20:23:52+09:00",
-    "importance": 2
+    "title": "전국 건설공사 계약액 28% 늘었지만…경북은 7.4% 감소 - kyongbuk.co.kr",
+    "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095705",
+    "description": "특히 경북은 현장 소재지 기준과 본사 소재지 기준 계약액 모두 줄어 지역 건설경기 회복세가 전국적인 흐름에 미치지 못한 것으로 나타났다. 27일 국토교통부가 발표한 '2026년 3분기 건설공사 계약액'에...",
+    "published_at": "2026-12-27T18:34:00+09:00",
+    "cluster_id": "abda",
+    "publisher": "kyongbuk.co.kr",
+    "title_clean": "전국 건설공사 계약액 28% 늘었지만…경북은 7.4% 감소",
+    "summary": "전국 건설공사 계약액이 28% 증가한 가운데 경북지역은 7.4% 감소하여 지역별 경기 회복에 편차가 발생했다. 경북은 현장 소재지 기준과 본사 소재지 기준 모두에서 계약액이 줄어 지역 건설경기가 전국적 흐름에 뒤쳐진 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-27T18:38:07+09:00",
+    "importance": 4
   },
   {
     "keyword": "스마트건설",
@@ -32308,22 +32324,6 @@
     "title_clean": "대전노동청, '건설안전 프로보노' 성과 공유... 소규모 건설현장 안전 ...",
     "summary": "대전고용노동청이 민간 건설안전 전문가들의 자발적 재능기부(프로보노) 사업의 성과를 공유했다. 소규모 건설현장의 위험요인 개선과 안전관리 역량 강화에 기여한 것으로 평가되고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-22T12:52:03+09:00",
-    "importance": 3
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "대전노동청, ‘건설안전 프로보노’ 성과 공유... 소규모 건설현장 안전 강화 - 충남일보",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KNGV1U2VWenBYYmQwTngxZVR0TVB1WUVGYXVjNEtCM0cyY1hKOExITHluazJoZV9TbUVCeFliMWpGNHhCeW8zc1BvUDJoQm5MTUoxNUlBVzF0N29jVXU2LWFqdzJpU2tCak5SbW9LZFgwTWs?oc=5",
-    "description": "[충남일보 이승우 기자] 대전·충청권 민간 건설안전 전문가들의 자발적인 재능기부가 소규모 건설현장의 위험요인 개선과 안전관리 역량 강화에 기여한 것으로 나타났다.대전고용노동청이 22일 청사 대회의실에서 ‘2026년 건설안전 프로보노’ 활동을 마무리하고 현장 점검 우수사례를 공유하는 자리를 마련했다.건설안전 프로보노는 소규모 건설현장의 산업재해 예방을 위해 대전·충청·세종지역 안전관리자 협의체와 건설재해예방전문지도기관 소속 민간 전문가 167명이 참여한 재능기부 활동으로 지난 9월부터 약 3개월간 진행됐다.활동 기간 보호구 미착용 등",
-    "published_at": "2026-12-22T12:43:07+09:00",
-    "cluster_id": "c719",
-    "publisher": "충남일보",
-    "title_clean": "대전노동청, ‘건설안전 프로보노’ 성과 공유... 소규모 건설현장 안전 강화",
-    "summary": "대전노동청이 민간 건설안전 전문가 167명이 참여한 '건설안전 프로보노' 재능기부 활동의 성과를 공유했다. 소규모 건설현장의 산업재해 예방과 안전관리 역량 강화에 기여한 것으로 평가되며, 약 3개월간 보호구 미착용 등 위험요인 개선에 집중했다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-22T12:52:03+09:00",
     "importance": 3
   }
