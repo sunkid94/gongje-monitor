@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[AI로 읽는 노동신문] 12월 29일(화) - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bEhZU3ZVTGxqRnZwWkI4SU03ekVXbWRaSU1EMlU0M3NSZ2F5YjNkSFRYY3ZPbTNDX0ZaNWt4ZEllNkMwS05GYzh4TWY0bFBQMEVEYlJIMGZ6cU1G?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bEhZU3ZVTGxqRnZwWkI4SU03ekVXbWRaSU1EMlU0M3NSZ2F5YjNkSFRYY3ZPbTNDX0ZaNWt4ZEllNkMwS05GYzh4TWY0bFBQMEVEYlJIMGZ6cU1G?oc=5\" target=\"_blank\">[AI로 읽는 노동신문] 12월 29일(화)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+    "published_at": "2026-12-29T06:43:00+09:00",
+    "cluster_id": "26d7",
+    "publisher": "뉴스핌",
+    "title_clean": "[AI로 읽는 노동신문] 12월 29일(화)",
+    "summary": "[AI로 읽는 노동신문] 12월 29일(화) 뉴스핌",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-29T06:48:49+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32322,22 +32338,6 @@
     "summary": "대한전문건설협회 부산시회가 국회의원과 시의원과 간담회를 개최하여 건설경기 침체로 인한 지역 전문건설업계의 어려움을 호소했다. 공정한 건설환경 조성, 전문공사 발주 활성화, 지역 대형국책사업 참여 확대 등을 건의하며 업계 개선을 촉구했다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-23T15:56:06+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "고양시, 2027년 지역건설업계 활성화 총력… 관급공사 분할발주·민간사... - breaknews.com",
-    "link": "http://www.breaknews.com/1263299",
-    "description": "고양특례시가 침체된 지역 건설경기 회복과 지역업체의 경쟁력 강화를 위해 관급공사 분할발주 검토와 대규모 개발사업 참여 확대 등 실질적인 지원책 마련에...",
-    "published_at": "2026-12-23T15:40:00+09:00",
-    "cluster_id": "d39f",
-    "publisher": "breaknews.com",
-    "title_clean": "고양시, 2027년 지역건설업계 활성화 총력… 관급공사 분할발주·민간사...",
-    "summary": "고양특례시가 침체된 지역 건설경기 회복을 위해 관급공사 분할발주 검토, 대규모 개발사업 참여 확대 등 지역 건설업체 지원책을 추진 중이다. 이는 지역업계의 경쟁력 강화와 수주 기회 확대를 목표로 한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T15:54:25+09:00",
     "importance": 2
   }
 ]
