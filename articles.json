@@ -5797,6 +5797,22 @@
     "importance": 5
   },
   {
+    "keyword": "포스코이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "['26 격랑] 반복되는 건설사 중대재해...반복 막으려면 - news.tf.co.kr",
+    "link": "https://news.tf.co.kr/read/economy/2405000.htm",
+    "description": "현대건설과 포스코이앤씨가 각각 6건으로 가장 많았으며 현대엔지니어링과 HJ중공업도 각각 3건을 보고했다. 해당 집계에는 협력업체 관련 사고와 중대재해 여부가 최종 확정되지 않은 사례도 포함됐다. 같은 공사...",
+    "published_at": "2026-12-29T00:01:00+09:00",
+    "cluster_id": "caf2",
+    "publisher": "news.tf.co.kr",
+    "title_clean": "['26 격랑] 반복되는 건설사 중대재해...반복 막으려면",
+    "summary": "현대건설, 포스코이앤씨 등 주요 건설사들에서 반복적인 중대재해가 발생하고 있으며, 현대건설과 포스코이앤씨가 각각 6건으로 가장 많은 사고를 보고했다. 건설업계의 안전관리 체계 강화가 시급한 상황으로 지적되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T00:09:06+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21779,22 +21795,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-21T16:00:13+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감 - 한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZDQwMHFNeER2dlp2V3phd0lQTWhZdHlKZlAxRWhHenB5eVVxdEliVUlrS3JNRjhVRERiaGVpZk9JdEpobTdvWGl6WkMwaGx3T3lHOFQzbE51QQ?oc=5",
-    "description": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감, 21일, 2.98% 상승한 5만1900원에 마감 \"가스터빈 수주물량, 2034년 110기로 확대\"",
-    "published_at": "2026-12-21T15:49:26+09:00",
-    "cluster_id": "cc9a",
-    "publisher": "한국경제",
-    "title_clean": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감",
-    "summary": "두산에너빌리티가 가스·증기터빈 수주 가능성으로 4거래일 연속 상승하며 주가가 2.98% 올라 5만1900원에 마감했다. 2034년까지 가스터빈 수주물량이 110기로 확대될 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T16:00:13+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설 노동",
