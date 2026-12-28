@@ -21695,6 +21695,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "이천시, 농업·건설 현장 안전망 강화…재해 대비부터 부실시공 예방까지 - 중도일보",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1LWVKeHp2a2hyQzN5c25GYjdlYWxaQmJ1Nm9BaG1VcXVNN2drc0JyXy13dU5qNjRhQnBUeDBRZTl3QmJZNTRoVEhtalRyckxqUUJ0YWs4c1pNX2FVUE8yQXJVR0VYOFlJbU1GUw?oc=5",
+    "description": "이천시가 농업 현장의 재해 대응력을 높이는 한편 겨울철 건설현장의 품질과 안전관리에도 행정력을 집중하고 있다. 농업인에게는 보험을 통한 경제적 위험 분산을 지원하고, 공공 체육시설..",
+    "published_at": "2026-12-28T12:14:01+09:00",
+    "cluster_id": "6f43",
+    "publisher": "중도일보",
+    "title_clean": "이천시, 농업·건설 현장 안전망 강화…재해 대비부터 부실시공 예방까지",
+    "summary": "이천시가 농업 현장 재해 대응과 겨울철 건설현장 안전관리를 강화하는 행정 정책을 추진 중이다. 건설현장에 대한 품질·안전관리 감시 강화는 부실시공 예방을 목표로 하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T12:24:37+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32317,21 +32333,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T18:02:20+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "현대건설, GTX-A 삼성역 부실시공 후폭풍…손해배상·영업정지 부담 - goodkyung.com",
-    "link": "https://www.goodkyung.com/news/articleView.html?idxno=294748",
-    "description": "영업정지는 건설산업기본법에 따른 별도의 행정처분이다. 건설산업기본법 시행령은 고의나 과실에 따른 부실시공으로 시설물의 구조 안전에 지장을 초래한 경우 영업정지 6개월, 주요 구조부를 설계 기준에 미달하게...",
-    "published_at": "2026-12-22T17:38:00+09:00",
-    "cluster_id": "c817",
-    "publisher": "goodkyung.com",
-    "title_clean": "현대건설, GTX-A 삼성역 부실시공 후폭풍…손해배상·영업정지 부담",
-    "summary": "현대건설이 GTX-A 삼성역 부실시공으로 인해 손해배상 소송과 건설산업기본법에 따른 영업정지 행정처분에 직면했다. 구조 안전에 지장을 초래한 부실시공은 최대 6개월 영업정지 등 엄격한 처벌 대상이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T17:53:50+09:00",
-    "importance": 4
   }
 ]
