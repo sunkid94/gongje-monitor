@@ -21814,6 +21814,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[인사] 충북도 - 대한전문건설신문",
+    "link": "https://www.koscaj.com/news/articleView.html?idxno=328245",
+    "description": "◇3급 승진=△복지인구국장 우영미 △바이오보건의약국장 이용일 △균형건설국장 김민정 △충북경제자유구역청 본부장 이정노 △진천부군수 차은녀◇3급 전보=△정책기획관 박선희 △AI과학인재국장 이혜란 △농정국장 이수현 △행정국장 이혜옥 △자치연수원장 정선미 △옥천부군수 김수인 △영동부군수 용미숙 △괴산부군수 최병희 △인사혁신과(교육) 전영미·변인순·김경희·김선희·김대진·김종기◇4급 승진=△첨단바이오과장 이혜림 △교통철도과장 김은영 △인사혁신과장 이영미 △자치연수원 행정지원과장 김윤진 △남부출장소장 장현호 △자치경찰위원회 자치경찰행정과장 고광",
+    "published_at": "2026-12-29T08:37:42+09:00",
+    "cluster_id": "6e5a",
+    "publisher": "대한전문건설신문",
+    "title_clean": "[인사] 충북도",
+    "summary": "충북도청이 3급·4급·5급 공무원 인사를 단행했으며, 복지·바이오·건설·경제자유구역 등 주요 부처의 국장급 승진과 전보가 이루어졌다. 균형건설국장 등 건설 관련 직책 인사가 포함되었으나, 정책 방향 변화나 규제 변화를 직접 나타내는 내용은 없다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-29T08:43:32+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32322,22 +32338,6 @@
     "title_clean": "서울시, 건설현장 동영상 기록관리 우수현장 12곳 선정…AI 기술 확대",
     "summary": "서울시가 건설공사장 동영상 기록관리 우수현장 12곳을 선정하여 시장표창을 수여했다. AI 기술을 확대하여 건설현장의 투명성과 안전성 관리를 강화하는 정책을 추진 중이다.",
     "sentiment": "neutral",
-    "collected_at": "2026-12-23T16:07:53+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한전, 건설공사 안전관리 수준평가서 2년 연속 최고등급 달성...동서울변환소 증설사업 인허가 절차 착수 - 여성소비자신문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMZDVMWU5oTm4wRm81YUNKZ0ZVSkxXOU84NnU2RU96VllhU0NFcFloMnkxcVlaY0hqVmF2djFVRVphZTZ4NWdmWFNfc2s1WWIxcjdMaWlIV2l6ZmNXYnoxNUdCLU9acVk?oc=5",
-    "description": "[여성소비자신문 이지은 기자] 한국전력은 건설공사 안전관리 평가에서 2년 연속 최고등급을 획득했으며, 동서울변환소 증설사업의 인허가 절차에 착수했다.한국전력이 국",
-    "published_at": "2026-12-23T08:14:23+09:00",
-    "cluster_id": "fac7",
-    "publisher": "여성소비자신문",
-    "title_clean": "한전, 건설공사 안전관리 수준평가서 2년 연속 최고등급 달성...동서울변환소 증설사업 인허가 절차 착수",
-    "summary": "한국전력이 건설공사 안전관리 평가에서 2년 연속 최고등급을 획득했으며, 동서울변환소 증설사업의 인허가 절차를 착수했다. 이는 한전의 안전관리 역량 강화와 전력 인프라 확충 계획을 의미한다.",
-    "sentiment": "positive",
     "collected_at": "2026-12-23T16:07:53+09:00",
     "importance": 2
   }
