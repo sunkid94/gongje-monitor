@@ -5695,6 +5695,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "대우건설 ‘괴정역 푸르지오 더 센트럴’, 28일 특별공급 개시...29일 1순위 접수 - 오늘경제",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VSEM3QVc3TW5Wak9aU2VqcnRTaGxsWTB4V1VKNU84X0JLQS1JNXQ4QjQxSkZZa2JQMlRncUIyV2lLbFpiOTF6ZGRneU1EWjk0Y3ZGZTlPY2pwQUw5cVFXdjJreUVFd28wVmtPcEtJZkdwMUk?oc=5",
+    "description": "대우건설은 부산 사하구 괴정3구역 재건축 단지인 ‘괴정역 푸르지오 더 센트럴’이 28일 특별공급을 시작으로 청약 절차에 들어간다고 밝혔다. 1순위 청약은 29일,",
+    "published_at": "2026-12-28T12:45:01+09:00",
+    "cluster_id": "d81d",
+    "publisher": "오늘경제",
+    "title_clean": "대우건설 ‘괴정역 푸르지오 더 센트럴’, 28일 특별공급 개시...29일 1순위 접수",
+    "summary": "대우건설이 부산 사하구 괴정3구역 재건축 단지 '괴정역 푸르지오 더 센트럴'의 청약을 개시한다. 28일 특별공급을 시작으로 29일부터 1순위 접수를 진행할 예정이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-28T12:59:36+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21679,20 +21695,20 @@
     "importance": 2
   },
   {
-    "keyword": "현대산업개발",
-    "category": "종합건설사",
+    "keyword": "건설 노동",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "IPARK현대산업개발, 세계적 건축 거장 빌모트와 분당 목련마을 재건축 설계 협업 본격화…분당 재건축 새 기준 제시 - 하우징헤럴드",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DMzRhakxVSXpOeW1VaG94Tk1GeF9XMlF3d253Z1MyNWoxbXRHWk5IWXFKRFJYSFpFb0dGRkl0THBzSFY5WGhjSTg5RnlfUXhGZFlKX1pqM3F0bjFjSWZMRDAyQXlrNlNVRkxmQ0Z3ZG1PYVE?oc=5",
-    "description": "[하우징헤럴드=문상연 기자] IPARK현대산업개발이 세계적인 건축 거장 빌모트(Wilmotte & Associés)와 함께 분당 목련마을 재건축의 차별화된 설계",
-    "published_at": "2026-12-21T09:30:00+09:00",
-    "cluster_id": "13c0",
-    "publisher": "하우징헤럴드",
-    "title_clean": "IPARK현대산업개발, 세계적 건축 거장 빌모트와 분당 목련마을 재건축 설계 협업 본격화…분당 재건축 새 기준 제시",
-    "summary": "IPARK현대산업개발이 세계적 건축가 빌모트와 협업하여 분당 목련마을 재건축 프로젝트의 차별화된 설계를 추진 중입니다. 이는 분당 재건축 시장에서 새로운 기준을 제시하려는 움직임으로, 건설사의 프리미엄 프로젝트 수주 활동을 반영합니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T09:33:10+09:00",
-    "importance": 2
+    "title": "[AT 포토] 건설노조 DL 본사앞 시위…\"이해욱 회장, 직접 사과하라\" - asiatime.co.kr",
+    "link": "https://www.asiatime.co.kr/article/20261228500211",
+    "description": "이해욱 DL그룹 회장의 갑질 논란을 둘러싼 노사 갈등이 장기화하는 가운데 건설노동자들이 거리로 나섰다. 민주노총 전국건설산업노동조합연맹은 28일 서울 강서구 마곡동 DL그룹 본사 앞에서 이 회장의 직접 사과와...",
+    "published_at": "2026-12-28T12:56:00+09:00",
+    "cluster_id": "6666",
+    "publisher": "asiatime.co.kr",
+    "title_clean": "[AT 포토] 건설노조 DL 본사앞 시위…\"이해욱 회장, 직접 사과하라\"",
+    "summary": "이해욱 DL그룹 회장의 갑질 논란으로 민주노총 건설산업노동조합연맹이 DL그룹 본사 앞에서 시위를 개최했다. 노사 갈등이 장기화되고 있으며 회장의 직접 사과를 요구하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T12:59:36+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설 노동",
@@ -32317,21 +32333,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-22T18:33:06+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "재개발·데이터센터가 살린 건설수주…민간 쏠림 심화 - econovill.com",
-    "link": "https://www.econovill.com/news/articleView.html?idxno=761907",
-    "description": "올해 10월 국내 건설수주가 재개발, 데이터센터 등 민간 대형 사업에 힘입어 전년 동월 대비 큰 폭의 증가세를 이어가고 있다. 다만, 전월과 비교하면 조정 국면에 들어선 것 아니냐는 분석이 나온다. 민간의 경우...",
-    "published_at": "2026-12-22T18:26:00+09:00",
-    "cluster_id": "e797",
-    "publisher": "econovill.com",
-    "title_clean": "재개발·데이터센터가 살린 건설수주…민간 쏠림 심화",
-    "summary": "10월 국내 건설수주가 재개발과 데이터센터 등 민간 대형 사업에 힘입어 전년 동월 대비 증가세를 보이고 있다. 다만 전월 대비로는 조정 국면에 접어들면서 민간 사업으로의 쏠림 현상이 심화되고 있는 추세다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-22T18:33:06+09:00",
-    "importance": 2
   }
 ]
