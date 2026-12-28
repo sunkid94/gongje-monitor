@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "박균택 의원, 금호타이어 함평공장 건설현장 방문 - 핀포인트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EU3NjcUp5SVpiSmM2Z2R1Mng4TTNCSnlDdHhvN2FtazQ4ZklSZGE4UkdfZXVlekJ6VTd2aVlCZUJ3bTJHa2J3V25CR2JPLWUxbEZhdlE4TktOVnFvc3hGbDV6NDdSanRQN2hNVUZEUVgxSGc?oc=5",
+    "description": "금호타이어는 박균택 국회의원(더불어민주당, 전남광주특별시 광산갑)이 함평공장 건설 현장을 방문했다고 28일 밝혔다.이번 방문은 금호타이어의 신규 생산 거점이 될 함평공장 건설 현황을 살피고 공사 과정의 안전관리와 지역 상생 방안을 협의하기 위해 추진됐다.박 의원은 황호길 안전생산혁신본부장, 김성현 함평공장건설단장과 간담회를 열고 함평공장 건설사업의 추진 경과와 향후 공사 일정에 대한 설명을 들었다.금호타이어는 이 자리에서 공사 단계별 주요 과제와 현장 안전관리 체계를 설명하고, 작업자 안전 확보와 사고 예방을 위해 시행 중인 조치들",
+    "published_at": "2026-12-28T21:26:12+09:00",
+    "cluster_id": "2a28",
+    "publisher": "핀포인트뉴스",
+    "title_clean": "박균택 의원, 금호타이어 함평공장 건설현장 방문",
+    "summary": "금호타이어가 함평공장 건설 현장을 박균택 의원과 함께 방문하여 공사 진행 현황과 안전관리 체계를 협의했다. 신규 생산 거점 조성으로 지역 상생과 작업자 안전 확보를 위한 조치들을 추진 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-28T21:39:08+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32323,21 +32339,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-23T15:04:02+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "LH 수도권 민간택지로 미분양 매입확약 확대, PF 보증·대출 문턱 낮춘다 - businesspost.co.kr",
-    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455174",
-    "description": "신청하려면 2027년 1월4일부터 6월30일까지 LH 경기남부지역본부 건설경기안정화지원단을 방문해 신청서를 제출해야 한다. LH는 2027년 1월 안으로 사업 설명회를 열어 세부 기준을 안내한다.",
-    "published_at": "2026-12-23T14:56:00+09:00",
-    "cluster_id": "802c",
-    "publisher": "businesspost.co.kr",
-    "title_clean": "LH 수도권 민간택지로 미분양 매입확약 확대, PF 보증·대출 문턱 낮춘다",
-    "summary": "LH가 수도권 민간택지 미분양 주택 매입을 확대하고 PF 보증·대출 조건을 완화하는 정책을 추진한다. 2027년 1월부터 6월까지 신청을 받으며, 1월 중 사업 설명회를 개최하여 세부 기준을 안내할 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T15:04:02+09:00",
-    "importance": 2
   }
 ]
