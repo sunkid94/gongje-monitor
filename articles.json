@@ -21797,6 +21797,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[조대영의 헌책방 순례기](16) 부천 이지헌 북스 - gjdream.com",
+    "link": "http://www.gjdream.com/news/articleView.html?idxno=675472",
+    "description": "직업은 건설노동자였지만 그는 책을 좋아했다. 옛날 옛적의 거석(巨石)들이 어떻게 옮겨져 피라미드가 되고 신전이 세워졌는지가 궁금했다. 궁금했기에 관련 책들을 찾아서 읽었다. 그렇게 공부의 재미에 빠져들었고...",
+    "published_at": "2026-12-29T00:00:00+09:00",
+    "cluster_id": "95a6",
+    "publisher": "gjdream.com",
+    "title_clean": "[조대영의 헌책방 순례기](16) 부천 이지헌 북스",
+    "summary": "부천의 헌책방 '이지헌 북스'에 대한 소개 기사로, 건설노동자 출신 책방 운영자가 책에 대한 관심으로 사업을 시작한 사연을 다룬다. 건설업계나 기계설비건설공제조합과 직접적인 관련성이 없는 문화 및 개인 취향 관련 콘텐츠다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-29T00:03:49+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32322,22 +32338,6 @@
     "summary": "한국도로공사가 건설계약의 공정성 강화를 위해 부당특약 근절, 임금·하도급대금 체불 방지, 적정 공사기간·공사비 반영 등을 추진한다. 발주자와 건설사 간 상생협력을 통해 건설업계의 계약문화 개선을 주도하겠다는 방침이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-23T15:33:23+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[기고] 서류 한 장에 놓치는 기업의 기회 - newskr.kr",
-    "link": "http://www.newskr.kr/news/articleView.html?idxno=109211",
-    "description": "건설산업기본법상 등록기준에 미달하면 영업정지나 등록말소 처분을 받을 수 있다. 다만 기술인력의 사망·실종·퇴직으로 등록기준에 미달한 기간이 50일 이내인 경우에는 일시적인 등록기준 미달로 인정된다. 12월 말...",
-    "published_at": "2026-12-23T15:02:00+09:00",
-    "cluster_id": "9a19",
-    "publisher": "newskr.kr",
-    "title_clean": "[기고] 서류 한 장에 놓치는 기업의 기회",
-    "summary": "건설산업기본법의 등록기준 미달 시 영업정지나 등록말소 처분을 받을 수 있으나, 기술인력 감소로 인한 50일 이내의 일시적 미달은 인정되는 규정을 소개한다. 기업들이 서류 관리 미흡으로 인한 기회 손실을 주의해야 함을 강조하는 기고문이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-23T15:14:55+09:00",
     "importance": 2
   }
 ]
