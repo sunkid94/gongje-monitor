@@ -21780,6 +21780,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건설·제조업 지고 보건복지업 뜨고… 주점 줄고 카페 늘고 - kmib.co.kr",
+    "link": "https://www.kmib.co.kr/article/20261228501638",
+    "description": "지방·중소기업을 중심으로 아파트 건설이 침체에 빠지는 등 건설경기 부진이 장기화한 결과다. 종사자의 고령화 역시 요인으로 지목된다. 제조업에서도 사업체(-13.4%)와 종사자(-2.7%)가 동반 감소했다. 인건비...",
+    "published_at": "2026-12-28T18:50:00+09:00",
+    "cluster_id": "11db",
+    "publisher": "kmib.co.kr",
+    "title_clean": "건설·제조업 지고 보건복지업 뜨고… 주점 줄고 카페 늘고",
+    "summary": "건설경기 부진으로 건설·제조업 사업체와 종사자가 감소하고 있으며, 종사자 고령화가 추가 요인으로 작용 중이다. 반면 보건복지업은 성장세를 보이고 있어 산업 구조 변화가 진행 중이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T18:59:15+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "통합특별시, 안전신고 시민 75명에 포상금 1000만원 - jndn.com",
+    "link": "http://www.jndn.com/article.php?aid=1798451592445723003",
+    "description": "이 중 도로?시설물 파손 및 고장, 건설현장 안전 등 안전신고 분야는 9만6715건으로 16.1% 증가했다. 김준영 시민안전실장은 “시민 한 분 한 분의 관심과 참여가 안전한 지역사회를 만드는 원동력”이라며 “앞으로도...",
+    "published_at": "2026-12-28T18:56:00+09:00",
+    "cluster_id": "7575",
+    "publisher": "jndn.com",
+    "title_clean": "통합특별시, 안전신고 시민 75명에 포상금 1000만원",
+    "summary": "통합특별시가 안전신고에 적극 참여한 시민 75명에게 포상금 1000만원을 지급했다. 도로·시설물 파손, 건설현장 안전 등 안전신고가 전년 대비 16.1% 증가하며 시민 참여 활성화를 강조했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T18:59:15+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32306,37 +32338,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-23T14:34:29+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "중흥건설그룹, 우수협력사 28곳 선정…입찰·보증 인센티브 제공 - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517242",
-    "description": "건설경기 침체와 원가 부담이 이어지는 가운데 협력사의 시공 품질과 안전관리 역량을 높이고 장기적인 협력 체계를 강화하기 위한 조치다. 중흥건설그룹은 지난 22일 서울사무소 대회의실에서 '2026년도 우수협력사...",
-    "published_at": "2026-12-23T14:18:00+09:00",
-    "cluster_id": "1e7b",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "중흥건설그룹, 우수협력사 28곳 선정…입찰·보증 인센티브 제공",
-    "summary": "중흥건설그룹이 협력사의 시공 품질과 안전관리 역량 강화를 위해 우수협력사 28곳을 선정하고 입찰·보증 인센티브를 제공한다. 건설경기 침체 속에서 협력사와의 장기적 협력 체계를 강화하려는 조치다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-23T14:34:29+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "대구시, 산업재해 예방 전국 최우수 기관 선정…사고사망자 62.5% 줄었다 - eroun.net",
-    "link": "https://www.eroun.net/news/articleView.html?idxno=100212",
-    "description": "고용노동부 첫 지방정부 산재예방 우수사례 평가서 정책 성과 인정 국비 7억원 확보…고위험 사업장·소규모 건설현장 안전관리 강화 이로운넷 = 강진구 기자 대구시는 고용노동부가 올해 처음 시행한 '산재예방 지방정부...",
-    "published_at": "2026-12-23T14:20:00+09:00",
-    "cluster_id": "c61e",
-    "publisher": "eroun.net",
-    "title_clean": "대구시, 산업재해 예방 전국 최우수 기관 선정…사고사망자 62.5% 줄었다",
-    "summary": "대구시가 산업재해 예방 전국 최우수 기관으로 선정되어 사고사망자를 62.5% 감소시켰다. 고용노동부의 첫 지방정부 산재예방 평가에서 정책 성과를 인정받아 국비 7억원을 확보했으며, 고위험 사업장과 소규모 건설현장의 안전관리 강화를 추진 중이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-23T14:34:29+09:00",
-    "importance": 4
   }
 ]
