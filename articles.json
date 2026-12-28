@@ -5797,6 +5797,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[송년기획] 기사로 돌아본 2026년 거제…조선업의 명암과 시민의 선택 - 거제뉴스광장",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxX0wyR1FxN1NtNTJyNDI2Y2NDQXFEcW9kLTlPUmxsVWljNHI0VmcwVEM0b1BLclpyY1dNMnd1YTFWZnRmWF80LUtKTGNQZEU4WXNiRzhCaGxveFI3ci1RWmpBQ3FIRC1QZDhZLWVn?oc=5",
+    "description": "2026년이 저물어가고 있다. 조선업 호황 속에서도 노동 현장의 갈등과 안타까운 사고가 이어졌고, 지방선거를 통해 거제의 새로운 정치 지형이 형성됐다.거제뉴스광장",
+    "published_at": "2026-12-28T17:33:24+09:00",
+    "cluster_id": "a16c",
+    "publisher": "거제뉴스광장",
+    "title_clean": "[송년기획] 기사로 돌아본 2026년 거제…조선업의 명암과 시민의 선택",
+    "summary": "2026년 거제는 조선업 호황 속에서도 노동 현장의 갈등과 안타까운 사고가 발생했으며, 지방선거를 통해 새로운 정치 지형이 형성되었다. 조선업계의 명과 암이 공존하는 한 해를 마감하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-28T23:49:07+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21776,22 +21792,6 @@
     "publisher": "한국경제",
     "title_clean": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감",
     "summary": "두산에너빌리티가 가스·증기터빈 수주 가능성으로 4거래일 연속 상승하며 주가가 2.98% 올라 5만1900원에 마감했다. 2034년까지 가스터빈 수주물량이 110기로 확대될 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T16:00:13+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설, 올해 정비사업 수주 8조원 돌파… 목동·여의도 등 14개 사업장 확보 - 국토일보",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aSHJuRGVtSWxSem1iaFNRNXhEOW9LTmdoRVZQdFRremV0bVRwTDRQOFlSYi1oNGl2RG5HQUlKVFhBUlp3REFjcXljckMtTVRhME9aazN4M2IxNGZnazBKQ0FEdw?oc=5",
-    "description": "대우건설(대표이사 이강석)이 GTX 금정역 역세권1구역 재개발사업을 수주하며 올해 도시정비사업 누적 수주액 8조원을 돌파했다. 올해 총 14개 사업장에서 8조 1,374억원의 수주 실적을 기록했으며, 이는 창사 이래 최대 규모다.대우건설은 대형 사업지를 잇달아 확보하며 수주 경쟁력을 입증했다. 목동8단지 재건축사업(1조 1,799억원), 상도15구역 재개발사업(1조 4,367억원), 신월시영재건축사업(1조 2,551억원) 등 1조원 이상의 사업을 연이어 따냈다. 여의도 화랑아파트 재건축사업까지 확보하며 서울 주요 주거지역에서 수주",
-    "published_at": "2026-12-21T15:50:03+09:00",
-    "cluster_id": "aa0d",
-    "publisher": "국토일보",
-    "title_clean": "대우건설, 올해 정비사업 수주 8조원 돌파… 목동·여의도 등 14개 사업장 확보",
-    "summary": "대우건설이 GTX 금정역 역세권 재개발 수주로 올해 도시정비사업 누적 수주액 8조원을 돌파했다. 목동, 상도, 신월, 여의도 등 서울 주요 지역에서 1조원 이상의 대형 사업 14개를 확보하며 창사 이래 최대 규모의 실적을 기록했다.",
     "sentiment": "positive",
     "collected_at": "2026-12-21T16:00:13+09:00",
     "importance": 2
