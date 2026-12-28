@@ -21800,6 +21800,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[사설] 생산성 뒷걸음질하는 건설업, 체질 개선 서둘러야 - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281631432470057",
+    "description": "특히 건설경기 침체가 본격화되기 전인 2020~2022년에도 실질 부가가치가 제자리걸음을 하는 동안 노동투입량은 8.1% 늘어 노동생산성이 7.5% 하락했다. 경기 회복만으로는 생산성 향상에 한계가 있음을 시사한다. 건설업은...",
+    "published_at": "2026-12-29T04:22:00+09:00",
+    "cluster_id": "df69",
+    "publisher": "대한경제",
+    "title_clean": "[사설] 생산성 뒷걸음질하는 건설업, 체질 개선 서둘러야",
+    "summary": "건설업이 2020~2022년 경기 호황기에도 실질 부가가치는 정체한 반면 노동투입량만 8.1% 증가해 노동생산성이 7.5% 하락했다. 경기 회복만으로는 생산성 개선이 어려우므로 건설업의 체질 개선이 시급하다는 분석이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T04:28:33+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "추경호 대구시장 “새해 양질의 청년 일자리 창출에 올인하겠다…신공... - biz.heraldcorp.com",
     "link": "https://biz.heraldcorp.com/article/10982184?ref=naver",
     "description": "추 시장은 지난 6개월간 비상경제대책회의를 8차례 열어 산업단지 규제 완화와 소상공인 금융지원, 건설경기 활성화 대책 등을 추진했다. 특히 4개 기업으로부터 9747억원의 투자를 유치하고 휴머노이드 로봇...",
@@ -32323,21 +32339,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-23T15:44:12+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "[인터뷰] 미국정치 전문가 하상응 교수 \"AI 산업 육성, 마가 분열 부추겨... - ilyo.co.kr",
-    "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514211",
-    "description": "하 교수는 “데이터센터를 건설할 때야 건설 노동자들이 필요하겠지만 다 짓고 나서 운영하는 과정에서는 사람이 많이 필요하지 않다. 이제는 일반 유권자들도 그 사실을 알게 된 것”이라고 짚었다. 여기에 이번...",
-    "published_at": "2026-12-23T15:32:00+09:00",
-    "cluster_id": "ffe2",
-    "publisher": "ilyo.co.kr",
-    "title_clean": "[인터뷰] 미국정치 전문가 하상응 교수 \"AI 산업 육성, 마가 분열 부추겨...",
-    "summary": "AI 산업 육성으로 데이터센터 건설 수요는 증가하지만, 운영 단계에서는 인력이 적게 필요하다는 전문가 지적. AI 산업 확대가 건설업 고용 창출로 이어지지 않을 수 있다는 우려.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-23T15:44:12+09:00",
-    "importance": 4
   }
 ]
