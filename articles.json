@@ -21780,6 +21780,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "DL그룹 본사 앞 모인 건설노동자들···\"이해욱 회장 사과하라\" - 뉴스웨이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NbWkxZ3hlNS1tNXNHN3YzbmFjMFB6VTZLam1XS2ozTjZsYzJXR3NkRnRkQjhjUllDZXM5RFVKRWVTemhSTWpBWFpxUGFPWjdFdG1wMDZFX3lFdmg5emhtazFwNXJKWHRzcGc?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1NbWkxZ3hlNS1tNXNHN3YzbmFjMFB6VTZLam1XS2ozTjZsYzJXR3NkRnRkQjhjUllDZXM5RFVKRWVTemhSTWpBWFpxUGFPWjdFdG1wMDZFX3lFdmg5emhtazFwNXJKWHRzcGc?oc=5\" target=\"_blank\">DL그룹 본사 앞 모인 건설노동자들···\"이해욱 회장 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스웨이</font>",
+    "published_at": "2026-12-28T15:28:01+09:00",
+    "cluster_id": "6f10",
+    "publisher": "뉴스웨이",
+    "title_clean": "DL그룹 본사 앞 모인 건설노동자들···\"이해욱 회장 사과하라\"",
+    "summary": "DL그룹 본사 앞에 건설노동자들이 모여 이해욱 회장의 사과를 요구하는 집회를 열었다. 건설업계 노사 갈등과 관련된 분쟁 상황이 발생하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T18:30:12+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32320,22 +32336,6 @@
     "title_clean": "중흥건설그룹, 우수협력사 28곳 선정…입찰·경영지원 확대",
     "summary": "중흥건설그룹이 우수협력사 28곳을 선정하여 입찰 기회 확대와 경영지원을 강화한다. 공정한 하도급 거래 질서 확립과 건설현장 안전보건 관리 지원을 지속할 계획이다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-23T14:14:43+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "한국도로공사, 공공건설 상생협력·모범거래 협약 체결 - newslock.co.kr",
-    "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143277",
-    "description": "협약에는 부당특약 근절 등 공정한 계약문화 조성, 임금 및 하도급대금 체불 방지, 적정 공사기간·공사비 반영, 건설현장 안전 강화, 건설참여자 간 상생협력 지원 등 실천과제가 담겼다. 한국도로공사는 공공발주자로서의...",
-    "published_at": "2026-12-23T14:04:00+09:00",
-    "cluster_id": "1ff9",
-    "publisher": "newslock.co.kr",
-    "title_clean": "한국도로공사, 공공건설 상생협력·모범거래 협약 체결",
-    "summary": "한국도로공사가 건설업체와 공공건설 상생협력·모범거래 협약을 체결했다. 부당특약 근절, 임금·하도급대금 체불 방지, 적정 공사기간·공사비 반영, 현장 안전 강화 등을 주요 내용으로 한다.",
-    "sentiment": "neutral",
     "collected_at": "2026-12-23T14:14:43+09:00",
     "importance": 2
   }
