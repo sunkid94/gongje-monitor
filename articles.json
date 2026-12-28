@@ -21695,6 +21695,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "[2026 연말 특집] 여수산단, 생존 위한 석화 대전환 추진…지역경제 연... - namdonews.com",
+    "link": "https://www.namdonews.com/news/articleView.html?idxno=933226",
+    "description": "기업들의 신규 투자 축소와 공장 정비·건설공사 물량 감소는 중소 협력업체의 매출 감소와 건설노동자의 일감 부족으로 이어지고 있다. 근로자들의 소득 감소와 소비 위축은 음식점과 숙박업 등 여수지역 상권에도...",
+    "published_at": "2026-12-28T11:54:00+09:00",
+    "cluster_id": "ee74",
+    "publisher": "namdonews.com",
+    "title_clean": "[2026 연말 특집] 여수산단, 생존 위한 석화 대전환 추진…지역경제 연...",
+    "summary": "여수산단이 석유화학 산업의 구조 전환을 추진하는 가운데, 기업 투자 축소와 공사 물량 감소로 인해 협력업체 매출 감소와 건설노동자 일감 부족이 심화되고 있다. 이로 인한 근로자 소득 감소가 지역 상권 전반에 부정적 영향을 미치고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T11:58:56+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32314,22 +32330,6 @@
     "publisher": "newspim.com",
     "title_clean": "대전도시공사, 지역 건설업계 일감 확보 나선다",
     "summary": "대전도시공사가 건설경기 침체로 어려움을 겪는 지역 건설업체의 사업 참여 기회를 확대하기 위해 건설업계와의 협력을 추진하고 있다. 이는 지역 건설업체의 수주 기회 증대와 경영 안정화를 도모하는 호재로 평가된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T17:53:50+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "공급제로 청년안심주택... 제도개선으로 2년만에 첫 공급 - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026122217370446183",
-    "description": "민간사업자 사업 여건 개선책 통하나청년안심주택은 건설경기 침체와 공사비·금융비용 상승 여파로 사업성이 악화하면서 '공급 절벽' 위기에 몰려있는 상태였다. 서울시의 청년안심주택 인허가 물량은 2021년...",
-    "published_at": "2026-12-22T17:38:00+09:00",
-    "cluster_id": "58a8",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "공급제로 청년안심주택... 제도개선으로 2년만에 첫 공급",
-    "summary": "서울시가 제도개선을 통해 2년 만에 청년안심주택을 공급하기 시작했다. 건설경기 침체와 공사비·금융비용 상승으로 악화된 사업성을 개선하여 민간사업자의 사업 여건을 개선한 조치다.",
     "sentiment": "positive",
     "collected_at": "2026-12-22T17:53:50+09:00",
     "importance": 2
