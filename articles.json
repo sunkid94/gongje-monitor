@@ -21695,6 +21695,38 @@
     "importance": 3
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "이천시, 동절기 체육시설 조성공사 중지…안전관리 강화 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vdkstSkxUd2lKQzJxeWpJel9YZ2NFRk8yc29iSUtoQ2taYnVCRmdpSXdGRVpiWDlMVERwUGVZaHo2SC1mQmJSdzFJRWhBSGM3U1JSUHZmUU1weW1IckMwbXhVSHQ?oc=5",
+    "description": "매일일보 = 나헌영 기자 | 이천시가 겨울철 건설현장의 안전사고를 예방하고 시공 품질을 확보하기 위해 체육시설 조성사업에 대한 동절기 공사중지를 시행한다고 밝혔다",
+    "published_at": "2026-12-28T11:27:38+09:00",
+    "cluster_id": "6e9b",
+    "publisher": "매일일보",
+    "title_clean": "이천시, 동절기 체육시설 조성공사 중지…안전관리 강화",
+    "summary": "이천시가 겨울철 건설현장의 안전사고 예방을 위해 체육시설 조성사업의 동절기 공사중지를 시행한다. 이는 시공 품질 확보와 함께 안전관리를 강화하는 조치이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T11:49:58+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "이천시, 체육시설 건립공사 내년 2월까지 중단…동절기 안전관리 강화 - 팔당유역신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fOHNuYVNFQWE3blFpOERxVHd2YkxFU1NMZ0xGVGVqTWFHZTRyTzdiY0ZoakJMU1p4djZ2bnhrZVpiZnhZd29iUFJLcWhFZFVZUDBEU21LcVNLaHFmUk9nVENtQzBURkJsVi00?oc=5",
+    "description": "겨울철 낮은 기온에 따른 시공 품질 저하와 건설현장 안전사고를 예방하기 위해 이천지역 체육시설 건립공사 현장 2곳의 공사가 내년 2월 말까지 일시 중단된다.",
+    "published_at": "2026-12-28T11:30:56+09:00",
+    "cluster_id": "e90e",
+    "publisher": "팔당유역신문",
+    "title_clean": "이천시, 체육시설 건립공사 내년 2월까지 중단…동절기 안전관리 강화",
+    "summary": "이천시가 겨울철 시공 품질 저하와 안전사고 예방을 위해 체육시설 건립공사 2곳을 내년 2월 말까지 일시 중단하기로 결정했다. 동절기 건설현장 안전관리를 강화하는 조치이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-28T11:49:58+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32301,37 +32333,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-22T17:53:50+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "빚 갚기 버거운 자영업자…5대 은행 대출 연체액 45% 급증 - thepublic.kr",
-    "link": "https://www.thepublic.kr/news/articleView.html?idxno=332707",
-    "description": "숙박·음식점업은 경기 부진과 회식 감소 등 생활양식 변화가, 건설업은 비수도권 부동산 프로젝트파이낸싱(PF) 및 건설경기 악화가 연체율 상승에 영향을 미쳤다는 분석도 나온다. 은행들이 분기 말과 연말에...",
-    "published_at": "2026-12-22T17:36:00+09:00",
-    "cluster_id": "477c",
-    "publisher": "thepublic.kr",
-    "title_clean": "빚 갚기 버거운 자영업자…5대 은행 대출 연체액 45% 급증",
-    "summary": "5대 은행의 자영업자 대출 연체액이 45% 급증했으며, 특히 건설업은 비수도권 PF 악화와 건설경기 부진으로 연체율이 상승하고 있다. 숙박·음식점업도 경기 부진과 생활양식 변화로 어려움을 겪고 있는 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T17:53:50+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "노동부 서산지청, 겨울철 건설현장 불시 점검…산재 예방 강화 - news1.kr",
-    "link": "https://www.news1.kr/local/daejeon-chungnam/6395622",
-    "description": "서산지청은 22일 한랭질환에 취약한 중소규모 건설현장을 대상으로 불시 점검을 실시하고 대형 건설현장 안전보건관계자들과 간담회를 개최했다고 밝혔다. 이번 현장 점검에서는 한랭질환과 화재·폭발, 중독·질식 등...",
-    "published_at": "2026-12-22T17:42:00+09:00",
-    "cluster_id": "2b91",
-    "publisher": "news1.kr",
-    "title_clean": "노동부 서산지청, 겨울철 건설현장 불시 점검…산재 예방 강화",
-    "summary": "노동부 서산지청이 겨울철 한랭질환 취약 중소 건설현장에 대한 불시 점검을 실시하고 대형 현장과 간담회를 개최했다. 한랭질환, 화재·폭발, 중독·질식 등 산업재해 예방을 강화하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-22T17:53:50+09:00",
-    "importance": 4
   }
 ]
