@@ -21729,6 +21729,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "올해 건설사고 사망자 132명, 전년比 34% 감소 ... 집계 이후 최대 폭 - queen.co.kr",
+    "link": "http://www.queen.co.kr/news/articleView.html?idxno=468646",
+    "description": "건설현장 안전관리 강화와 근로자들의 안전의식 개선 등이 맞물리면서 사망자 수가 큰 폭으로 줄었다. CSI 집계가 시작된 2020년 건설사고 사망자는 251명이었다. 이듬해인 2021년에는 272명으로 오히려 증가했지만, 2022년...",
+    "published_at": "2026-12-28T17:00:00+09:00",
+    "cluster_id": "c99f",
+    "publisher": "queen.co.kr",
+    "title_clean": "올해 건설사고 사망자 132명, 전년比 34% 감소 ... 집계 이후 최대 폭",
+    "summary": "올해 건설사고 사망자가 132명으로 전년 대비 34% 감소하며 집계 이후 최대 폭으로 줄었다. 건설현장 안전관리 강화와 근로자들의 안전의식 개선이 주요 원인으로 분석된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-28T17:04:58+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32319,21 +32335,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-23T11:13:29+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대한·와이케이스틸, 통합 운영체제 구축…조직개편 단행 - ferrotimes.com",
-    "link": "http://www.ferrotimes.com/news/articleView.html?idxno=52251",
-    "description": "건설경기 불확실성과 원가 부담에 대응하는 한편 양사 간 시너지를 극대화한다는 전략이다. 대한제강과 와이케이스틸은 2027년 1월 1일부로 통합 운영체제 구축을 위한 조직개편 및 임원 보직변경 인사를 단행한다고 지난...",
-    "published_at": "2026-12-23T11:04:00+09:00",
-    "cluster_id": "31df",
-    "publisher": "ferrotimes.com",
-    "title_clean": "대한·와이케이스틸, 통합 운영체제 구축…조직개편 단행",
-    "summary": "대한제강과 와이케이스틸이 2027년 1월 1일부로 통합 운영체제를 구축한다. 건설경기 불확실성과 원가 부담에 대응하면서 양사 간 시너지를 극대화하는 전략이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-23T11:13:29+09:00",
-    "importance": 2
   }
 ]
