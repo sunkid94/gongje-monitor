@@ -21712,6 +21712,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "\"경의중앙선 출퇴근길 달라진다\"… 배차간격 줄이고 노후시설 개선 - 건설이코노미뉴스",
+    "link": "https://www.cenews.kr/news/articleView.html?idxno=51061",
+    "description": "[건설이코노미뉴스] 경의중앙선의 고질적인 출퇴근길 열차 대기시간과 혼잡 문제가 단계적으로 개선될 전망이다. 정부가 열차 배차간격 단축을 비롯해 역사 편의시설 확충, 노후 차량 교체, AI 기반 안전관리 시스템 확대 등을 포함한 종합 개선대책을 내놓으면서 수도권 동서축 주민들의 교통 편의가 높아질 것으로 기대된다.국토교통부(장관 홍지선)와 한국철도공사(사장 김태승)는 경의중앙선 이용객의 불편을 해소하고 철도 서비스 품질을 높이기 위해 '경의중앙선 이용 불편 해소를 위한 개선방안'을 마련하고 본격 추진한다고 밝혔다.이번 대책은 ▲열차",
+    "published_at": "2026-12-28T14:33:57+09:00",
+    "cluster_id": "c4af",
+    "publisher": "건설이코노미뉴스",
+    "title_clean": "\"경의중앙선 출퇴근길 달라진다\"… 배차간격 줄이고 노후시설 개선",
+    "summary": "정부와 한국철도공사가 경의중앙선의 열차 배차간격 단축, 역사 편의시설 확충, 노후 차량 교체, AI 안전관리 시스템 확대 등을 포함한 종합 개선대책을 추진한다. 이를 통해 출퇴근길 대기시간과 혼잡 문제를 단계적으로 해소하고 수도권 동서축 주민의 교통 편의성을 높일 계획이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-28T14:36:07+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32317,22 +32333,6 @@
     "summary": "새만금개발청이 스마트 수변도시 건설 현장에 대해 연말 특별 합동점검을 실시했다. 안전점검을 통해 공사 현장의 안전관리 강화를 도모하고 있다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-22T22:41:27+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "‘3년 연속 사망사고 0건’ 한전, 안전관리 평가 최고 등급 획득 - 데일리한국",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40MlRqbDFwcERhVW1hYU96MmVoaEk4MlNQV2dsZFVLNjJlVFVoaG1LRlZ4eHNQTUdKVUIwZ25hOUNhTjdsa1JpdURKY0J3eUc3Zy15ZHh1dVcwRF8xTVJ4U0FyZTVFV1ZYNDBFOU01a9IBc0FVX3lxTE15N2M4RV9xOVdxRThtek5Zc2JCcS0zRGJpN1ctZW5MMl8yOGEwcHB4THQ1UExXRGNLY0ZtNUJYT2NKZ0RlNmJtVHE4UWhaU2U2c2hTNEhwd19USDVVVkYtQld5SDhrMFpXUFVQbjZNTWNMckU?oc=5",
-    "description": "[데일리한국 정백현 기자] 한국전력공사는 국토교통부가 주관하는 2026년 공공 건설공사 참여자 안전관리 수준평가에서 지난해에 이어 2년 연속 최고 등급인 ‘매우 우수’를 받았다고 22일 밝혔다.국토안전관리원이 위탁 수행한 이번 평가는 전국 280개 건설현장의 357개 참여자를 대상으로 153개 세부 지표를 심사했으며 결과는 공공기관 경영평가에 반영된다.한전의 평가 등급은 2023년 ‘보통’과 2024년 ‘우수’를 거쳐 지난해 ‘매우 우수’로 매년 한 단계씩 오른 뒤 올해도 최고 수준을 지켰다.한전은 안전 방침·조직화, 법적 요건 관",
-    "published_at": "2026-12-22T17:41:29+09:00",
-    "cluster_id": "9327",
-    "publisher": "데일리한국",
-    "title_clean": "‘3년 연속 사망사고 0건’ 한전, 안전관리 평가 최고 등급 획득",
-    "summary": "한국전력공사가 국토교통부 주관 2026년 공공 건설공사 안전관리 수준평가에서 2년 연속 최고 등급 '매우 우수'를 획득했다. 3년 연속 사망사고 0건을 달성하며 2023년 '보통'에서 매년 한 단계씩 상향해 최고 수준을 유지 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-22T22:31:58+09:00",
     "importance": 2
   }
 ]
