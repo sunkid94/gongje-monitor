@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "건설공제조합",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "적십자사·건설공제조합, 취약계층 3가구 주거개선…기부금 활용 - gukjenews.com",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796070",
+    "description": "대한적십자사 서울지사와 건설공제조합이 추진한 '2026 희망드림 하우스사업' 완공식에서 최은진 남동봉사관 관장(왼쪽 첫 번째), 정홍례 적십자봉사회 송파구협의회 회장(왼쪽 세 번째), 장미정 방이2동주민센터 동장...",
+    "published_at": "2026-12-29T22:50:00+09:00",
+    "cluster_id": "5b4f",
+    "publisher": "gukjenews.com",
+    "title_clean": "적십자사·건설공제조합, 취약계층 3가구 주거개선…기부금 활용",
+    "summary": "건설공제조합이 대한적십자사와 협력하여 '2026 희망드림 하우스사업'으로 서울 송파구·서초구의 취약계층 3가구 주거환경을 개선했다. 750만원의 기부금으로 노후 벽지 도배, 위생 설비 교체, 학습 공간 조성 등을 완료했으며, 2011년 협약 체결 이후 현재까지 총 4600여만원을 기부했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-29T22:54:12+09:00",
+    "event_label": "건설공제조합 취약계층 주거환경 개선사업 완공",
+    "importance": 5
+  },
+  {
     "keyword": "대한기계설비건설협회",
     "category": "조합·협회",
     "is_company": true,
@@ -32349,21 +32366,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-25T20:47:58+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "오세훈, 성탄절 한파 현장 점검…노숙인 건강 살펴 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261225_0003924094",
-    "description": "오 시장은 25일 오후 서울역광장 희망지원센터와 광화문 대심도 빗물배수터널 공사 현장, 열린송현녹지광장을 차례로 방문해 노숙인과 야외 건설 노동자 등을 살폈다. 오 시장은 서울역 희망지원센터를 찾아 노숙인 보호...",
-    "published_at": "2026-12-25T18:25:00+09:00",
-    "cluster_id": "3109",
-    "publisher": "newsis.com",
-    "title_clean": "오세훈, 성탄절 한파 현장 점검…노숙인 건강 살펴",
-    "summary": "오세훈 서울시장이 성탄절 한파 현장을 점검하며 서울역 희망지원센터, 광화문 대심도 빗물배수터널 공사 현장, 열린송현녹지광장을 방문했다. 노숙인과 야외 건설 노동자들의 건강 상태를 살폈다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-25T18:33:06+09:00",
-    "importance": 2
   }
 ]
