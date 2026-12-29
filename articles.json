@@ -21831,6 +21831,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "반도체 호황·건설 불황에 수도권 경제 집중 역대 최고 - 산경투데이",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xREZxNHZwMkhnS004TWwtZHZNSDVDSG4xVkVsVHhKVlB6RVhjTFNZV25qY2RNYkxhbWp1X1UwMUdzWmdoUmx0RWxPRFZ5VTc3S05Nei02ajl3MzFDMGpCZEpKT3JWTmdVb2pHaU1Sc1_SAXRBVV95cUxQRTJodUtLaER5d3N6NzFUNEVJc3hzMlMwd2piQ3hJRml4NWxkNlJxOVBBSTlxUzZ1ZWNrRWZ1ZHNhcVBGV0hTUE95NDJCMjZhUzduVXMzSEU1QU1meWRva3haOG5yUi1mT204UkNmdF9sT0RrSw?oc=5",
+    "description": "[산경투데이 = 박태진 기자]반도체 산업의 호황과 건설 경기 부진이 맞물리면서 수도권과 비수도권의 경제 성장 격차가 확대된 것으로 나타났다. 수도권의 경제 규모가 전국의 53%를 넘어 역대 최대 비중을 기록하는 등 지역경제의 불균형이 심화하는 양상이다.29일 국가데이터처가 발표한 ‘2",
+    "published_at": "2026-12-29T12:37:53+09:00",
+    "cluster_id": "0938",
+    "publisher": "산경투데이",
+    "title_clean": "반도체 호황·건설 불황에 수도권 경제 집중 역대 최고",
+    "summary": "반도체 산업 호황과 건설 경기 부진이 맞물리면서 수도권 경제 집중이 심화되고 있다. 수도권의 경제 규모가 전국의 53%를 넘어 역대 최대 비중을 기록하면서 지역경제 불균형이 심화되는 추세다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T12:49:13+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32325,21 +32341,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-23T18:12:25+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "LH, 수도권 민간택지 미분양 매입확약 공고 - cnbnews.com",
-    "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030140",
-    "description": "자세한 사항은 LH 누리집과 LH 청약플러스 누리집에서 확인할 수 있으며, LH 건설경기안정화지원단을 통해 전화로 문의할 수도 있다. 한편 이번 매입확약은 수도권 민간택지 사업장의 준공 후 미분양 위험을 줄이고...",
-    "published_at": "2026-12-23T18:02:00+09:00",
-    "cluster_id": "3f02",
-    "publisher": "cnbnews.com",
-    "title_clean": "LH, 수도권 민간택지 미분양 매입확약 공고",
-    "summary": "LH가 수도권 민간택지 사업의 준공 후 미분양 주택을 매입하기로 확약하여 민간 건설사의 미분양 위험을 감소시키는 정책을 추진 중이다. 이는 건설경기 안정화를 위한 지원 조치로, 건설업계의 사업 리스크 완화에 도움이 될 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T18:12:25+09:00",
-    "importance": 2
   }
 ]
