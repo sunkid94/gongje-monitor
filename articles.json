@@ -22290,6 +22290,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "\"내년이 더 걱정\" 건설·車 기업 체감경기 싸늘 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DOWhETWN3QzRyRHVBZWRsUWtFajFHZ1JRZ05RS3BicmJtSFNmbDFVVldhQi1oWkF3MzlxX3I3dnI2dmxWeWpWOXBteGthZzNvZkhlMw?oc=5",
+    "description": "심리지수 2년만에 최대낙폭수출 활황에도 내수는 부진신규수주·자금 조달도 악화",
+    "published_at": "2026-12-29T17:38:05+09:00",
+    "cluster_id": "753f",
+    "publisher": "매일경제",
+    "title_clean": "\"내년이 더 걱정\" 건설·車 기업 체감경기 싸늘",
+    "summary": "건설·자동차 기업들의 체감경기가 2년만에 최대 낙폭을 기록했다. 수출은 활황이나 내수 부진, 신규수주 악화, 자금 조달 여건 악화로 업계 심리가 크게 위축됐으며, 기업들은 내년 경기를 더욱 우려하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T01:34:16+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32352,21 +32368,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-26T07:57:49+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "비주력 덜고 본업으로…효성 진흥기업 매각, 변화하는 건설 M&A - financialpost.co.kr",
-    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308700",
-    "description": "고금리와 공사비 상승으로 건설경기 침체가 길어지면서 대기업은 비주력 계열사를 정리해 재무구조를 개선하고, 자금난에 빠진 중견 건설사는 인수·합병(M&A)을 통한 회생을 모색하고 있다. ◆ 전력기기에 힘 싣는...",
-    "published_at": "2026-12-26T07:00:00+09:00",
-    "cluster_id": "36e1",
-    "publisher": "financialpost.co.kr",
-    "title_clean": "비주력 덜고 본업으로…효성 진흥기업 매각, 변화하는 건설 M&A",
-    "summary": "고금리와 공사비 상승으로 건설경기가 침체되면서 대기업은 비주력 계열사 매각을 통해 재무구조를 개선하고, 중견 건설사는 M&A를 통한 회생을 추진하고 있다. 효성이 진흥기업 매각을 추진하며 본업 중심 전략으로 전환하는 등 건설업계의 구조조정이 가속화되는 추세이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-26T07:07:52+09:00",
-    "importance": 4
   }
 ]
