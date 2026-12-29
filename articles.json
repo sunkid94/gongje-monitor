@@ -22225,6 +22225,22 @@
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
+    "title": "경북교육청 교육관 건립 리모델링 공사서 비계 사고 발생 - 안전신문",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RRURfd1N2QUg2cmE1MmoxYWpybzFnekthSXIweVJkNkF2UHpGZ0RiRjE5MDFOSDI2WEROZk9xaHhXYW5KOGZZZE5GQ1ZzaXJkUzlhbHRPMUlqRi1NZkRsOXRxdFc0YXpaNGYwcXN4YWU?oc=5",
+    "description": "경북 김천서 진행되고 있는 경북교육청 교육관 건립 리모델링 공사서 비계 사고가 나 노동자 1명이 다쳤다.28일 건설공사안전관리종합정보망(CSI)서 나타난 사고 사례를 보면 지난 21일 오전 11시 경북 김천시 소재 (가칭)경상북도교육청 융합진로체험교육관 건립 리모델링 공사서 안전사고가 나 1명의 노동자가 3일 이상 휴업이 필요한 부상을 입었다.공사 관계자가 보고한 내용을 보면 재해자는 사고 당시 시스템 비계 위에 올려놓은 망치 등 작업도구를 챙기러 시스템 비계 수직사다리에 올라가서 한 손은 사다리를 잡고 다른 한 손은 망치를 잡던",
+    "published_at": "2026-12-29T09:11:17+09:00",
+    "cluster_id": "b0ea",
+    "publisher": "안전신문",
+    "title_clean": "경북교육청 교육관 건립 리모델링 공사서 비계 사고 발생",
+    "summary": "경북 김천시의 경상북도교육청 융합진로체험교육관 건립 리모델링 공사 현장에서 비계 사고가 발생했다. 노동자가 시스템 비계 수직사다리에서 떨어져 3일 이상 휴업이 필요한 부상을 입었으며, 한 손으로 사다리를 잡고 다른 손으로 도구를 집으려다 사고가 난 것으로 보인다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T22:24:34+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "소방안전관리자 선임 신고도 '정부24'서 가능해진다 - 안전신문",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PTjZiRFJUVTc0VUtJWi1YYlljNldCeFBPbnVBMXduQmRmQmUtMHlKamFtNWJhdXVVcVc4VnhDN05nTUl3YlJNZC1QSWlwRlJGNUNGUW9uQXAwdE9rc2hDM0xWR3Z1d2RDeDgzUzhwRkc?oc=5",
     "description": "앞으로 건물 관리자가 소방안전관리자를 새로 선임하거나 소방시설 자체점검 결과를 보고할 때",
@@ -32348,21 +32364,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-25T18:08:02+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "성탄절 서울역 지하보도 찾은 오세훈…\"시민 안전에 한 치의 공백도 없... - news.ifm.kr",
-    "link": "https://news.ifm.kr/news/articleView.html?idxno=488369",
-    "description": "강추위에도 야외 작업을 이어가는 건설노동자들의 근무 여건을 살핀 오 시장은 휴게실 난방시설이 정상적으로 가동되는지, 방한용품은 충분히 비치돼 있는지 확인했다. 터널 환기시설을 설치하기 위한 수직구 굴착...",
-    "published_at": "2026-12-25T17:56:00+09:00",
-    "cluster_id": "cee7",
-    "publisher": "news.ifm.kr",
-    "title_clean": "성탄절 서울역 지하보도 찾은 오세훈…\"시민 안전에 한 치의 공백도 없...",
-    "summary": "오세훈 서울시장이 성탄절 서울역 지하보도를 방문하여 강추위 속 야외 건설노동자들의 근무 여건을 점검했다. 난방시설, 방한용품 등 안전 및 복지 상태를 확인하며 시민 안전 관리에 힘쓰고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-25T17:57:58+09:00",
-    "importance": 2
   }
 ]
