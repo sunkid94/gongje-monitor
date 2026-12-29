@@ -1,5 +1,22 @@
 [
   {
+    "keyword": "대한기계설비건설협회",
+    "category": "조합·협회",
+    "is_company": true,
+    "title": "[신년사] 허용주 대한기계설비건설협회 회장 “회원사 권익 증진·경영환경 개선 총력” - 국토일보",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zRWlIU09rMjRSbUwwMk5UNzM5OEV0bVhlNVFNUDZDRHJqblVrNUdyLThyNUJ4R0RsNTh3TVdTaG0yNmptd0FCeEhiUGtCalVNeE1HT2k1OHZCUW4wclVuMHNBQQ?oc=5",
+    "description": "[국토일보 김현재 기자] 허용주 대한기계설비건설협회 회장이 오늘(29일) 신년사를 통해 “기초 체력을 다지고, 위기를 기회로 삼아 새로운 도약을 준비해야 한다”며 “회원사의 권익 증진과 경영 애로 해소에 모든 역량을 집중하겠다”고 밝혔다.협회는 지난해 제13대 집행부 출범과 함께 인사·운영체계를 개편하고 회원사 중심의 조직 혁신과 새로운 정책 방향 수립에 주력했다. 특히 2026년을 ‘기계설비공사 직접발주 법제화 추진 원년’으로 삼아 관련 위원회를 신설하고 지원 부서를 강화하는 등 구체적인 추진 로드맵을 마련했다.또 불공정 하도급",
+    "published_at": "2026-12-29T22:35:28+09:00",
+    "cluster_id": "2b7d",
+    "publisher": "국토일보",
+    "title_clean": "[신년사] 허용주 대한기계설비건설협회 회장 “회원사 권익 증진·경영환경 개선 총력”",
+    "summary": "허용주 대한기계설비건설협회 회장이 신년사를 통해 회원사 권익 증진과 경영 애로 해소에 역량을 집중하겠다고 밝혔다. 협회는 2026년을 기계설비공사 직접발주 법제화 추진 원년으로 삼아 관련 위원회 신설 및 지원 부서 강화 등 구체적 로드맵을 마련했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T00:14:09+09:00",
+    "event_label": "대한기계설비건설협회 허용주 회장 신년사 발표",
+    "importance": 5
+  },
+  {
     "keyword": "건설공제조합",
     "category": "조합·협회",
     "is_company": true,
@@ -22259,6 +22276,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[금융권 이모저모]기업은행, LG전자 가전 구독료 월 최대 4만원 할인 카... - businessplus.kr",
+    "link": "https://www.businessplus.kr/news/articleView.html?idxno=122277",
+    "description": "반면 내수는 주택 건설경기 부진과 완성차 업체의 해외 생산 비중 확대로 회복이 더딜 것으로 내다봤다. 자동차는 국제유가 하락과 신차 출시, 노후 차량 교체 수요 등으로 국내 판매가 올해 감소세에서 벗어날 것으로...",
+    "published_at": "2026-12-30T00:10:00+09:00",
+    "cluster_id": "f8cb",
+    "publisher": "businessplus.kr",
+    "title_clean": "[금융권 이모저모]기업은행, LG전자 가전 구독료 월 최대 4만원 할인 카...",
+    "summary": "기업은행이 LG전자 가전 구독료 할인 카드 상품을 출시했으며, 내수 시장은 주택 건설경기 부진과 자동차 해외 생산 확대로 회복이 지연될 것으로 전망되고 있다. 자동차 산업은 국제유가 하락과 신차 출시 등으로 국내 판매 회복이 예상된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T00:14:09+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "\"이차전지, 전기차 사업구조에서 ESS로 확장하는 전환기\" - junggi.co.kr",
     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39039",
     "description": "건설 | 반도체·수도권 주택이 건설경기 견인…2027년 완만한 회복 4. 반도체 | AI가 키운 메모리 슈퍼사이클…2027년에도 DRAM이 주도 5. 철강 | 철강 수요 늘어도 웃지 못하는 업계…중국발 공급과잉 여전 6. 이차전지...",
@@ -32334,37 +32367,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-26T00:13:06+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "경산시, 청렴설계단 출범… 2027년 건설사업 조기발주 총력 - mhns.co.kr",
-    "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773776",
-    "description": "이번 출범식은 침체된 지역 건설경기에 활력을 불어넣고 투명하고 공정한 계약 문화를 정착시키기 위해 마련됐다. 이날 행사에서는 청렴설계단의 구성 및 운영 계획을 공유하고 부서별 당면 현안을 심도 있게...",
-    "published_at": "2026-12-25T23:50:00+09:00",
-    "cluster_id": "f690",
-    "publisher": "mhns.co.kr",
-    "title_clean": "경산시, 청렴설계단 출범… 2027년 건설사업 조기발주 총력",
-    "summary": "경산시가 청렴설계단을 출범시켜 건설사업의 투명성과 공정성을 강화하고 조기발주를 추진한다. 침체된 지역 건설경기 활성화와 건전한 계약 문화 정착을 목표로 한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-25T23:57:56+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[이브닝컷] 산타랠리 오다 말았나···5300선 문턱서 밀린 코스피 - womaneconomy.co.kr",
-    "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262766",
-    "description": "전체 계약액이 큰 폭으로 늘었지만 대형 건설사와 산업설비 중심의 증가세라는 점에서 건설경기 전반의 회복으로 해석하기에는 이릅니다. ◆ 다음 장 레이더 25일은 성탄절로 국내 증시가 휴장합니다. 주말까지...",
-    "published_at": "2026-12-25T23:00:00+09:00",
-    "cluster_id": "132a",
-    "publisher": "womaneconomy.co.kr",
-    "title_clean": "[이브닝컷] 산타랠리 오다 말았나···5300선 문턱서 밀린 코스피",
-    "summary": "코스피가 5300선 진입에 실패하며 상승세가 꺾였다. 건설 계약액은 증가했으나 대형사와 산업설비 중심으로, 건설업계 전반의 회복으로 보기 어렵다는 평가다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-25T23:02:53+09:00",
-    "importance": 4
   }
 ]
