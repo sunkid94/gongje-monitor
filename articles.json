@@ -21933,6 +21933,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대한제강, 철근 부진에 사업구조 재편…당진 투자·신사업 승부수 - bloter.net",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682669",
+    "description": "건설경기 침체로 철근 수요 부진이 이어지는 가운데 생산거점을 효율화하고 철스크랩·스마트팜 등 신규 사업을 육성해 수익 기반을 다변화하겠다는 구상이다. 사업 재편이 실적과 기업가치 개선으로 이어질지가...",
+    "published_at": "2026-12-29T15:26:00+09:00",
+    "cluster_id": "3a43",
+    "publisher": "bloter.net",
+    "title_clean": "대한제강, 철근 부진에 사업구조 재편…당진 투자·신사업 승부수",
+    "summary": "대한제강이 건설경기 침체로 철근 수요 부진을 겪으면서 당진 투자와 철스크랩, 스마트팜 등 신사업 진출로 사업 구조를 재편하고 있다. 생산거점 효율화를 통해 수익 기반 다변화를 추진 중이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-29T15:29:12+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "울산 플랜트노조, 샤힌 현장 임금체불에 30~31일 작업 중단 - hansbiz.co.kr",
+    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899405",
+    "description": "연합뉴스 제공 | 서울=한스경제 김창수 기자 | 울산 에쓰오일 샤힌 프로젝트 건설 현장에서 하청 노동자 임금체불이 해소되지 않자 전국플랜트건설노동조합 울산지부가 오는 30~31일 DL이앤씨 시공 구역 전역에서 작업을...",
+    "published_at": "2026-12-29T15:22:00+09:00",
+    "cluster_id": "887a",
+    "publisher": "hansbiz.co.kr",
+    "title_clean": "울산 플랜트노조, 샤힌 현장 임금체불에 30~31일 작업 중단",
+    "summary": "울산 에쓰오일 샤힌 프로젝트 현장에서 하청 노동자의 임금체불 문제가 해결되지 않아 전국플랜트건설노동조합 울산지부가 30~31일 작업 중단을 예정하고 있다. DL이앤씨 시공 구역 전역에서의 작업 중단으로 프로젝트 진행에 차질이 발생할 것으로 보인다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T15:29:12+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설산업기본법",
     "category": "정책·규제",
     "is_company": false,
@@ -32314,38 +32346,6 @@
     "summary": "산업안전보건공단이 2027년 소규모 건설현장의 안전보건 개선을 위해 180억원의 기술지원사업을 추진한다. 1억원 미만의 건설현장과 전문건설업체 본사를 대상으로 위험요인 진단 및 컨설팅을 최대 3회까지 지원할 계획이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-24T11:06:07+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[아유경제_재건축] 개금협성 소규모재건축, 시공자 가리기 '돌입' - areyou.co.kr",
-    "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100415",
-    "description": "일반경쟁입찰 방식으로 진행되는 이번 입찰에 참여를 원하는 업체는 ▲「건설산업기본법」 제2조제7호 및 「주택법」 제7조에 따라 건설업자로 보는 등록사업자로서 현설에 참석한 업체 ▲입찰보증금 30억 원을 조합...",
-    "published_at": "2026-12-24T10:52:00+09:00",
-    "cluster_id": "a445",
-    "publisher": "areyou.co.kr",
-    "title_clean": "[아유경제_재건축] 개금협성 소규모재건축, 시공자 가리기 '돌입'",
-    "summary": "개금협성 소규모재건축 프로젝트가 일반경쟁입찰 방식으로 시공자 선정에 돌입했다. 입찰에 참여하려는 업체는 건설업자 등록사업자이면서 입찰보증금 30억 원을 납부해야 한다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-24T11:01:24+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "대한건설협회 포천시협의회, 취약계층 돕기 성금 1천만 원 기탁 - gukjenews.com",
-    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792028",
-    "description": "전하고, 성금을 필요한 곳에 소중하게 쓰겠다고 밝혔다. 또 지역 건설산업 활성화가 지역경제에 활력을 주는 중요한 요소라며 관내 건설 자재·장비의 적극적인 활용과 지역 건설노동자 고용 확대, 권익 보호를 당부했다.",
-    "published_at": "2026-12-24T10:52:00+09:00",
-    "cluster_id": "0ade",
-    "publisher": "gukjenews.com",
-    "title_clean": "대한건설협회 포천시협의회, 취약계층 돕기 성금 1천만 원 기탁",
-    "summary": "대한건설협회 포천시협의회가 취약계층 지원을 위해 1천만 원을 기탁했다. 지역 건설산업 활성화의 중요성을 강조하며 건설 자재·장비 활용 확대와 지역 건설노동자 고용 확대를 당부했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-24T11:01:24+09:00",
     "importance": 2
   }
 ]
