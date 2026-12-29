@@ -6341,6 +6341,22 @@
     "importance": 5
   },
   {
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "IPARK현대산업개발, 공사 종료일 2026년 12월28일 확정… 계약상대 변경 - 파이낸스투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Mem9Fc3d1enE0MU5vbDkwbjRrekU1SDYwX3d5YzVzR3pYVjdGeG5ZamdkRFBFUGZHakI4emR6RzJ6dzBFbFNKVUhlckg5OVk4c2VhZmwxM2ZpX1hGYmVNejQ3eDVhS0tKbFp3Sg?oc=5",
+    "description": "유가증권시장 상장사 IPARK현대산업개발(294870)이 광주 화정IPARK 주상복합 신축공사의 준공에 따라 계약기간 등을 정정했다고 30일 공시했다. 이번 공시는 2019년 4월 29일 제출한 단일판매ㆍ공급계약 체결 공시의 정정이다. 정정표에 따르면 계약상대는 에이치디씨아이앤콘스에서 아이파크아이앤콘스로 바뀌었다. 기존 공시에 기재되지 않았던 계약기간 시작일과 종료일은 각각 2019년 5월 17일과 2026년 12월 28일로 기재됐다. 기타 투자판단 관련 사항에 있던 ‘착공 후 42개월’이라는 계약기간 설명과 사업추진 과정 또는 도",
+    "published_at": "2026-12-30T08:02:31+09:00",
+    "cluster_id": "97b8",
+    "publisher": "파이낸스투데이",
+    "title_clean": "IPARK현대산업개발, 공사 종료일 2026년 12월28일 확정… 계약상대 변경",
+    "summary": "IPARK현대산업개발이 광주 화정IPARK 주상복합 신축공사 준공에 따라 기존 단일판매·공급계약을 정정했다. 계약상대가 에이치디씨아이앤콘스에서 아이파크아이앤콘스로 변경되었으며, 공사 종료일은 2026년 12월 28일로 확정되었다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-30T08:13:39+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -22325,20 +22341,20 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "대우건설, 올해 도시정비 수주 8조 원 돌파…금정역역세권1구역 시공사... - gokorea.kr",
-    "link": "https://www.gokorea.kr/news/articleView.html?idxno=890025",
-    "description": "대우건설(대표이사 이강석)이 지난 19일 열린 GTX 금정역 역세권1구역 재개발사업 시공사 선정 총회에서 시공사로 선정되며 올해 도시정비사업 누적 수주액 8조 원을 돌파했다고 21일 밝혔다. 이번 수주를 포함해...",
-    "published_at": "2026-12-21T18:24:00+09:00",
-    "cluster_id": "f460",
-    "publisher": "gokorea.kr",
-    "title_clean": "대우건설, 올해 도시정비 수주 8조 원 돌파…금정역역세권1구역 시공사...",
-    "summary": "대우건설이 GTX 금정역 역세권1구역 재개발사업 시공사로 선정되며 올해 도시정비 수주액 8조 원을 돌파했다. 이는 건설업계의 도시정비사업 수주 증가로 긍정적 신호를 보여주는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T18:30:15+09:00",
-    "importance": 2
+    "title": "건설 경기 침체에 전북 경제 '0% 성장'… 1인당 지역총소득 전국 16위 - 이투데이",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kQVpnLUhqc2xYRjZvcm9CNVBENmtIX2o2TzBXTEJ5Y3BpNkZkOHlUZUdPalF2XzlaWW1PWHNwT29jM1ZyUHNrTFZMZlpsWmgyM3VtaVFadEgySUNvbTJMcjNhYUE4THAtY3oyRDAzMzFleXRm?oc=5",
+    "description": "건설업 10.6% 감소…설비 투자 2년째 위축3년 누적 성장률 0.5%…전국 평균 4.9%소득 격차 확대…체감 성장 실현 과제▲2025년 지역소득 잠정 집계 현황.",
+    "published_at": "2026-12-30T08:08:00+09:00",
+    "cluster_id": "8f6b",
+    "publisher": "이투데이",
+    "title_clean": "건설 경기 침체에 전북 경제 '0% 성장'… 1인당 지역총소득 전국 16위",
+    "summary": "전북 지역이 건설업 10.6% 감소와 설비 투자 위축으로 경기 침체를 겪고 있으며, 3년 누적 성장률이 0.5%로 전국 평균 4.9%에 미치지 못하고 있다. 1인당 지역총소득이 전국 16위에 머물러 소득 격차 확대가 심화되는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T08:13:39+09:00",
+    "importance": 4
   },
   {
     "keyword": "건설수주",
@@ -32355,21 +32371,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-27T06:07:42+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "재건축 수주 역대 최대…커지는 지역별 공급 격차 - financialpost.co.kr",
-    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308727",
-    "description": "올해 1~9월 국내 건설수주가 전년 동기 대비 19.5% 늘었음에도, 물가 변동을 제외하고 실제 공사가 진행된 실적을 뜻하는 건설기성은 오히려 4.1% 줄었다. 이지혜 한국건설산업연구원 연구위원은 \"회복 신호는 있지만...",
-    "published_at": "2026-12-27T06:00:00+09:00",
-    "cluster_id": "7ef9",
-    "publisher": "financialpost.co.kr",
-    "title_clean": "재건축 수주 역대 최대…커지는 지역별 공급 격차",
-    "summary": "올해 1~9월 건설수주는 19.5% 증가했으나 실제 공사 실적인 건설기성은 4.1% 감소해 수주와 기성의 괴리가 심화됐다. 재건축 수주는 역대 최대 수준이지만 지역별 공급 격차가 커지고 있는 상황이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-27T06:02:47+09:00",
-    "importance": 3
   }
 ]
