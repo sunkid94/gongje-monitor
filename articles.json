@@ -5831,6 +5831,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "삼성SDS, CES서 로봇 플랫폼 공개하고 RX 사업 넓힌다 - wikileaks-kr.org",
+    "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197102",
+    "description": "삼성중공업과 삼성E&A의 조선·플랜트 분야에서는 비정형 야외 작업의 자동화 가능성을 확인했으며, 삼성디스플레이의 제조 환경에 필요한 정밀 조작 기술도 검증했다. 삼성SDS는 이를 토대로 관계사 현장 실증을...",
+    "published_at": "2026-12-29T10:56:00+09:00",
+    "cluster_id": "3a30",
+    "publisher": "",
+    "title_clean": "삼성SDS, CES서 로봇 플랫폼 공개하고 RX 사업 넓힌다 - wikileaks-kr.org",
+    "summary": "삼성SDS가 CES에서 로봇 플랫폼을 공개하고 조선·플랜트·디스플레이 등 계열사 현장에서 비정형 야외작업 자동화와 정밀조작 기술을 검증했다. 이를 통해 RX 사업 영역을 확대하려는 움직임이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-29T10:58:35+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21810,22 +21826,6 @@
     "publisher": "",
     "title_clean": "[CEO로 읽는 2026 건설]① 이강석 대우건설號, 첫 시험대는 '공사비'…두... - wikileaks-kr.org",
     "summary": "대우건설이 새 CEO 체제에서 대규모 프로젝트 수주를 추진 중이며, 내년 1·2월 설명회 후 7월까지 새로운 시공사와 계약할 계획이다. 2029년 준공을 목표로 하는 사업으로, 건설업계의 수주 기회가 증가하는 양상을 보여준다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T16:35:13+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "GS건설 11조·대우건설 8조 수주…목동·분당 재건축 경쟁 - sidae.com",
-    "link": "https://www.sidae.com/article/2026122114102823598",
-    "description": "GS건설과 대우건설이 올해 도시정비사업에서 각각 11조1688억원, 8조1374억원의 시공권을 확보하며 최대 수주 실적을 기록했다. 서울과 수도권 주요 재건축·재개발 사업을 잇달아 수주하며 예상치를 뛰어넘는...",
-    "published_at": "2026-12-21T16:27:00+09:00",
-    "cluster_id": "7bd4",
-    "publisher": "sidae.com",
-    "title_clean": "GS건설 11조·대우건설 8조 수주…목동·분당 재건축 경쟁",
-    "summary": "GS건설과 대우건설이 올해 도시정비사업에서 각각 11조, 8조 규모의 시공권을 확보하며 사상 최대 수주 실적을 기록했다. 서울과 수도권 주요 재건축·재개발 사업 수주로 건설업계의 대형 프로젝트 수요가 증가하는 추세를 보이고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-21T16:35:13+09:00",
     "importance": 2
