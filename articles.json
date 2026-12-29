@@ -22293,6 +22293,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "동남권 경제 ‘제조업 훈풍·건설업 한파’···성장률 2.7% 전망 - 데일리한국",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mZl9PTUc0MklUbHo5bkt0cDhYNHBoUWV0R3BZRmJ1T3kycHEta3Q4WlRiRkFfUFBtMmY0UW1WV3R5STVsTjlheUlQa3BHX2FLaFQ3Y0EtZHBBMTFMWWpVTVRnQk5EeDNxODdfOHJYQdIBc0FVX3lxTFAydVNacl9vZ1ZmYUZWWTlTMVNFbGtzSFpSdm1SRWdvTkZveEhsd3NjN3NpeWZ0NmVSREhOSzhVbGxqbFFRN2FxR05aUlc0eDZuUl96SzBjRHNaR3lUU0w5OHhTNGJpT1Q1NXp0c3MyMUVjdkk?oc=5",
+    "description": "[부산=데일리한국 양준모 기자]내년 부산·울산·경남 경제가 조선과 기계 등 주력 제조업의 회복에 힘입어 성장세를 이어갈 것으로 전망됐다.그러나 민간 건설경기 침체와 부동산 프로젝트파이낸싱(PF) 부실, 높은 악성 미분양 수준이 지역경제의 발목을 잡을 것으로 예상된다. 제조업과 건설업 간 경기 양극화가 동남권 경제 회복의 주요 변수로 떠오른 셈이다.BNK금융그룹 소속 BNK경영연구원은 29일 발표한 ‘2027년 동남권 경제전망’ 보고서에서 내년 지역경제 성장률을 2.7%로 전망했다.생산과 소비, 수출 등 주요 지표가 개선되겠지만 반도",
+    "published_at": "2026-12-29T15:01:00+09:00",
+    "cluster_id": "1882",
+    "publisher": "데일리한국",
+    "title_clean": "동남권 경제 ‘제조업 훈풍·건설업 한파’···성장률 2.7% 전망",
+    "summary": "2027년 동남권(부산·울산·경남) 경제성장률이 2.7%로 전망되며, 조선·기계 등 제조업 회복이 긍정적 요인으로 작용할 전망입니다. 다만 민간 건설경기 침체, PF 부실, 높은 미분양 수준이 지역경제의 걸림돌이 될 것으로 예상됩니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T03:28:56+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "경기고용노동청, 건설현장 허위 근로이력·실업급여 부정수급 무더기 적발 - 매일일보",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHOFJDaFlMZV9aa2paMGtWb2lJWEpaZGlhX3UxT2JfTFZKU2RrUmpDQm5qckxqdk5vSDhrR0laT0VuOVBzc29wODBVem8wUDlhNVRkZmJWTlNMZTZualVxLUtBM2E?oc=5",
     "description": "매일일보 = 강재규 기자 | 경기지방고용노동청은 관내 7개 고용노동지청과 함께 건설일용근로자 고용보험 제도를 악용한 실업급여 부정수급 실태조사 결과, 부정수급자",
@@ -32352,21 +32368,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-26T08:28:03+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "김정은, 휴양지 건설 노동자들과 기념사진 촬영 - news1.kr",
-    "link": "https://www.news1.kr/photos/8281684",
-    "description": "= 북한 노동당 기관지 노동신문은 26일 삼지연시 북포태산지구 스키문화휴양지 준공식이 24일 성대히 진행됐다고 보도했다. 김정은 총비서는 이날 군인건설자들과 돌격대원들을 만나고 휴양지를 배경으로 이들과...",
-    "published_at": "2026-12-26T08:18:00+09:00",
-    "cluster_id": "1daf",
-    "publisher": "news1.kr",
-    "title_clean": "김정은, 휴양지 건설 노동자들과 기념사진 촬영",
-    "summary": "북한이 삼지연시에 스키문화휴양지를 준공하고 김정은이 건설자들과 기념사진을 촬영했다. 북한의 건설 프로젝트 완성 사례로 보도되는 내용이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-26T08:23:06+09:00",
-    "importance": 2
   }
 ]
