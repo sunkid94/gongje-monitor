@@ -6341,6 +6341,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산퓨얼셀",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[코스피·코스닥, 삼성바이오로직스 HJ중공업 CJ씨푸드 피에스케이 한진... - public25.com",
+    "link": "https://www.public25.com/news/articleView.html?idxno=61282",
+    "description": "대륜이엔에스가 두산퓨얼셀에 670억원 규모 연료전지용 도시가스 공급계약 체결 ▲ 프리티[006490] \"타우루스1호투자조합 주식 50억원에 취득\" ▲ HLB글로벌[003580] \"계열사 오리지널아카이브 주식 41억원에 취득...",
+    "published_at": "2026-12-30T08:28:00+09:00",
+    "cluster_id": "dcbf",
+    "publisher": "public25.com",
+    "title_clean": "[코스피·코스닥, 삼성바이오로직스 HJ중공업 CJ씨푸드 피에스케이 한진...",
+    "summary": "대륜이엔에스가 두산퓨얼셀과 670억원 규모 연료전지용 도시가스 공급계약을 체결했으며, 프리티와 HLB글로벌 등 상장사들의 계열사 주식 취득 소식이 보도됨. 건설·기계설비 관련 계약 체결은 업계 수주 활성화를 나타냄.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T08:33:36+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -22325,20 +22341,20 @@
     "importance": 2
   },
   {
-    "keyword": "대우건설",
-    "category": "종합건설사",
+    "keyword": "건설경기",
+    "category": "시장·경기",
     "is_company": false,
-    "title": "대우건설, 올해 도시정비 수주 8조 원 돌파…금정역역세권1구역 시공사 선정 - 공감신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYeF9oQXNDbktIeUd3VU9lVHdJXzZnTi1KME1Kd214c3FhNHh6dlBqYkZBUElGak9kM1hrQ0xHSmJJN096T0Z4TnZPc2pkWWZGRjRyZVozdWNvMmJzdFpFalRuaTN0TlNF?oc=5",
-    "description": "[공감신문] 이혜정 기자=대우건설(대표이사 이강석)이 지난 19일 열린 GTX 금정역 역세권1구역 재개발사업 시공사 선정 총회에서 시공사로 선정되며 올해 도시정비사업 누적 수주액 8조 원을 돌파했다고 21일 밝혔다.이번 수주를 포함해 대우건설은 올해 총 14개 사업장에서 8조 1,37",
-    "published_at": "2026-12-21T18:23:02+09:00",
-    "cluster_id": "b310",
-    "publisher": "공감신문",
-    "title_clean": "대우건설, 올해 도시정비 수주 8조 원 돌파…금정역역세권1구역 시공사 선정",
-    "summary": "대우건설이 GTX 금정역 역세권1구역 재개발사업 시공사로 선정되어 올해 도시정비 수주액 8조 원을 돌파했다. 현재까지 총 14개 사업장에서 8조 1천억 원대의 수주를 기록했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-21T18:40:30+09:00",
-    "importance": 2
+    "title": "부산 제조업 생산 8개월째 증가…소비·건설투자 부진은 여전 - busan.com",
+    "link": "https://www.busan.com/view/busan/view.php?code=2026123008285042968",
+    "description": "건설경기도 부진을 면치 못했다. 지난달 부산 건설수주액은 1조 4110억 원으로 지난해 같은 달보다 8.8% 감소했다. 울산은 51.7% 급감했다. 반면 경남은 건축과 토목 수주가 모두 늘면서 20.6% 증가했다. 한편 이날...",
+    "published_at": "2026-12-30T08:30:00+09:00",
+    "cluster_id": "3709",
+    "publisher": "busan.com",
+    "title_clean": "부산 제조업 생산 8개월째 증가…소비·건설투자 부진은 여전",
+    "summary": "부산 제조업 생산은 8개월째 증가세를 보이고 있으나, 건설투자와 소비는 여전히 부진 중이다. 지난달 부산 건설수주액은 전년대비 8.8% 감소했고 울산은 51.7% 급감했으며, 경남만 20.6% 증가했다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T08:33:36+09:00",
+    "importance": 4
   },
   {
     "keyword": "국토교통부 건설",
@@ -32354,22 +32370,6 @@
     "summary": "유림종합건설㈜이 2026 제주경제대상을 수상하며 안전보건경영시스템 ISO 45001:2018 인증을 취득했다. 동사는 공공·관광·산업시설 등 다양한 건설사업을 추진하고 있으며, 대표이사가 대한건설협회 운영위원으로서 지역 건설업체의 수주 기회 확대에 기여하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-27T10:37:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "반도체가 끌어올린 건설수주 77조…온기는 대형사에 쏠렸다 - 에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWc0s0X3JmNjVWY0t0eUFyc3o3dFV1M2Uxb0J1TjNBS3Z6MFZUSkdWZzJsYjFEX0tpUDk3MUtlUTk2aS1sUzlpUnliam1YYXYzMS1ncFBsT3Z0anM?oc=5",
-    "description": "올해 3분기 국내 건설공사 계약액이 77조원을 넘어섰다. 반도체 생산시설 투자와 민간 주택사업이 살아난 결과다. 하지만 늘어난 일감이 대형사에 몰리면서 중견·지방 건설사와의 격차는..",
-    "published_at": "2026-12-27T09:09:33+09:00",
-    "cluster_id": "9b9b",
-    "publisher": "에너지경제신문",
-    "title_clean": "반도체가 끌어올린 건설수주 77조…온기는 대형사에 쏠렸다",
-    "summary": "3분기 국내 건설공사 계약액이 77조원을 기록하며 반도체 시설투자와 주택사업 활성화에 힘입어 증가했다. 그러나 늘어난 일감이 대형건설사에 편중되면서 중견·지방건설사와의 양극화가 심화되고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-27T09:22:46+09:00",
     "importance": 2
   }
 ]
