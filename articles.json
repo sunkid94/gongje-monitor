@@ -22290,6 +22290,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "국토부 “서소문고가 사고 12시간 전 사실상 붕괴”…대응 매뉴얼도 없었다 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDaWdnMTBNdmJLenFMdXJBbGt0SXlEZXIzb0RhNC1LcjJRZjZURks2RjlBVEVnWWJsR25jOTNKM1RaV1F6bllRd0R6MzRXUnVwMzBzRQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDaWdnMTBNdmJLenFMdXJBbGt0SXlEZXIzb0RhNC1LcjJRZjZURks2RjlBVEVnWWJsR25jOTNKM1RaV1F6bllRd0R6MzRXUnVwMzBzRQ?oc=5\" target=\"_blank\">국토부 “서소문고가 사고 12시간 전 사실상 붕괴”…대응 매뉴얼도 없었다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+    "published_at": "2026-12-29T17:56:44+09:00",
+    "cluster_id": "27ce",
+    "publisher": "매일경제",
+    "title_clean": "국토부 “서소문고가 사고 12시간 전 사실상 붕괴”…대응 매뉴얼도 없었다",
+    "summary": "서소문고가 붕괴 사고 12시간 전 이미 사실상 붕괴 상태였으며, 정부의 대응 매뉴얼이 없었던 것으로 드러났다. 건설안전 관리체계의 허점과 대응 준비 부족이 문제로 지적되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T04:53:54+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32352,21 +32368,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-26T09:36:07+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "부동산 PF 구조조정에도 증권사 부실 부담 지속…한은, 차환 위험 경고 - thepowernews.co.kr",
-    "link": "https://www.thepowernews.co.kr/view.php?ud=202612231508427652de3f0aa1be_7",
-    "description": "수도권 사업장의 연체율은 상대적으로 낮은 수준을 유지한 반면 비수도권은 지역 건설경기 부진과 건설업체 폐업 등의 영향으로 4%대의 연체율이 이어졌다. 한은이 개별 사업장의 향후 부실 전환 가능성을...",
-    "published_at": "2026-12-26T09:02:00+09:00",
-    "cluster_id": "9b20",
-    "publisher": "thepowernews.co.kr",
-    "title_clean": "부동산 PF 구조조정에도 증권사 부실 부담 지속…한은, 차환 위험 경고",
-    "summary": "부동산 PF 구조조정 추진에도 불구하고 증권사의 부실 부담이 계속되고 있으며, 비수도권 지역의 연체율이 4%대를 유지하고 있다. 한은은 개별 사업장의 부실 전환 가능성과 차환 위험을 경고하며 건설업계의 구조적 어려움을 지적하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-26T09:07:57+09:00",
-    "importance": 4
   }
 ]
