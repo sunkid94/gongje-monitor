@@ -22222,6 +22222,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "서울시 “서소문고가 관리·감독 미흡 아냐”…조사 결과 반박 - segye.com",
+    "link": "https://www.segye.com/newsView/20261229517164?OutUrl=naver",
+    "description": "국토부 사조위 발표에 설명자료 배포 “원 설계대로 철거 땐 구조적으로 안전” “감리단이 철거 방법 변경 보고하지 않아” 서울시가 29일 서소문고가차도 붕괴사고와 관련한 국토교통부 건설사고조사위원회의 조사...",
+    "published_at": "2026-12-29T19:41:00+09:00",
+    "cluster_id": "ecc9",
+    "publisher": "segye.com",
+    "title_clean": "서울시 “서소문고가 관리·감독 미흡 아냐”…조사 결과 반박",
+    "summary": "서울시가 서소문고가 붕괴사고 관련 국토부 조사 결과에 반박하며 원 설계대로 시공했을 경우 구조적으로 안전했다고 주장. 감리단이 철거 방법 변경을 보고하지 않았다며 관리·감독 미흡 지적을 부인.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T19:43:56+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32347,22 +32363,6 @@
     "summary": "하남시가 서울 지하철 9호선 연장 사업(강동하남남양주선) 2공구의 수의계약 추진을 환영하며 조기 착공을 기대하고 있다. 이는 광역철도 건설사업으로 건설업계에 수주 기회를 제공할 것으로 예상된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-25T14:03:33+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "“보여주기식 반발로는 안 돼, 사퇴할 각오로 나서라”… 제주도민사회... - seoul.co.kr",
-    "link": "https://www.seoul.co.kr/news/society/2026/12/25/20261225500101?wlog_tag3=naver",
-    "description": "건설경기 침체와 관광 소비 위축, 청년 인구 유출이 겹치면서 기존 관광·1차 산업 중심의 경제구조를 바꿀 새로운 성장동력 확보가 시급한 상황이다. 제2공항을 단순한 항공시설이 아니라 항공기 정비산업(MRO), 항공물류...",
-    "published_at": "2026-12-25T13:41:00+09:00",
-    "cluster_id": "62ee",
-    "publisher": "seoul.co.kr",
-    "title_clean": "“보여주기식 반발로는 안 돼, 사퇴할 각오로 나서라”… 제주도민사회...",
-    "summary": "제주도의 경제 침체(건설경기 부진, 관광 위축, 청년 인구 유출)로 인해 기존 관광·1차 산업 중심 구조 개선이 필요한 상황. 제2공항을 항공기 정비(MRO), 항공물류 등 신성장동력 창출의 거점으로 전략적 활용 필요.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-25T13:48:43+09:00",
     "importance": 2
   }
 ]
