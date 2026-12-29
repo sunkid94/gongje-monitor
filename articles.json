@@ -22222,6 +22222,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "“12시간 전 이미 붕괴 상태였다”… 6명 사상 서소문고가 참사, 총체적... - segye.com",
+    "link": "https://www.segye.com/newsView/20261229517176?OutUrl=naver",
+    "description": "국토교통부 건설사고조사위원회(조사위)는 29일 정부세종청사에서 브리핑을 열고 지난 5월 26일 발생한 서소문고가 붕괴 사고 조사 결과와 재발 방지 대책을 발표했다. 당시 서울 서대문구 서소문고가 철거 작업 중 교량...",
+    "published_at": "2026-12-29T19:59:00+09:00",
+    "cluster_id": "4f60",
+    "publisher": "segye.com",
+    "title_clean": "“12시간 전 이미 붕괴 상태였다”… 6명 사상 서소문고가 참사, 총체적...",
+    "summary": "서울 서대문구 서소문고가 철거 작업 중 붕괴되어 6명이 사상한 사고와 관련해 국토교통부 건설사고조사위원회가 조사 결과를 발표했다. 사고 원인 규명과 함께 재발 방지 대책이 제시되었다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T20:09:24+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32347,22 +32363,6 @@
     "summary": "기아의 목적기반차량(PBV) PV5에 AI 안전관제 시스템을 탑재하는 아이디어로 강원 원주의 산림·생태복원 기술기업이 기아 공모전 최우수상을 수상했다. 이는 PBV 기술 개발과 안전 시스템 고도화를 통해 관련 산업의 혁신 사례를 제시하는 것으로 평가된다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-25T15:08:38+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "스마트건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "LH, 건설문화 혁신 사례 12건 선정… 근로자 소통·지역 상생 확대 - newscj.com",
-    "link": "https://www.newscj.com/news/articleView.html?idxno=3460648",
-    "description": "이상조 LH 스마트건설안전본부장은 \"소통하고 존중하는 긍정적인 건설 문화를 현장에 안정적으로 정착시켜 근로자들이 일하기 좋은 건설 현장을 만들 것\"이라며 \"이를 토대로 3기 신도시를 성공적으로 조성하고 정부의...",
-    "published_at": "2026-12-25T14:36:00+09:00",
-    "cluster_id": "37f1",
-    "publisher": "newscj.com",
-    "title_clean": "LH, 건설문화 혁신 사례 12건 선정… 근로자 소통·지역 상생 확대",
-    "summary": "LH가 건설문화 혁신 사례 12건을 선정하여 근로자 소통과 지역 상생을 확대하는 긍정적인 건설 문화 정착을 추진 중입니다. 3기 신도시 조성을 성공적으로 진행하기 위해 일하기 좋은 건설 현장 환경 조성에 나서고 있습니다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-25T14:38:37+09:00",
     "importance": 2
   }
 ]
