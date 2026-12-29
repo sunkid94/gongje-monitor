@@ -22259,6 +22259,22 @@
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
+    "title": "경기도 철도건설현장 6개 공구 겨울철 안전점검 실시 - 반월신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oRDVlelk3bkNUZ1BQUHprbFE2cGlKV0pINWdLVV9FMC1tTmFld1RHM2diVDctc2lpenMwWGwyUmhOd2pzREg1MXNPbjlQa25VTk9IU1ExeEFsS1N6dmUyNWdvYWJxN3M?oc=5",
+    "description": "경기도가 겨울철 안전사고 예방을 위해 도에서 시행 중인 철도건설현장 6개 공구를 대상으로12일부터 18일까지 안전점검을 한다.점검 대상은 옥정~포천선 3개 공구와 도봉산~옥정선 3개 공구로, 12일과 13일, 16일, 18일 등 총 4일간 점검이 진행된다.주요 점검 사항은 강설·결빙에 대비한 제설 및 교통관리 계획, 공사 중 임시로 설치한 구조물의 안전점검 이행 여부, 겨울철 시설물 안전관리 실태 등이다.화재와 감전사고 예방 점검도 한다. 임시 숙소와 화기 작업장 주변의 소화기 비치 여부, 전기설비 안전관리 상태, 터널 내 임시전기",
+    "published_at": "2026-12-29T17:46:19+09:00",
+    "cluster_id": "9a9d",
+    "publisher": "반월신문",
+    "title_clean": "경기도 철도건설현장 6개 공구 겨울철 안전점검 실시",
+    "summary": "경기도가 겨울철 안전사고 예방을 위해 옥정~포천선과 도봉산~옥정선 철도건설현장 6개 공구에 대해 12~18일 4일간 집중 안전점검을 실시한다. 제설·교통관리, 임시구조물 안전성, 화재·감전 예방 등을 주요 점검사항으로 한다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-29T23:58:46+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
     "title": "경북교육청 교육관 건립 리모델링 공사서 비계 사고 발생 - 안전신문",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RRURfd1N2QUg2cmE1MmoxYWpybzFnekthSXIweVJkNkF2UHpGZ0RiRjE5MDFOSDI2WEROZk9xaHhXYW5KOGZZZE5GQ1ZzaXJkUzlhbHRPMUlqRi1NZkRsOXRxdFc0YXpaNGYwcXN4YWU?oc=5",
     "description": "경북 김천서 진행되고 있는 경북교육청 교육관 건립 리모델링 공사서 비계 사고가 나 노동자 1명이 다쳤다.28일 건설공사안전관리종합정보망(CSI)서 나타난 사고 사례를 보면 지난 21일 오전 11시 경북 김천시 소재 (가칭)경상북도교육청 융합진로체험교육관 건립 리모델링 공사서 안전사고가 나 1명의 노동자가 3일 이상 휴업이 필요한 부상을 입었다.공사 관계자가 보고한 내용을 보면 재해자는 사고 당시 시스템 비계 위에 올려놓은 망치 등 작업도구를 챙기러 시스템 비계 수직사다리에 올라가서 한 손은 사다리를 잡고 다른 한 손은 망치를 잡던",
@@ -32350,21 +32366,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-25T20:58:05+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "경산시 내년 건설사업 1560억원 규모 조기 발주 추진 - kbsm.net",
-    "link": "https://www.kbsm.net/news/view.php?idx=547482",
-    "description": "경산시가 지역 건설경기 활성화를 위해 내년 1560억원 규모의 건설사업 536건을 대상으로 조기 발주에 나선다.경산시는 전체 대상 사업의 80% 이상을 상반기에 발주한다는 목표로 24일 청렴설계단을 출범시켰다....",
-    "published_at": "2026-12-25T20:42:00+09:00",
-    "cluster_id": "8803",
-    "publisher": "kbsm.net",
-    "title_clean": "경산시 내년 건설사업 1560억원 규모 조기 발주 추진",
-    "summary": "경산시가 지역 건설경기 활성화를 위해 내년 1560억원 규모의 건설사업 536건을 조기 발주한다. 전체 대상 사업의 80% 이상을 상반기에 발주하여 건설업계에 조기 수주 기회를 제공할 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-25T20:47:58+09:00",
-    "importance": 3
   }
 ]
