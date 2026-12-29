@@ -22222,6 +22222,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "BNK경영연구원, 내년 동남권 성장률 2.7% 전망...'반도체 낙수효과' 한계 - bizwnews.com",
+    "link": "http://www.bizwnews.com/news/articleView.html?idxno=156933",
+    "description": "내수 회복은 주택 건설경기 부진과 완성차 해외생산 비중 확대 등으로 늦어질 전망이다. 올해 1~10월 동남권 기계산업 생산은 조선 기자재와 원전·데이터센터 발전설비 수요 등에 힘입어 전년 동기보다 12.3% 늘었다....",
+    "published_at": "2026-12-29T20:56:00+09:00",
+    "cluster_id": "d3ff",
+    "publisher": "bizwnews.com",
+    "title_clean": "BNK경영연구원, 내년 동남권 성장률 2.7% 전망...'반도체 낙수효과' 한계",
+    "summary": "BNK경영연구원이 내년 동남권 경제성장률을 2.7%로 전망했으며, 반도체 산업의 낙수효과가 제한적일 것으로 예상했다. 내수 회복은 주택건설 부진과 완성차 해외생산 확대로 지연될 전망이나, 올해 기계산업은 조선·원전·데이터센터 발전설비 수요로 12.3% 증가했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-29T20:59:16+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32348,21 +32364,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-25T15:43:14+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "PV5를 현장 관제탑으로…기아 공모전 최우수상 - 전남일보|진일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JMVVmTDQtZUswRUQ4SFJhQ01qQWNDc0dqV2dHMXdNV200VXJyd2wzNFB6SHNLa2M1WWx6aUpMOGRGTzdZQjB5bnM1TXh4ZWdEYkpfU0pTZUxiczVqeXZOdGdQWTg0UlJMNGVKVFkyRQ?oc=5",
-    "description": "강원 원주의 산림·생태복원 기술기업이 기아 목적기반차량(PBV) PV5에 AI 안전관제 시스템을 실은 아이디어로 기아 공모전 최우수상을 받았다.구루이엔티(대표 심",
-    "published_at": "2026-12-25T14:57:00+09:00",
-    "cluster_id": "b347",
-    "publisher": "전남일보|진일보",
-    "title_clean": "PV5를 현장 관제탑으로…기아 공모전 최우수상",
-    "summary": "기아의 목적기반차량(PBV) PV5에 AI 안전관제 시스템을 탑재하는 아이디어로 강원 원주의 산림·생태복원 기술기업이 기아 공모전 최우수상을 수상했다. 이는 PBV 기술 개발과 안전 시스템 고도화를 통해 관련 산업의 혁신 사례를 제시하는 것으로 평가된다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-25T15:08:38+09:00",
-    "importance": 2
   }
 ]
