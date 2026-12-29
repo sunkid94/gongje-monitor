@@ -21814,6 +21814,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대전시, 주택사업 중복 규제 폐지… 건설경기 회복과 시민 주거 안정 모색 - 엔지오충청",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zME9hamE5Mmo2aDd5R2FQOFdfYzI1M3ZSWThBZ2dYTFM5WlpHWTFweTFsQ2ZmSExqWTZJUHJMUm14cDk2WFdRY1gxNnpWcVhiUV9WdHZQSVQwSS1zUTI0TEVvMndZZw?oc=5",
+    "description": "주거는 인간의 존엄을 지탱하는 삶의 기반이자 사회복지의 출발점이다. 불필요한 행정규제로 인한 주택공급 지연과 비용 증가는 건설업계의 경영난을 넘어 시민의 주거 불",
+    "published_at": "2026-12-29T09:09:20+09:00",
+    "cluster_id": "cce4",
+    "publisher": "엔지오충청",
+    "title_clean": "대전시, 주택사업 중복 규제 폐지… 건설경기 회복과 시민 주거 안정 모색",
+    "summary": "대전시가 주택사업의 중복 규제를 폐지하여 건설경기 회복과 주거 안정을 모색하고 있습니다. 불필요한 행정규제 완화로 주택공급 지연을 개선하고 건설업계의 경영난 해소를 추진합니다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-29T09:23:29+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32321,22 +32337,6 @@
     "publisher": "서울뉴스통신",
     "title_clean": "충북개발공사, 안전관리자문단 발대식 개최",
     "summary": "충북개발공사가 건설현장의 안전관리 강화를 위해 외부 전문가로 구성된 안전관리자문단을 발족했다. 자문단은 대형·고위험 공사의 안전관리계획 검토, 중대재해 예방, 스마트 안전시스템 도입 등 다각적인 안전관리 역할을 수행할 예정이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-23T16:07:53+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "충북개발공사, 외부 전문인력 활용 건설재해 예방 강화 - 국토일보",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tb2RkV3E1UUNwQWQ4OU9tMGRLbnJYODdSeE1IVVIybFZaSThjNXRLTGJ3Z2tnYUhsSkFvT0lBbXB6YzZxYi15LXl3V3ZxdEl2MzF3NS1yOXpzWVN1YVZneFdTSQ?oc=5",
-    "description": "[국토일보 김현재 기자] 충북개발공사가 외부 전문가와의 협력을 통해 건설현장의 잠재적 위험요인을 사전에 발굴하고 안전관리 전문성을 높인다.충북개발공사는 지난 21일 본사 중회의실에서 체계적인 재해예방 활동을 위한 ‘안전관리자문단’ 발대식을 개최했다.자문단은 안전·건설 분야의 전문지식과 실무경험을 갖춘 외부 인력으로 구성됐으며 위원들은 이달 1일부터 2년간 활동한다.주요 역할은 대형·고위험 건설공사의 안전관리계획과 설계안전성검토보고서의 적정성을 검토하고 사고 위험성이 높은 공종에 대한 특별자문을 수행하는 것이다. 또 중대재해 발생 우",
-    "published_at": "2026-12-23T09:33:52+09:00",
-    "cluster_id": "612e",
-    "publisher": "국토일보",
-    "title_clean": "충북개발공사, 외부 전문인력 활용 건설재해 예방 강화",
-    "summary": "충북개발공사가 외부 전문가로 구성된 안전관리자문단을 발족하여 건설현장의 위험요인을 사전에 발굴하고 안전관리 전문성을 강화한다. 자문단은 2년간 대형·고위험 공사의 안전관리계획 검토 및 사고 위험공종에 대한 자문을 수행할 예정이다.",
     "sentiment": "negative",
     "collected_at": "2026-12-23T16:07:53+09:00",
     "importance": 4
