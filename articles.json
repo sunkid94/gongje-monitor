@@ -22222,6 +22222,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "국토안전관리원, 국회 경내 지반침하 예방 나선다 - 국토일보",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pVmRjbldpQ1puX20xeVA0MGZYZFFLejFaUEFhX2FXR18yNjlTQ3draUJOMEhEeWZRdzlCLWppWlg3RnFRVkpTcE1EbVZPTmR1Z0lzNnRkMWJtV0RXLXFobmNTdw?oc=5",
+    "description": "[국토일보 김현재 기자] 국토안전관리원(국토안전원)이 국회를 이용하는 국민의 안전 확보를 위해 선제적인 지반 안전관리에 나선다.국토안전원은 어제(28일) 국회 본관 접견실에서 국회사무처와 ‘국회 경내 지반 안전점검’을 위한 업무협약을 체결했다.이날 협약식에는 박창근 국토안전관리장과 고용진 국회사무총장 등 양 기관 관계자들이 참석했다.이번 협약은 다수의 국민이 방문하는 국회의 시설 특성을 고려해 지반침하 위험요인을 사전에 파악하고 안전사고를 예방하기 위해 마련됐다.협약에 따라 국토안전원은 지반침하 우려가 있는 국회 경내 도로를 대상으",
+    "published_at": "2026-12-29T13:48:38+09:00",
+    "cluster_id": "4f0f",
+    "publisher": "국토일보",
+    "title_clean": "국토안전관리원, 국회 경내 지반침하 예방 나선다",
+    "summary": "국토안전관리원이 국회사무처와 국회 경내 지반 안전점검을 위한 업무협약을 체결했다. 국회 방문 국민의 안전 확보를 위해 지반침하 위험요인을 사전 파악하고 예방하는 선제적 지반 안전관리에 나선다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-29T19:54:10+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32347,22 +32363,6 @@
     "summary": "LH가 건설문화 혁신 사례 12건을 선정하여 근로자 소통과 지역 상생을 확대하는 긍정적인 건설 문화 정착을 추진 중입니다. 3기 신도시 조성을 성공적으로 진행하기 위해 일하기 좋은 건설 현장 환경 조성에 나서고 있습니다.",
     "sentiment": "positive",
     "collected_at": "2026-12-25T14:38:37+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "하남시, 9호선 연장 2공구 수의계약 추진 환영…조기 착공 기대 - 매일일보",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kbWE4NjhnNkRrQzlnazlfWnhhQjFrMFhQUGZTd25ydkxucXZsTWlCR1VlUDB4Q1N0YVREbUQxY1dJU3Z5NG54c1N3U2pSNGJzUkdOVFdTUTZxYTlEM1BQRTgzZ3A?oc=5",
-    "description": "매일일보 = 나헌영 기자 | 하남시가 서울 지하철 9호선 연장 사업인 강동하남남양주선 광역철도 건설사업 2공구의 수의계약 추진에 환영의 뜻을 밝혔다.하남시는 경기",
-    "published_at": "2026-12-25T13:53:51+09:00",
-    "cluster_id": "d774",
-    "publisher": "매일일보",
-    "title_clean": "하남시, 9호선 연장 2공구 수의계약 추진 환영…조기 착공 기대",
-    "summary": "하남시가 서울 지하철 9호선 연장 사업(강동하남남양주선) 2공구의 수의계약 추진을 환영하며 조기 착공을 기대하고 있다. 이는 광역철도 건설사업으로 건설업계에 수주 기회를 제공할 것으로 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-25T14:03:33+09:00",
     "importance": 2
   }
 ]
