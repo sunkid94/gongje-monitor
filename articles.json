@@ -22293,6 +22293,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "경기고용노동청, 건설현장 허위 근로이력·실업급여 부정수급 무더기 적발 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHOFJDaFlMZV9aa2paMGtWb2lJWEpaZGlhX3UxT2JfTFZKU2RrUmpDQm5qckxqdk5vSDhrR0laT0VuOVBzc29wODBVem8wUDlhNVRkZmJWTlNMZTZualVxLUtBM2E?oc=5",
+    "description": "매일일보 = 강재규 기자 | 경기지방고용노동청은 관내 7개 고용노동지청과 함께 건설일용근로자 고용보험 제도를 악용한 실업급여 부정수급 실태조사 결과, 부정수급자",
+    "published_at": "2026-12-29T19:43:36+09:00",
+    "cluster_id": "7f0f",
+    "publisher": "매일일보",
+    "title_clean": "경기고용노동청, 건설현장 허위 근로이력·실업급여 부정수급 무더기 적발",
+    "summary": "경기고용노동청이 건설일용근로자 고용보험 제도를 악용한 허위 근로이력 등록과 실업급여 부정수급 사건을 적발했다. 건설현장의 고용보험 제도 악용 실태가 드러나면서 업계의 부정적 이미지가 증가할 것으로 예상된다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T01:54:17+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "\"내년이 더 걱정\" 건설·車 기업 체감경기 싸늘 - 매일경제",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DOWhETWN3QzRyRHVBZWRsUWtFajFHZ1JRZ05RS3BicmJtSFNmbDFVVldhQi1oWkF3MzlxX3I3dnI2dmxWeWpWOXBteGthZzNvZkhlMw?oc=5",
     "description": "심리지수 2년만에 최대낙폭수출 활황에도 내수는 부진신규수주·자금 조달도 악화",
@@ -32351,22 +32367,6 @@
     "summary": "북한이 삼지연시에 스키문화휴양지를 준공하고 김정은이 건설자들과 기념사진을 촬영했다. 북한의 건설 프로젝트 완성 사례로 보도되는 내용이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-26T08:23:06+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가? - https://www.moneystorm.kr/",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
-    "description": "GS건설이 이달들어서만 지난 24일까지 7건, 6.44조원에 달하는 재건축·재개발 물량을 쓸어 담으며 이 건설사 역사상 처음으로 도시정비사업 누적수주액 12조원을",
-    "published_at": "2026-12-25T17:57:40+09:00",
-    "cluster_id": "f3a1",
-    "publisher": "https://www.moneystorm.kr/",
-    "title_clean": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가?",
-    "summary": "GS건설이 12월 들어 7건, 6.44조원의 재건축·재개발 수주로 도시정비사업 누적수주액 12조원을 달성했다. 대규모 수주로 반등을 노리고 있으나, 이것이 실질적 경영 개선으로 이어질지는 불확실한 상황이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-26T07:57:49+09:00",
     "importance": 2
   }
 ]
