@@ -22307,6 +22307,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시설공사만 1조 - 생생비즈플러스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNGtieVpQS00waFRoUFl0REZaQjJZc1ZMT1VWSWlhc2lScVJqWGw2R2NMM0JheHJBdGF5N2gzYmRIbF81TTBRdkhSdERoVEZDUlBMekFqLVRuLWVsSjNxVERPYmxtS0JvRjJkWg?oc=5",
+    "description": "동부건설이 SK하이닉스와 앰코테크놀로지코리아의 반도체 시설 공사계약을 잇따라 따내며 올해 관련 수주액이 1조원을 넘어섰다. 동부건설은 30일 SK하이닉스와 321",
+    "published_at": "2026-12-30T11:48:38+09:00",
+    "cluster_id": "ba78",
+    "publisher": "생생비즈플러스",
+    "title_clean": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시설공사만 1조",
+    "summary": "동부건설이 SK하이닉스와 앰코테크놀로지 반도체 시설공사를 연이어 수주하며 올해 반도체 관련 수주액이 1조원을 돌파했다. 주요 대형 프로젝트 수주로 건설사의 실적 성장과 업계 수주 기회 확대를 의미한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T12:25:47+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32353,21 +32369,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-28T09:48:58+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[위클리오늘] 반도체 쏠림 심화…제조업 체감경기 회복은 '아직' - weeklytoday.com",
-    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806964",
-    "description": "반면 내수와 건설경기 영향을 크게 받는 업종은 부진이 두드러졌다. 비금속광물은 겨울철 비수기와 건설경기 침체가 맞물리며 32포인트 하락한 56으로 조사 대상 주요 업종 가운데 가장 낮았다. 자동차는 판매 둔화와...",
-    "published_at": "2026-12-28T09:42:00+09:00",
-    "cluster_id": "40b4",
-    "publisher": "weeklytoday.com",
-    "title_clean": "[위클리오늘] 반도체 쏠림 심화…제조업 체감경기 회복은 '아직'",
-    "summary": "반도체 중심의 경기 회복에도 불구하고 내수·건설경기 부진으로 제조업 체감경기 회복이 지연되고 있다. 비금속광물이 32포인트 하락한 56으로 최저 수준을 기록했으며, 자동차 등 주요 업종도 부진이 두드러지고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T09:48:58+09:00",
-    "importance": 4
   }
 ]
