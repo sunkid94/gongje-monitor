@@ -5627,23 +5627,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "복기왕 의원 ＂다수출자·협회 기득권 관행 끝내야＂… 건설 공제조합 투명화 법안 - 일요주간",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTUZYa2tmT3lkdmgyaFl5MTdPU2I4Z3RDMVdRVXJrdzYtY0lOellaZURVMmJqWkpCTlh6S2tnS043UkJGX2ZxZTdCNlplYm9fMWdYcE9xWF8wRkZ2aDQ3aE8wTjRrbUdWdV85cG9hNUpBX2lha2c?oc=5",
-    "description": "대의원 임기 2년·1회 연임 제한 및 외부 5명 이내 독립 ′감독위원회′ 신설 골자선출 방식·자격 기준 국토부령 규정… 영세·중소 건설사 포함 전체 조합원 권익 제고",
-    "published_at": "2026-11-30T17:54:28+09:00",
-    "cluster_id": "8b07",
-    "publisher": "일요주간",
-    "title_clean": "복기왕 의원 ＂다수출자·협회 기득권 관행 끝내야＂… 건설 공제조합 투명화 법안",
-    "summary": "복기왕 의원이 건설공제조합의 투명성 강화를 위한 법안을 발의했다. 대의원 임기 제한, 독립감독위원회 신설, 선출방식 국토부령 규정 등을 통해 기득권 관행을 개선하고 영세·중소 건설사의 권익을 제고할 방침이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-30T20:53:52+09:00",
-    "event_label": "건설공제조합 투명화 및 지배구조 개선 법안 발의",
-    "importance": 7
-  },
-  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21644,6 +21627,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[신년 인터뷰] 구자열 원주시장 “이청득심(以聽得心), 지난해 듣는 시... - kukinews.com",
+    "link": "https://www.kukinews.com/article/view/kuk202612300234?mtm_campaign=naver",
+    "description": "그는 지역경제 자생력을 높이기 위해 “원주사랑상품권 발행 규모를 1363억 원으로 확대하고, SOC 분야에 1436억 원을 편성해 지역 건설경기에 활력을 불어넣겠다”고 밝혔다. 도시의 새로운 매력을 위한 옛 종축장 부지...",
+    "published_at": "2026-12-30T20:52:00+09:00",
+    "cluster_id": "8815",
+    "publisher": "kukinews.com",
+    "title_clean": "[신년 인터뷰] 구자열 원주시장 “이청득심(以聽得心), 지난해 듣는 시...",
+    "summary": "원주시장이 지역경제 활성화를 위해 원주사랑상품권 1363억 원, SOC 분야 1436억 원을 편성할 계획을 밝혔다. 지역 건설경기에 활력을 불어넣기 위한 정책으로, 건설업계에 긍정적인 영향을 미칠 것으로 예상된다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T21:00:11+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[경상매일신문 선정 2026년 경북 10대 뉴스] 굵직한 국책사업 잇단 진전... - ksmnews.co.kr",
+    "link": "https://www.ksmnews.co.kr/news/view.php?idx=635567",
+    "description": "⑨ 포항 철강산업 위기…포스코 창사 58년 만에 첫 파업 포항 철강산업이 글로벌 공급과잉과 보호무역주의 확산, 건설경기 침체로 구조적 위기에 직면했다. 포스코 포항제철소의 일부 공장 폐쇄와 현대제철의 생산시설...",
+    "published_at": "2026-12-30T20:50:00+09:00",
+    "cluster_id": "bff3",
+    "publisher": "ksmnews.co.kr",
+    "title_clean": "[경상매일신문 선정 2026년 경북 10대 뉴스] 굵직한 국책사업 잇단 진전...",
+    "summary": "포항 철강산업이 글로벌 공급과잉, 보호무역주의, 건설경기 침체로 구조적 위기를 맞고 있으며, 포스코가 창사 58년 만에 첫 파업을 겪는 등 업계 전반의 어려움이 심화되고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T21:00:11+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32314,21 +32329,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-28T16:39:26+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설수주",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "일성건설 수주 259억원, 매출 대비 5.72% - 데일리인베스트",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XNnNIN1Z4bjgyaUdSLVVaclNrdGxEVHYxRENDbm9nZVZXY09vYlFLNWFkaUN2ZVdvSl95ZzJFWnJ5Q2MwblpFc3hrbFBmUXNoMmNMd0gxWFVmbXVPS0psQjNBM1ZZZElUYTd2WtIBb0FVX3lxTFBHMDNpQW1tT2lacHFrX2JzajZXeG9Dc0xZeFpUTHQySXNTUjctV2I3WEpGS2RVc3FIQjJkQVV2WGNtbmNtdktHLXZ5aHRqejhwZkV6SHJiZ01kVGtuTlhHSWhObTJjOU9Gc190emdDSQ?oc=5",
-    "description": "일성건설이 국가철도공단에게 충청권 광역철도 1단계 노반신설 기타공사를 수주했다. 계약금액은 259억원이다. 계약 기간은 23년 12월 19일부터 27년 6월 5일까지다. 전년 매출 대비 5.72%에 해당한다. 대금 지급 조건은 공사진행에 따라 청구 및 지급이다. 계약기간, 계약금액 등은 진행 과정에서 변동될 수 있다.☞ 타키온뉴스에서 생산하는 로봇기사로 AI가 신속·정확하게 알려드립니다.",
-    "published_at": "2026-12-28T13:15:58+09:00",
-    "cluster_id": "f402",
-    "publisher": "데일리인베스트",
-    "title_clean": "일성건설 수주 259억원, 매출 대비 5.72%",
-    "summary": "일성건설이 국가철도공단으로부터 충청권 광역철도 1단계 노반신설 기타공사를 259억원에 수주했다. 전년 매출 대비 5.72%에 해당하는 규모로, 계약기간은 2023년 12월부터 2027년 6월까지이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-28T16:39:26+09:00",
-    "importance": 2
   }
 ]
