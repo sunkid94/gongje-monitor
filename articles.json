@@ -21627,6 +21627,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "현대건설, 국내 전 현장 공사 일시 중단…‘지키는 안전’으로 전환 - 뉴스인사이드",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05Q05fT3ZubTRGdGxOWmZpVDVkbENUeEJnRzdzQ2xEWENfMERJUzVWRk9ob28zWm1VZFRBU0F1M2tfSGZsczFqZjBTYTJ0Y242U0xkZmlxekw1Tm94MUFLYjg1SDMwdkN5TWE2ZE9B?oc=5",
+    "description": "현대건설이 새해를 앞두고 국내 모든 건설 현장의 필수 작업을 제외한 공사를 일시 중단하고 중대재해와 시공 하자 예방을 위한 안전·품질 관리체계 점검에 나섰다. 현",
+    "published_at": "2026-12-30T21:40:59+09:00",
+    "cluster_id": "a2b0",
+    "publisher": "뉴스인사이드",
+    "title_clean": "현대건설, 국내 전 현장 공사 일시 중단…‘지키는 안전’으로 전환",
+    "summary": "현대건설이 새해를 앞두고 국내 모든 건설 현장의 공사를 일시 중단하고 안전·품질 관리체계 점검에 나섰다. 중대재해와 시공 하자 예방을 위한 선제적 조치로, 업계의 안전 관리 강화 추세를 반영하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-30T21:54:55+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32312,22 +32328,6 @@
     "summary": "대구시가 3년 8개월 만에 신규 주택건설사업 승인 보류를 해제하고 전통시장 활성화, 중소기업 지원 등 경기 회복에 나섰다. 건설경기 규제 완화와 민생 경제 활성화를 통해 경제 회복의 초석을 다지고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-28T16:59:40+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[2026 결산·보일러·기기] 공기열 재생에너지 인정…난방시장 전환점 맞... - energy-news.co.kr",
-    "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230930",
-    "description": "건설경기 침체로 신규 보일러 수요까지 위축되면서 보일러 제조사들은 기존 교체시장 수성에 힘을 쏟는 한편 히트펌프와 냉난방공조(HVAC) 분야로 사업 영역을 넓혔다. 올해 난방업계의 최대 화두는 정부의 난방 전기화...",
-    "published_at": "2026-12-28T16:44:00+09:00",
-    "cluster_id": "1b92",
-    "publisher": "",
-    "title_clean": "[2026 결산·보일러·기기] 공기열 재생에너지 인정…난방시장 전환점 맞... - energy-news.co.kr",
-    "summary": "건설경기 침체로 신규 보일러 수요가 위축되면서 보일러 제조사들이 기존 교체시장 유지와 함께 히트펌프·HVAC 분야로 사업 영역을 확대 중이다. 정부의 난방 전기화 정책이 올해 난방업계의 주요 화두로 떠오르고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-28T16:49:40+09:00",
     "importance": 2
   }
 ]
