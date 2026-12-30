@@ -21593,6 +21593,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[2026 건설 돌아보기] 대형사는 일감 쓸어 담고, 중소사는 문 닫았다 - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEt2YVFPSkFGY1MxSGVYVzZDYzhIV2lQVDFkU0ROYnNqZ3JMMF9ScXVmZVZsWF9nUjBFSi10M2RIWl9wdHJqUENINkhhbTNHMzVqeXdWSlo1LVJ3?oc=5",
+    "description": "[서울=뉴스핌] 정영희 기자 = 올해 건설업계는 기업 규모에 따라 극명하게 엇갈린 한 해를 보냈다. 대형 건설사들이 서울 재건축과 반도체 공장 등 대형 사업을 잇달아 수주하며 일감을 확보한 반면, 중소 건설사들은 자금난을 견디지 못하고 잇따라 문을 닫았다. 대형사의 수",
+    "published_at": "2026-12-31T06:00:00+09:00",
+    "cluster_id": "ebdc",
+    "publisher": "뉴스핌",
+    "title_clean": "[2026 건설 돌아보기] 대형사는 일감 쓸어 담고, 중소사는 문 닫았다",
+    "summary": "2026년 건설업계는 대형사와 중소사 간 양극화가 심화된 한 해였다. 대형 건설사들은 서울 재건축, 반도체 공장 등 대형 프로젝트를 수주하며 호황을 누린 반면, 중소 건설사들은 자금난으로 인한 폐업이 잇따랐다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T06:04:11+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32308,22 +32324,6 @@
     "publisher": "mt.co.kr",
     "title_clean": "고레로보틱스, 차량형 모바일 AI 데이터센터 'GoLe DC-1' 출시",
     "summary": "고레로보틱스가 차량형 모바일 AI 데이터센터 'GoLe DC-1'을 출시했으며, 클라우드 접근이 제한적인 건설 현장에서 로봇과 AI가 데이터를 안전하게 처리할 수 있는 솔루션을 제공한다. 현장 중심의 AI 기술 적용으로 건설업의 디지털 혁신과 안전성 강화를 가능하게 한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-28T18:09:36+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "올해 건설사고 사망자 132명…지난해보다 67명 줄어 - 열린뉴스통신",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4dDNCeGtwTWZXQnNVNjVubUlKMXp6SWE0VVZ3VUl0QUFpdHV5c25KbUZHeXNRX1BSRHFKMWU2MjZsWXlzSlZ2cEJJb0JBMllCd3hNU2pWNXVDVmlMYzU3Zi1UVEE?oc=5",
-    "description": "(서울=열린뉴스통신) 이초록 기자 = 올해 건설사고 사망자가 130명대로 줄었다. 지난해 연간 사망자보다 약 34% 감소한 것으로 2020년 건설공사안전관리종합정보망(CSI)을 통한 집계가 시작된 이후 가장 큰 감소폭이다.국토안전관리원은 올해 들어 지난 12월 27일까지 발생한 건설사고 사망자가 132명으로 집계됐다고 28일 밝혔다. 지난해 연간 사망자 199명보다 67명 적다.연도별 건설사고 사망자는 2020년 251명에서 2021년 272명으로 늘었다가 2022년 238명, 2024년 209명으로 줄었다. 지난해에는 통계 집계",
-    "published_at": "2026-12-28T18:04:16+09:00",
-    "cluster_id": "2203",
-    "publisher": "열린뉴스통신",
-    "title_clean": "올해 건설사고 사망자 132명…지난해보다 67명 줄어",
-    "summary": "올해 건설사고 사망자가 132명으로 집계되어 지난해 199명 대비 67명(34%) 감소했다. 2020년 통계 집계 시작 이후 가장 큰 감소폭으로, 건설공사 안전관리 개선 추세를 보이고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-28T18:09:36+09:00",
     "importance": 2
