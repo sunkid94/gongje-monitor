@@ -21627,6 +21627,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "재경부 ‘수출·수주 회복 흐름’…내년 초 민생 예산 집행 추진 - 이즈보험",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tWThjMmU5cHNCcGlsVVB5WHJwQTY3LTFBZVJtWjdQOU9qZEJzWWJUQlV3QXdQSHhwcWhOLTJqOGtGYktnMnpGdjBLeC1HVTdRQVlxUFhCbmU4Z3FEc0gwZWhPUncwdktuOGc?oc=5",
+    "description": "재정경제부는 30일 11월 산업활동 평가에서 서비스업과 건설 실적이 반등했지만, 반도체와 자동차 생산에는 월별 변동성이 이어지고 있다고 밝혔다. 수출과 신규 수주가 실제 생산·투자로 이어지면서 전반적인 경기 개선 흐름이 계속될 것으로 전망했다.",
+    "published_at": "2026-12-30T09:50:54+09:00",
+    "cluster_id": "430d",
+    "publisher": "이즈보험",
+    "title_clean": "재경부 ‘수출·수주 회복 흐름’…내년 초 민생 예산 집행 추진",
+    "summary": "재정경제부는 11월 산업활동 평가에서 서비스업과 건설 실적이 반등했으며, 수출과 신규 수주가 실제 생산·투자로 이어지면서 경기 개선이 계속될 것으로 전망했다. 다만 반도체와 자동차 생산의 월별 변동성은 지속되고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T22:00:42+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "스마트건설",
+    "category": "신기술",
+    "is_company": false,
+    "title": "전북 `스마트 건설기계 무인시공` 과제 선정 - 브레이크뉴스 전북",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0tkZFZ4WUNkeWNVaDFjNjlTdlFsb2xjeS1pcl9WTTJ6ZGF0VU9vVlEtMG5QQUV2ZGtXOUhuRXlEVnBDSFhPdFpFRzRtSGRoaUZkeVhLOEgxQV9CTldMaGkzRGhPWi1yQUdTbmpqeTFoRnRjQXVtUnhlWmVSODZiN3lBbzZtVmQxdEZlVkRUdWYybjdQdU9EYy0xS3BYaUNrSGJGN2pYcm0?oc=5",
+    "description": "전북도는 중기부가 주관한 제12차 규제자유특구 공모에서 건설기계 운용 및 검사ㆍ안전관리 등 3대 분야 실증을 통해 현행 규제의 개선 방안을 마련하",
+    "published_at": "2026-12-30T17:34:00+09:00",
+    "cluster_id": "c577",
+    "publisher": "브레이크뉴스 전북",
+    "title_clean": "전북 `스마트 건설기계 무인시공` 과제 선정",
+    "summary": "전북도가 중기부 주관 규제자유특구 공모에서 스마트 건설기계 무인시공 과제를 선정받았다. 건설기계 운용, 검사, 안전관리 등 3대 분야 실증을 통해 현행 규제 개선 방안을 마련할 예정이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T22:00:42+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32297,37 +32329,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-28T17:09:30+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "올해 건설사고 사망자 132명, 전년比 34% 감소 ... 집계 이후 최대 폭 - queen.co.kr",
-    "link": "http://www.queen.co.kr/news/articleView.html?idxno=468646",
-    "description": "건설현장 안전관리 강화와 근로자들의 안전의식 개선 등이 맞물리면서 사망자 수가 큰 폭으로 줄었다. CSI 집계가 시작된 2020년 건설사고 사망자는 251명이었다. 이듬해인 2021년에는 272명으로 오히려 증가했지만, 2022년...",
-    "published_at": "2026-12-28T17:00:00+09:00",
-    "cluster_id": "c99f",
-    "publisher": "queen.co.kr",
-    "title_clean": "올해 건설사고 사망자 132명, 전년比 34% 감소 ... 집계 이후 최대 폭",
-    "summary": "올해 건설사고 사망자가 132명으로 전년 대비 34% 감소하며 집계 이후 최대 폭으로 줄었다. 건설현장 안전관리 강화와 근로자들의 안전의식 개선이 주요 원인으로 분석된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-28T17:04:58+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "민생 회복·경제 대개조 초석 다진 대구…새해엔 청년 일자리·민생 회... - kbmaeil.com",
-    "link": "https://www.kbmaeil.com/article/20261228500388",
-    "description": "3년 8개월 만에 신규 주택건설사업 승인 보류 조치를 해제하는 등 건설경기 회복에도 힘을 쏟았다. 전통시장 76곳이 참여한 대구 대박세일은 행사 기간 175억원의 매출을 기록했으며 중소기업과 소상공인을 위한 5000억원...",
-    "published_at": "2026-12-28T16:52:00+09:00",
-    "cluster_id": "a00d",
-    "publisher": "kbmaeil.com",
-    "title_clean": "민생 회복·경제 대개조 초석 다진 대구…새해엔 청년 일자리·민생 회...",
-    "summary": "대구시가 3년 8개월 만에 신규 주택건설사업 승인 보류를 해제하고 전통시장 활성화, 중소기업 지원 등 경기 회복에 나섰다. 건설경기 규제 완화와 민생 경제 활성화를 통해 경제 회복의 초석을 다지고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-28T16:59:40+09:00",
-    "importance": 2
   }
 ]
