@@ -21610,6 +21610,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "부산도시공사, 건설안전 전문기관과 손잡고 재해예방 강화 - 데일리한국",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NMThidDNiWWhPYTdWLWZUajZCRDFwYUJLT2NENkF2V0ZmcFQtMlFSRHNlVVpvZ1V3LXZWMFJvQXpTVVd5OWNpN1hCLU0tOW4weW5GNzVtWXVhU3Vna3B2UndtUHhKQWxweG9BQmFvWdIBc0FVX3lxTE5XUnRGeElCSnF3cVZFUHp1T1BLeWFWTVVkZl9KS1FOVXdHV04wNE8weGljLWxDZmZFazZXcGVjWjZvSG5hT1BFNDZReUpIUzc0cXlnZzR0MFFXVWZHc1A1eDNwUGkyRlNTelVnQWJQSVZiWkE?oc=5",
+    "description": "[부산=데일리한국 양준모 기자]부산의 주요 도시개발사업 현장에 건설안전 전문가들의 기술과 경험을 접목하는 안전관리 체계가 강화된다. 대규모 개발사업 추진 과정에서 발생할 수 있는 위험요인을 사전에 찾아내고 산업재해를 예방하기 위한 조치다.부산도시공사(사장 신창호)는 29일 한국건설안전기술사회(회장 이승행)와 건설현장 재해예방 및 안전관리 역량 강화를 위한 업무협약을 체결했다고 밝혔다.협약은 건설안전 전문기관의 기술력과 현장 경험을 활용해 공사가 추진하는 건설공사와 시설물의 안전관리 수준을 높이기 위해 마련됐다.양 기관은 협약에 따라",
+    "published_at": "2026-12-30T11:06:05+09:00",
+    "cluster_id": "6fd7",
+    "publisher": "데일리한국",
+    "title_clean": "부산도시공사, 건설안전 전문기관과 손잡고 재해예방 강화",
+    "summary": "부산도시공사가 한국건설안전기술사회와 업무협약을 체결하여 건설현장의 안전관리 역량을 강화한다. 건설안전 전문기관의 기술과 경험을 활용해 대규모 개발사업 현장의 위험요인을 사전에 발굴하고 산업재해를 예방하기 위한 조치다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T00:24:57+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32312,21 +32328,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-28T17:55:18+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "올해 건설사고 사망자 132명···작년보다 34%↓ - 대한전문건설신문",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=328236",
-    "description": "올해 건설사고 사망자가 지난해보다 34%가량 감소한 것으로 나타났다. 특히 안전관리가 취약한 중소규모 건설현장에 대한 집중점검과 초소규모 현장 맞춤형 안전컨설팅 등이 사고 예방에 기여한 것으로 분석됐다.국토안전관리원은 건설공사안전관리종합정보망(CSI)을 통해 집계한 올해 12월27일 기준 건설사고 누적 사망자가 132명으로, 지난해 전체 사망자 199명보다 67명 줄었다고 28일 밝혔다.CSI 집계가 시작된 2020년 251명이었던 건설사고 사망자는 2021년 272명으로 늘었다가 2022년 238명, 2024년 209명, 지난해",
-    "published_at": "2026-12-28T17:49:54+09:00",
-    "cluster_id": "0e72",
-    "publisher": "대한전문건설신문",
-    "title_clean": "올해 건설사고 사망자 132명···작년보다 34%↓",
-    "summary": "올해 건설사고 사망자가 132명으로 지난해 199명 대비 34% 감소했다. 중소규모 현장 집중점검과 초소규모 현장 맞춤형 안전컨설팅이 사고 예방에 기여한 것으로 분석된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-28T17:55:18+09:00",
-    "importance": 2
   }
 ]
