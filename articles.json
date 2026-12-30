@@ -22310,6 +22310,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[2027 경제전망] 4% 성장 바라보지만 잠재성장률은 2%대…경제 체질 개선... - ajunews.com",
+    "link": "https://www.ajunews.com/view/20261230113036716",
+    "description": "특히 건설경기 회복은 고용 창출과 건자재·운송업 등 연관 산업의 활성화를 통해 지방경제 부진을 완화하는 데도 기여할 수 있다. 경기 회복과 함께 중장기 성장잠재력을 높이기 위한 노동시장 구조개혁도 서둘러야...",
+    "published_at": "2026-12-30T12:44:00+09:00",
+    "cluster_id": "6d61",
+    "publisher": "ajunews.com",
+    "title_clean": "[2027 경제전망] 4% 성장 바라보지만 잠재성장률은 2%대…경제 체질 개선...",
+    "summary": "2027년 경제는 4% 성장을 전망하나 잠재성장률은 2%대에 그칠 것으로 예측된다. 건설경기 회복이 고용 창출과 연관 산업 활성화를 통해 지방경제 부진 완화에 기여할 수 있으며, 이와 함께 노동시장 구조개혁을 통해 중장기 성장잠재력을 높여야 한다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T12:49:59+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "LH, 올해 직접시행 6800가구 착공…내년 2만3000가구 추진 - dailian.co.kr",
     "link": "https://www.dailian.co.kr/news/view/1733733/?sc=Naver",
     "description": "“주택공급 청신호를 켠 만큼 사업 추진에 박차를 가해 국민이 원하는 곳에 고품질의 주택을 신속하게 공급하고 침체된 민간 건설경기 부양과 민생경제 회복이라는 정책 목표를 든든히 뒷받침할 것\"이라고 말했다.",
@@ -32353,21 +32369,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-28T09:58:52+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "지역 건설업체의 영업사원 된 구미시…경북 최초 총람 발간 - 경기인터넷신문",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pSVpEX1ZUSDd5dzdNU2ctZzBrb3J3X2N3SjZqREFPMVd2RmZGdXFxX3Y1ZlZEODNtTjJ1b3liR1RvUnV3WXcw?oc=5",
-    "description": "종합·전문건설업체부터 건설자재·장비·인력까지 건설산업 종합 정보 수록 [경기인터넷신문=이은미 기자] 구미시는 지역 건설업체의 경쟁력 강화와",
-    "published_at": "2026-12-28T09:17:00+09:00",
-    "cluster_id": "3bb8",
-    "publisher": "경기인터넷신문",
-    "title_clean": "지역 건설업체의 영업사원 된 구미시…경북 최초 총람 발간",
-    "summary": "구미시가 경북 최초로 지역 건설업체의 종합 정보를 담은 건설산업 총람을 발간했다. 종합·전문건설업체부터 건설자재, 장비, 인력 정보까지 수록하여 지역 건설업체의 경쟁력 강화를 지원한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-28T09:58:52+09:00",
-    "importance": 2
   }
 ]
