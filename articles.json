@@ -21610,6 +21610,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "경기국제공항, 제7차 공항개발 종합계획 반영…기타 지역 건의 단독 사업 - 국제뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldVI4bXU3Y2V1VUM4SWhhMXRGRTRveDkwckk2R2FXdjRBbC0yejE4TjlZUWRvY01OVlhnNnkzRkxkSlhndWc1WEZhMDFFbG9DbnF4UkJsUEg5ZG1vMzUtN29HdXNtckI2ckxUNXVB?oc=5",
+    "description": "(수원=국제뉴스) 최광묵기자 = 국토교통부가 지난 28일 항공정책위원회 심의로 확정한",
+    "published_at": "2026-12-30T18:57:25+09:00",
+    "cluster_id": "3d30",
+    "publisher": "국제뉴스",
+    "title_clean": "경기국제공항, 제7차 공항개발 종합계획 반영…기타 지역 건의 단독 사업",
+    "summary": "국토교통부가 경기국제공항의 제7차 공항개발 종합계획을 확정했으며, 이는 건설 및 기계설비 건설 수주 기회 증대로 이어질 것으로 예상된다. 공항 개발 사업으로 인한 건설 시장 확대가 예상되는 호재 소식이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T01:10:11+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32312,21 +32328,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-28T17:55:18+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "건설 입찰방해 실형 비율 54.5%···일반 경매·입찰방해의 3배 - 대한전문건설신문",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=328240",
-    "description": "건설 입찰방해로 양형기준을 적용받은 피고인 가운데 절반 이상이 실형을 선고받은 것으로 나타났다. 일반 경매·입찰방해와 비교해 실형 선고 비율과 평균형량 모두 높았다.대법원 양형위원회가 지난 24일 발표한 ‘2025 연간보고서’에 따르면 2025년 1심에서 건설 입찰방해로 양형기준을 적용받은 11명 가운데 6명(54.5%)이 실형을, 5명(45.5%)이 집행유예를 선고받았다.일반 경매·입찰방해의 경우 22명 중 4명(18.2%)이 실형을 선고받아 건설 입찰방해의 실형 비율이 약 3배에 달했다.건설 입찰방해 관련 양형기준 적용 인원은",
-    "published_at": "2026-12-28T17:51:04+09:00",
-    "cluster_id": "5146",
-    "publisher": "대한전문건설신문",
-    "title_clean": "건설 입찰방해 실형 비율 54.5%···일반 경매·입찰방해의 3배",
-    "summary": "건설 입찰방해 범죄의 실형 선고 비율이 54.5%로 일반 경매·입찰방해(18.2%)의 3배에 달하며, 평균형량도 11.5개월로 더 무거워졌다. 양형기준 강화로 건설업계의 부정행위에 대한 처벌이 점점 엄격해지는 추세를 보이고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T17:55:18+09:00",
-    "importance": 4
   }
 ]
