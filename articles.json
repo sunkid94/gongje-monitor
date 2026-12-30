@@ -5593,23 +5593,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "복기왕 의원, 건설 분야 공제조합 폐쇄적 지배구조 개선 및 투명성 향상... - newstnt.com",
-    "link": "https://www.newstnt.com/news/articleView.html?idxno=731449",
-    "description": "더불어민주당 복기왕(재선, 충남 아산갑) 의원은 건설공제조합·전문건설공제조합·기계설비건설공제조합 등 건설 분야 공제조합의 폐쇄적인 지배구조를 개선하고 투명성을 높이기 위한 '건설산업기본법 일부개정법률안...",
-    "published_at": "2026-12-01T04:30:00+09:00",
-    "cluster_id": "1371",
-    "publisher": "newstnt.com",
-    "title_clean": "복기왕 의원, 건설 분야 공제조합 폐쇄적 지배구조 개선 및 투명성 향상...",
-    "summary": "복기왕 의원이 건설공제조합의 폐쇄적 지배구조 개선을 위해 건설산업기본법 개정안을 발의했다. 대의원 임기 제한, 운영위원회 축소, 외부 독립 감독위원회 신설 등을 통해 소수 기득권의 장기 독점을 차단하고 투명성을 높일 계획이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T04:43:28+09:00",
-    "event_label": "건설공제조합·전문건설공제조합·기계설비건설공제조합 지배구조 개선 법안 발의",
-    "importance": 7
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21607,6 +21590,22 @@
     "summary": "새로운 회계제도 시행으로 PF 부실이 영업손실로 직접 반영되면서 대우건설 등 건설사들의 실적 악화가 심화되고 있다. 해외 현장 손실과 미분양 대손충당금이 대규모로 적립되며 건설업계의 구조적 위기가 가시화되었다.",
     "sentiment": "negative",
     "collected_at": "2026-12-23T07:11:25+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[사설]수출 호황에도 기업심리 급랭…성장 낙관론 경계해야 - edaily.co.kr",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01476006645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "description": "그러나 고금리와 내수 부진, 건설경기 침체에 더해 미국발 통상 불확실성과 중국의 거센 산업 추격까지 감안하면 녹록한 여건이 아니다. 기업의 투자 의욕을 되살리고 산업 전반의 생산성을 높이는 정책이 절실하다....",
+    "published_at": "2026-12-31T05:02:00+09:00",
+    "cluster_id": "5f8a",
+    "publisher": "edaily.co.kr",
+    "title_clean": "[사설]수출 호황에도 기업심리 급랭…성장 낙관론 경계해야",
+    "summary": "수출은 호황이나 고금리, 내수 부진, 건설경기 침체 등으로 기업심리가 급격히 냉각되고 있다. 미국 통상 불확실성과 중국의 산업 추격까지 겹쳐 경기 성장에 대한 낙관론을 경계해야 하며, 기업 투자 의욕 회복과 산업 생산성 향상 정책이 필요하다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T05:09:11+09:00",
     "importance": 4
   },
   {
