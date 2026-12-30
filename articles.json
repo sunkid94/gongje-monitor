@@ -21644,6 +21644,22 @@
     "importance": 2
   },
   {
+    "keyword": "중대재해 건설",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "현대건설, 새해 안전·품질 경영 쇄신…중대재해·하자 근절 총력 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wOGFscGxPRGt1UTA0QTZEZzJPOHFuZjF6dmxwUHV3ZzB2ZGZTNTdVWXB4YlhmZGlwck82RnF2QjdiZ0dCY1hzc050aHp2cWNXT0cxclRkWGk3YUhzb3BnMmpVMF8?oc=5",
+    "description": "매일일보 = 장원석 기자 | 현대건설이 2027년 정미년 새해를 앞두고 중대재해와 하자 근절을 위한 전방위적인 경영 쇄신에 나섰다. 안전·품질 관리 조직을 재편하",
+    "published_at": "2026-12-30T19:56:30+09:00",
+    "cluster_id": "ad81",
+    "publisher": "매일일보",
+    "title_clean": "현대건설, 새해 안전·품질 경영 쇄신…중대재해·하자 근절 총력",
+    "summary": "현대건설이 2027년을 맞아 중대재해와 하자 근절을 위한 경영 쇄신에 나섰다. 안전·품질 관리 조직을 재편하여 체계적인 관리 강화에 집중하고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-30T20:09:53+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32314,21 +32330,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-28T16:10:54+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "국토안전관리원, 소규모 건설현장 집중점검…사망자 34% 감소 - NSP통신",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wR1ItSTFESnRlQUMtdkRWR3FpbmpCa3o2c18yaGdnbG9TVFo0RTllLXMyNE5ZY3VWcGd2TFctdmd2WjBpSDFUNVROOURndlA5QjFDSG0yamcxZ2ozdV95Sg?oc=5",
-    "description": "국토안전관리원이 올해 전국 2만5400개 건설현장을 점검하고 위험요인 2만9000건을 발굴·조치한 가운데 건설사고 사망자가 지난해 연간보다 34% 감소했다. 특히 국토안전관리원은 공사금액 5억원 미만 초소규모 현장 1만5000곳에 위험요인을 현장에서 바로 교정하는 ‘패트롤 컨설팅’을 도입해 안전관리를 강화했다.",
-    "published_at": "2026-12-28T15:46:34+09:00",
-    "cluster_id": "16e8",
-    "publisher": "NSP통신",
-    "title_clean": "국토안전관리원, 소규모 건설현장 집중점검…사망자 34% 감소",
-    "summary": "국토안전관리원이 올해 2만5400개 건설현장을 점검하여 2만9000건의 위험요인을 발굴·조치했으며, 건설사고 사망자가 34% 감소했다. 특히 초소규모 현장 1만5000곳에 패트롤 컨설팅을 도입해 현장 안전관리를 강화했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T16:10:54+09:00",
-    "importance": 4
   }
 ]
