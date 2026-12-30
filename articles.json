@@ -5661,40 +5661,6 @@
     "importance": 7
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "SH·기계설비건설협회 서울시회, 상생협약…AI 기술 공동 연구 - gukjenews.com",
-    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767876",
-    "description": "SH-기계설비건설협회 서울시회, 상생협력 MOU  서울주택도시개발공사(SH)와 대한기계설비건설협회 서울특별시회는 30일 SH 본사에서 상생협력을 위한 업무협약(MOU)을 체결했다. 이날 행사에는 SH 황상하 사장과...",
-    "published_at": "2026-11-30T19:24:00+09:00",
-    "cluster_id": "6396",
-    "publisher": "gukjenews.com",
-    "title_clean": "SH·기계설비건설협회 서울시회, 상생협약…AI 기술 공동 연구",
-    "summary": "SH와 대한기계설비건설협회 서울특별시회가 상생협력 MOU를 체결했다. AI·스마트 기술 활용 연구, 전문 인력 양성, 안전관리 강화 등에 협력하기로 했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T19:33:51+09:00",
-    "event_label": "대한기계설비건설협회 SH와 상생협력 MOU 체결",
-    "importance": 5
-  },
-  {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "복기왕, 건설 공제조합 ‘장기 독점·셀프 감독’ 손본다… `건설산업기본법` 개정안 발의 - 시사일보",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VdXVNdVUzNElGSWlVTDl1a3ZqT3djdmszczk3ZE5UajNScUZ6bjNia0lEdXNLanZuLUZRTlUwV1lwS2JaRGRxdFU2QmE?oc=5",
-    "description": "복기왕 의원(충남 아산시갑) [시사일보=박종서 기자] 국회 국토교통위원회 더불어민주당 간사인 복기왕 의원(충남 아산시갑)은 건설공제조합·전문건설",
-    "published_at": "2026-11-30T18:01:00+09:00",
-    "cluster_id": "b1cf",
-    "publisher": "시사일보",
-    "title_clean": "복기왕, 건설 공제조합 ‘장기 독점·셀프 감독’ 손본다… `건설산업기본법` 개정안 발의",
-    "summary": "복기왕 의원이 건설공제조합의 장기 독점과 셀프 감독 문제를 개선하기 위해 건설산업기본법 개정안을 발의했다. 공제조합의 투명성과 감시 체계 강화를 목표로 한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-11-30T19:33:51+09:00",
-    "event_label": "건설공제조합 장기 독점 및 감시 체계 개선을 위한 건설산업기본법 개정안 발의",
-    "importance": 7
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21693,6 +21659,22 @@
     "sentiment": "negative",
     "collected_at": "2026-12-23T06:31:22+09:00",
     "importance": 4
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "동부건설, SK하이닉스 용인서 3213억 확보…올해 반도체 수주 1조 돌파 - 코리아리포트",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtempXa3hoUmN0ZHlTNWdUeVFHWGVZTlFhZ19BY0F0VnVHYUlCRnFxeHJwdGNsSmVXbm5saHNIUzhLT2hsU29yMjQ2UUp1MjVmLXZYYkQ0ZFVFZ0FNNGR5WFphOEV3OC1KLWRaSzJ2cHg?oc=5",
+    "description": "동부건설이 SK하이닉스 용인 반도체 클러스터에서 3213억원 규모의 건설공사를 수주했다. 올해 반도체 산업시설 수주액이 1조 원을 넘어서면서 첨단산업시설 분야로",
+    "published_at": "2026-12-30T15:50:49+09:00",
+    "cluster_id": "7afa",
+    "publisher": "코리아리포트",
+    "title_clean": "동부건설, SK하이닉스 용인서 3213억 확보…올해 반도체 수주 1조 돌파",
+    "summary": "동부건설이 SK하이닉스 용인 반도체 클러스터에서 3213억원 규모의 건설공사를 수주했다. 올해 반도체 산업시설 수주액이 1조원을 돌파하며 첨단산업시설 분야에서 성과를 거두고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T19:40:01+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설경기",
