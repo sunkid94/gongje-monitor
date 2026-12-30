@@ -21542,6 +21542,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[2026 건설 결산] 반도체·토목이 공사 실적 견인…주택 부진에 지방업... - thetracker.co.kr",
+    "link": "https://thetracker.co.kr/View.aspx?No=4380103",
+    "description": "11월 건설수주는 전년 동월보다 5.6% 증가했지만 건축 수주는 3.6% 감소했다. 발전·통신 등을 포함한 토목 수주가 54.6% 늘면서 전체 증가를 뒷받침했다. 반도체 공장과 데이터센터 등 산업시설 투자, 전력·통신 인프라...",
+    "published_at": "2026-12-31T07:49:00+09:00",
+    "cluster_id": "370f",
+    "publisher": "thetracker.co.kr",
+    "title_clean": "[2026 건설 결산] 반도체·토목이 공사 실적 견인…주택 부진에 지방업...",
+    "summary": "11월 건설수주는 반도체 공장, 데이터센터 등 산업시설과 전력·통신 인프라 투자로 토목 수주가 54.6% 증가하며 전년 동월 대비 5.6% 증가했다. 다만 주택 건설 부진으로 건축 수주는 3.6% 감소하면서 지방 건설업체들의 경기 회복이 지연되고 있다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T07:59:28+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "정명근 화성특례시장, 내년 공공 건설현장 안전 강화 - breaknews.com",
+    "link": "http://www.breaknews.com/1265744",
+    "description": "화성특례시가 '제1기 건설공사 시민감리단'의 올해 성과를 토대로 2027년 공공 건설현장의 품질·안전관리를 강화한다. 경기도 기초지자체 가운데 처음으로 지난 5월...",
+    "published_at": "2026-12-31T07:54:00+09:00",
+    "cluster_id": "f141",
+    "publisher": "breaknews.com",
+    "title_clean": "정명근 화성특례시장, 내년 공공 건설현장 안전 강화",
+    "summary": "화성특례시가 2027년 공공 건설현장의 품질·안전관리를 강화하기로 결정했다. 시민감리단을 통해 감시·감독 체계를 고도화하여 건설 안전 기준을 더욱 엄격하게 적용할 계획이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T07:59:28+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "중대재해 건설",
     "category": "안전·노동",
     "is_company": false,
@@ -32291,38 +32323,6 @@
     "summary": "건설현장 안전사고의 원인을 근로자 개인의 부주의가 아닌 조직의 의사결정과 안전관리체계의 문제로 봐야 한다는 주장. 협력업체를 포함한 건설업계 전반이 안전 책임을 함께 져야 한다는 취지의 기고문.",
     "sentiment": "negative",
     "collected_at": "2026-12-28T18:34:58+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "DL그룹 본사 앞 모인 건설노동자들···\"이해욱 회장 사과하라\" - 뉴스웨이",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NbWkxZ3hlNS1tNXNHN3YzbmFjMFB6VTZLam1XS2ozTjZsYzJXR3NkRnRkQjhjUllDZXM5RFVKRWVTemhSTWpBWFpxUGFPWjdFdG1wMDZFX3lFdmg5emhtazFwNXJKWHRzcGc?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1NbWkxZ3hlNS1tNXNHN3YzbmFjMFB6VTZLam1XS2ozTjZsYzJXR3NkRnRkQjhjUllDZXM5RFVKRWVTemhSTWpBWFpxUGFPWjdFdG1wMDZFX3lFdmg5emhtazFwNXJKWHRzcGc?oc=5\" target=\"_blank\">DL그룹 본사 앞 모인 건설노동자들···\"이해욱 회장 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스웨이</font>",
-    "published_at": "2026-12-28T15:28:01+09:00",
-    "cluster_id": "6f10",
-    "publisher": "뉴스웨이",
-    "title_clean": "DL그룹 본사 앞 모인 건설노동자들···\"이해욱 회장 사과하라\"",
-    "summary": "DL그룹 본사 앞에 건설노동자들이 모여 이해욱 회장의 사과를 요구하는 집회를 열었다. 건설업계 노사 갈등과 관련된 분쟁 상황이 발생하고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T18:30:12+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[기고] 레미콘 업계 위기, 상생으로 돌파구 찾자 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202612281808512303",
-    "description": "건설경기 침체와 탄소중립이라는 거대한 파고 앞에서 이제는 어느 한 축의 희생이 아닌 '시멘트·레미콘·건설' 3대 산업이 머리를 맞대는 스마트한 상생 해법이 절실하다. 콘크리트 생태계의 동반 성장을 위해서는 우선...",
-    "published_at": "2026-12-28T18:10:00+09:00",
-    "cluster_id": "ddcd",
-    "publisher": "fnnews.com",
-    "title_clean": "[기고] 레미콘 업계 위기, 상생으로 돌파구 찾자",
-    "summary": "건설경기 침체와 탄소중립 정책으로 위기에 처한 레미콘 업계가 시멘트·레미콘·건설 3대 산업의 상생 협력을 통해 돌파구를 찾아야 한다고 주장. 콘크리트 생태계의 동반 성장을 위한 스마트한 해법의 필요성을 제기.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T18:15:04+09:00",
     "importance": 4
   }
 ]
