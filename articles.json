@@ -5831,40 +5831,6 @@
     "importance": 5
   },
   {
-    "keyword": "기계설비협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "[오늘의 주요일정] 세종·충북(1일, 화) - news1.kr",
-    "link": "https://www.news1.kr/local/sejong-chungbuk/6371003",
-    "description": "대한기계설비협회 충북도회 장학금 전달식(교육감실) 11:30 (가칭)카이스트 부설 충북 AI·BIO 영재학교 업무협약(충북도청) 17:00 국무총리 비수도권 교육감 간담회(정부서울청사) ◇세종시 -조상호 시장 09:00...",
-    "published_at": "2026-11-30T17:41:00+09:00",
-    "cluster_id": "a4b0",
-    "publisher": "news1.kr",
-    "title_clean": "[오늘의 주요일정] 세종·충북(1일, 화)",
-    "summary": "대한기계설비협회 충북도회가 장학금 전달식을 개최하고, 카이스트 부설 충북 AI·BIO 영재학교 설립을 위한 업무협약을 추진 중이다. 세종시와 충북 지역의 주요 일정을 소개하는 기사다.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T17:53:51+09:00",
-    "event_label": "대한기계설비협회 충북도회 장학금 전달식 개최",
-    "importance": 5
-  },
-  {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "SH·기계설비건설협회 서울시회, AI 기반 공공주택 기계설비 혁신 맞손 - 에너지데일리",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPckVyTFZLNlR5M0d5TnZ4N2NxcG1XU2xtUE1kaW11V1AzRWFiaDVMbDUzTkQ1OW5rTkthMVhTS0dHRFpNZjR3bTQyNzF4R3RpNnNHb3BXOVVDbzJnNDk0RFlJN0xfSXNrUnI1aURJTkdQZw?oc=5",
-    "description": "[에너지데일리 조남준 기자 ] 서울주택도시개발공사(SH)와 대한기계설비건설협회 서울특별시회가 인공지능(AI)과 스마트 기술을 활용한 공공주택 기계설비의 시공 품질",
-    "published_at": "2026-11-30T17:13:58+09:00",
-    "cluster_id": "7191",
-    "publisher": "에너지데일리",
-    "title_clean": "SH·기계설비건설협회 서울시회, AI 기반 공공주택 기계설비 혁신 맞손",
-    "summary": "SH와 대한기계설비건설협회 서울시회가 AI와 스마트 기술을 활용한 공공주택 기계설비 시공 품질 혁신을 위해 협력한다. 이는 공공주택 건설의 품질 향상과 기계설비 산업의 기술 고도화를 추진하는 협약.",
-    "sentiment": "positive",
-    "collected_at": "2026-11-30T17:53:51+09:00",
-    "event_label": "대한기계설비건설협회 AI 기반 공공주택 기계설비 혁신 협약",
-    "importance": 5
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21862,6 +21828,22 @@
     "summary": "GS건설과 포스코이앤씨가 필리핀 라구나호 도로 건설공사를 5,719억원 규모로 공동 수주했습니다. 한국수출입은행의 EDCF 재원으로 추진되며 GS건설이 주관사를 맡습니다.",
     "sentiment": "positive",
     "collected_at": "2026-12-22T23:51:52+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 1조 돌파 - 전문건설신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2c0Q1UlFPSFZWNmlhdkFPdmV4YVhLTl9ySldteDhid3U1WERubjM0b1laaFI3d1lvU1JZaTdkNG9oano2aklwSTZzYUttQURsWDRuamQzX19oeU9ZWWNURnkyYTB1aTlrUHlB?oc=5",
+    "description": "동부건설이 SK하이닉스와 경기 용인시 처인구 원삼면 용인 반도체 클러스터 내",
+    "published_at": "2026-12-30T12:49:37+09:00",
+    "cluster_id": "431a",
+    "publisher": "전문건설신문",
+    "title_clean": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 1조 돌파",
+    "summary": "동부건설이 SK하이닉스로부터 경기 용인시 반도체 클러스터 프로젝트에서 3213억원을 수주했다. 이는 동부건설의 올해 반도체 부문 수주액을 1조원대로 끌어올리는 대형 수주로, 건설업계의 주요 성장 동력인 반도체 프로젝트 수주가 계속 증가하고 있음을 보여준다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T17:55:27+09:00",
     "importance": 2
   },
   {
