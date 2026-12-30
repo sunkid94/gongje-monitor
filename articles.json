@@ -5559,6 +5559,22 @@
     "importance": 5
   },
   {
+    "keyword": "대우건설",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[건설사 진단] GS건설, 현장 안전 다잡고 주택·AI로 반등 채비 - financialpost.co.kr",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309582",
+    "description": "7월 국토교통부 시공능력평가에서 대우건설(9조9249억원)·DL이앤씨(9조352억원) 하락과 맞물려 11조668억원으로 5년 만에 3위에 올랐다. 이달 하자판정에서도 4회 연속 0건을 유지하며 품질 신뢰를 굳혔다. 외형과...",
+    "published_at": "2026-12-31T06:56:00+09:00",
+    "cluster_id": "0101",
+    "publisher": "financialpost.co.kr",
+    "title_clean": "[건설사 진단] GS건설, 현장 안전 다잡고 주택·AI로 반등 채비",
+    "summary": "GS건설이 7월 국토교통부 시공능력평가에서 11조668억원으로 5년 만에 3위에 올랐으며, 하자판정 4회 연속 0건을 기록해 품질 신뢰를 강화했다. 주택과 AI 사업으로 반등을 준비 중인 것으로 보인다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T06:59:14+09:00",
+    "importance": 3
+  },
+  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21540,22 +21556,6 @@
     "summary": "삼성중공업이 고선가 수주 물량과 환헤지 효과로 조선 업황 우려에도 불구하고 안정적인 이익 증가를 기대하고 있습니다. 부유식 데이터센터(FDC) 사업을 통한 추가 성장 기회도 예상되고 있습니다.",
     "sentiment": "positive",
     "collected_at": "2026-12-23T08:51:49+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "무보, 두산에너빌리티 AI 공장 전환 866억 지원…제조업 AX 금융 첫 사례 - g-enews.com",
-    "link": "https://www.g-enews.com/view.php?ud=202612230817416516bb91c46fcd_1",
-    "description": "한국무역보험공사가 두산에너빌리티의 가스터빈 생산공장 인공지능(AI) 전환을 위한 금융지원에 나선다. 23일 금융권에 따르면 한국무역보험공사는 두산에너빌리티의 경남 창원 가스터빈 공장에 6000만유로(약 866억...",
-    "published_at": "2026-12-23T08:32:00+09:00",
-    "cluster_id": "fa99",
-    "publisher": "",
-    "title_clean": "무보, 두산에너빌리티 AI 공장 전환 866억 지원…제조업 AX 금융 첫 사례 - g-enews.com",
-    "summary": "한국무역보험공사가 두산에너빌리티의 경남 창원 가스터빈 공장의 AI 전환에 866억 원을 지원한다. 제조업 분야 첫 AX(자동화전환) 금융 지원 사례로, 고부가가치 첨단 제조 기술 도입을 촉진하는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T08:41:32+09:00",
     "importance": 2
   },
   {
