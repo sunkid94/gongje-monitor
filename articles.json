@@ -5610,23 +5610,6 @@
     "importance": 7
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "대한기계설비건설협회 대구광역시 장학금 기탁 - 대구광역일보",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hNjlySEFxczlrcFdTcGhxMGcwa1oyNTd3dXhtdlZmZFQyQk9fN3pzN05SdFFMRnBsZ1VqYkpnclBCdzhFV0xSelloSnJQTHFXNnotMjJiUnc?oc=5",
-    "description": "대구시교육청(교육감 강은희)은 11월 24일(화) 오후 5시 시교육청 접견실(본관 2층)에서 대한기계설비건설협회 대구광역시회(회장 이민균)가 대구교육미래인재재단에 장학금 1천만 원을 기탁했다고 밝혔다.대한기계설비건설..",
-    "published_at": "2026-11-30T16:15:00+00:00",
-    "cluster_id": "cd88",
-    "publisher": "대구광역일보",
-    "title_clean": "대한기계설비건설협회 대구광역시 장학금 기탁",
-    "summary": "대한기계설비건설협회 대구광역시회가 대구교육미래인재재단에 장학금 1천만 원을 기탁했다. 업계의 사회 공헌 활동으로, 지역 인재 육성에 동참하는 사례이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-11-30T22:02:44+09:00",
-    "event_label": "대한기계설비건설협회 장학금 1천만 원 기탁",
-    "importance": 5
-  },
-  {
     "keyword": "대우건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21624,6 +21607,22 @@
     "summary": "현대건설, 포스코이앤씨 등 건설사들이 견본주택을 문화공간으로 전환하여 미래 주거 모델을 전시하고 예술품, 향·음향 등을 결합한 체험 공간을 운영 중이다. 건설업계가 주거문화 선도와 고객 소통 거점 확대로 브랜드 가치 강화를 추진하고 있다.",
     "sentiment": "positive",
     "collected_at": "2026-12-23T06:56:13+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "대우건설 수주 6500억원, 매출 대비 8.07% - 데일리인베스트",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53V3FNN0VmMDR0b0Q5S1RLUHJzSHZCNllQWEFuekN3SmJ1THhYMkM1YXBYYUEwdjMzakFMUkhwT29ZNnh1TENERDh3enplU2s4MnhkN1JpQkhrVGhHRG9zZ1Rtclp1Z2tpalI40gFvQVVfeXFMTjBtLUQ3RGthX2hmVWFzM0k5VWxEY3NuRzhYM3ZlYVJYTzlFLThTTFhXaUNfWFZycFlwNXI3b0NiWW5VaERVU2o0YS1LWFcwWTRWNGNEdzE0dGwzYVQ2b2FLcHc2V0tCellTQ0t2Sl9V?oc=5",
+    "description": "대우건설이 시리우스금성피에프브이 주식회사에게 북천안 AI 데이터센터 신축사업을 수주했다. 계약금액은 6500억원이다. 계약 기간은 26년 12월 29일부터 28년 11월 28일까지다. 전년 매출 대비 8.07%에 해당한다. 대금 지급 조건은 기성불이다. 계약기간, 계약금액 등은 진행 과정에서 변동될 수 있다.☞ 타키온뉴스에서 생산하는 로봇기사로 AI가 신속·정확하게 알려드립니다.",
+    "published_at": "2026-12-30T10:30:48+09:00",
+    "cluster_id": "df4a",
+    "publisher": "데일리인베스트",
+    "title_clean": "대우건설 수주 6500억원, 매출 대비 8.07%",
+    "summary": "대우건설이 북천안 AI 데이터센터 신축사업을 6500억원에 수주했으며, 이는 전년 매출의 8.07%에 해당한다. 계약기간은 2026년 12월부터 2028년 11월까지이며, 향후 조건 변동 가능성이 있다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-30T22:15:04+09:00",
     "importance": 2
   },
   {
