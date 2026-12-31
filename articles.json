@@ -21304,6 +21304,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "외국인들도 '안정적 일자리' 선호… 육체노동 중심 3D 업종 떠난다 [리빌딩 코리아 달라진 사회상] - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IR3FFOFZ4SWU0RVExQWZMaUxvdTBpejVIemJZTnZxcmd2MURPVEVzQl9heTNSYmNhZllSajVNZUtGNk9HRkZkMmJXOUQteEJUOVMxdmZyY2ZrUQ?oc=5",
+    "description": "중국인을 중심으로 한국에서 가족을 꾸리고 자녀 양육과 노후를 설계하는 '정주형 이주민'이 빠르게 늘고 있다.",
+    "published_at": "2026-12-31T16:57:38+09:00",
+    "cluster_id": "18e6",
+    "publisher": "파이낸셜뉴스",
+    "title_clean": "외국인들도 '안정적 일자리' 선호… 육체노동 중심 3D 업종 떠난다 [리빌딩 코리아 달라진 사회상]",
+    "summary": "중국인을 중심으로 한국에서 정착하는 정주형 이주민이 증가하고 있으며, 외국인 근로자들이 안정적 일자리를 선호하면서 건설업 등 3D 업종을 떠나고 있다. 이는 건설업계의 인력난을 심화시킬 수 있는 요인이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T18:14:21+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32294,21 +32310,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T14:24:33+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대구 기업들, 내년 최대 화두는 'AI 전환'..내수 회복도 주목 - newsfreezone.co.kr",
-    "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726409",
-    "description": "이어 '내수·소비 회복'(66.3%), '금리'(63.1%), '물가'(53.3%), '부동산·건설경기'(36.1%)가 상위 5개 키워드에 올랐다. 이 밖에도 '공공기관 이전'(32.5%), '자금조달(유동성)'(26.7%), '양극화'(25.1%), '관세'와 '정년연장'(각 23.9...",
-    "published_at": "2026-12-29T14:18:00+09:00",
-    "cluster_id": "0aca",
-    "publisher": "newsfreezone.co.kr",
-    "title_clean": "대구 기업들, 내년 최대 화두는 'AI 전환'..내수 회복도 주목",
-    "summary": "대구 기업들이 내년 경영의 최대 화두로 'AI 전환'을 꼽았으며, 내수·소비 회복, 금리, 물가 등이 주요 관심사로 떠올랐다. 건설업계는 부동산·건설경기 회복 가능성과 공공기관 이전에 따른 수주 기회를 주목하고 있다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-29T14:24:33+09:00",
-    "importance": 2
   }
 ]
