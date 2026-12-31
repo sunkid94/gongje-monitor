@@ -21406,6 +21406,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "홍지선 국토부 장관, 취임 100일 맞아 고양창릉·GTX-A 현장 점검 - 건설이코노미뉴스",
+    "link": "https://www.cenews.kr/news/articleView.html?idxno=51117",
+    "description": "[건설이코노미뉴스] 홍지선 국토교통부 장관이 취임 100일을 맞아 고양창릉 3기 신도시와 GTX-A 창릉역 건설현장, 용산역을 잇따라 방문해 주택공급 확대와 광역교통망 확충, 철도서비스 개선 등 주요 정책 추진 상황을 점검했다. 특히 고양창릉 S-2블록의 주택공급과 GTX-A 창릉역 건설 현황을 확인하고, 국민이 체감할 수 있는 주거·교통 정책 성과 창출을 강조했다.홍지선 장관은 지난 30일 취임 100일을 맞아 고양창릉 S-2블록 건설현장과 GTX-A 창릉역(가칭) 건설현장, 용산역을 차례로 방문했다.이번 방문은 취임 이후 역점을",
+    "published_at": "2026-12-31T14:52:14+09:00",
+    "cluster_id": "c022",
+    "publisher": "건설이코노미뉴스",
+    "title_clean": "홍지선 국토부 장관, 취임 100일 맞아 고양창릉·GTX-A 현장 점검",
+    "summary": "홍지선 국토교통부 장관이 취임 100일을 맞아 고양창릉 신도시와 GTX-A 창릉역, 용산역 건설현장을 점검했다. 주택공급 확대, 광역교통망 확충, 철도서비스 개선 등 주요 정책 추진 현황을 확인하고 국민 체감도 높은 주거·교통 정책 성과 창출을 강조했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T14:56:06+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32300,21 +32316,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-29T12:59:37+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "시멘트업계, 건설경기 침체에 수익성 악화… SCR 투자 부담까지 - biztribune.co.kr",
-    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365257",
-    "description": "| NICE 국내 시멘트업계가 건설경기 침체에 따른 출하량 감소와 원가 부담에 이어 환경규제 강화에 따른 설비투자 부담까지 떠안게 됐다. 2025년 국내 시멘트 출하량이 4000만톤 아래로 떨어져 역대 최저 수준을 기록한...",
-    "published_at": "2026-12-29T12:54:00+09:00",
-    "cluster_id": "dac8",
-    "publisher": "biztribune.co.kr",
-    "title_clean": "시멘트업계, 건설경기 침체에 수익성 악화… SCR 투자 부담까지",
-    "summary": "국내 시멘트업계가 건설경기 침체로 출하량 감소, 원가 부담, 환경규제에 따른 SCR 설비투자 부담이 가중되면서 수익성이 악화되고 있다. 2025년 시멘트 출하량이 역대 최저 수준인 4000만톤 아래로 떨어질 것으로 예상된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T12:59:37+09:00",
-    "importance": 4
   }
 ]
