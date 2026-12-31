@@ -5338,6 +5338,22 @@
     "importance": 7
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[기획] 140조 일감 쌓고도 긴장하는 조선 '빅3'…2027년 승부처는 - srtimes.kr",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=221825",
+    "description": "2026년 우리나라의 조선 '빅3'(HD한국조선해양·삼성중공업·한화오션)는 수주 호황을 누렸다. 덕분에 3사는 3년 안팎의 일감을 쌓아두고 2027년을 시작한다. 하지만 마냥 낙관적이진 않다. 벌써부터 세계 선박 발주가...",
+    "published_at": "2026-12-31T17:08:00+09:00",
+    "cluster_id": "f3aa",
+    "publisher": "srtimes.kr",
+    "title_clean": "[기획] 140조 일감 쌓고도 긴장하는 조선 '빅3'…2027년 승부처는",
+    "summary": "조선 빅3가 2026년 수주 호황으로 140조 규모의 3년치 일감을 확보했으나, 2027년 이후 세계 선박 발주 둔화에 대한 우려가 커지고 있다. 현재의 호실적이 지속될 수 있을지가 업계의 주요 관심사다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T17:14:20+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21320,22 +21336,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-23T17:31:28+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "[르포] 건설현장 360도 동영상으로 기록 - 대한경제",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231112565230569",
-    "description": "공공부문 최우수상은 동부간선 지하화 건설공사(대우건설), 민간부문 최우수상은 흑석9재정비촉진구역 주택재개발정비사업(현대건설)이 영예를 안았다. 김용학 서울시 건설기술정책관은 “이번 우수사례는 동영상...",
-    "published_at": "2026-12-23T17:02:00+09:00",
-    "cluster_id": "6c9c",
-    "publisher": "대한경제",
-    "title_clean": "[르포] 건설현장 360도 동영상으로 기록",
-    "summary": "서울시가 건설현장의 360도 동영상 기록 우수사례를 선정했으며, 공공부문 최우수상은 동부간선 지하화 공사(대우건설), 민간부문은 흑석9재정비촉진구역 주택재개발(현대건설)이 수상했다. 건설기술 혁신과 시공 품질 개선 사례를 공유하는 긍정적 움직임이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T17:12:48+09:00",
-    "importance": 2
   },
   {
     "keyword": "스마트건설",
