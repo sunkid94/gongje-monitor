@@ -5185,23 +5185,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "기계설비건설협회 충북도회, 충북교육청에 장학금 기탁 - 기계설비신문",
-    "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53055",
-    "description": "대한기계설비건설협회 충청북도회(회장 장순경)는 1일 충청북도교육청을 방문해 지역 학생들의 꿈과 희망을 응원하고 미래 인재 육성에 힘을 보태고자 장학금 500만 원을 기탁<사진>했다고 밝혔다. 이번 장학금은 경제적...",
-    "published_at": "2026-12-01T23:34:00+09:00",
-    "cluster_id": "1bcf",
-    "publisher": "기계설비신문",
-    "title_clean": "기계설비건설협회 충북도회, 충북교육청에 장학금 기탁",
-    "summary": "대한기계설비건설협회 충청북도회가 충북교육청에 장학금 500만 원을 기탁했다. 올해 11월에만 도내 대학과 교육지원청에 총 2,100만 원을 전달하며 지역 인재 육성을 위한 사회공헌 활동을 지속하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T23:48:14+09:00",
-    "event_label": "대한기계설비건설협회 충청북도회 충북교육청에 장학금 기탁",
-    "importance": 5
-  },
-  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21199,6 +21182,22 @@
     "summary": "한국무래보험공사가 두산에너빌리티의 창원 가스터빈 공장 AI 스마트팩토리 전환에 866억원의 중장기 금융을 지원한다. 이는 'M.AX 얼라이언스' AI 팩토리 분야의 첫 금융지원 사례로, 제조업의 디지털 전환을 촉진하는 정책이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-23T22:01:07+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "한수원 김회천 사장, 2026년 마무리로 ‘현장 안전 점검’…포천양수발전소 방문 - 에너지플랫폼뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRFBnSDk0MzFFN2tvT2FrOTQ4b0ZTeG9kMGZra3YyNWt1S3VPa2RBd1pkbW00X09jSzFIUGJtRThFMEJiZFZfenBQRlVHeDVpcXgzS0VmOGs4Tm4zSlllQzZWNTRyNlJIckt0R9IBcEFVX3lxTE5tVDd3Y0xxbXBUVlJtODM0VjAwR3FONXkzZ3FtcFFjZ2h4SVpkdm9VYTJSQ2pidDl2aHB6TDlGTlZqSHZta3JlTWxGc3h4N0dFR1dDOWNLajhySTgwaE1YZTIwV09qMl95Vy1LV3NYRkM?oc=5",
+    "description": "[에너지플랫폼뉴스 박병인 기자] 한수원 김회천 사장이 한해의 마지막 날에 현장 안전 점검 일정을 소화하며 ‘안전 중심 경영’을 위한 행보를 보였다.한국수력원자력 김회천 사장이 2026년 마지막 날인 31일 포천양수발전소 건설 현장을 찾아 ‘안전챙김 현장경영’을 시행했다. 이번 현장경영은 연말연시를 맞아 현장의 안전의식을 다시 한번 다지고, 동절기 건설현장의 위험요인을 사전에 점검하기 위해 마련됐다. 한 해 동안 안전한 일터 조성을 위해 힘써온 직원들의 노고를 격려하는 자리이기도 했다.이날 김회천 사장은 건설사무소 신축공사 현장과 스",
+    "published_at": "2026-12-31T22:05:50+09:00",
+    "cluster_id": "53ec",
+    "publisher": "에너지플랫폼뉴스",
+    "title_clean": "한수원 김회천 사장, 2026년 마무리로 ‘현장 안전 점검’…포천양수발전소 방문",
+    "summary": "한수원 김회천 사장이 2026년 마지막 날 포천양수발전소 건설 현장을 방문하여 안전 점검을 실시했다. 연말연시 현장 안전의식 강화와 동절기 건설현장 위험요인 사전 점검, 그리고 안전한 일터 조성을 위한 직원 격려의 자리로 마련됐다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T23:58:48+09:00",
     "importance": 2
   },
   {
