@@ -5321,23 +5321,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "건설경기 회복 시동…공종·업체별 체감 '온도차' - newstomato.com",
-    "link": "http://www.newstomato.com/ReadNews.aspx?no=1322568&inflow=N",
-    "description": "한진봉 전문건설공제조합 영업지원본부장은 원도급사 부실의 하도급업체 전이 가능성을 지적하며 PF 연착륙을 주문했습니다. 김성환 국토교통부 건설산업과장은 공사비 상승 압박과 착공 병목, 지방 전문건설업 침체...",
-    "published_at": "2026-12-01T16:56:00+09:00",
-    "cluster_id": "2592",
-    "publisher": "newstomato.com",
-    "title_clean": "건설경기 회복 시동…공종·업체별 체감 '온도차'",
-    "summary": "건설경기 회복 초반 단계에서 공종과 업체별로 체감도의 차이가 크게 나타나고 있습니다. 전문건설공제조합 등 업계 관계자들은 원도급사 부실이 하도급업체로 전이될 가능성과 PF 연착륙, 공사비 상승 압박 등 구조적 문제를 지적하고 있습니다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-01T17:17:27+09:00",
-    "event_label": "전문건설공제조합 건설경기 회복 과정에서 업계 위험요인 경고",
-    "importance": 7
-  },
-  {
     "keyword": "삼성중공업",
     "category": "종합건설사",
     "is_company": false,
@@ -21338,6 +21321,38 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "내년 상반기 건설업 일 평균임금 28만4,528원…경기 위축에 상승폭 둔화 - srtimes.kr",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=221837",
+    "description": "건설업 임금 상승세가 이어지고 있지만 건설경기 위축의 영향으로 상승폭은 둔화하는 흐름을 보였다. 대한건설협회는 올해 9월 조사한 '2027년 상반기 적용 건설업 임금실태조사' 결과를 31일 공표했다. 연 2회...",
+    "published_at": "2026-12-31T17:18:00+09:00",
+    "cluster_id": "ceac",
+    "publisher": "srtimes.kr",
+    "title_clean": "내년 상반기 건설업 일 평균임금 28만4,528원…경기 위축에 상승폭 둔화",
+    "summary": "2027년 상반기 건설업 일 평균임금이 28만4,528원으로 결정되었으며, 임금 상승세는 지속되고 있으나 건설경기 위축으로 인해 상승폭이 둔화하는 추세를 보이고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T17:29:08+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "iH, 안전한 건설 현장 만들기… 점검하고 격려하고 - 서프라이즈뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nZjVoZFFSVEVNV3JQUFNJZWFSYzA3SkZBc28zLU1hSjF6UDFseEcxdlBQamZCZ2tGbS1DaTFONm1FMW1vaVdLeHRuRFU2bU1VU1otdVZOZGhpMm96ZkFsNXlRQTVaZjZTUndzRXh3?oc=5",
+    "description": "[서프라이즈뉴스] 인천도시공사는 30일 연말연시를 맞아 검암플라시아, 검단신도시 나진포천 생태하천, 계양테크노밸리 등 주요 건설 현장의 안전관리를 위해 동절기 대비 CEO 특별 안전점검을 실시했다고 밝혔다.이번 점검에서 iH는 △한파특보 발령 시 작업시간 조정 및 휴식 여부 △난방 휴게시설 등 한랭질환 예방 조치 △결빙 구간 미끄럼·추락 방지 대책 △화재·질식사고 예방 조치 등 동절기 위험요인의 관리 상태를 중점적으로 확인했다.현장을 돌며 안전점검을 마친 류윤기 iH 사장은 근로자들의 애로사항을 청취하며 사업 현장의 안전관리 환경을",
+    "published_at": "2026-12-31T17:13:39+09:00",
+    "cluster_id": "39d9",
+    "publisher": "서프라이즈뉴스",
+    "title_clean": "iH, 안전한 건설 현장 만들기… 점검하고 격려하고",
+    "summary": "인천도시공사(iH)가 연말연시 주요 건설 현장에 대해 CEO 특별 안전점검을 실시했으며, 한파 대비, 한랭질환 예방, 결빙 구간 안전 등 동절기 위험요인을 중점 점검했다. 현장 근로자의 애로사항을 청취하며 안전관리 환경을 개선하려는 노력을 보였다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T17:29:08+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "스마트건설",
     "category": "신기술",
     "is_company": false,
@@ -32296,21 +32311,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T14:09:35+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "건자재 야적장이 K콘텐츠 산실로…'흑백 시즌3' 여기서 또 찍었다 - mt.co.kr",
-    "link": "https://www.mt.co.kr/living/2026/12/29/2026122910244012374",
-    "description": "건설경기 침체가 장기화하는 가운데 보유 부지와 건설 역량을 활용한 신사업이 K콘텐츠의 인기에 힘입어 알짜 사업으로 안착했다. 29일 동양에 따르면 '스튜디오 유지니아'(이하 유지니아)의 올해 가동률은 약 80%로...",
-    "published_at": "2026-12-29T14:01:00+09:00",
-    "cluster_id": "b259",
-    "publisher": "mt.co.kr",
-    "title_clean": "건자재 야적장이 K콘텐츠 산실로…'흑백 시즌3' 여기서 또 찍었다",
-    "summary": "건설경기 침체 속에서 건설사들이 보유 부지를 활용해 영상 스튜디오로 전환하는 신사업이 K콘텐츠 인기에 힘입어 성공적으로 안착했다. '스튜디오 유지니아'는 올해 약 80%의 높은 가동률을 기록하며 건설업계의 유망한 대체 사업 모델로 주목받고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-29T14:09:35+09:00",
-    "importance": 2
   }
 ]
