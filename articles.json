@@ -21528,6 +21528,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "부산진해경자청, 외국인 투자 7억8000만달러…역대 최고 실적 - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301132138150338",
+    "description": "기존 사후 규제 중심의 건축행정을 사전 컨설팅 방식으로 전환하면서 건설경기 침체에도 건축 인허가 처리 건수가 지난해 177건에서 올해 266건으로 50.3% 늘었다. 기업의 투자와 사업 추진 과정에서 발생하는 행정...",
+    "published_at": "2026-12-31T09:02:00+09:00",
+    "cluster_id": "19d5",
+    "publisher": "대한경제",
+    "title_clean": "부산진해경자청, 외국인 투자 7억8000만달러…역대 최고 실적",
+    "summary": "부산진해경자청이 외국인 투자 7억8000만달러로 역대 최고 실적을 달성했다. 사후 규제 중심에서 사전 컨설팅 방식으로 전환하면서 건축 인허가 처리 건수가 50.3% 증가했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T09:09:05+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "[기자수첩] 잘 보이지 않는 철강의 보릿고개 - fetv.co.kr",
     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316169",
     "description": "실제로 건설경기 부진은 철근 수요 감소로 이어지고 있다. 올해 1~3분기 국내 철근 수요는 480만t으로 전년 동기보다 5.1% 감소했다. 올해 연간 철근 수요도 5년 연속 줄어들 것으로 전망된다. 아파트 분양시장이나 부동산...",
@@ -32307,21 +32323,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-28T20:09:43+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "“9일간 46건 제보 쏟아져”…DL이앤씨 노조, ‘갑질 논란’ 이해욱 회... - mk.co.kr",
-    "link": "https://www.mk.co.kr/article/12244520",
-    "description": "하지만 건설기업노조 DL이앤씨지부 등은 이날 오전 10시 30분 서울 강서구 DL그룹 본사 앞에서 건설노동자 투쟁 결의대회를 열고 이 회장의 직접 사과와 경영 일선 퇴진을 요구했다. 이들은 결의문을 통해 “이 회장이...",
-    "published_at": "2026-12-28T19:49:00+09:00",
-    "cluster_id": "a4cf",
-    "publisher": "mk.co.kr",
-    "title_clean": "“9일간 46건 제보 쏟아져”…DL이앤씨 노조, ‘갑질 논란’ 이해욱 회...",
-    "summary": "DL이앤씨 노조가 이해욱 회장의 갑질 논란과 관련하여 9일간 46건의 제보를 접수했으며, 서울 강서구 본사 앞에서 결의대회를 열어 회장의 직접 사과와 경영 일선 퇴진을 요구했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T19:59:10+09:00",
-    "importance": 4
   }
 ]
