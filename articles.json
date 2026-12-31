@@ -5508,23 +5508,6 @@
     "importance": 7
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "SH-기계설비건설협 서울시회, 상생협력 업무협약 체결 - electimes.com",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375500",
-    "description": "서울주택도시개발공사(SH)와 대한기계설비건설협회 서울특별시회가 11월 30일 서울 강남 SH 본사에서 상생협력을 위한 업무협약(MOU)을 체결했다. 협약식에는 황상하 SH 사장과 류성목 대한기계설비건설협회...",
-    "published_at": "2026-12-01T09:26:00+09:00",
-    "cluster_id": "96c5",
-    "publisher": "electimes.com",
-    "title_clean": "SH-기계설비건설협 서울시회, 상생협력 업무협약 체결",
-    "summary": "SH와 대한기계설비건설협회 서울특별시회가 11월 30일 상생협력 MOU를 체결했다. AI·스마트 기술 활용 시공품질 개선, 전문인력 양성, 기술교류 확대 등에 협력하기로 했다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T09:32:02+09:00",
-    "event_label": "대한기계설비건설협회 SH와 상생협력 업무협약 체결",
-    "importance": 5
-  },
-  {
     "keyword": "현대산업개발",
     "category": "종합건설사",
     "is_company": false,
@@ -21525,6 +21508,38 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "부산교육청, 건설공사 안전관리 두 등급 상승…전국 시도교육청 공동 2위 - 스마트비즈",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFaHhmR1NkaUluY21qSUNmQU5MTjdtMnBqNS16b1RNRTBQdUFKbEFxUjNzSnBNZ3h1NDhPZVBBemZZMHExYzl1Q2gyUlJOdWxjLUxPWW1pT2hvY1ZaS3hYdGJIeVpBLTk4Zndreg?oc=5",
+    "description": "| 스마트비즈 = 정선 기자 | 부산광역시교육청이 학교 건설현장의 안전관리 체계를 대대적으로 개선하며 전국 시도교육청 가운데 상위권에 진입했다.부산교육청은 국토교",
+    "published_at": "2026-12-31T09:21:40+09:00",
+    "cluster_id": "88a0",
+    "publisher": "스마트비즈",
+    "title_clean": "부산교육청, 건설공사 안전관리 두 등급 상승…전국 시도교육청 공동 2위",
+    "summary": "부산교육청이 학교 건설현장의 안전관리 체계를 개선하여 전국 시도교육청 중 공동 2위에 올랐다. 이는 건설공사 안전관리 등급이 두 단계 상승한 결과이다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T09:33:57+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "건정연, 내년 건설투자 271.5조원 전망…6년 만에 증가 전환 - 한국건설신문",
+    "link": "http://www.kscnews.co.kr/news/articleView.html?idxno=37916",
+    "description": "대한건설정책연구원은 '지표로 보는 건설시장과 이슈(2026년 4분기)'를 발간하고, 내년 1분기 시장 전망과 2027년 건설·주택시장 이슈 진단 결과를 공개했다. 연구원은 2027년 건설투자가 271.5조원(전년대비 2.5% 증가)으로 6년 만에 증가세로 돌아설 것으로 내다봤으나, 2017년 고점의 약 83% 수준에 그쳐 공공·수도권 중심의 제한적 회복이 될 것으로 분석했다.올해 4분기 건설시장은 수주 등 선행지표가 개선된 반면 기성과 고용 등 동행지표는 부진을 이어갔다. 10월 누계 건설수주는 전년동기대비 23.3% 늘었고 건축착",
+    "published_at": "2026-12-31T09:06:00+09:00",
+    "cluster_id": "7d7e",
+    "publisher": "한국건설신문",
+    "title_clean": "건정연, 내년 건설투자 271.5조원 전망…6년 만에 증가 전환",
+    "summary": "대한건설정책연구원이 2027년 건설투자를 271.5조원으로 전망하며 6년 만에 증가로 돌아설 것으로 예상했다. 다만 2017년 고점 대비 83% 수준에 그쳐 공공·수도권 중심의 제한적 회복이 될 것으로 분석했으며, 현재 수주는 개선되었으나 기성과 고용은 여전히 부진 중이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T09:33:57+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32307,21 +32322,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-28T21:29:34+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설 노동",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "DL이앤씨 노조, 사옥 앞 집회 이어 이해욱 회장 고소 - news.mtn.co.kr",
-    "link": "https://news.mtn.co.kr/article/2026122817532929819",
-    "description": "건설노동자 투쟁 결의대회에서 피켓을 들고 구호를 외치고 있다. DL이앤씨 노동조합이 '심야 소집' 논란을 빚은 이해욱 DL그룹 회장의 직접 사과를 요구하며 사옥 앞에서 집회를 열고, 이 회장을 경찰에 고소했다....",
-    "published_at": "2026-12-28T21:26:00+09:00",
-    "cluster_id": "efa8",
-    "publisher": "news.mtn.co.kr",
-    "title_clean": "DL이앤씨 노조, 사옥 앞 집회 이어 이해욱 회장 고소",
-    "summary": "DL이앤씨 노동조합이 이해욱 회장의 '심야 소집' 논란과 관련하여 사옥 앞 집회를 개최하고 경찰에 고소 조치를 취했다. 노조는 회장의 직접 사과를 요구하며 강경한 대응을 이어가고 있다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-28T21:29:34+09:00",
-    "importance": 4
   }
 ]
