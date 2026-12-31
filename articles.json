@@ -21273,6 +21273,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "[신년사] 허태정 대전시장 \"지역의 성장이 시민의 풍요로 이어져야\" - goodmorningcc.com",
+    "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458721",
+    "description": "지역 건설경기 회복과 미래 성장동력 확보 등 시민의 삶을 보듬고 지역 발전을 꾀할 수 있는 원천을 마련하였습니다. 시민 여러분의 지지와 성원에 힘입은 결과입니다. 특히, 민선 9기 우리 모두의 대전호(號)가 출범할 수...",
+    "published_at": "2027-01-01T02:04:00+09:00",
+    "cluster_id": "c587",
+    "publisher": "goodmorningcc.com",
+    "title_clean": "[신년사] 허태정 대전시장 \"지역의 성장이 시민의 풍요로 이어져야\"",
+    "summary": "허태정 대전시장이 신년사를 통해 지역 건설경기 회복과 미래 성장동력 확보를 강조했습니다. 민선 9기 출범으로 지역 발전과 시민의 삶 향상을 목표로 하고 있습니다.",
+    "sentiment": "positive",
+    "collected_at": "2027-01-01T02:08:51+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "[신년사] 박윤경 대구상의 회장 \"AI 전환·산업혁신으로 위기 극복\" - kyongbuk.co.kr",
     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096236",
     "description": "박 회장은 지난해 지역경제가 주력산업의 성장 정체와 내수 침체, 건설경기 부진에 원자재 가격 상승과 금리 인상까지 겹치면서 어려운 한 해를 보냈다고 진단했다. 새해에도 경제 여건이 녹록지 않은 가운데 AI의 급속한...",
@@ -32292,21 +32308,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T14:59:57+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[국토부] 국가균형개발 핵심축 - 국토교통신문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENlFrbDY2NlVmbjFJaG5MeFRXWndhRDdzZmF6cnJ1bF8yVkUzRE9yekd5SEgzZy1ReURYTU01VGUtZlJ0VGUzbVA3bFQ5UzZXS2gxNVBIbElTX05oeG90YWlXTFhRNGM?oc=5",
-    "description": "제5차 국가철도망 구축계획 230조5,000억원 확정…역대 최대 규모신규사업 49개 103조6,000억원 반영…4차 계획 대비 2.4배이월사업 포함 신규사업 75개·143조6,000억원…총연장 3,006.9㎞GTX-D·E·F, 중부권 동서횡단철도, 경부고속선 2복선화 등 대형 프로젝트 추진 향후 10년간 대한민국 철도건설시장의 방향을 결정할 제5차 국가철도망 구축계획이 마련됐다. 총 투자규모가 230조5,000억원에 달하는 역대 최대 규모의 철도투자계획으로, 철도건설 및 엔지니어링업계에도 상당한 시장 확대 효과가 기대된다.국토교통부",
-    "published_at": "2026-12-29T14:50:09+09:00",
-    "cluster_id": "0922",
-    "publisher": "국토교통신문",
-    "title_clean": "[국토부] 국가균형개발 핵심축",
-    "summary": "국토교통부가 제5차 국가철도망 구축계획을 확정했으며, 총 투자규모 230조5,000억원으로 역대 최대 규모다. 신규사업 49개(103조6,000억원)와 이월사업 포함 총 75개 사업(143조6,000억원)이 반영되어 건설시장 확대가 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-29T14:59:57+09:00",
-    "importance": 2
   }
 ]
