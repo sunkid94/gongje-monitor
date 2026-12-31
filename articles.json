@@ -5236,6 +5236,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "‘네팔 홍수’ 한국인 실종자 9명 중 2명 시신 신원 확인 - news.kbs.co.kr",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753242&ref=A",
+    "description": "수력발전소 건설 현장에서 일하던 두산에너빌리티와 한국남동발전 직원 9명이 실종됐습니다. 사고 발생 넉 달여 만에, 이 가운데 2명과 신원이 일치하는 시신이 처음으로 확인됐다고 외교부가 밝혔습니다. 네팔 정부는...",
+    "published_at": "2026-12-31T19:17:00+09:00",
+    "cluster_id": "a5ad",
+    "publisher": "news.kbs.co.kr",
+    "title_clean": "‘네팔 홍수’ 한국인 실종자 9명 중 2명 시신 신원 확인",
+    "summary": "네팔 수력발전소 건설 현장에서 실종된 한국인 9명 중 2명의 시신이 4개월 만에 신원 확인됐습니다. 두산에너빌리티와 한국남동발전 직원들이 관련된 사고로, 나머지 7명에 대한 수색이 계속되고 있습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T19:34:07+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "두산퓨얼셀",
     "category": "종합건설사",
     "is_company": false,
@@ -21215,22 +21231,6 @@
     "publisher": "lawissue.co.kr",
     "title_clean": "한국무역보험공사, 두산에너빌리티 가스터빈 공장 AI 전환에 866억원 금...",
     "summary": "한국무역보험공사가 두산에너빌리티의 경남 창원 가스터빈 공장의 AI 스마트팩토리 전환을 위해 866억원 규모의 중장기 금융을 지원한다. 첨단 제조업체의 디지털 혁신 투자를 통해 산업 경쟁력 강화 및 기계설비 부문 수요 증대가 예상된다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T20:06:56+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "한국무역보험공사, 두산에너빌리티 가스터빈 공장 AI 전환에 866억원 금융지원 - 로이슈",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4OElQWDFRV3JqVG9xX1lXTHJKc1ZleElUVGExTUpoR1Npc3VENkdDTWUxWlN6b3dJRVZiNWc0Qkl0YzRoMFVUM3dHUGY2a3psTENfS2l1cmg3NXgxX3V6QnZnNjA0X3BhUUtlVGJ5QXpDQ0xkVFRZdThn?oc=5",
-    "description": "한국무역보험공사(이하 무보)가 두산에너빌리티의 경남 창원 가스터빈 공장 AI 스마트팩토리 전환을 위해 6000만유로(약 866억원) 규모의 중장기 금융을 지원한다고 23일 밝혔다.무보에 따르면 이번 지원은 지난해 출범한 ‘M.AX 얼라이언스’의 AI 팩토리 분야에 대한 첫 금융지원 사례",
-    "published_at": "2026-12-23T19:56:30+09:00",
-    "cluster_id": "8b5c",
-    "publisher": "로이슈",
-    "title_clean": "한국무역보험공사, 두산에너빌리티 가스터빈 공장 AI 전환에 866억원 금융지원",
-    "summary": "한국무역보험공사가 두산에너빌리티의 경남 창원 가스터빈 공장의 AI 스마트팩토리 전환을 위해 866억원 규모의 중장기 금융을 지원한다. 이는 'M.AX 얼라이언스'의 AI 팩토리 분야 첫 금융지원 사례로, 기계설비 제조업체의 디지털 혁신 추진을 뒷받침하는 사례다.",
     "sentiment": "positive",
     "collected_at": "2026-12-23T20:06:56+09:00",
     "importance": 2
