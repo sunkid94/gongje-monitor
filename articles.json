@@ -21355,6 +21355,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "\"모멸적인 당진경제회복지원금 17만 원\"… 지급 정지 요구 - djtimes.co.kr",
+    "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114907",
+    "description": "김선호 의장 \"삭감예산 건설경기 활성화 사용 건의\" 기자회견을 마친 비상행동 대표단과 시민들은 의장실을 항의 방문해 김선호 의장과 면담을 가졌다. 이 자리에서 참석자들은 \"17만 원이라는 금액에 시민들이 깊은...",
+    "published_at": "2026-12-31T15:38:00+09:00",
+    "cluster_id": "82c3",
+    "publisher": "djtimes.co.kr",
+    "title_clean": "\"모멸적인 당진경제회복지원금 17만 원\"… 지급 정지 요구",
+    "summary": "당진시가 지급하는 경제회복지원금 17만 원에 대해 시민단체가 모멸적이라며 지급 정지를 요구했다. 의장은 삭감된 예산을 건설경기 활성화에 사용할 것을 건의하며 건설업계에 우호적 입장을 보였다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T15:44:05+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "스마트건설",
     "category": "신기술",
     "is_company": false,
@@ -32297,21 +32313,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T13:29:28+09:00",
     "importance": 5
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "지난해 부산 경제성장률 0.7%, 6년만에 최저 - busan.com",
-    "link": "https://www.busan.com/view/busan/view.php?code=2026122909394995271",
-    "description": "민간소비(1.5%)와 정부소비(2.6%)는 증가했지만 건설경기 침체와 투자 위축의 충격을 극복하지 못했다. 부울경의 부진은 다른 지역과 비교하면 더욱 두드러진다. 특히 수도권과 충청권 등 일부 지역이 상대적으로...",
-    "published_at": "2026-12-29T13:23:00+09:00",
-    "cluster_id": "5380",
-    "publisher": "busan.com",
-    "title_clean": "지난해 부산 경제성장률 0.7%, 6년만에 최저",
-    "summary": "부산의 지난해 경제성장률이 0.7%로 6년만에 최저를 기록했다. 건설경기 침체와 투자 위축이 주요 원인이며, 민간소비와 정부소비 증가에도 불구하고 극복하지 못했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T13:29:28+09:00",
-    "importance": 4
   }
 ]
