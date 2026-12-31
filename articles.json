@@ -21236,6 +21236,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 노동",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "(R)[아듀2026④]'타임월드 매각설부터 140조 반도체 투자까지…격동의 2... - tjb.co.kr",
+    "link": "https://www.tjb.co.kr/news05/bodo/view/id/107860",
+    "description": "▶ 인터뷰 : 오진호 / 충남 대산산단 근로자(지난 3월 17일) - \"원청이나 발주처에서 시설 증설이나 시설 공사가 줄어들다 보니까 플랜트 건설 노동자들이 많이 힘들어지고, 지금 현재 이 대산이나 서산 쪽에 근무하시는...",
+    "published_at": "2026-12-31T20:44:00+09:00",
+    "cluster_id": "8d61",
+    "publisher": "tjb.co.kr",
+    "title_clean": "(R)[아듀2026④]'타임월드 매각설부터 140조 반도체 투자까지…격동의 2...",
+    "summary": "대산산단 근로자 인터뷰를 통해 원청 발주처의 시설 증설·공사 감소로 플랜트 건설 노동자들이 어려움을 겪고 있는 상황을 보도. 2026년을 앞두고 건설업계의 구조적 불황과 고용 위기를 드러냄.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T20:49:10+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32287,22 +32303,6 @@
     "publisher": "cnbnews.com",
     "title_clean": "BNK경영연구원 \"내년 동남권 성장률 2.7%…제조업 개선되나 건설업 부진...",
     "summary": "BNK경영연구원이 내년 동남권 경제성장률을 2.7%로 전망했으며, 제조업 개선에도 불구하고 금리인상, 공사비 상승, PF 부실, 높은 악성 미분양 등으로 건설업은 부진할 것으로 예측했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T14:29:42+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "서소문고가 붕괴, 안전성 검토 없이 해체공법 변경…고위험 철거 별도 관리 - 전자신문",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OTnZLZ0JYUEhSaTl4RHp5TGdtRGtkV0lFUmhfSXVVMDh5YmZwS1B0WnhrbFI0T0ZUYUVSRjNsdHVKTFh4dTdtd1lFTXBhQQ?oc=5",
-    "description": "서울 서소문고가 붕괴사고는 구조물 노후화와 무리한 해체공사, 이상징후 대응 미흡이 복합적으로 빚어낸 결과로 조사됐다. 시공사와 감리단은 충분한 구조안전성 검토 없이 해체공법을 변경했고 발주청인 서울시도 관리·감독에 소홀했던 것으로 드러났다. 국토교통부는 29일 건설사고조사위원회 조사 결과와",
-    "published_at": "2026-12-29T14:24:01+09:00",
-    "cluster_id": "c507",
-    "publisher": "전자신문",
-    "title_clean": "서소문고가 붕괴, 안전성 검토 없이 해체공법 변경…고위험 철거 별도 관리",
-    "summary": "서소문고가 붕괴사고는 노후화, 무리한 해체공사, 안전 대응 미흡이 복합적으로 작용한 결과로 조사됐다. 시공사와 감리단의 구조안전성 검토 부족으로 인한 해체공법 무단 변경과 발주청의 관리·감독 소홀이 주요 원인으로 지적됐다.",
     "sentiment": "negative",
     "collected_at": "2026-12-29T14:29:42+09:00",
     "importance": 4
