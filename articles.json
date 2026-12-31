@@ -5236,6 +5236,22 @@
     "importance": 5
   },
   {
+    "keyword": "SGC이앤씨",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "SGC E&C, 시행사 빚 470억 인수…자기자본 웃도는 보증 '뇌관' - 리드경제",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHendfakVmd0FOWG1vdTdwdFZwbm1ocFNNOE9tSGhVUkU1a1QwZDdGVDI3YkV2NEJzZnNXUVo1aXVrVXJpbmdKbnZrQlFUQlJPR0FIYWJQUU50ME5fdXFWMmVSWEhzS0ZVaDNYZ3U4bXY?oc=5",
+    "description": "SGC E&C가 분양 부진 등을 겪는 부동산 개발사업장 두 곳의 담보대출 470억원을 직접 인수했다. 시행사의 부실이 시공사로 전이되는 것을 막고, 미수채권을 직",
+    "published_at": "2026-12-31T18:32:00+09:00",
+    "cluster_id": "7205",
+    "publisher": "리드경제",
+    "title_clean": "SGC E&C, 시행사 빚 470억 인수…자기자본 웃도는 보증 '뇌관'",
+    "summary": "SGC E&C가 부동산 개발사업장의 담보대출 470억원을 인수하며 시행사의 부실이 시공사로 전이되는 것을 방지하려 하고 있습니다. 다만 자기자본을 초과하는 보증 규모가 리스크 요인으로 지적되고 있습니다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T19:14:17+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21218,22 +21234,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-23T19:01:26+09:00",
     "importance": 3
-  },
-  {
-    "keyword": "롯데건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "AI 쇼핑 협업 늘리고, 바이오 대규모 수주… 롯데 신사업 탄력 - fnnews.com",
-    "link": "https://www.fnnews.com/news/202612231820047746",
-    "description": "롯데바이오로직스는 미국 시러큐스 공장에서 축적한 제조 노하우를 송도 1공장 설계에 반영했고, 롯데건설은 설계부터 조달·시공까지 전 과정을 맡았다. 소재 부문에서는 사업 구조 재편과 함께 매출 성장세가...",
-    "published_at": "2026-12-23T18:21:00+09:00",
-    "cluster_id": "7e97",
-    "publisher": "fnnews.com",
-    "title_clean": "AI 쇼핑 협업 늘리고, 바이오 대규모 수주… 롯데 신사업 탄력",
-    "summary": "롯데바이오로직스가 미국 공장 노하우를 송도 신공장에 반영하고 롯데건설이 설계부터 시공까지 전담하여 바이오 대규모 프로젝트를 추진 중이다. 롯데 그룹이 AI 쇼핑 협업 확대와 함께 소재, 바이오 등 신사업 부문에서 성장세를 보이고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T18:31:41+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설 신기술",
