@@ -21202,6 +21202,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "생성형 AI의 신뢰성 혁명에 도전하다… OXMV에 이어 OXRAG 두 번째 특허... - koreaittimes.com",
+    "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160723",
+    "description": "실제 건설법령을 활용한 검색·검증·통합 모드 시험 최근에는 OXRAG RC3와 OXMV V4.0을 활용하여 대한민국 건설산업기본법과 관련 하위법령의 지난 10년간 개정 이력을 조사하는 실무 적용 시험도 진행하였다. 건설법령은...",
+    "published_at": "2026-12-31T23:00:00+09:00",
+    "cluster_id": "75d8",
+    "publisher": "koreaittimes.com",
+    "title_clean": "생성형 AI의 신뢰성 혁명에 도전하다… OXMV에 이어 OXRAG 두 번째 특허...",
+    "summary": "생성형 AI 기업이 OXRAG 특허를 획득하며 AI의 신뢰성 강화에 나섰다. 실제 건설법령을 활용한 검색·검증·통합 모드 시험을 통해 건설산업기본법 개정 이력 조사 등 실무 적용을 추진 중이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T23:03:59+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32288,21 +32304,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T14:29:42+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[丙午年 건설사 결산①] 대형 건설사 달라진 성장 공식 \"외형보다 내실... - newsprime.co.kr",
-    "link": "http://www.newsprime.co.kr/news/article.html?no=761120",
-    "description": "건설경기 침체에도 연간 신규 수주 목표를 수조원씩 높인 기업이 등장했다. 반면 원가 부담과 신규 일감 확보에 어려움을 겪으며 외형과 수익성이 동반 하락한 기업도 있다. 2026년 대형 건설사 경영 성적표는 매출...",
-    "published_at": "2026-12-29T14:22:00+09:00",
-    "cluster_id": "861c",
-    "publisher": "newsprime.co.kr",
-    "title_clean": "[丙午年 건설사 결산①] 대형 건설사 달라진 성장 공식 \"외형보다 내실...",
-    "summary": "2026년 대형 건설사들의 경영 성적이 엇갈리고 있으며, 일부 기업은 신규 수주를 크게 늘렸으나 다른 기업들은 원가 부담과 신규 일감 확보 어려움으로 수익성이 하락했다. 건설경기 침체 속에서 기업별로 성장 공식이 달라지고 있는 상황이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-29T14:29:42+09:00",
-    "importance": 2
   }
 ]
