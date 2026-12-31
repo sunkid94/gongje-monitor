@@ -21236,6 +21236,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "체비지 안 팔리면 준공도 지연…이인지구가 남긴 숙제 - kbmaeil.com",
+    "link": "https://www.kbmaeil.com/article/20261231500238",
+    "description": "앞서 이인지구 도시개발조합은 지역 부동산·건설경기 침체로 체비지가 한 건도 매각되지 않으면서 150억여원의 필요 자금을 확보하지 못했으며 포항시에 납부해야 할 공과금 70~80억원도 아직 내지 못한 상태라고 밝혔다....",
+    "published_at": "2026-12-31T19:50:00+09:00",
+    "cluster_id": "2b63",
+    "publisher": "kbmaeil.com",
+    "title_clean": "체비지 안 팔리면 준공도 지연…이인지구가 남긴 숙제",
+    "summary": "이인지구 도시개발조합이 부동산·건설경기 침체로 체비지 매각 부진, 150억여 원의 필요 자금과 70~80억 원의 공과금을 확보·납부하지 못하면서 준공 지연 위기에 처해 있다. 건설 PF 사업의 자금 조달 애로와 도시개발사업 추진의 어려움을 보여주는 사례다.",
+    "sentiment": "negative",
+    "collected_at": "2026-12-31T19:54:02+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32290,21 +32306,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-29T14:24:33+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "대구기업 올해 경제 이슈는 '소비 침체·자영업 위기' 등 - newsis.com",
-    "link": "https://www.newsis.com/view/NISX20261229_0003927667",
-    "description": "대구지역 기업이 뽑은 2026 경제 이슈와 2027 키워드는 소비 침체와 자영업 위기, 건설경기 부진 장기화, AI 전환, 내수·소비 회복, 금리, 물가 등인 것으로 나타났다. 대구상공회의소는 29일 대구지역 기업 445개사...",
-    "published_at": "2026-12-29T14:20:00+09:00",
-    "cluster_id": "03d1",
-    "publisher": "newsis.com",
-    "title_clean": "대구기업 올해 경제 이슈는 '소비 침체·자영업 위기' 등",
-    "summary": "대구지역 기업 445개사가 뽑은 2026-2027년 주요 경제 이슈는 소비 침체, 자영업 위기, 건설경기 부진 장기화 등으로 나타났다. 건설업계는 경기 부진의 장기화를 우려하고 있으며, AI 전환과 내수 회복이 필요한 상황이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T14:24:33+09:00",
-    "importance": 4
   }
 ]
