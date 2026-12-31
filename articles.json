@@ -5202,23 +5202,6 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "SH, 기계설비건설협회 서울시회와 맞손…'공공주택 시공품질·안전 높인... - bizwnews.com",
-    "link": "http://www.bizwnews.com/news/articleView.html?idxno=153882",
-    "description": "황상하 SH 사장(왼쪽)과 류성목 대한기계설비건설협회 서울특별시회 회장이 업무협약 체결 후 협약서를 들어 보이고 있다. 사진=SH  서울주택도시개발공사(SH)가 공공주택의 설비 시공품질과 안전관리를 강화하기 위해...",
-    "published_at": "2026-12-01T21:28:00+09:00",
-    "cluster_id": "42c8",
-    "publisher": "bizwnews.com",
-    "title_clean": "SH, 기계설비건설협회 서울시회와 맞손…'공공주택 시공품질·안전 높인...",
-    "summary": "SH와 대한기계설비건설협회 서울특별시회가 공공주택의 설비 시공품질과 안전관리 강화를 위한 업무협약을 체결했다. AI·스마트 기술 도입, 유지관리 교육, 산업 현안 협력 등 5대 분야에서 상생 협력을 추진한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-01T21:54:06+09:00",
-    "event_label": "대한기계설비건설협회 SH와 기계설비 건설산업 상생협력 업무협약 체결",
-    "importance": 5
-  },
-  {
     "keyword": "두산퓨얼셀",
     "category": "종합건설사",
     "is_company": false,
@@ -21216,6 +21199,22 @@
     "summary": "정부가 내년 상반기 고준위 방폐장 부지 공모를 시작하면서 건식저장시스템 관련 사업이 본격화되고 있다. 두산에너빌리티와 세아베스틀 등 주요 업체들이 수주를 위해 준비 중으로, 원자력 관련 건설·기계설비 시장 확대가 예상된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-23T21:40:49+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "한국남부발전, 고양창릉복합발전소 착공 앞두고 현장 안전점검 - 로이슈",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFbmdaNjVKa0w5cmxTVG92QjNaWm9MN05sYjJpeHlVMXF2Wl9vdE8tSUg4UEl3OXd2dzhNUlpWU053YkhKa3J2RXFzanVNbVB0M0lZNE4xcU1yOHJLWWw5UlotMC1Wc0tfdWxqSkxoaFJwNFR3cGM2SEtn?oc=5",
+    "description": "한국남부발전은 안용환 에너지전환본부장이 지난 30일 고양창릉복합건설본부를 방문해 착공 준비 상황과 안전관리 현황을 점검했다고 31일 밝혔다.남부발전에 따르면 고양창릉복합발전소는 노후 석탄화력발전소인 하동화력 4호기(500MW)를 대체하기 위해 추진되는 사업으로, 남부발전이 수도권에 건설",
+    "published_at": "2026-12-31T16:30:36+09:00",
+    "cluster_id": "82f6",
+    "publisher": "로이슈",
+    "title_clean": "한국남부발전, 고양창릉복합발전소 착공 앞두고 현장 안전점검",
+    "summary": "한국남부발전이 고양창릉복합발전소 착공을 앞두고 현장 안전점검을 실시했다. 하동화력 4호기를 대체하기 위한 사업으로 수도권 지역에 건설 중이다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T21:58:50+09:00",
     "importance": 2
   },
   {
