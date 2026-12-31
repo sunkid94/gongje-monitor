@@ -21270,6 +21270,22 @@
     "importance": 2
   },
   {
+    "keyword": "국토교통부 건설",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "집 살 돈 막히자 집 지을 돈도 말랐다 [뉴스 분석] - seoul.co.kr",
+    "link": "https://www.seoul.co.kr/news/economy/2027/01/01/20270101031005?wlog_tag3=naver",
+    "description": "31일 국토교통부 건설산업지식정보시스템에 따르면 올해 들어 지난 29일까지 전국 건설업 폐업 신고는 5698건으로 지난해(3644건)보다 56.4% 급증했다. 관련 통계를 확인할 수 있는 2006년 이후 최대다. 건설업 취업자 수는...",
+    "published_at": "2027-01-01T05:06:00+09:00",
+    "cluster_id": "4005",
+    "publisher": "seoul.co.kr",
+    "title_clean": "집 살 돈 막히자 집 지을 돈도 말랐다 [뉴스 분석]",
+    "summary": "올해 건설업 폐업 신고가 5698건으로 지난해 대비 56.4% 급증하며 2006년 이후 최대 규모를 기록했다. 주택 구매력 부진으로 인한 건설 수요 감소가 건설업계 경영 악화를 초래하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-01T05:13:49+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설현장 안전",
     "category": "안전·노동",
     "is_company": false,
@@ -32292,21 +32308,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-29T15:09:42+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설현장 안전",
-    "category": "안전·노동",
-    "is_company": false,
-    "title": "서소문고가 붕괴사고, ‘노후화·구조검토 없는 시공계획 변경·이상징후 대응 미흡’ - 안전신문",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LZW1WU1pSNUV0S3lzblY3UWZOb1RLNUFuYlF1eGZEVWEySnNIX0VLTGFVaGNFOWYyUjAza0RMaThsMDU4ZEJOTm9aSnBtWEZYQlk2eEpZZmZxMTZHYktJUzBrNk9TVEw1Q0tOT0owNW4?oc=5",
-    "description": "지난 5월 26일 서울시 서대문구에서 발생한 서소문고가 해체공사 붕괴사고. 해체공사 중 교량 거더에 단차가 발생해 공사를 중지했지만 점검(시공사·감리단·서울시·외부 전문가) 도중 붕괴해 3명이 사망하고 3명이 부상을 당한 사고다.이에 대한 정부의 공식 조사 결과가 나왔다. 구조물 노후화, 충분한 구조검토 없이 시공계획 변경, 이상징후 대응 미흡 등 복합적으로 작용한 것으로 드러났다.국토교통부는 위 사고 관련 건설사고조사위원회(위원장 박철우 강원대학교 교수, 이하 사조위)의 조사 결과를 29일 냈다.사조위는 해당 사업과 관련이 없는",
-    "published_at": "2026-12-29T15:00:45+09:00",
-    "cluster_id": "d3f1",
-    "publisher": "안전신문",
-    "title_clean": "서소문고가 붕괴사고, ‘노후화·구조검토 없는 시공계획 변경·이상징후 대응 미흡’",
-    "summary": "서울 서대문구 서소문고가 해체공사 중 발생한 붕괴사고(5월 26일, 사망 3명)에 대해 정부 조사위원회가 공식 결과를 발표했다. 구조물 노후화, 불충분한 구조검토 하의 시공계획 변경, 이상징후 대응 미흡 등이 복합적으로 작용한 것으로 판명됐다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T15:09:42+09:00",
-    "importance": 4
   }
 ]
