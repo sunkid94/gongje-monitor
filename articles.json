@@ -5219,21 +5219,20 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "충북교육청, 대한기계설비건설협회 충북회 지역 미래 인재 육성 장학금... - breaknews.com",
-    "link": "http://www.breaknews.com/1255782",
-    "description": "충청북도교육청은 1일 오전 교육감실에서 대한기계설비건설협회 충청북도회로부터 특성화고 재학생 지원 장학금 500만 원을 기탁받았다고 밝혔다. 274개 회원사로...",
-    "published_at": "2026-12-01T20:54:00+09:00",
-    "cluster_id": "e61e",
-    "publisher": "breaknews.com",
-    "title_clean": "충북교육청, 대한기계설비건설협회 충북회 지역 미래 인재 육성 장학금...",
-    "summary": "대한기계설비건설협회 충청북도회가 충북교육청에 특성화고 재학생 지원 장학금 500만 원을 기탁했다. 도내 특성화고 학생 10명이 1인당 50만 원씩 지급받을 예정이다.",
+    "keyword": "현대산업개발",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "6300가구 ‘미니신도시급’ 청주 가경 아이파크 - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvMVI3ZklPdHViY0N3VWpjWFFEMmhNd19vc29yMzZxYlduOFpRaHRGM1kyWmZkZDVOTWN2c2pSMVYtQlV1WjR0MWpDWkdHVmNVYzZpa19PdUNWZ9IBX0FVX3lxTE54WkE3LTMwTzgzSzNsbWd4Sm53c1BHUVh0bm9xcV9DbUt0Ti1zLW81am8wNi1UYWthTW43YmFUbi1pRXJHTUNRaXQ2clRGZlNYVXd0Q0ZMS1V1N1ljRzdz?oc=5",
+    "description": "IPARK현대산업개발이 충북 청주시 가경동 일대에서 10년간 '현대 타운' 조성을 추진해 6300여가구 규모 8개 단지를 공급했다. IPARK현대산업개발은 31일 \"청주 가경 아이파크가 2016년 첫 분양을 시작으로 2027년 초 6단지 입주를 앞두고 있다\"며 \"7·8단지를 준공하면 6295가구 규모 '미니 신도시'가 완성될 예정\"이라고 밝혔다. 청주 가경 아이파크 7·8단지 1671가구는 지난 10~11월 분양과 계약을 진행했다.",
+    "published_at": "2026-12-31T19:19:00+09:00",
+    "cluster_id": "61ef",
+    "publisher": "경향신문",
+    "title_clean": "6300가구 ‘미니신도시급’ 청주 가경 아이파크",
+    "summary": "현대산업개발이 청주 가경동에서 추진 중인 대규모 아파트 단지 프로젝트가 2027년 초 완성을 앞두고 있다. 6295가구 규모의 미니 신도시 조성으로 건설 수주와 관련 산업 수요가 지속되고 있다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-01T21:18:58+09:00",
-    "event_label": "대한기계설비건설협회 충청북도회 특성화고 재학생 장학금 500만 원 기탁",
-    "importance": 5
+    "collected_at": "2026-12-31T21:28:58+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21218,22 +21217,6 @@
     "sentiment": "negative",
     "collected_at": "2026-12-23T21:40:49+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "매물 쏟아지는 여의도 재건축 괜찮나요 [감평사의 부동산 현장진단] - mk.co.kr",
-    "link": "https://www.mk.co.kr/article/12237777",
-    "description": "현대건설은 한양·광장(38-1번지 1~2동) 등 2곳, 대우건설은 공작과 화랑아파트 2곳에서 시공권을 각각 확보했다. 9개 단지를 삼성물산(3곳), 현대건설(2곳), 대우건설(2곳), GS건설(2곳) 등 대형 건설사가 독식하는 모습이다....",
-    "published_at": "2026-12-23T21:01:00+09:00",
-    "cluster_id": "cc23",
-    "publisher": "mk.co.kr",
-    "title_clean": "매물 쏟아지는 여의도 재건축 괜찮나요 [감평사의 부동산 현장진단]",
-    "summary": "여의도 재건축 9개 단지 중 삼성물산, 현대건설, 대우건설, GS건설 등 대형 건설사 4곳이 시공권을 독식하고 있다. 매물 쏟아지는 상황 속에서 시장 현황을 진단하는 기사이다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-23T21:06:45+09:00",
-    "importance": 2
   },
   {
     "keyword": "건설현장 안전",
