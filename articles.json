@@ -21290,6 +21290,22 @@
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
+    "title": "건설업 하루 평균임금 28만4528원…전년比 1.62% 상승 - 대한경제",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311114586840507",
+    "description": "대한건설협회, 2027년 상반기 적용 임금실태조사 결과 공표 3년 연속 임금 상승률 1％대…건설경기 위축·취업자 감소 영향 건설업 근로자의 하루 평균임금 상승률이 3년 연속 1％대에 머물렀다. 건설경기...",
+    "published_at": "2027-01-01T06:20:00+09:00",
+    "cluster_id": "5af7",
+    "publisher": "대한경제",
+    "title_clean": "건설업 하루 평균임금 28만4528원…전년比 1.62% 상승",
+    "summary": "2027년 상반기 적용 건설업 하루 평균임금이 28만4528원으로 전년 대비 1.62% 상승했으나, 3년 연속 1%대의 저조한 상승률을 기록했다. 건설경기 위축과 취업자 감소가 임금 상승을 제약하는 주요 요인으로 작용하고 있다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-01T06:28:48+09:00",
+    "importance": 4
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
     "title": "건설업 하루 평균 임금 28만4528원…상승률 3년째 1%대 - edaily.co.kr",
     "link": "https://www.edaily.co.kr/News/Read?newsId=01521926648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "description": "건설경기 위축 속에 임금 상승률은 3년 연속 1%대에 머물렀다. 1일 대한건설협회가 발표한 ‘2027년 상반기 적용 건설업 임금실태조사’에 따르면 전체 132개 직종의 일평균 임금은 28만4528원으로 나타났다....",
@@ -32292,22 +32308,6 @@
     "summary": "울산 에쓰오일 샤힌 프로젝트 현장에서 하청 노동자의 임금체불 문제가 해결되지 않아 전국플랜트건설노동조합 울산지부가 30~31일 작업 중단을 예정하고 있다. DL이앤씨 시공 구역 전역에서의 작업 중단으로 프로젝트 진행에 차질이 발생할 것으로 보인다.",
     "sentiment": "negative",
     "collected_at": "2026-12-29T15:29:12+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "무늬만 건설업체 8곳 내세워 1천억대 관급공사 낙찰…50대 실형 - yna.co.kr",
-    "link": "https://www.yna.co.kr/view/AKR20261229119600065?input=1195m",
-    "description": "인천지법 형사15단독 위은숙 판사는 건설산업기본법 위반 등 혐의로 기소된 A(55)씨에게 징역 1년에 벌금 2억원을 선고했다고 29일 밝혔다. A씨는 2012∼2017년 인천, 강원, 충북 등에 건설업체 8곳을 설립하거나 인수한 뒤...",
-    "published_at": "2026-12-29T15:16:00+09:00",
-    "cluster_id": "e153",
-    "publisher": "yna.co.kr",
-    "title_clean": "무늬만 건설업체 8곳 내세워 1천억대 관급공사 낙찰…50대 실형",
-    "summary": "50대 건설업자가 허위 건설업체 8곳을 내세워 1천억대 관급공사를 낙찰받은 혐의로 징역 1년, 벌금 2억원을 선고받았다. 2012년부터 2017년까지 인천, 강원, 충북 지역에서 적격 미달 업체를 이용한 부정행위를 저질렀다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T15:24:12+09:00",
     "importance": 4
   }
 ]
