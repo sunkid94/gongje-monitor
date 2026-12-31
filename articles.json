@@ -21440,6 +21440,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "철도공단, 안전‧현장‧미래 중심으로 조직 전면 개편 - 매일건설신문",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqd2RoU2pNaFdSTmw0X0RpY05CRjZSZEhRVWdUZDdjV0taTWIyWFdKLUE5ZF95aWh3X2ZINnVRc0tUWlRs?oc=5",
+    "description": "공단 본사(사진 = 국가철도공단) © 매일건설신문매일건설신문=류창기 기자｜철도공단은 경영방침 BASE(기본과 원칙으로 미래를 만든다)의 실행력을 높",
+    "published_at": "2026-12-31T12:32:26+09:00",
+    "cluster_id": "c065",
+    "publisher": "매일건설신문",
+    "title_clean": "철도공단, 안전‧현장‧미래 중심으로 조직 전면 개편",
+    "summary": "국가철도공단이 안전, 현장, 미래 중심의 경영방침으로 조직을 전면 개편하고 있다. 기본과 원칙을 바탕으로 한 경영 실행력 강화가 주요 내용이다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T12:39:44+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32302,21 +32318,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T10:48:53+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "모듈러 건설",
-    "category": "신기술",
-    "is_company": false,
-    "title": "LH, 모듈러 빼고 1조원대 민참사업 재공모 - 대한경제",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrZUhHT2lDWTYzZThSNElESmZTd0I1NURUZHhJRXJRRHV3eTVMQ3hZc0hYczJqVU9mLTlvMmtLVm1rc3VnNUFIX2pIODJaVGY3Sk5TdzRnaUZXN2ZKaE1ZTzRTMHRjaE1MWWxYcW83MVhhcHM?oc=5",
-    "description": "LH “RCㆍ모듈러 혼용 땐 공기 단축 효과 떨어져”올해 빠진 모듈러 1223가구 내년 만회 추진GS건설ㆍ계룡건설ㆍHJ중공업 등 참여 저울질[대한경제=안재민 기자]한국토지주택공사(LH)가 모듈러 의무 적용 조건을 걷어내고 1조원대 민간참여 공공주택 건설사업(이하 민참사 ...",
-    "published_at": "2026-12-29T06:01:19+09:00",
-    "cluster_id": "7abe",
-    "publisher": "대한경제",
-    "title_clean": "LH, 모듈러 빼고 1조원대 민참사업 재공모",
-    "summary": "LH가 1조원대 민간참여 공공주택 건설사업을 재공모하면서 모듈러 의무 적용 조건을 제거했다. RC 공법과 모듈러 혼용 시 공기 단축 효과가 떨어진다는 판단에 따른 조치로, 건설사들의 공법 선택 자유도를 높였다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-29T10:48:53+09:00",
-    "importance": 2
   }
 ]
