@@ -5270,6 +5270,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[한국경제, NEXT 20] 자동차는 로봇으로, 조선은 AI로…제조업의 경계가... - ajunews.com",
+    "link": "https://www.ajunews.com/view/20261221110451719",
+    "description": "삼성중공업은 수주 단계부터 AI를 활용해 계약상 위험 요소와 수익성을 분석한다. 협력사의 제작·운송 현황을 토대로 납기 지연 가능성을 파악하는 등 경영 전반에도 AI를 접목하고 있다. 시장에서는 향후 AI가 조선업의...",
+    "published_at": "2027-01-01T05:02:00+09:00",
+    "cluster_id": "ad7c",
+    "publisher": "ajunews.com",
+    "title_clean": "[한국경제, NEXT 20] 자동차는 로봇으로, 조선은 AI로…제조업의 경계가...",
+    "summary": "삼성중공업이 조선 수주, 계약 분석, 납기 관리 등 경영 전반에 AI를 적극 도입하고 있다. AI 기술이 조선업의 경쟁력 강화 및 미래 성장 동력으로 주목받고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2027-01-01T05:08:39+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "롯데건설",
     "category": "종합건설사",
     "is_company": false,
@@ -21254,20 +21270,20 @@
     "importance": 2
   },
   {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
     "is_company": false,
-    "title": "두산에너빌리티 제주 해상풍력 6195억 원 수주 - smedaily.co.kr",
-    "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368000",
-    "description": "전남 영광에 위치한 두산에너빌리티 10㎿ 해상풍력발전기  /사진=두산에너빌리티 두산에너빌리티가 제주 한동평대해상풍력 발전소의 구매·시공(PC) 공사를 6195억 원에 수주했다고 23일 공시했다. 계약 상대는...",
-    "published_at": "2026-12-23T22:22:00+09:00",
-    "cluster_id": "3b3e",
-    "publisher": "smedaily.co.kr",
-    "title_clean": "두산에너빌리티 제주 해상풍력 6195억 원 수주",
-    "summary": "두산에너빌리티가 제주 한동평대해상풍력 발전소 PC 공사를 6195억 원에 수주했다. 이는 해상풍력 시장 확대에 따른 대형 수주로 건설·기계설비 업계의 성장 기회를 의미한다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-23T22:31:18+09:00",
-    "importance": 3
+    "title": "한수원 김회천 사장, 포천양수 건설현장 방문…동절기 안전관리 점검 - 팝콘뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyUS1EVVZlRlFpMzAwSzdnby1SSjg1WG1zS2lkZTVudXR6dnlUTjVGbVlSVW9wVDRRazYzUkpqV3I3RnZNTE5LZTRyQUc1Tk9udC14djEyZ0lXaERfSVdqZmxCSUw5czNVUWMtY2N30gFyQVVfeXFMTnpIYTlTdEdNV0RoREd5LVJmX2FTSDEwLWxYbU5PUFBFT0FIWV81ZlF6ZWlReV9DZGNwOTl2eHpSWW9ISmFnbmZISXdVdFVaM3MteDZkaC0ycGwwQzgxOW53U0JoV1hpUkY0aTVvTk1GNktn?oc=5",
+    "description": "(팝콘뉴스=김용석 기자) 한국수력원자력(이하 한수원)이 2026년 마지막 날인 31일 포천양수발전소 건설현장에서 동절기 안전관리 실태를 점검하며 한 해를 마무리했다.최고경영자(CEO)가 직접 현장을 찾아 주요 위험요인과 안전조치 이행 상태를 확인하고, 현장 근로자들의 애로사항을 청취했다.한수원은 김회천 사장이 이날 포천양수발전소 건설현장을 방문해",
+    "published_at": "2026-12-31T16:15:03+09:00",
+    "cluster_id": "8df5",
+    "publisher": "팝콘뉴스",
+    "title_clean": "한수원 김회천 사장, 포천양수 건설현장 방문…동절기 안전관리 점검",
+    "summary": "한수원 김회천 사장이 포천양수발전소 건설현장을 방문하여 동절기 안전관리 실태를 점검했다. 최고경영자가 직접 현장의 위험요인과 안전조치 이행 상태를 확인하고 근로자의 애로사항을 청취하는 등 안전관리 강화 의지를 보였다.",
+    "sentiment": "neutral",
+    "collected_at": "2027-01-01T05:08:39+09:00",
+    "importance": 2
   },
   {
     "keyword": "건설현장 안전",
@@ -32291,22 +32307,6 @@
     "summary": "서울 서대문구 서소문고가 해체공사 중 발생한 붕괴사고(5월 26일, 사망 3명)에 대해 정부 조사위원회가 공식 결과를 발표했다. 구조물 노후화, 불충분한 구조검토 하의 시공계획 변경, 이상징후 대응 미흡 등이 복합적으로 작용한 것으로 판명됐다.",
     "sentiment": "negative",
     "collected_at": "2026-12-29T15:09:42+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "서소문고가 붕괴 원인은 ‘강선 부식·안전관리 미흡’ - ekn.kr",
-    "link": "https://www.ekn.kr/web/view.php?key=20261229022059246",
-    "description": "국토교통부 건설사고조사위원회(사조위)는 29일 이 같은 내용의 사고 원인 조사 결과를 발표했다. 사조위에 따르면 지난 5월 26일 오전 2시30분께 거더 사이를 절단하는 과정에서 10㎜가량의 단차가 발생했다. 이후 약...",
-    "published_at": "2026-12-29T14:48:00+09:00",
-    "cluster_id": "998d",
-    "publisher": "ekn.kr",
-    "title_clean": "서소문고가 붕괴 원인은 ‘강선 부식·안전관리 미흡’",
-    "summary": "서소문고 붕괴 사고의 원인이 강선 부식과 안전관리 미흡으로 파악되었다. 국토교통부 건설사고조사위원회가 공식 조사 결과를 발표했으며, 거더 절단 과정에서 단차 발생이 사고의 직접적 원인으로 지목되었다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T14:59:57+09:00",
     "importance": 4
   }
 ]
