@@ -21236,6 +21236,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설 신기술",
+    "category": "신기술",
+    "is_company": false,
+    "title": "[보수보강] 노량대교 보수·보강 설계 한창 - 토목신문",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82bGF1YXhha2FXdnpfR0xZQm95RlJ1aTE4QTlsTlpJeGQ3blgtWTR4SVI4eWNHSld4Zkg3V19Dd3pOWS1hSHFUc3dZeWNveDMwVV9mUnVRZXhFSTA2Q1hTLVdpemswQ2Z2X1E?oc=5",
+    "description": "우수 신기술, 설계 반영에 도전할 때KG엔지니어링 실시설계 수행…2027년 9월 2일 준공 예정과업내용서에 기존 공법보다 우수한 신기술 설계 반영 명문화 서울시설",
+    "published_at": "2026-12-31T20:15:06+09:00",
+    "cluster_id": "846c",
+    "publisher": "토목신문",
+    "title_clean": "[보수보강] 노량대교 보수·보강 설계 한창",
+    "summary": "서울시가 노량대교 보수·보강 사업을 추진 중이며, KG엔지니어링이 실시설계를 수행하고 있다. 2027년 9월 준공을 목표로 하며, 기존 공법보다 우수한 신기술을 설계에 반영하도록 명문화했다.",
+    "sentiment": "positive",
+    "collected_at": "2026-12-31T20:39:15+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32290,21 +32306,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T14:29:42+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "평택시, 전 부서 손잡고 지역건설업체 참여 길 넓힌다 - 이로운넷",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LY3RQejYwYVZJZThPaUdHRzdna3JRVEpCZmFRSmlvclNnNmx3SHF0QmJXajUtNERsZHNwbEJmOEZjZkR6N3Q0bWpwdmFWbFBYTXhVV3F3R1N1cWxRV3c3aVd2R2NhZkk?oc=5",
-    "description": "이로운넷 = 강우석 기자평택시(최원용 시장)가 관내 건설 사업의 과실을 지역경제로 환류시키기 위해 행정력을 집중한다.평택시는 지난 24일 오후 4시쯤 평택아트센터 소공연장에서 '2026 지역건설산업 동반성장의 날'을 개최했다.이번 행사는 한 해 동안 지역 건설 현장에서 구슬땀을 흘린",
-    "published_at": "2026-12-29T11:18:13+09:00",
-    "cluster_id": "c867",
-    "publisher": "이로운넷",
-    "title_clean": "평택시, 전 부서 손잡고 지역건설업체 참여 길 넓힌다",
-    "summary": "평택시가 지역건설업체의 사업 참여 기회를 확대하고 건설 수익을 지역경제로 환류시키기 위해 행정력을 집중하고 있다. 시는 '2026 지역건설산업 동반성장의 날' 행사를 개최해 지역 건설 종사자들을 격려하고 산업 발전을 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-29T14:29:42+09:00",
-    "importance": 2
   }
 ]
