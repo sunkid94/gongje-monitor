@@ -21236,6 +21236,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설현장 안전",
+    "category": "안전·노동",
+    "is_company": false,
+    "title": "iH, 안전한 건설 현장 만들기… 점검하고 격려 - 뉴스타운",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Mnd2d1FNTjc3ZDI5bmpOWkhpaDBwRGdXdnZiak9WUjNldmpkUVpOd0lkaFU5S3psOUlaeXpWQTFBc21XUU9KVFU0ZkFycENBYXhrenQ2aHVKbmlsbVFhX3ItazRwdFFkT01GalNB?oc=5",
+    "description": "인천도시공사(iH)는 지난 30일 연말연시를 맞아 검암플라시아, 검단신도시 나진포천 생태하천, 계양테크노밸리 등 주요 건설 현장의 안전관리를 위해 동절기 대비 CEO 특별 안전점검을 실시했다고 밝혔다.이번 점검에서 iH는 ▲한파특보 발령 시 작업시간 조정 및 휴식 여부 ▲난방 휴게시설 등 한랭질환 예방 조치 ▲결빙 구간 미끄럼·추락 방지 대책 ▲화재·질식사고 예방 조치 등 동절기 위험요인의 관리 상태를 중점적으로 확인했다.현장을 돌며 안전점검을 마친 류윤기 iH 사장은 근로자들의 애로사항을 청취하며 사업 현장의 안전관리 환경을 꼼꼼",
+    "published_at": "2026-12-31T21:05:42+09:00",
+    "cluster_id": "77df",
+    "publisher": "뉴스타운",
+    "title_clean": "iH, 안전한 건설 현장 만들기… 점검하고 격려",
+    "summary": "인천도시공사(iH)가 연말연시를 앞두고 주요 건설 현장에 대한 CEO 특별 안전점검을 실시했다. 한파 대비, 한랭질환 예방, 결빙 구간 안전 등 동절기 위험요인을 중점 점검하고 근로자 애로사항을 청취했다.",
+    "sentiment": "neutral",
+    "collected_at": "2026-12-31T21:13:42+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설 노동",
     "category": "안전·노동",
     "is_company": false,
@@ -32290,21 +32306,5 @@
     "sentiment": "neutral",
     "collected_at": "2026-12-29T14:29:42+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "BNK경영연구원 \"내년 동남권 성장률 2.7%…제조업 개선되나 건설업 부진... - cnbnews.com",
-    "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030611",
-    "description": "금리인상, 공사비 상승 등 건설경기를 둘러싼 여건이 비우호적인 상황에서 PF 부실의 부정적 여파, 높은 악성 미분양 수준 등이 하방압력을 강화할 것으로 내다봤다. 주력산업별로 살펴보면 조선은 생산 증가세가 강화될...",
-    "published_at": "2026-12-29T14:22:00+09:00",
-    "cluster_id": "ff66",
-    "publisher": "cnbnews.com",
-    "title_clean": "BNK경영연구원 \"내년 동남권 성장률 2.7%…제조업 개선되나 건설업 부진...",
-    "summary": "BNK경영연구원이 내년 동남권 경제성장률을 2.7%로 전망했으며, 제조업 개선에도 불구하고 금리인상, 공사비 상승, PF 부실, 높은 악성 미분양 등으로 건설업은 부진할 것으로 예측했다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T14:29:42+09:00",
-    "importance": 4
   }
 ]
