@@ -5593,21 +5593,20 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "AI 집적단지 이행보증금 13억 분쟁…광주도시공사 패소 - namdonews.com",
-    "link": "https://www.namdonews.com/news/articleView.html?idxno=931162",
-    "description": "그러나 2024년 3~5월 업체들의 공사 중단과 포기가 잇따르자 계약을 해지하고 건설공제조합 등으로부터 이행보증금 13억3천250여만원을 받았다. 광주정보문화산업진흥원은 공사업체 이탈 문제를 수습하기 위해 추가...",
-    "published_at": "2026-12-02T18:22:00+09:00",
-    "cluster_id": "2495",
-    "publisher": "namdonews.com",
-    "title_clean": "AI 집적단지 이행보증금 13억 분쟁…광주도시공사 패소",
-    "summary": "광주 AI 집적단지 조성 사업에서 광주도시공사가 건설공제조합으로부터 받은 13억원대 이행보증금을 반환해야 한다는 법원 판결이 나왔다. 공사업체 이탈로 인한 손해배상금이라는 광주도시공사의 주장은 받아들여지지 않았으며, 해당 금액은 국고와 지방비로 귀속돼야 한다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-02T18:32:26+09:00",
-    "event_label": "건설공제조합 이행보증금 분쟁 소송 판결 (광주도시공사 패소)",
-    "importance": 7
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "‘AI 동료’ 꺼낸 박정원…두산 3대 사업축 투자 고삐 - newstopkorea.com",
+    "link": "https://www.newstopkorea.com/ko-kr/articles/50090",
+    "description": "주요 성과로는 ▲사상 최대 실적을 경신한 전자BG ▲가스터빈 미국 첫 출하 및 추가 수주에 성공한 두산에너빌리티 ▲AI 데이터센터 전원 시장에 진출한 하이엑시엄과 두산퓨얼셀 ▲SK실트론 인수 계약을 통한 사업...",
+    "published_at": "2027-01-01T18:52:00+09:00",
+    "cluster_id": "8a2c",
+    "publisher": "newstopkorea.com",
+    "title_clean": "‘AI 동료’ 꺼낸 박정원…두산 3대 사업축 투자 고삐",
+    "summary": "박정원 두산그룹 회장이 AI 동료 도입 등을 통해 전자, 에너지, 수소연료전지 등 3대 사업축에 투자를 확대하고 있다. 전자BG 사상 최대 실적, 가스터빈 미국 수출, AI 데이터센터 전원 시장 진출 등 주요 성과를 거두고 있다.",
+    "sentiment": "positive",
+    "collected_at": "2027-01-01T18:58:12+09:00",
+    "importance": 2
   },
   {
     "keyword": "두산에너빌리티",
@@ -21591,22 +21590,6 @@
     "summary": "역세권 입지의 아파트 청약 수요가 높아지면서 내년 1월 분양이 잇따르고 있다. 대우건설의 과천 써밋 그란디스 등 지하철역 인근 재건축 단지들이 분양을 준비 중이다.",
     "sentiment": "positive",
     "collected_at": "2026-12-24T13:51:11+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "대우건설",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "대우건설·㈜한화 건설부문, 수소연료전지 신에너지 확대와 친환경 공사장 3개 부문 표창 - 라이센스뉴스",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wblN5clhiYUJYYjAzb0N0VVhQOGxMOUR0am8zYUV6OXViVFpOc0J4N1NwMWRhdEctNktPWHZKU0NEdUdkR3hKYk4tTUJ6Y2dPMzJYd0hHZl9fUkIxZ25ieHZSVnlmNXotSERj?oc=5",
-    "description": "라이센스뉴스 = 박창배 기자 | 대우건설·㈜한화 건설부문이 에너지 전환 대응과 도심 친환경 시공 역량 입증을 부각했다.대우건설은 충남 보령시, 한국수소연료전지산업",
-    "published_at": "2026-12-24T13:30:00+09:00",
-    "cluster_id": "5d21",
-    "publisher": "라이센스뉴스",
-    "title_clean": "대우건설·㈜한화 건설부문, 수소연료전지 신에너지 확대와 친환경 공사장 3개 부문 표창",
-    "summary": "대우건설과 한화 건설부문이 수소연료전지 신에너지 사업 확대와 친환경 공사장 운영으로 3개 부문 표창을 받았다. 에너지 전환 대응과 도심 친환경 시공 역량을 입증하며 건설업계의 신에너지 사업 확대 추세를 보여준다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-24T13:41:12+09:00",
     "importance": 2
   },
   {
