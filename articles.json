@@ -21542,6 +21542,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "[2027 전망]⑬ 시멘트업계, 2027년도 가시밭길…원가부담에 수요 회복도... - ceoscoredaily.com",
+    "link": "https://www.ceoscoredaily.com/page/view/2026122223184536677",
+    "description": "건설경기 침체 장기화로 시멘트 수요 회복이 더딘 상황에서 유연탄 가격과 운송비 상승까지 겹쳐 원가 부담이 커지고 있기 때문이다. 환경설비 투자에 따른 지출도 줄이기 어려운 상황이어서 업계 전반에서 비용...",
+    "published_at": "2027-01-02T07:00:00+09:00",
+    "cluster_id": "ea41",
+    "publisher": "ceoscoredaily.com",
+    "title_clean": "[2027 전망]⑬ 시멘트업계, 2027년도 가시밭길…원가부담에 수요 회복도...",
+    "summary": "2027년 시멘트업계는 건설경기 침체로 수요 회복이 부진한 가운데 유연탄·운송비 상승으로 원가 부담이 증가하고 있다. 환경설비 투자 지출까지 불가피해 업계 전반의 수익성 악화가 우려되는 상황이다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-02T07:02:59+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32308,21 +32324,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T18:49:09+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "[기고] 800조 반도체 클러스터, 전남광주 건설의 내일은 AI가 설계한다 - namdonews.com",
-    "link": "https://www.namdonews.com/news/articleView.html?idxno=933394",
-    "description": "800조 원의 투자는 전남광주 건설경기에 오랜만의 단비가 될 것이다. 그러나 단비가 지나간 뒤에도 지역에 남는 것이 있어야 한다. 외부의 대형 업체가 공사를 마치고 떠난 자리에 건물만 남는다면, 우리는 또 한 번...",
-    "published_at": "2026-12-29T18:22:00+09:00",
-    "cluster_id": "ec42",
-    "publisher": "namdonews.com",
-    "title_clean": "[기고] 800조 반도체 클러스터, 전남광주 건설의 내일은 AI가 설계한다",
-    "summary": "전남광주 반도체 클러스터 조성을 위한 800조 원 투자는 건설경기에 긍정적 영향을 미칠 것으로 예상된다. 다만 기사는 단순 건설 수주를 넘어 지역 산업 생태계 조성과 지속 가능한 성장의 필요성을 강조하고 있다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-29T18:29:30+09:00",
-    "importance": 2
   }
 ]
