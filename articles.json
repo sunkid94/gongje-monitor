@@ -21695,6 +21695,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "작년 해외건설 수주 40.6% 급감…중동 부진 속 5년 만에 최저 - news.sbs.co.kr",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeERMcmxUV0NRWkMzZDJlUzZ6bWszNGEtSmU5bmgtRGcwWGhrUGxLQzVwUmVKT0JGUkRUcTc4dU1CTkI2UmVqUEtuNUpqRGFtd3VmNnNzRjlldGg4VG9YZy1xdkF1TXN6czdkZVRpcXFDUGhXM2drWXlsNTZ2SVhlU05XUWR4ZU0?oc=5",
+    "description": "오늘 해외건설협회에 따르면 지난해 1∼11월 해외건설 수주액은 총 265억 1,000만 달러로 전년 동기보다 40.6% 줄었습니다. 2021년 이후 5년 만에 가장 낮은 수준입니다.",
+    "published_at": "2027-01-01T10:38:37+09:00",
+    "cluster_id": "4375",
+    "publisher": "news.sbs.co.kr",
+    "title_clean": "작년 해외건설 수주 40.6% 급감…중동 부진 속 5년 만에 최저",
+    "summary": "지난해 1∼11월 해외건설 수주액이 265억 달러로 전년 동기 대비 40.6% 급감했다. 중동 지역 부진으로 2021년 이후 5년 만에 최저 수준을 기록했다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-01T10:48:34+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32314,22 +32330,6 @@
     "publisher": "businesspost.co.kr",
     "title_clean": "울산 플랜트노조 샤힌프로젝트 DL이앤씨 현장서 작업 중단, 임금 50억 체...",
     "summary": "전국플랜트건설노동조합 울산지부가 샤힌프로젝트의 DL이앤씨 현장에서 임금 체불 문제로 30일부터 31일까지 작업 중단을 단행했다. 약 50억 원대의 임금 체불로 인한 노조의 강경 대응으로 프로젝트 일정에 차질이 예상된다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T17:39:36+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "국토부, 15개 정비사업장서 위반사항 244건 적발···38건 수사의뢰 - 대한전문건설신문",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=328260",
-    "description": "정부가 재개발·재건축 등 정비사업 조합의 위법행위를 대거 적발한 가운데 공사비 산정과 증액 과정의 투명성을 높이기 위한 제도 개선에도 나선다.국토교통부는 지방자치단체 및 한국부동산원과 합동으로 실시한 정비사업 조합 특별현장점검 결과를 29일 발표했다.국토부는 지난 10~11월 두 차례에 걸쳐 16개 정비사업장을 대상으로 점검에 나섰으며, 점검을 기피한 1곳을 제외한 15개 사업장에서 총 244건의 위반사항을 적발했다.총회 의결 없는 계약 체결과 경쟁입찰 절차 위반, 정보공개 위반 등과 관련해 수사의뢰 38건, 과태료 부과 5건의 절",
-    "published_at": "2026-12-29T17:36:56+09:00",
-    "cluster_id": "52cc",
-    "publisher": "대한전문건설신문",
-    "title_clean": "국토부, 15개 정비사업장서 위반사항 244건 적발···38건 수사의뢰",
-    "summary": "국토부가 15개 정비사업장에서 244건의 위반사항을 적발하고 38건을 수사의뢰했다. 공사비 산정의 투명성 강화를 위해 시공자의 자료 제출 의무화 등을 포함한 법 개정안을 국회에 추진 중이다.",
     "sentiment": "negative",
     "collected_at": "2026-12-29T17:39:36+09:00",
     "importance": 4
