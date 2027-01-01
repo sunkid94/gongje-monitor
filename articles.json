@@ -5542,6 +5542,22 @@
     "importance": 5
   },
   {
+    "keyword": "삼성중공업",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자... - ekn.kr",
+    "link": "https://www.ekn.kr/web/view.php?key=20261223022217391",
+    "description": "SK증권에 따르면 HD한국조선해양과 삼성중공업, 한화오션의 올해 합산 영업이익 컨센서스(시장 전망치)는 9조7000억원이다. 내년에는 11조7000억원, 2028년에는 13조6000억원까지 늘어날 전망이다. 과거 조선업 슈퍼사이클...",
+    "published_at": "2027-01-02T04:50:00+09:00",
+    "cluster_id": "1966",
+    "publisher": "ekn.kr",
+    "title_clean": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자...",
+    "summary": "HD한국조선해양, 삼성중공업, 한화오션의 올해 영업이익이 9조7000억원에서 2028년 13조6000억원으로 증가할 전망이다. 조선업이 수주 부진 속에서도 실적 성장을 이어가고 있으나, 상선 외 성장동력 모색이 과제다.",
+    "sentiment": "neutral",
+    "collected_at": "2027-01-02T04:53:09+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21523,22 +21539,6 @@
     "summary": "IPARK현대산업개발이 연말을 맞아 광주, 인천, 청주 지역에서 쌀 나눔 활동을 실시하며 사회공헌 활동을 펼쳤다. 지역사회 취약계층 지원을 위한 기업의 CSR 활동 사례이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-24T15:41:10+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "두산에너빌 가스터빈 ‘AI 전환’ 866억 원 지원 - news.kbs.co.kr",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747351&ref=A",
-    "description": "한국무역보험공사가 두산에너빌리티 창원 가스터빈 공장의 지능형 공장 전환을 위해 866억 원 규모의 중장기 금융을 지원합니다. 지원 자금은 인공지능 기반의 가공과 코팅, 검사 설비 등에 투입돼, 생산 능력을 확충하는...",
-    "published_at": "2026-12-24T10:39:00+09:00",
-    "cluster_id": "4f49",
-    "publisher": "news.kbs.co.kr",
-    "title_clean": "두산에너빌 가스터빈 ‘AI 전환’ 866억 원 지원",
-    "summary": "한국무역보험공사가 두산에너빌리티의 창원 가스터빈 공장 지능형 공장 전환을 위해 866억 원의 중장기 금융을 지원한다. AI 기반 가공·코팅·검사 설비 도입으로 생산 능력 확충이 이루어질 예정이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-24T15:31:48+09:00",
     "importance": 2
   },
   {
