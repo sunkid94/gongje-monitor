@@ -21542,6 +21542,22 @@
     "importance": 4
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "중동 수주 급감…해외건설 수주 5년만에 최저치 - SBS Biz",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJUnlTZlRuazVUOGM0cW0ybHJYMmVqMmx1dDdQUlB2ZFBQS2NZU3lsR1B4LUJvc2dNTmd5V0l2cnhwb09Zcy16Um1jMjlReFhiYU9v0gFYQVVfeXFMTlN5clAtUEtqMFJFTWx4eDk2c1NTYW84UW14MFdwM3d3eS1UcUFVdDF4dkRFOWtDU0lfSzNIODVXUF9ES0Zrcm1TanNsc0NFUnRFcWctbXl3Sw?oc=5",
+    "description": "[체코의 신규 원전 예정부지인 두코바니 전경 (사진=연합뉴스)]한국 기업의 해외 건설 수주에서 큰 몫을 차지하던 중동 수주가 급감하면서 지난해 해외건설 수주가 5년 만에 최저치를 나타냈습니다.1일 해외건설협회의 해외건설 수주통계에 따르면 지난해 1∼11월 해외건설 수주액은 총 265억1천만 달러로 전년 동기(446억1천만달러) 대비 40.6%…",
+    "published_at": "2027-01-01T15:02:00+09:00",
+    "cluster_id": "dd3d",
+    "publisher": "SBS Biz",
+    "title_clean": "중동 수주 급감…해외건설 수주 5년만에 최저치",
+    "summary": "지난해 해외건설 수주액이 265억 달러로 5년 만에 최저치를 기록했다. 중동 수주의 급감이 주요 원인으로, 전년 동기 대비 40.6% 감소했다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-02T06:38:05+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설경기",
     "category": "시장·경기",
     "is_company": false,
@@ -32308,21 +32324,5 @@
     "sentiment": "positive",
     "collected_at": "2026-12-29T18:29:30+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "건설산업기본법",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "[인천지법 판결]무늬만 건설업체 8곳 내세워 1천억대 관급공사 낙찰한 ... - lawissue.co.kr",
-    "link": "https://www.lawissue.co.kr/view.php?ud=202612291710054435b50722e900_12",
-    "description": "연합뉴스에 따르면 인천지법 형사15단독 위은숙 판사는 건설산업기본법 위반 등 혐의로 기소된 A(55)씨에게 징역 1년에 벌금 2억원을 선고했다고 29일, 밝혔다. 공소장에 의하면 A씨는 2012∼2017년 인천, 강원, 충북 등에...",
-    "published_at": "2026-12-29T18:06:00+09:00",
-    "cluster_id": "7878",
-    "publisher": "lawissue.co.kr",
-    "title_clean": "[인천지법 판결]무늬만 건설업체 8곳 내세워 1천억대 관급공사 낙찰한 ...",
-    "summary": "건설업체 대표가 허위 하도급업체 8곳을 내세워 1천억대 관급공사를 낙찰받은 혐의로 징역 1년, 벌금 2억원을 선고받았다. 2012~2017년 인천, 강원, 충북 등에서 적격심사를 우회하는 부정행위를 저질렀다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T18:09:08+09:00",
-    "importance": 4
   }
 ]
