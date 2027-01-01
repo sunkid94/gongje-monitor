@@ -5627,6 +5627,22 @@
     "importance": 5
   },
   {
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[신년사] 박정원 두산그룹 회장 \"적기 투자로 AI 시대 성장 기반 강화\" - jasm.co.kr",
+    "link": "https://www.jasm.co.kr/news/view/329705/?sc=Naver",
+    "description": "박 회장은 지난해 주요 성과로 전자BG의 사상 최대 실적, 두산에너빌리티의 미국 가스터빈 첫 출하와 잇단 수주, 하이엑시엄과 두산퓨얼셀의 AI 데이터센터 전원 시장 진출, SK실트론 인수 계약을 통한 사업 포트폴리오...",
+    "published_at": "2027-01-01T16:06:00+09:00",
+    "cluster_id": "0271",
+    "publisher": "jasm.co.kr",
+    "title_clean": "[신년사] 박정원 두산그룹 회장 \"적기 투자로 AI 시대 성장 기반 강화\"",
+    "summary": "박정원 두산그룹 회장이 신년사에서 AI 시대 대비를 강조하며 전자BG 사상 최대 실적, 두산에너빌리티의 가스터빈 미국 수출, AI 데이터센터 전원 시장 진출 등 지난해 주요 성과를 언급했습니다. 기계설비건설 분야에서는 에너지·인프라 관련 사업 확대가 긍정적 신호로 평가됩니다.",
+    "sentiment": "positive",
+    "collected_at": "2027-01-01T16:08:30+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "두산퓨얼셀",
     "category": "종합건설사",
     "is_company": false,
@@ -21609,22 +21625,6 @@
     "sentiment": "positive",
     "collected_at": "2026-12-24T13:12:07+09:00",
     "importance": 2
-  },
-  {
-    "keyword": "두산에너빌리티",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "무보, 두산에너빌리티 가스터빈 공장 AX에 866억원 금융지원 - etnews.com",
-    "link": "https://www.etnews.com/20261224000116",
-    "description": "한국무역보험공사(K-SURE)가 두산에너빌리티의 가스터빈 생산 공정에 인공지능(AI)을 도입하는 데 약 866억원을 지원한다. 지난해 출범한 'M.AX 얼라이언스'의 'AI 팩토리' 분야에서 무보가 금융지원에 나선 것은 이번이...",
-    "published_at": "2026-12-24T12:55:00+09:00",
-    "cluster_id": "db97",
-    "publisher": "etnews.com",
-    "title_clean": "무보, 두산에너빌리티 가스터빈 공장 AX에 866억원 금융지원",
-    "summary": "한국무역보험공사가 두산에너빌리티의 가스터빈 생산 공정에 AI를 도입하는 사업에 866억원을 금융 지원한다. M.AX 얼라이언스의 AI 팩토리 분야에서 공공기관의 첫 금융지원으로, 에너지 장비 산업의 디지털화를 촉진하는 사례다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-24T13:01:39+09:00",
-    "importance": 3
   },
   {
     "keyword": "건설경기",
