@@ -5661,23 +5661,6 @@
     "importance": 5
   },
   {
-    "keyword": "건설공제조합",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "광주AI집적단지 조성공사 이행보증금 소송 광주도시공사 패소 - yna.co.kr",
-    "link": "https://www.yna.co.kr/view/AKR20261202096000054?input=1195m",
-    "description": "2024년 3월부터 5월 사이 민간 업체들의 공사 중단과 포기가 잇따르자, 광주도시공사는 공동 시공 계약을 해지하고 건설공제조합 등으로부터 손해배상금 성격인 이행보증금 총 13억3천250여만원을 지급받았다....",
-    "published_at": "2026-12-02T14:19:00+09:00",
-    "cluster_id": "37e3",
-    "publisher": "yna.co.kr",
-    "title_clean": "광주AI집적단지 조성공사 이행보증금 소송 광주도시공사 패소",
-    "summary": "광주AI집적단지 조성공사에서 민간 업체들의 공사 중단으로 광주도시공사가 공동 시공 계약을 해지하고 건설공제조합 등으로부터 13억3천만원대의 이행보증금을 지급받은 소송에서 도시공사가 패소했다. 이는 공제조합의 이행보증금 지급 거부가 법적으로 타당하다는 판단이다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-02T14:34:49+09:00",
-    "event_label": "건설공제조합 광주도시공사 이행보증금 소송 광주도시공사 패소",
-    "importance": 7
-  },
-  {
     "keyword": "두산에너빌리티",
     "category": "종합건설사",
     "is_company": false,
@@ -21675,6 +21658,22 @@
     "summary": "서울 용산구 강변강서아파트 공공재건축 시공사 선정을 앞두고 IPARK현산과 자이에스앤디의 공사비 차이가 약 123억원으로 나타났다. 조합원 1인당 공사비 격차는 714만원 수준이다.",
     "sentiment": "neutral",
     "collected_at": "2026-12-24T11:31:58+09:00",
+    "importance": 2
+  },
+  {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "제주시, 2027년 건설경기 회복·민생경제 활성화에 속도 - 뉴스제주",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrX2RtMGNyTGFyNUpTVDBYX3haLWVjZmc1TXFmeWU3bG1MOXZhWGVZWVlHWGdHNGJGNFp1bHhkWVJqNndCTGpMbGtBNjU3YmpVOW8tT3JxLWV1TkZqdndYd1NXWVc2VGFZZjg4?oc=5",
+    "description": "[뉴스제주 진순현 기자] 제주시가 2027년 ‘재정 빠른 집행 TF’를 계속 운영해 공공 재정을 조기에 투입하고, 건설경기 회복과 민생경제 활성화를 적극 뒷받침한다.1일 시에 따르면 부시장을 TF 단장으로 5억 원 이상 사업에 대한 ▲사전절차 관리 ▲신속계약 지원 ▲사업별 집행상황 주",
+    "published_at": "2027-01-01T11:11:38+09:00",
+    "cluster_id": "207c",
+    "publisher": "뉴스제주",
+    "title_clean": "제주시, 2027년 건설경기 회복·민생경제 활성화에 속도",
+    "summary": "제주시가 2027년 '재정 빠른 집행 TF'를 운영하여 공공 재정을 조기 투입하고 건설경기 회복을 지원한다. 부시장 주도로 5억 원 이상 사업의 사전절차 관리, 신속계약 지원, 집행상황 점검을 강화한다.",
+    "sentiment": "positive",
+    "collected_at": "2027-01-01T14:38:51+09:00",
     "importance": 2
   },
   {
