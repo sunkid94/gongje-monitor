@@ -21525,6 +21525,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설수주",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "해외건설 수주 5년 만에 최저…중동 46% 급감 - 뉴스토마토",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwdF9WMy1IRjN4OGljeTg3bFJTMGwxYkRwbl9rdDFQeWNES2FVOUxTaDU2cG1mbzlHR2plQVpETE9zTjlxZWJxbXlhR0RDa1JqMnNPVnUzRUluLTNJRXI0?oc=5",
+    "description": "1~11월 265억달러, 전년비 40.6%↓…체코 원전 기저효과에 중동 부진 겹쳐",
+    "published_at": "2027-01-02T13:07:15+09:00",
+    "cluster_id": "2e26",
+    "publisher": "뉴스토마토",
+    "title_clean": "해외건설 수주 5년 만에 최저…중동 46% 급감",
+    "summary": "1~11월 해외건설 수주가 265억달러로 5년 만에 최저 수준을 기록했으며, 전년 대비 40.6% 급감했다. 체코 원전 기저효과와 중동 수주 46% 감소가 주요 원인이다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-02T20:28:24+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "건설 신기술",
     "category": "신기술",
     "is_company": false,
@@ -32307,21 +32323,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T19:09:12+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "국토교통부 건설",
-    "category": "정책·규제",
-    "is_company": false,
-    "title": "국토부, 인주~염치 고속도로 31일 개통 - 코리아방송",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tdEhHQktuNG0yOWxjS3k3T1dHaC10V2J3NTNPQURIdmREWUZicmYxaHcwNFhmNVVLdVA2M0EzVFZyNWlRaE95OHRPY09pWTV3bHVvbkpFU2lCU0lFRWE1TzctdHRIS2s?oc=5",
-    "description": "[코리아방송 권중호 기자] 국토교통부는 당진~청주 고속도로(고속국도 제32호선)의 인주~염치 구간을 12월 31일 오전 10시 개통한다고 밝혔다. 이번 개통으로",
-    "published_at": "2026-12-29T12:30:16+09:00",
-    "cluster_id": "f25c",
-    "publisher": "코리아방송",
-    "title_clean": "국토부, 인주~염치 고속도로 31일 개통",
-    "summary": "국토교통부가 당진~청주 고속도로의 인주~염치 구간을 12월 31일 개통한다고 발표했다. 고속도로 개통으로 인한 건설 완료 및 관련 인프라 조성이 이루어진다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-29T19:09:12+09:00",
-    "importance": 2
   }
 ]
