@@ -5525,21 +5525,20 @@
     "importance": 5
   },
   {
-    "keyword": "대한기계설비건설협회",
-    "category": "조합·협회",
-    "is_company": true,
-    "title": "시설공사업단체연합회, 황운하 의원 방문…업계 지원 요청 - koit.co.kr",
-    "link": "https://www.koit.co.kr/news/articleView.html?idxno=210266",
-    "description": "이날 방문에는 이재식 한국정보통신공사협회 중앙회장을 비롯해 이형주 한국전기공사협회 중앙회장, 박현석 한국소방시설공사협회 회장, 허용주 대한기계설비건설협회 회장이 참석했다. 특히 시설공사업단체연합회는...",
-    "published_at": "2026-12-03T14:32:00+09:00",
-    "cluster_id": "36b1",
-    "publisher": "koit.co.kr",
-    "title_clean": "시설공사업단체연합회, 황운하 의원 방문…업계 지원 요청",
-    "summary": "시설공사업단체연합회가 국회 국토교통위원회 황운하 의원을 방문하여 정보통신공사 등 시설공사업 발전을 위한 국회의 지원을 요청했다. 황운하 의원이 지난 10월 모듈러 건축 진흥 특별법안을 발의한 점에 감사패를 전달했으며, 시설공사업계의 경영 환경 변화에 대응하고 있다.",
+    "keyword": "두산에너빌리티",
+    "category": "종합건설사",
+    "is_company": false,
+    "title": "[신년사] 박정원 두산 회장 \"AI 시대는 기회…적기 투자로 승부\" - hansbiz.co.kr",
+    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900599",
+    "description": "박 회장은 지난해 주요 성과로 전자BG의 사상 최대 실적 경신과 두산에너빌리티의 미국 가스터빈 시장 진출, 하이엑시엄과 두산퓨얼셀의 AI 데이터센터 전원 시장 진출 등을 꼽았다. SK실트론 인수 계약을 통한 사업...",
+    "published_at": "2027-01-02T15:34:00+09:00",
+    "cluster_id": "fafd",
+    "publisher": "hansbiz.co.kr",
+    "title_clean": "[신년사] 박정원 두산 회장 \"AI 시대는 기회…적기 투자로 승부\"",
+    "summary": "박정원 두산 회장이 신년사에서 AI 시대를 기회로 평가하며 적기 투자 전략을 강조했다. 지난해 전자BG 최대 실적, 에너빌리티의 미국 시장 진출, AI 데이터센터 전원 시장 진출 등 주요 성과를 언급했다.",
     "sentiment": "positive",
-    "collected_at": "2026-12-03T14:40:41+09:00",
-    "event_label": "대한기계설비건설협회 시설공사업단체연합회 황운하 의원 방문 및 감사패 전달",
-    "importance": 5
+    "collected_at": "2027-01-02T15:37:59+09:00",
+    "importance": 2
   },
   {
     "keyword": "대우건설",
@@ -21523,22 +21522,6 @@
     "summary": "대우건설과 현대건설이 파푸아뉴기니 LNG 사업에서 대규모 계약을 체결했다. 석 달 새 1년치 일감을 확보하며 내년 이익 증대가 예상된다.",
     "sentiment": "positive",
     "collected_at": "2026-12-24T16:46:38+09:00",
-    "importance": 2
-  },
-  {
-    "keyword": "삼성중공업",
-    "category": "종합건설사",
-    "is_company": false,
-    "title": "[코스피 지수선물 옵션] 반도체·자동차 웃고 배터리·바이오 울었다…... - pinpointnews.co.kr",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517830",
-    "description": "조선·해운 분야에서는 HD현대중공업과 HD한국조선해양, 삼성중공업 선물이 약세를 보였다. 한화오션은 보합권에 머물렀다. 조선업은 선박 수주와 건조 물량 확대가 중장기 실적에 긍정적으로 작용할 수 있지만, 선물...",
-    "published_at": "2026-12-24T16:36:00+09:00",
-    "cluster_id": "729f",
-    "publisher": "pinpointnews.co.kr",
-    "title_clean": "[코스피 지수선물 옵션] 반도체·자동차 웃고 배터리·바이오 울었다…...",
-    "summary": "조선·해운 분야에서 HD현대중공업, HD한국조선해양, 삼성중공업 등이 약세를 보인 반면, 선박 수주와 건조 물량 확대는 중장기 실적에 긍정적 영향을 미칠 수 있다. 반도체·자동차는 상승했으나 배터리·바이오는 하락했다.",
-    "sentiment": "neutral",
-    "collected_at": "2026-12-24T16:41:47+09:00",
     "importance": 2
   },
   {
