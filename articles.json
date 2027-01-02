@@ -21542,6 +21542,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설경기",
+    "category": "시장·경기",
+    "is_company": false,
+    "title": "물가 통계서도 확인된 전월세 불안…월세 상승률 13년만에 최고 - news.einfomax.co.kr",
+    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452204",
+    "description": "재경부 관계자는 \"3대 민생 프로젝트를 선도적으로 추진하고 민생 관련 예산도 연초부터 신속하게 집행할 것\"이라며 \"내수 회복을 뒷받침하기 위해 상생소비 보완 및 지방 건설경기 활성화 방안 마련 등도 적극...",
+    "published_at": "2027-01-02T09:02:00+09:00",
+    "cluster_id": "7131",
+    "publisher": "news.einfomax.co.kr",
+    "title_clean": "물가 통계서도 확인된 전월세 불안…월세 상승률 13년만에 최고",
+    "summary": "월세 상승률이 13년 만에 최고 수준을 기록하며 전월세 불안이 심화되고 있다. 재경부는 3대 민생 프로젝트 추진과 지방 건설경기 활성화 방안 마련 등으로 내수 회복을 지원할 방침이다.",
+    "sentiment": "positive",
+    "collected_at": "2027-01-02T09:07:51+09:00",
+    "importance": 2
+  },
+  {
     "keyword": "건설수주",
     "category": "시장·경기",
     "is_company": false,
@@ -32308,21 +32324,5 @@
     "sentiment": "negative",
     "collected_at": "2026-12-29T18:49:09+09:00",
     "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "부산진해경제자유구역청, \"투자할 만하네\" 외국인 투자 7억8000만 달러 - hansbiz.co.kr",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899327",
-    "description": "건설경기 침체 속에서도 거둔 성과라는 점에서 기업 중심 행정의 변화를 보여준다. 공무원들의 일하는 방식에도 변화가 생겼다. 생성형 AI를 활용해 백서를 제작하고 법령검색서비스를 구축하는 등 자체적인 업무혁신을...",
-    "published_at": "2026-12-29T18:40:00+09:00",
-    "cluster_id": "59de",
-    "publisher": "hansbiz.co.kr",
-    "title_clean": "부산진해경제자유구역청, \"투자할 만하네\" 외국인 투자 7억8000만 달러",
-    "summary": "부산진해경제자유구역청이 건설경기 침체 속에서도 외국인 투자 7억8000만 달러를 유치했다. 기업 중심 행정으로의 전환과 AI 활용 업무혁신을 통해 투자 환경 개선을 추진 중이다.",
-    "sentiment": "positive",
-    "collected_at": "2026-12-29T18:49:09+09:00",
-    "importance": 2
   }
 ]
