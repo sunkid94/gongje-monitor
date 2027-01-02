@@ -21542,6 +21542,22 @@
     "importance": 2
   },
   {
+    "keyword": "건설산업기본법",
+    "category": "정책·규제",
+    "is_company": false,
+    "title": "전문건설사 보호막 결국 사라졌다…4000만원대 공사도 종합건설사와 경... - greened.kr",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=359284",
+    "description": "2일 국가법령정보센터에 따르면 공사예정금액 4억3000만원 미만의 전문공사에 대한 종합건설사의 원도급 참여를 제한한 건설산업기본법 제16조 제1항 제4호 단서가 지난해 말로 효력을 잃었다. 당초 정부는 2021년부터...",
+    "published_at": "2027-01-02T10:28:00+09:00",
+    "cluster_id": "fe73",
+    "publisher": "greened.kr",
+    "title_clean": "전문건설사 보호막 결국 사라졌다…4000만원대 공사도 종합건설사와 경...",
+    "summary": "전문건설사를 보호하던 건설산업기본법 제16조 단서 조항이 지난해 말 효력을 잃으면서, 4억3000만원 미만의 소규모 전문공사까지 종합건설사와의 직접 경쟁 대상이 되었다. 전문건설사의 기존 시장 보호 장치가 완전히 철폐된 상태다.",
+    "sentiment": "negative",
+    "collected_at": "2027-01-02T10:32:59+09:00",
+    "importance": 4
+  },
+  {
     "keyword": "국토교통부 건설",
     "category": "정책·규제",
     "is_company": false,
@@ -32307,22 +32323,6 @@
     "summary": "제주지역 경제가 관광·건설경기 침체와 청년인구 유출로 어려움을 겪는 가운데, 공공기관 이전을 통한 성장동력 확보에 실패했다는 비판이 제기되고 있다. 174개 공공기관 중 단 1곳만 제주로 이전되면서 건설투자 및 일자리 창출 기회를 상실했다는 평가다.",
     "sentiment": "negative",
     "collected_at": "2026-12-29T18:58:59+09:00",
-    "importance": 4
-  },
-  {
-    "keyword": "건설경기",
-    "category": "시장·경기",
-    "is_company": false,
-    "title": "허위 근로 신고로 건설 실업급여 챙긴 31명 적발 - 경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43ZEUzcG1Xck9OY21tYzJZLVdUVXNvS0NZZkUxNDFjNlE2MDFKY1BNZTZUUnhjSTdZRWpJY3M2UVZSQV9zUHlVRjVwckRPTzZvS0ttRktzb0RQVkU?oc=5",
-    "description": "건설 현장에서 일하지 않고도 근무 이력을 허위 신고해 실업급여를 타낸 일용근로자와 이를 도운 사업주 등 31명이 적발됐다. 경기지방고용노동청은 지난 4월부터 11월까지 관내 7개 고용노동지청과 기획조사를 벌여 건설 일용근로자 실업급여 부정수급자와 공모 사업주 등 31명",
-    "published_at": "2026-12-29T18:45:28+09:00",
-    "cluster_id": "2440",
-    "publisher": "경기일보",
-    "title_clean": "허위 근로 신고로 건설 실업급여 챙긴 31명 적발",
-    "summary": "건설 일용근로자 31명이 실제 근무하지 않고 허위로 근로 이력을 신고해 실업급여를 부정수급한 사건이 적발됐다. 경기지방고용노동청이 4월부터 11월까지 적발한 이 사건은 건설업계의 부정 관행과 관리 체계의 허점을 드러냈다.",
-    "sentiment": "negative",
-    "collected_at": "2026-12-29T18:54:18+09:00",
     "importance": 4
   }
 ]
